@@ -5,14 +5,15 @@ if(!btn)return;if(user){btn.textContent='Sign out';btn.onclick=signOut;if(info)i
 async function signIn(){var{error}=await sb.auth.signInWithOAuth({provider:'github',options:{redirectTo:'https://zobearislam.github.io/Blue-crescent/'}});if(error)console.error(error);}
 async function signOut(){await sb.auth.signOut();user=null;updateUI();location.reload();}
 async function loadProgress(){if(!user)return;var{data,error}=await sb.from('progress').select('*').eq('user_id',user.id).maybeSingle();if(error){console.warn(error);return;}
-if(data&&data.done){try{localStorage.setItem('bc_done',JSON.stringify(data.done));}catch(e){}
-streak=data.streak||0;}
+var cloud=await sb.from('game_saves').select('save_data').eq('user_id',user.id).eq('slot_name','bc_user').maybeSingle();if(cloud.error)return;var saved=cloud.data&&cloud.data.save_data;if(saved&&(saved.xp||0)>=(local('bc_user_v1').xp||0)){try{localStorage.setItem('bc_user_v1',JSON.stringify(saved));}catch(e){}}
+if(data&&data.done){try{localStorage.setItem('bc_done',JSON.stringify(Object.assign(local('bc_done'),data.done)));}catch(e){}
+streak=data.streak||0;await saveProgress();}
 var today=new Date().toISOString().slice(0,10);var yesterday=new Date(Date.now()-86400000).toISOString().slice(0,10);if(data&&data.last_active===today){streak=data.streak||1;}else if(data&&data.last_active===yesterday){streak=(data.streak||0)+1;await saveProgress();}else{streak=1;await saveProgress();}
 updateUI();}
 async function saveProgress(){if(!user)return;var done={};try{done=JSON.parse(localStorage.getItem('bc_done')||'{}');}catch(e){}
-var today=new Date().toISOString().slice(0,10);var{error}=await sb.from('progress').upsert({user_id:user.id,done:done,streak:streak,last_active:today,updated_at:new Date().toISOString()});if(error)console.warn('save progress',error);}
-async function updateLeaderboardStats(){if(!user)return;var done={};try{done=JSON.parse(localStorage.getItem('bc_done')||'{}');}catch(e){}
-var completed=Object.keys(done).filter(function(key){return done[key]===true;}).length;var{error}=await sb.from('leaderboard_stats').upsert({user_id:user.id,xp:completed*10,lessons_completed:completed,streak:streak,updated_at:new Date().toISOString()},{onConflict:'user_id'});if(error)console.warn('Leaderboard update failed:',error);}
+var today=new Date().toISOString().slice(0,10);var{error}=await sb.from('progress').upsert({user_id:user.id,done:done,streak:streak,last_active:today,updated_at:new Date().toISOString()});if(error)console.warn('save progress',error);var g=await sb.from('game_saves').upsert({user_id:user.id,slot_name:'bc_user',save_data:local('bc_user_v1')},{onConflict:'user_id,slot_name'});if(g.error)console.warn('save stats',g.error);}
+function updateLeaderboardStats(){}
+function local(k){try{return JSON.parse(localStorage.getItem(k))||{};}catch(e){return{};}}
 window.bcUpdateLeaderboard=updateLeaderboardStats;window.bcSaveProgress=saveProgress;window.bcGetStreak=function(){return streak;};async function init(){var{data:{session}}=await sb.auth.getSession();user=session&&session.user;updateUI();if(user)await loadProgress();sb.auth.onAuthStateChange(async function(event,session){user=session&&session.user;updateUI();if(user)await loadProgress();});}
 var header=document.querySelector('header.top');if(header){var wrap=document.createElement('div');wrap.style.cssText='display:flex;align-items:center;gap:8px;margin-left:auto;';wrap.innerHTML='<span id="streak-count" style="font-size:.9rem;font-weight:900;white-space:nowrap">🔥 0 days</span>'+'<span id="auth-info" style="font-size:.85rem;color:var(--soft)"></span>'+'<button id="auth-btn" class="btn" style="padding:8px 14px;font-size:.9rem">Sign in</button>';header.appendChild(wrap);}
 if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init);}else{init();}})();

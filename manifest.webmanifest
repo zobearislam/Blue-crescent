@@ -1,0 +1,1 @@
+{"name": "Blue Crescent", "short_name": "Blue Crescent", "start_url": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#89cff0", "icons": [{"src": "assets/logo.svg", "sizes": "any", "type": "image/svg+xml"}]}
