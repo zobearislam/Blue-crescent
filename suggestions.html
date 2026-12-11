@@ -9,17 +9,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css?v=10">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
-  .giscus-wrap {
-    margin-top: 8px;
-    border-radius: 16px;
-    overflow: hidden;
-    border: 3px solid var(--ink);
-    background: #fff;
-  }
-  .giscus-wrap iframe {
-    border-radius: 12px;
-  }
+  .sg{background:#fff;border:3px solid var(--gold);border-radius:14px;padding:12px 14px;margin:10px 0;box-shadow:0 3px 0 var(--gold-deep)}
+  .sg-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .sg-h b{color:var(--royal)}
+  .sg-h small{color:var(--soft)}
+  .sg p{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink)}
+  .sg-del{margin-left:auto;border:2px solid var(--bad);background:#fff;color:var(--bad);border-radius:10px;padding:2px 10px;cursor:pointer;font-weight:800}
+  textarea.typed{min-height:110px;resize:vertical}
+  .count{font-size:.85rem;color:var(--soft);margin:4px 0 0;text-align:right}
+  .who{font-weight:800;color:var(--soft)}
+  details summary{cursor:pointer;font-weight:900;color:var(--royal)}
+  .giscus-wrap{margin-top:8px;border-radius:16px;overflow:hidden;border:3px solid var(--ink);background:#fff}
+  .giscus-wrap iframe{border-radius:12px}
 </style>
 </head>
 <body>
@@ -29,13 +32,79 @@
 </header>
 <main>
   <section class="panel">
-    <h1>💬 Suggestions & Feedback</h1>
-    <p class="sub">Got an idea for a new lesson, a quiz improvement, or something else? Share it below. You’ll need a GitHub account to post.</p>
-    <div class="giscus-wrap">
-      <div class="giscus"></div>
-    </div>
+    <h1>💬 Suggestions &amp; Feedback</h1>
+    <p class="sub">Got an idea for a new lesson, a quiz improvement, or something else? Sign in with Google or GitHub to post. Only your first name is shown, never your email.</p>
+    <div id="authbar" class="row"></div>
+    <form id="f" hidden>
+      <textarea id="body" class="typed" maxlength="1000" placeholder="Your idea or feedback..." aria-label="Your suggestion"></textarea>
+      <div class="count"><span id="n">0</span>/1000</div>
+      <div class="row"><button class="btn" id="post" type="submit">Post suggestion</button></div>
+    </form>
+    <div id="status" role="status" hidden></div>
+    <h2 class="h2" style="color:var(--royal)">Latest suggestions</h2>
+    <div id="list"><div class="empty">Loading...</div></div>
+  </section>
+  <section class="panel" style="margin-top:18px">
+    <details>
+      <summary>Older discussions on GitHub</summary>
+      <p class="sub">Earlier threads live here. You need a GitHub account to post in this one.</p>
+      <div class="giscus-wrap"><div class="giscus"></div></div>
+    </details>
   </section>
 </main>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+if(!window.supabase){$('list').innerHTML='<div class="empty">Could not load sign-in. Please refresh.</div>';return}
+var sb=window.supabase.createClient('https://qdviglvmnqhdamymfwhs.supabase.co','sb_publishable_uS1vL0jWipIXHYhL68fm1A_gBAenhXv');
+var me=null;
+function say(t,ok){var s=$('status');s.textContent=t||'';s.className=t?(ok?'msg ok':'msg'):'';s.hidden=!t}
+function firstName(u){var m=(u&&u.user_metadata)||{};var n=String(m.full_name||m.name||m.user_name||'').trim();return n?n.split(/\s+/)[0]:'Moon learner'}
+function back(){return location.origin+location.pathname}
+async function signIn(p){var r=await sb.auth.signInWithOAuth({provider:p,options:{redirectTo:back()}});if(r.error)say('Could not start sign-in: '+r.error.message)}
+async function signOut(){await sb.auth.signOut();me=null;render();load()}
+function render(){
+  var bar=$('authbar');
+  if(me){
+    bar.innerHTML='<span class="who">Signed in as '+esc(firstName(me))+'</span><button class="btn ghost" id="out" type="button">Sign out</button>';
+    $('out').onclick=signOut;$('f').hidden=false;
+  }else{
+    bar.innerHTML='<button class="btn" id="g" type="button">Continue with Google</button><button class="btn ghost" id="gh" type="button">Continue with GitHub</button>';
+    $('g').onclick=function(){signIn('google')};$('gh').onclick=function(){signIn('github')};$('f').hidden=true;
+  }
+}
+async function load(){
+  var r=await sb.from('suggestions').select('id,user_id,display_name,body,created_at').order('created_at',{ascending:false}).limit(100);
+  if(r.error){$('list').innerHTML='<div class="empty">Could not load suggestions: '+esc(r.error.message)+'</div>';return}
+  if(!r.data.length){$('list').innerHTML='<div class="empty">No suggestions yet. Be the first!</div>';return}
+  $('list').innerHTML=r.data.map(function(s){
+    var mine=me&&me.id===s.user_id;
+    return '<article class="sg"><div class="sg-h"><b>'+esc(s.display_name)+'</b><small>'+esc(new Date(s.created_at).toLocaleDateString())+'</small>'+(mine?'<button class="sg-del" type="button" data-id="'+esc(s.id)+'">Delete</button>':'')+'</div><p>'+esc(s.body)+'</p></article>';
+  }).join('');
+}
+$('list').addEventListener('click',async function(e){
+  var b=e.target.closest&&e.target.closest('.sg-del');if(!b||!me)return;
+  if(!confirm('Delete your suggestion?'))return;
+  var r=await sb.from('suggestions').delete().eq('id',b.getAttribute('data-id'));
+  if(r.error){say('Could not delete: '+r.error.message);return}
+  say('Deleted.',true);load();
+});
+$('body').addEventListener('input',function(){$('n').textContent=$('body').value.length});
+$('f').addEventListener('submit',async function(e){
+  e.preventDefault();if(!me)return;
+  var text=$('body').value.trim();
+  if(text.length<3){say('Write a little more first.');return}
+  var b=$('post');b.disabled=true;
+  var r=await sb.from('suggestions').insert({body:text});
+  b.disabled=false;
+  if(r.error){say(String(r.error.message).indexOf('Too many')>-1?'Slow down a little. You can post again soon.':'Could not post: '+r.error.message);return}
+  $('body').value='';$('n').textContent='0';say('Thanks! Your suggestion is posted.',true);load();
+});
+sb.auth.getSession().then(function(r){me=r.data.session&&r.data.session.user;render();load()});
+sb.auth.onAuthStateChange(function(ev,session){me=session&&session.user;render();load()});
+})();
+</script>
 <script src="https://giscus.app/client.js"
         data-repo="zobearislam/Blue-crescent"
         data-repo-id="R_kgDOU-UwJA"
