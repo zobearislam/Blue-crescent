@@ -33,7 +33,7 @@ lessons/
 - `lessons/lessons.json` is optional now. Use it only to override names or icons.
 - Git does not keep empty folders, so every chapter or subchapter needs a `quiz.json` inside it.
 
-The site finds folders through GitHub's public API, so it works when hosted on `<user>.github.io`.
+A GitHub Action checks every quiz and rebuilds `lessons/index.json`, which the site reads to find folders.
 
 You can also add subjects, chapters and quizzes from the site itself (the "+" buttons). Those are saved on that device only.
 

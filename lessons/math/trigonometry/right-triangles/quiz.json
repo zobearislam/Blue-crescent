@@ -55,7 +55,7 @@
         "√13/7",
         "7/√13",
         "−√13/7",
-        "7/√13"
+        "6/7"
       ],
       "answer": 0,
       "explain": "Opposite side 6, hypotenuse 7. Adjacent side = √(7² − 6²) = √(49 − 36) = √13. cos θ = √13/7."
