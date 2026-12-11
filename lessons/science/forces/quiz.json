@@ -1,62 +1,12 @@
 {
   "title": "Forces",
-  "info": [
-    "A force is a push or a pull.",
-    "Forces can start, stop, speed up, slow down, or change the direction of motion.",
-    "Gravity and friction are two forces you meet every day."
-  ],
+  "info": ["A force is a push or a pull.", "Forces can start, stop, speed up, slow down, or change the direction of motion.", "Gravity and friction are two forces you meet every day."],
   "questions": [
-    {
-      "q": "A force is a",
-      "options": [
-        "Push or a pull",
-        "Color",
-        "Season"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A force can",
-      "options": [
-        "Change an object's motion",
-        "Never touch motion",
-        "Only change your name"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Gravity pulls things",
-      "options": [
-        "Only sideways along a table",
-        "Toward the Earth",
-        "Up with no pull down"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "If nothing pushes a resting book, it",
-      "options": [
-        "Must fly",
-        "Becomes a liquid",
-        "Stays at rest"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Kicking a ball applies",
-      "options": [
-        "A shadow only",
-        "A rainbow",
-        "A push"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Type the two-word idea: a push or a ____.",
-      "type": "text",
-      "answer": [
-        "pull"
-      ]
-    }
+    {"q": "A force is a", "options": ["Push or a pull", "Color", "Season", "A type of weather"], "answer": 0, "explain": "A force is a push or a pull that can affect an object's motion."},
+    {"q": "A force can", "options": ["Change an object's motion", "Never touch motion", "Only change your name", "Make an object invisible"], "answer": 0, "explain": "A force can change how an object moves, including its speed or direction."},
+    {"q": "Gravity pulls things", "options": ["Only sideways along a table", "Toward the Earth", "Up with no pull down", "Away from every planet"], "answer": 1, "explain": "Gravity pulls objects toward Earth."},
+    {"q": "If nothing pushes a resting book, it", "options": ["Must fly", "Becomes a liquid", "Stays at rest", "Turns into a bird"], "answer": 2, "explain": "An object at rest stays at rest unless an unbalanced force changes its motion."},
+    {"q": "Kicking a ball applies", "options": ["A shadow only", "A rainbow", "A push", "A smell"], "answer": 2, "explain": "Kicking applies a push that can make the ball move."},
+    {"q": "Type the two-word idea: a push or a ____.", "type": "text", "answer": ["pull"], "explain": "A force can be described as a push or a pull."}
   ]
 }

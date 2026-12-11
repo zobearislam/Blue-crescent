@@ -1,62 +1,12 @@
 {
   "title": "The Sun",
-  "info": [
-    "The Sun is a star. Earth travels around it. The Sun gives us light and heat.",
-    "Do not look straight at the Sun. It can hurt your eyes. Day and night happen because Earth spins."
-  ],
+  "info": ["The Sun is a star. Earth travels around it. The Sun gives us light and heat.", "Do not look straight at the Sun. It can hurt your eyes. Day and night happen because Earth spins."],
   "questions": [
-    {
-      "q": "The Sun is",
-      "options": [
-        "a planet like Earth",
-        "a star",
-        "a moon of Jupiter"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Earth",
-      "options": [
-        "is the center that the Sun orbits each day",
-        "is bigger than the Sun",
-        "travels around the Sun"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Day and night happen because",
-      "options": [
-        "the Sun switches off",
-        "Earth spins",
-        "the Moon covers the Sun every night"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "You should not look straight at the Sun because",
-      "options": [
-        "it is too cold",
-        "it can damage your eyes",
-        "stars are not bright"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "The Moon's glow at night is",
-      "options": [
-        "sunlight reflecting off it",
-        "a fire on the Moon",
-        "electricity from Earth"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Type the star at the center of our solar system.",
-      "type": "text",
-      "answer": [
-        "sun",
-        "the sun"
-      ]
-    }
+    {"q": "The Sun is", "options": ["a planet like Earth", "a star", "a moon of Jupiter", "a comet"], "answer": 1, "explain": "The Sun is a star that gives Earth light and heat."},
+    {"q": "Earth", "options": ["is the center that the Sun orbits each day", "is bigger than the Sun", "travels around the Sun", "stays still in space"], "answer": 2, "explain": "Earth travels around the Sun once each year."},
+    {"q": "Day and night happen because", "options": ["the Sun switches off", "Earth spins", "the Moon covers the Sun every night", "the Sun circles Earth each night"], "answer": 1, "explain": "Earth's rotation makes different places face toward or away from the Sun, causing day and night."},
+    {"q": "You should not look straight at the Sun because", "options": ["it is too cold", "it can damage your eyes", "stars are not bright", "it can make your eyes grow"], "answer": 1, "explain": "Looking directly at the Sun can harm your eyes."},
+    {"q": "The Moon's glow at night is", "options": ["sunlight reflecting off it", "a fire on the Moon", "electricity from Earth", "light from a volcano"], "answer": 0, "explain": "The Moon appears to glow because it reflects sunlight."},
+    {"q": "Type the star at the center of our solar system.", "type": "text", "answer": ["sun", "the sun"], "explain": "The Sun is the star at the center of our solar system."}
   ]
 }

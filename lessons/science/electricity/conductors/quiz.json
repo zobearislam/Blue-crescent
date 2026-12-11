@@ -1,61 +1,12 @@
 {
   "title": "Conductors",
-  "info": [
-    "A conductor lets electricity flow. Metals such as copper are conductors.",
-    "An insulator blocks the flow. Rubber, plastic, wood, and glass are insulators. Water and electricity are a dangerous mix."
-  ],
+  "info": ["A conductor lets electricity flow. Metals such as copper are conductors.", "An insulator blocks the flow. Rubber, plastic, wood, and glass are insulators. Water and electricity are a dangerous mix."],
   "questions": [
-    {
-      "q": "Copper wire is used because copper is",
-      "options": [
-        "a conductor",
-        "an insulator",
-        "a gas"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Rubber around a wire is",
-      "options": [
-        "a metal",
-        "an insulator",
-        "a battery"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Which is a conductor?",
-      "options": [
-        "a dry rubber eraser",
-        "a plastic ruler",
-        "a metal spoon"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Which is an insulator?",
-      "options": [
-        "copper",
-        "an iron nail",
-        "dry wood"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Why stay away from puddles near broken cords?",
-      "options": [
-        "water is an insulator like rubber",
-        "water can help electricity reach you",
-        "puddles eat batteries"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Type the word for a material that lets electricity flow.",
-      "type": "text",
-      "answer": [
-        "conductor"
-      ]
-    }
+    {"q": "Copper wire is used because copper is", "options": ["a conductor", "an insulator", "a gas", "a magnet"], "answer": 0, "explain": "Copper is a conductor, so it allows electricity to flow through the wire."},
+    {"q": "Rubber around a wire is", "options": ["a metal", "an insulator", "a battery", "a conductor"], "answer": 1, "explain": "Rubber is an insulator that resists the flow of electricity around the wire."},
+    {"q": "Which is a conductor?", "options": ["a dry rubber eraser", "a plastic ruler", "a metal spoon", "a glass cup"], "answer": 2, "explain": "Metal conducts electricity, so a metal spoon can carry electrical current."},
+    {"q": "Which is an insulator?", "options": ["copper", "an iron nail", "dry wood", "a silver coin"], "answer": 2, "explain": "Dry wood resists the flow of electricity, making it an insulator."},
+    {"q": "Why stay away from puddles near broken cords?", "options": ["water is an insulator like rubber", "water can help electricity reach you", "puddles eat batteries", "water blocks all electricity"], "answer": 1, "explain": "Water can conduct electricity, allowing current from a broken cord to reach a person in a puddle."},
+    {"q": "Type the word for a material that lets electricity flow.", "type": "text", "answer": ["conductor"], "explain": "A conductor is a material that allows electricity to flow through it."}
   ]
 }

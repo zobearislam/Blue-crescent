@@ -1,15 +1,12 @@
 {
   "title": "Plants",
-  "info": [
-    "Most plants make food using sunlight, water, and air. This is called photosynthesis.",
-    "Roots take in water. Leaves catch light."
-  ],
+  "info": ["Most plants make food using sunlight, water, and air. This is called photosynthesis.", "Roots take in water. Leaves catch light."],
   "questions": [
-    { "q": "Which part usually takes in water from the soil?", "options": ["Flower", "Root", "Seed only"], "answer": 1 },
-    { "q": "Plants use sunlight to make", "options": ["food", "rocks", "metal"], "answer": 0 },
-    { "q": "Which gas do plants give off that people breathe?", "options": ["Oxygen", "Helium", "Smoke"], "answer": 0 },
-    { "q": "A seed can grow into", "options": ["a new plant", "a cloud", "a rock"], "answer": 0 },
-    { "q": "Leaves are often green because of", "options": ["chlorophyll", "sand", "ice"], "answer": 0 },
-    { "q": "Type the plant part that is often green and catches light.", "type": "text", "answer": ["leaf", "leaves"] }
+    {"q": "Which part usually takes in water from the soil?", "options": ["Flower", "Root", "Seed only", "Petal"], "answer": 1, "explain": "Roots take up water and minerals from the soil."},
+    {"q": "Plants use sunlight to make", "options": ["food", "rocks", "metal", "plastic"], "answer": 0, "explain": "Plants use sunlight to make food through photosynthesis."},
+    {"q": "Which gas do plants give off that people breathe?", "options": ["Oxygen", "Helium", "Smoke", "Nitrogen"], "answer": 0, "explain": "Plants release oxygen, a gas people need to breathe."},
+    {"q": "A seed can grow into", "options": ["a new plant", "a cloud", "a rock", "a puddle"], "answer": 0, "explain": "A seed can germinate and develop into a new plant."},
+    {"q": "Leaves are often green because of", "options": ["chlorophyll", "sand", "ice", "copper"], "answer": 0, "explain": "Chlorophyll is the green pigment found in many leaves."},
+    {"q": "Type the plant part that is often green and catches light.", "type": "text", "answer": ["leaf", "leaves"], "explain": "Leaves are often green and capture light for photosynthesis."}
   ]
 }

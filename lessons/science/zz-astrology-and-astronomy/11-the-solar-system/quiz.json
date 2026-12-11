@@ -1,71 +1,13 @@
 {
   "title": "The solar system",
-  "info": [
-    "The solar system is the Sun and everything that travels around it.",
-    "That includes planets, moons, dwarf planets, asteroids, and comets.",
-    "Gravity from the Sun keeps most of these objects in orbit."
-  ],
+  "info": ["The solar system is the Sun and everything that travels around it.", "That includes planets, moons, dwarf planets, asteroids, and comets.", "Gravity from the Sun keeps most of these objects in orbit."],
   "questions": [
-    {
-      "q": "The center of our solar system is",
-      "options": [
-        "Earth",
-        "the Sun",
-        "the Milky Way's edge"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Which belongs in the solar system?",
-      "options": [
-        "Planets, moons, asteroids, and comets",
-        "Only the Sun and Earth",
-        "Other galaxies"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "What keeps planets moving around the Sun?",
-      "options": [
-        "Glue",
-        "Gravity",
-        "Wind from the Moon"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "A moon orbits",
-      "options": [
-        "a planet",
-        "a constellation line",
-        "a rainbow"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Dwarf planets, such as Pluto,",
-      "options": [
-        "are not one of the eight main planets",
-        "are bigger than Jupiter",
-        "are stars"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "What force from the Sun holds planets in orbit?",
-      "type": "text",
-      "answer": [
-        "gravity"
-      ]
-    },
-    {
-      "q": "Our solar system is",
-      "options": [
-        "the whole universe",
-        "one star's family of objects",
-        "a single constellation"
-      ],
-      "answer": 1
-    }
+    {"q": "The center of our solar system is", "options": ["Earth", "the Sun", "the Milky Way's edge", "the Moon"], "answer": 1, "explain": "The Sun is the central star of our solar system, and the planets orbit it."},
+    {"q": "Which belongs in the solar system?", "options": ["Planets, moons, asteroids, and comets", "Only the Sun and Earth", "Other galaxies", "Only stars and galaxies outside the Milky Way"], "answer": 0, "explain": "The solar system includes the Sun and objects bound to it, including planets, moons, asteroids, and comets."},
+    {"q": "What keeps planets moving around the Sun?", "options": ["Glue", "Gravity", "Wind from the Moon", "Earth's magnetic field"], "answer": 1, "explain": "The Sun's gravity keeps planets in orbit while they move through space."},
+    {"q": "A moon orbits", "options": ["a planet", "a constellation line", "a rainbow", "a star"], "answer": 0, "explain": "A moon is a natural satellite that orbits a planet or another larger body."},
+    {"q": "Dwarf planets, such as Pluto,", "options": ["are not one of the eight main planets", "are bigger than Jupiter", "are stars", "are the only objects that orbit the Sun"], "answer": 0, "explain": "Dwarf planets orbit the Sun but have not cleared their orbital neighborhoods, so they are not among the eight main planets."},
+    {"q": "What force from the Sun holds planets in orbit?", "type": "text", "answer": ["gravity"], "explain": "The Sun's gravity attracts planets and helps keep them in orbit."},
+    {"q": "Our solar system is", "options": ["the whole universe", "one star's family of objects", "a single constellation", "a group of stars that all orbit Earth"], "answer": 1, "explain": "Our solar system consists of the Sun and the planets and other objects that orbit it."}
   ]
 }

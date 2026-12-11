@@ -1,73 +1,13 @@
 {
   "title": "Space rocks",
-  "info": [
-    "An asteroid is a rocky leftover, often found between Mars and Jupiter.",
-    "A comet is ice and dust. Near the Sun it can grow a tail that points away from the Sun.",
-    "A meteor is a streak of light in the air. A meteorite is a rock that reaches the ground."
-  ],
+  "info": ["An asteroid is a rocky leftover, often found between Mars and Jupiter.", "A comet is ice and dust. Near the Sun it can grow a tail that points away from the Sun.", "A meteor is a streak of light in the air. A meteorite is a rock that reaches the ground."],
   "questions": [
-    {
-      "q": "Many asteroids orbit",
-      "options": [
-        "between Mars and Jupiter",
-        "inside Earth's clouds",
-        "beyond every galaxy"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A comet's tail points",
-      "options": [
-        "away from the Sun",
-        "always toward Saturn",
-        "straight down to Earth"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A meteor is",
-      "options": [
-        "a streak of light in the sky",
-        "a full planet",
-        "a kind of star picture"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A space rock that lands on the ground is a",
-      "options": [
-        "meteorite",
-        "constellation",
-        "galaxy"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Comets are made mostly of",
-      "options": [
-        "ice and dust",
-        "liquid oceans",
-        "green leaves"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "What do we call a rocky body, often in the belt between Mars and Jupiter?",
-      "type": "text",
-      "answer": [
-        "asteroid",
-        "an asteroid"
-      ]
-    },
-    {
-      "q": "A 'shooting star' is usually",
-      "options": [
-        "a meteor, not a star",
-        "a planet falling over",
-        "the Moon"
-      ],
-      "answer": 0,
-      "explain": "The rock heats up in the air and glows. The star itself stays put."
-    }
+    {"q": "Many asteroids orbit", "options": ["between Mars and Jupiter", "inside Earth's clouds", "beyond every galaxy", "between Earth and the Moon"], "answer": 0, "explain": "The main asteroid belt lies between the orbits of Mars and Jupiter."},
+    {"q": "A comet's tail points", "options": ["away from the Sun", "always toward Saturn", "straight down to Earth", "always toward the Sun"], "answer": 0, "explain": "Sunlight and the solar wind push a comet’s tail away from the Sun."},
+    {"q": "A meteor is", "options": ["a streak of light in the sky", "a full planet", "a kind of star picture", "a rock orbiting the Sun"], "answer": 0, "explain": "A meteor is the streak of light made when space material burns in Earth’s atmosphere."},
+    {"q": "A space rock that lands on the ground is a", "options": ["meteorite", "constellation", "galaxy", "a comet tail"], "answer": 0, "explain": "A space rock that survives its journey through the atmosphere and reaches the ground is a meteorite."},
+    {"q": "Comets are made mostly of", "options": ["ice and dust", "liquid oceans", "green leaves", "mostly solid iron"], "answer": 0, "explain": "Comets are icy bodies mixed with dust and rocky material."},
+    {"q": "What do we call a rocky body, often in the belt between Mars and Jupiter?", "type": "text", "answer": ["asteroid", "an asteroid"], "explain": "An asteroid is a rocky body that orbits the Sun, and many are in the belt between Mars and Jupiter."},
+    {"q": "A 'shooting star' is usually", "options": ["a meteor, not a star", "a planet falling over", "the Moon", "a star falling out of its constellation"], "answer": 0, "explain": "The rock heats up in the air and glows. The star itself stays put."}
   ]
 }

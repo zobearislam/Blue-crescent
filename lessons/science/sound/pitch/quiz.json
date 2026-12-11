@@ -1,62 +1,12 @@
 {
   "title": "Pitch",
-  "info": [
-    "Pitch is how high or low a sound is.",
-    "A short, tight, or fast vibration sounds higher. A slow vibration sounds lower.",
-    "Loudness is different from pitch. A low sound can still be loud."
-  ],
+  "info": ["Pitch is how high or low a sound is.", "A short, tight, or fast vibration sounds higher. A slow vibration sounds lower.", "Loudness is different from pitch. A low sound can still be loud."],
   "questions": [
-    {
-      "q": "Pitch describes",
-      "options": [
-        "Only how far away a star is",
-        "How high or low a sound is",
-        "The color of a drum"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "A small whistle usually sounds",
-      "options": [
-        "Like silence",
-        "Higher than a big drum",
-        "Lower than thunder always"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Loudness and pitch are",
-      "options": [
-        "Both types of rocks",
-        "The exact same idea",
-        "Different"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Faster vibrations usually mean",
-      "options": [
-        "A higher pitch",
-        "No sound",
-        "A darker shadow"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A bird's chirp is often",
-      "options": [
-        "Not a sound",
-        "Lower than a truck horn always",
-        "Higher in pitch than a cow's moo"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Type the word for how high or low a sound is.",
-      "type": "text",
-      "answer": [
-        "pitch"
-      ]
-    }
+    {"q": "Pitch describes", "options": ["Only how far away a star is", "How high or low a sound is", "The color of a drum", "How bright a sound looks"], "answer": 1, "explain": "Pitch tells whether a sound seems high or low."},
+    {"q": "A small whistle usually sounds", "options": ["Like silence", "Higher than a big drum", "Lower than thunder always", "Lower than a deep bass drum always"], "answer": 1, "explain": "A small whistle usually produces a higher-pitched sound than a big drum."},
+    {"q": "Loudness and pitch are", "options": ["Both types of rocks", "The exact same idea", "Different", "Two names for the same thing"], "answer": 2, "explain": "Loudness describes how strong a sound seems, while pitch describes how high or low it is."},
+    {"q": "Faster vibrations usually mean", "options": ["A higher pitch", "No sound", "A darker shadow", "A slower pitch"], "answer": 0, "explain": "Faster vibrations usually produce a higher-pitched sound."},
+    {"q": "A bird's chirp is often", "options": ["Not a sound", "Lower than a truck horn always", "Higher in pitch than a cow's moo", "Lower in pitch than a cow's moo always"], "answer": 2, "explain": "A bird's chirp often has faster vibrations and a higher pitch than a cow's moo."},
+    {"q": "Type the word for how high or low a sound is.", "type": "text", "answer": ["pitch"], "explain": "Pitch is the word for how high or low a sound is."}
   ]
 }

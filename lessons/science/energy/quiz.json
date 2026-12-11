@@ -1,61 +1,12 @@
 {
   "title": "Energy",
-  "info": [
-    "Energy makes things happen. It can move objects, make light, make sound, or make heat.",
-    "Energy can change form. A lamp turns electrical energy into light."
-  ],
+  "info": ["Energy makes things happen. It can move objects, make light, make sound, or make heat.", "Energy can change form. A lamp turns electrical energy into light."],
   "questions": [
-    {
-      "q": "The Sun gives Earth",
-      "options": [
-        "light and heat",
-        "only rocks",
-        "oceans of milk"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Sound is a form of",
-      "options": [
-        "energy",
-        "rock",
-        "soil"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A battery stores",
-      "options": [
-        "energy",
-        "weather",
-        "daylight"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A lamp mainly turns electrical energy into",
-      "options": [
-        "light",
-        "sand",
-        "gravity"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A moving bicycle has energy of",
-      "options": [
-        "motion",
-        "silence",
-        "color only"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Type the form of energy you hear.",
-      "type": "text",
-      "answer": [
-        "sound"
-      ]
-    }
+    {"q": "The Sun gives Earth", "options": ["light and heat", "only rocks", "oceans of milk", "only snow"], "answer": 0, "explain": "Sunlight and warmth from the Sun reach Earth."},
+    {"q": "Sound is a form of", "options": ["energy", "rock", "soil", "metal"], "answer": 0, "explain": "Sound carries energy through vibrations."},
+    {"q": "A battery stores", "options": ["energy", "weather", "daylight", "rainbows"], "answer": 0, "explain": "A battery stores energy that can power devices."},
+    {"q": "A lamp mainly turns electrical energy into", "options": ["light", "sand", "gravity", "water"], "answer": 0, "explain": "A lamp uses electrical energy to produce light."},
+    {"q": "A moving bicycle has energy of", "options": ["motion", "silence", "color only", "sleep"], "answer": 0, "explain": "A moving bicycle has energy because it is in motion."},
+    {"q": "Type the form of energy you hear.", "type": "text", "answer": ["sound"], "explain": "Sound is the form of energy you hear."}
   ]
 }

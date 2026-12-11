@@ -1,63 +1,12 @@
 {
   "title": "What is a star",
-  "info": [
-    "A star is a giant ball of hot gas that makes its own light.",
-    "The Sun is a star. Other stars look tiny because they are much farther away.",
-    "Stars twinkle in our sky because their light wobbles through Earth's air."
-  ],
+  "info": ["A star is a giant ball of hot gas that makes its own light.", "The Sun is a star. Other stars look tiny because they are much farther away.", "Stars twinkle in our sky because their light wobbles through Earth's air."],
   "questions": [
-    {
-      "q": "A star makes its own",
-      "options": [
-        "light",
-        "oceans",
-        "moons"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "The Sun is",
-      "options": [
-        "Earth's moon",
-        "a star",
-        "a cold rock"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Other stars look tiny because they are",
-      "options": [
-        "smaller than dust",
-        "very far away",
-        "turned off"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Stars seem to twinkle mostly because of",
-      "options": [
-        "Earth's moving air",
-        "the stars jumping",
-        "the Moon blinking"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Which is closest to Earth?",
-      "options": [
-        "The North Star",
-        "The Sun",
-        "A star in Orion"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "What is a giant ball of hot gas that shines?",
-      "type": "text",
-      "answer": [
-        "a star",
-        "star"
-      ]
-    }
+    {"q": "A star makes its own", "options": ["light", "oceans", "moons", "soil"], "answer": 0, "explain": "A star produces its own light through energy-generating processes in its hot interior."},
+    {"q": "The Sun is", "options": ["Earth's moon", "a star", "a cold rock", "a large moon"], "answer": 1, "explain": "The Sun is a star that produces its own light and heat."},
+    {"q": "Other stars look tiny because they are", "options": ["smaller than dust", "very far away", "turned off", "they are smaller than grains of sand"], "answer": 1, "explain": "Other stars appear tiny because they are extremely far from Earth."},
+    {"q": "Stars seem to twinkle mostly because of", "options": ["Earth's moving air", "the stars jumping", "the Moon blinking", "the stars switch their lights on and off"], "answer": 0, "explain": "Moving air in Earth's atmosphere bends starlight, making stars appear to twinkle."},
+    {"q": "Which is closest to Earth?", "options": ["The North Star", "The Sun", "A star in Orion", "The Andromeda Galaxy"], "answer": 1, "explain": "The Sun is closest to Earth; the other stars are much farther away."},
+    {"q": "What is a giant ball of hot gas that shines?", "type": "text", "answer": ["a star", "star"], "explain": "A star is a hot ball of gas that produces and shines with its own light."}
   ]
 }

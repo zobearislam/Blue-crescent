@@ -1,64 +1,12 @@
 {
   "title": "Rainbows",
-  "info": [
-    "White sunlight is a mix of colors. Raindrops can spread those colors apart.",
-    "A rainbow shows red, orange, yellow, green, blue, indigo, and violet.",
-    "You see a rainbow when the Sun is behind you and rain is in front of you."
-  ],
+  "info": ["White sunlight is a mix of colors. Raindrops can spread those colors apart.", "A rainbow shows red, orange, yellow, green, blue, indigo, and violet.", "You see a rainbow when the Sun is behind you and rain is in front of you."],
   "questions": [
-    {
-      "q": "Raindrops can",
-      "options": [
-        "Spread sunlight into colors",
-        "Erase color forever",
-        "Make sound faster than light"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "The top color of a common rainbow is",
-      "options": [
-        "Violet only, with red at the top never",
-        "Black",
-        "Red"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "To see a rainbow, the Sun is usually",
-      "options": [
-        "Under the ground",
-        "In front of you, shining in your eyes at the rain",
-        "Behind you"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "A rainbow is made of",
-      "options": [
-        "Sound waves only",
-        "Paint falling from clouds",
-        "Light"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Which is a rainbow color?",
-      "options": [
-        "Green",
-        "Brown as a required band",
-        "Gold as a required band"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Type the weather drop that can make a rainbow.",
-      "type": "text",
-      "answer": [
-        "rain",
-        "raindrop",
-        "raindrops"
-      ]
-    }
+    {"q": "Raindrops can", "options": ["Spread sunlight into colors", "Erase color forever", "Make sound faster than light", "Turn sunlight into snow"], "answer": 0, "explain": "Raindrops can separate sunlight into different colors, creating a rainbow."},
+    {"q": "The top color of a common rainbow is", "options": ["Violet only, with red at the top never", "Black", "Red", "Blue"], "answer": 2, "explain": "Red light bends less than the other visible colors in a rainbow, so it appears along the outer, top edge."},
+    {"q": "To see a rainbow, the Sun is usually", "options": ["Under the ground", "In front of you, shining in your eyes at the rain", "Behind you", "Beside you, shining sideways at the rain"], "answer": 2, "explain": "Sunlight enters raindrops in front of you and reflects toward your eyes, so the Sun is usually behind you."},
+    {"q": "A rainbow is made of", "options": ["Sound waves only", "Paint falling from clouds", "Light", "Tiny glass beads"], "answer": 2, "explain": "A rainbow forms when raindrops bend and separate sunlight into its different colors."},
+    {"q": "Which is a rainbow color?", "options": ["Green", "Brown as a required band", "Gold as a required band", "Silver as a required band"], "answer": 0, "explain": "Green is one of the visible colors in a rainbow."},
+    {"q": "Type the weather drop that can make a rainbow.", "type": "text", "answer": ["rain", "raindrop", "raindrops"], "explain": "Raindrops can bend and separate sunlight to form a rainbow."}
   ]
 }

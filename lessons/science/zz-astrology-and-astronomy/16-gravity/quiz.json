@@ -1,73 +1,13 @@
 {
   "title": "Gravity",
-  "info": [
-    "Gravity is a pull between things that have mass.",
-    "Earth's gravity keeps you on the ground and keeps the Moon in orbit.",
-    "More mass means a stronger pull. Being farther away makes the pull weaker.",
-    "The Moon's gravity is the main reason ocean tides rise and fall."
-  ],
+  "info": ["Gravity is a pull between things that have mass.", "Earth's gravity keeps you on the ground and keeps the Moon in orbit.", "More mass means a stronger pull. Being farther away makes the pull weaker.", "The Moon's gravity is the main reason ocean tides rise and fall."],
   "questions": [
-    {
-      "q": "Gravity is",
-      "options": [
-        "a pull between masses",
-        "a color of starlight",
-        "a moon phase"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "What keeps the Moon orbiting Earth?",
-      "options": [
-        "Gravity",
-        "Wind",
-        "Magnet stickers"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "If two objects have more mass, their gravity is usually",
-      "options": [
-        "stronger",
-        "gone",
-        "always zero"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Ocean tides are caused mainly by",
-      "options": [
-        "the Moon's gravity",
-        "Saturn's rings",
-        "constellations"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "You weigh less on the Moon than on Earth because",
-      "options": [
-        "the Moon's gravity is weaker",
-        "the Moon removes your mass",
-        "air pushes you upward there"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "What do we call the pull that keeps planets in orbit?",
-      "type": "text",
-      "answer": [
-        "gravity"
-      ]
-    },
-    {
-      "q": "Your mass on the Moon",
-      "options": [
-        "stays the same even if your weight changes",
-        "becomes zero",
-        "turns into light"
-      ],
-      "answer": 0,
-      "explain": "Mass is how much matter is in you. Weight is the pull of gravity on that mass."
-    }
+    {"q": "Gravity is", "options": ["a pull between masses", "a color of starlight", "a moon phase", "a kind of energy that makes objects glow"], "answer": 0, "explain": "Gravity is an attractive force between objects that have mass."},
+    {"q": "What keeps the Moon orbiting Earth?", "options": ["Gravity", "Wind", "Magnet stickers", "Earth's winds push it around"], "answer": 0, "explain": "Earth's gravity pulls on the Moon and keeps it in orbit."},
+    {"q": "If two objects have more mass, their gravity is usually", "options": ["stronger", "gone", "always zero", "weaker"], "answer": 0, "explain": "More massive objects generally exert a stronger gravitational pull."},
+    {"q": "Ocean tides are caused mainly by", "options": ["the Moon's gravity", "Saturn's rings", "constellations", "the Sun's heat"], "answer": 0, "explain": "The Moon's gravitational pull is the main cause of ocean tides."},
+    {"q": "You weigh less on the Moon than on Earth because", "options": ["the Moon's gravity is weaker", "the Moon removes your mass", "air pushes you upward there", "your body loses mass on the way there"], "answer": 0, "explain": "The Moon has less mass than Earth, so its surface gravity is weaker."},
+    {"q": "What do we call the pull that keeps planets in orbit?", "type": "text", "answer": ["gravity"], "explain": "Gravity is the pull that helps keep planets moving in orbit."},
+    {"q": "Your mass on the Moon", "options": ["stays the same even if your weight changes", "becomes zero", "turns into light", "increases because the Moon is smaller"], "answer": 0, "explain": "Mass is how much matter is in you. Weight is the pull of gravity on that mass."}
   ]
 }

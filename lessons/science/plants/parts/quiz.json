@@ -1,17 +1,14 @@
 {
   "title": "Plant parts",
-  "info": [
-    "Roots hold the plant and take water. The stem supports the plant.",
-    "Leaves make food. Flowers help make seeds. Fruits protect seeds."
-  ],
+  "info": ["Roots hold the plant and take water. The stem supports the plant.", "Leaves make food. Flowers help make seeds. Fruits protect seeds."],
   "questions": [
-    { "q": "Roots mainly", "options": ["Make flowers", "Take water and hold the plant", "Fly"], "answer": 1 },
-    { "q": "Leaves help the plant", "options": ["Walk", "Make food", "Dig"], "answer": 1 },
-    { "q": "The stem", "options": ["Only sleeps", "Supports the plant", "Is always underground"], "answer": 1 },
-    { "q": "Flowers help plants", "options": ["Make seeds", "Only look pretty for no reason", "Eat meat always"], "answer": 0 },
-    { "q": "Type the plant part that makes food using sunlight.", "type": "text", "answer": ["leaf", "leaves"] },
-    { "q": "Fruit often protects", "options": ["Roots", "Seeds", "Only the stem"], "answer": 1 },
-    { "q": "Which part is usually underground?", "options": ["Flower", "Roots", "Fruit always"], "answer": 1 },
-    { "q": "A tree trunk is a kind of", "options": ["Root", "Stem", "Petal"], "answer": 1 }
+    {"q": "Roots mainly", "options": ["Make flowers", "Take water and hold the plant", "Fly", "Make sunlight"], "answer": 1, "explain": "Roots absorb water and help anchor the plant in the soil."},
+    {"q": "Leaves help the plant", "options": ["Walk", "Make food", "Dig", "Make soil"], "answer": 1, "explain": "Leaves use sunlight to help the plant make food."},
+    {"q": "The stem", "options": ["Only sleeps", "Supports the plant", "Is always underground", "Turns into a cloud"], "answer": 1, "explain": "The stem supports the plant and helps hold up its leaves and flowers."},
+    {"q": "Flowers help plants", "options": ["Make seeds", "Only look pretty for no reason", "Eat meat always", "Make stones"], "answer": 0, "explain": "Flowers can produce seeds, often after pollination."},
+    {"q": "Type the plant part that makes food using sunlight.", "type": "text", "answer": ["leaf", "leaves"], "explain": "Leaves capture sunlight and use it to make food for the plant."},
+    {"q": "Fruit often protects", "options": ["Roots", "Seeds", "Only the stem", "Leaves"], "answer": 1, "explain": "Fruit often surrounds and protects a plant's seeds."},
+    {"q": "Which part is usually underground?", "options": ["Flower", "Roots", "Fruit always", "Petals"], "answer": 1, "explain": "Roots are usually below the soil, though some plants have exposed roots."},
+    {"q": "A tree trunk is a kind of", "options": ["Root", "Stem", "Petal", "Flower"], "answer": 1, "explain": "A tree trunk is its main woody stem."}
   ]
 }

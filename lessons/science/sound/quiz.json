@@ -1,64 +1,12 @@
 {
   "title": "Sound",
-  "info": [
-    "Sound is made when something vibrates, moving back and forth quickly.",
-    "Sound travels through air, water, and solids. It travels faster in solids than in air.",
-    "You hear sound when those vibrations reach your ears."
-  ],
+  "info": ["Sound is made when something vibrates, moving back and forth quickly.", "Sound travels through air, water, and solids. It travels faster in solids than in air.", "You hear sound when those vibrations reach your ears."],
   "questions": [
-    {
-      "q": "Sound starts with a",
-      "options": [
-        "Vibration",
-        "Shadow",
-        "Magnet that is always silent"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Sound travels faster in",
-      "options": [
-        "Solids than in air",
-        "A vacuum than in steel",
-        "Empty space with no matter"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "In space, where there is no air, sound",
-      "options": [
-        "Is louder than thunder",
-        "Turns into rice",
-        "Cannot travel to your ears the way it does on Earth"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "A guitar string makes sound when it",
-      "options": [
-        "Disappears",
-        "Vibrates",
-        "Becomes a liquid"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Speaking louder means the vibration is",
-      "options": [
-        "Always higher in pitch",
-        "A different planet",
-        "Stronger"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Type what an object must do to make a sound.",
-      "type": "text",
-      "answer": [
-        "vibrate",
-        "vibrates",
-        "vibration"
-      ]
-    }
+    {"q": "Sound starts with a", "options": ["Vibration", "Shadow", "Magnet that is always silent", "A flash of light"], "answer": 0, "explain": "Sound begins when something vibrates and makes nearby matter vibrate too."},
+    {"q": "Sound travels faster in", "options": ["Solids than in air", "A vacuum than in steel", "Empty space with no matter", "A vacuum faster than in air"], "answer": 0, "explain": "Sound generally travels faster through solids than through air because their particles pass vibrations along quickly."},
+    {"q": "In space, where there is no air, sound", "options": ["Is louder than thunder", "Turns into rice", "Cannot travel to your ears the way it does on Earth", "Travels perfectly through empty space"], "answer": 2, "explain": "Sound needs matter to carry its vibrations, and empty space has no air or other matter."},
+    {"q": "A guitar string makes sound when it", "options": ["Disappears", "Vibrates", "Becomes a liquid", "Freezes into ice"], "answer": 1, "explain": "A vibrating guitar string makes the surrounding air vibrate, producing sound."},
+    {"q": "Speaking louder means the vibration is", "options": ["Always higher in pitch", "A different planet", "Stronger", "Always lower in pitch"], "answer": 2, "explain": "Speaking louder generally means the sound vibrations have greater amplitude or strength."},
+    {"q": "Type what an object must do to make a sound.", "type": "text", "answer": ["vibrate", "vibrates", "vibration"], "explain": "An object must vibrate to produce sound."}
   ]
 }

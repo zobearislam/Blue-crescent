@@ -1,72 +1,13 @@
 {
   "title": "Moon phases",
-  "info": [
-    "The Moon looks different through the month: new, crescent, quarter, gibbous, and full.",
-    "Half of the Moon is always lit by the Sun. We see different amounts of that lit half.",
-    "A full cycle of phases takes about 29.5 days. Phases are not Earth's shadow. That shadow makes a lunar eclipse."
-  ],
+  "info": ["The Moon looks different through the month: new, crescent, quarter, gibbous, and full.", "Half of the Moon is always lit by the Sun. We see different amounts of that lit half.", "A full cycle of phases takes about 29.5 days. Phases are not Earth's shadow. That shadow makes a lunar eclipse."],
   "questions": [
-    {
-      "q": "Moon phases happen because",
-      "options": [
-        "we see different amounts of the Moon's sunlit half",
-        "Earth's shadow covers the Moon every night",
-        "the Moon turns its light on and off"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A full moon looks",
-      "options": [
-        "completely dark",
-        "like a bright round disk",
-        "always like a thin smile"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "About how long is one cycle of phases?",
-      "options": [
-        "1 day",
-        "29.5 days",
-        "1 year"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "A new moon happens when",
-      "options": [
-        "the lit side faces mostly away from Earth",
-        "Earth has no gravity",
-        "the Sun goes out"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Earth's shadow on the Moon is",
-      "options": [
-        "a normal phase every week",
-        "a lunar eclipse",
-        "a solar panel"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Type the phase when the Moon looks fully bright and round.",
-      "type": "text",
-      "answer": [
-        "full",
-        "full moon"
-      ]
-    },
-    {
-      "q": "A crescent moon is",
-      "options": [
-        "a thin lit edge",
-        "the whole sky",
-        "a planet"
-      ],
-      "answer": 0
-    }
+    {"q": "Moon phases happen because", "options": ["we see different amounts of the Moon's sunlit half", "Earth's shadow covers the Moon every night", "the Moon turns its light on and off", "clouds change the Moon's shape"], "answer": 0, "explain": "As the Moon orbits Earth, we see different portions of its sunlit half."},
+    {"q": "A full moon looks", "options": ["completely dark", "like a bright round disk", "always like a thin smile", "a bright square"], "answer": 1, "explain": "At full moon, the side facing Earth appears as a bright, round disk."},
+    {"q": "About how long is one cycle of phases?", "options": ["1 day", "29.5 days", "1 year", "7 days"], "answer": 1, "explain": "The Moon takes about 29.5 days to go through one complete cycle of phases."},
+    {"q": "A new moon happens when", "options": ["the lit side faces mostly away from Earth", "Earth has no gravity", "the Sun goes out", "the Moon is between Earth and the Sun's far side"], "answer": 0, "explain": "At new moon, the Moon's sunlit side faces mostly away from Earth, so it appears dark."},
+    {"q": "Earth's shadow on the Moon is", "options": ["a normal phase every week", "a lunar eclipse", "a solar panel", "a regular part of every moon phase"], "answer": 1, "explain": "A lunar eclipse occurs when Earth casts its shadow on the Moon."},
+    {"q": "Type the phase when the Moon looks fully bright and round.", "type": "text", "answer": ["full", "full moon"], "explain": "The full moon phase is when the Moon appears fully bright and round."},
+    {"q": "A crescent moon is", "options": ["a thin lit edge", "the whole sky", "a planet", "a ring around Earth"], "answer": 0, "explain": "A crescent moon appears as a thin, curved portion of the Moon's sunlit side."}
   ]
 }
