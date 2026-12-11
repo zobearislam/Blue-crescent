@@ -1,82 +1,14 @@
 {
   "title": "Galaxies",
-  "info": [
-    "Galaxies are enormous groups of stars, gas, and dust.",
-    "Shapes include spiral, elliptical, and irregular. The Milky Way is a spiral.",
-    "Andromeda is the nearest large galaxy. It and the Milky Way sit in a small neighborhood called the Local Group."
-  ],
+  "info": ["Galaxies are enormous groups of stars, gas, and dust.", "Shapes include spiral, elliptical, and irregular. The Milky Way is a spiral.", "Andromeda is the nearest large galaxy. It and the Milky Way sit in a small neighborhood called the Local Group."],
   "questions": [
-    {
-      "q": "A galaxy contains",
-      "options": [
-        "huge numbers of stars",
-        "exactly one star",
-        "only Earth's clouds"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "The Milky Way's shape is a",
-      "options": [
-        "spiral",
-        "single ring of Saturn",
-        "square"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Andromeda is",
-      "options": [
-        "the nearest large galaxy",
-        "a moon of Mars",
-        "Earth's twin planet"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "An elliptical galaxy looks more like",
-      "options": [
-        "a smooth oval glow",
-        "a comet tail on Earth",
-        "a sundial"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "The Local Group is",
-      "options": [
-        "our neighborhood of galaxies",
-        "the eight planets",
-        "a moon phase"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Name one galaxy shape.",
-      "type": "text",
-      "answer": [
-        "spiral",
-        "elliptical",
-        "irregular"
-      ]
-    },
-    {
-      "q": "You can see Andromeda's center as a faint smudge because",
-      "options": [
-        "it is a whole galaxy of stars",
-        "it is a planet inside our sky",
-        "it is the North Star"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Other galaxies show that",
-      "options": [
-        "the universe is far bigger than our solar system",
-        "Earth is the only object with gravity",
-        "stars are painted on a dome"
-      ],
-      "answer": 0
-    }
+    {"q": "A galaxy contains", "options": ["huge numbers of stars", "exactly one star", "only Earth's clouds", "a single star with no other objects"], "answer": 0, "explain": "A galaxy is a huge collection of stars, along with gas, dust, and other material."},
+    {"q": "The Milky Way's shape is a", "options": ["spiral", "single ring of Saturn", "square", "a perfect cube"], "answer": 0, "explain": "The Milky Way is a spiral galaxy, with stars arranged in sweeping arms."},
+    {"q": "Andromeda is", "options": ["the nearest large galaxy", "a moon of Mars", "Earth's twin planet", "the farthest known planet"], "answer": 0, "explain": "Andromeda is the nearest large galaxy to the Milky Way."},
+    {"q": "An elliptical galaxy looks more like", "options": ["a smooth oval glow", "a comet tail on Earth", "a sundial", "a jagged lightning bolt"], "answer": 0, "explain": "Elliptical galaxies have a smooth, rounded or oval appearance rather than prominent spiral arms."},
+    {"q": "The Local Group is", "options": ["our neighborhood of galaxies", "the eight planets", "a moon phase", "a group of Earth's oceans"], "answer": 0, "explain": "The Local Group is the collection of galaxies that includes the Milky Way and Andromeda."},
+    {"q": "Name one galaxy shape.", "type": "text", "answer": ["spiral", "elliptical", "irregular"], "explain": "Spiral, elliptical, and irregular are all recognized galaxy shapes."},
+    {"q": "You can see Andromeda's center as a faint smudge because", "options": ["it is a whole galaxy of stars", "it is a planet inside our sky", "it is the North Star", "it is a nearby cloud reflecting a streetlamp"], "answer": 0, "explain": "Andromeda's faint smudge is the combined light from many stars in a distant galaxy."},
+    {"q": "Other galaxies show that", "options": ["the universe is far bigger than our solar system", "Earth is the only object with gravity", "stars are painted on a dome", "the solar system contains every star in the universe"], "answer": 0, "explain": "Galaxies beyond our own show that the universe extends far beyond the solar system."}
   ]
 }

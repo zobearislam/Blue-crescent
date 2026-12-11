@@ -1,65 +1,12 @@
 {
   "title": "The Sun",
-  "info": [
-    "The Sun is the star at the center of our solar system.",
-    "It gives Earth light and heat. Life on Earth needs that light.",
-    "The Sun is huge, but it looks small because it is very far away.",
-    "Never look straight at the Sun. It can hurt your eyes."
-  ],
+  "info": ["The Sun is the star at the center of our solar system.", "It gives Earth light and heat. Life on Earth needs that light.", "The Sun is huge, but it looks small because it is very far away.", "Never look straight at the Sun. It can hurt your eyes."],
   "questions": [
-    {
-      "q": "The Sun is a",
-      "options": [
-        "planet",
-        "star",
-        "moon"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "The Sun gives Earth",
-      "options": [
-        "light and heat",
-        "only rain",
-        "only wind"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Why does the Sun look small in the sky?",
-      "options": [
-        "It is a tiny flashlight",
-        "It is very far away",
-        "It is behind the Moon all day"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Is it safe to stare at the Sun?",
-      "options": [
-        "Yes, at noon",
-        "No, it can hurt your eyes",
-        "Only if you blink fast"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Earth travels around the",
-      "options": [
-        "Moon",
-        "Sun",
-        "North Star"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Type the name of the star closest to Earth.",
-      "type": "text",
-      "answer": [
-        "sun",
-        "the sun"
-      ],
-      "explain": "The Sun is our closest star."
-    }
+    {"q": "The Sun is a", "options": ["planet", "star", "moon", "a large moon"], "answer": 1, "explain": "The Sun is a star that produces its own light and heat."},
+    {"q": "The Sun gives Earth", "options": ["light and heat", "only rain", "only wind", "only sound and shadow"], "answer": 0, "explain": "Sunlight and energy from the Sun warm and illuminate Earth."},
+    {"q": "Why does the Sun look small in the sky?", "options": ["It is a tiny flashlight", "It is very far away", "It is behind the Moon all day", "It is smaller than a school bus"], "answer": 1, "explain": "The Sun looks small because it is very far from Earth, despite its great size."},
+    {"q": "Is it safe to stare at the Sun?", "options": ["Yes, at noon", "No, it can hurt your eyes", "Only if you blink fast", "Yes, if you look for just a few seconds"], "answer": 1, "explain": "Looking directly at the Sun can damage your eyes, even if you blink."},
+    {"q": "Earth travels around the", "options": ["Moon", "Sun", "North Star", "the asteroid belt"], "answer": 1, "explain": "Earth orbits the Sun once each year."},
+    {"q": "Type the name of the star closest to Earth.", "type": "text", "answer": ["sun", "the sun"], "explain": "The Sun is our closest star."}
   ]
 }

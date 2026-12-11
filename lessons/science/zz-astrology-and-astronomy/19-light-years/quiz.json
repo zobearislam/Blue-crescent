@@ -1,83 +1,14 @@
 {
   "title": "Light-years",
-  "info": [
-    "A light-year is a distance: how far light travels in one year.",
-    "Light from the Sun takes about 8 minutes to reach Earth.",
-    "The nearest star after the Sun, Proxima Centauri, is about 4 light-years away."
-  ],
+  "info": ["A light-year is a distance: how far light travels in one year.", "Light from the Sun takes about 8 minutes to reach Earth.", "The nearest star after the Sun, Proxima Centauri, is about 4 light-years away."],
   "questions": [
-    {
-      "q": "A light-year measures",
-      "options": [
-        "distance",
-        "time on a clock",
-        "weight"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Sunlight reaches Earth in about",
-      "options": [
-        "8 minutes",
-        "8 years",
-        "1 second from the nearest other star"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Proxima Centauri is about",
-      "options": [
-        "4 light-years away",
-        "4 kilometers away",
-        "inside the Moon"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Light from far stars shows us",
-      "options": [
-        "the past, because the trip takes time",
-        "next year",
-        "only the Moon"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Which is farther?",
-      "options": [
-        "A star 10 light-years away",
-        "The Moon",
-        "The Sun"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "What unit is the distance light travels in one year?",
-      "type": "text",
-      "answer": [
-        "light-year",
-        "light year",
-        "a light-year",
-        "a light year"
-      ]
-    },
-    {
-      "q": "If a star is 10 light-years away, its light left",
-      "options": [
-        "10 years ago",
-        "10 minutes ago",
-        "tomorrow"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "The Moon is about one light-second away, which means moonlight takes about",
-      "options": [
-        "one second",
-        "one year",
-        "one century"
-      ],
-      "answer": 0
-    }
+    {"q": "A light-year measures", "options": ["distance", "time on a clock", "weight", "the time light takes to cross the Solar System"], "answer": 0, "explain": "A light-year is the distance light travels in one year."},
+    {"q": "Sunlight reaches Earth in about", "options": ["8 minutes", "8 years", "1 second from the nearest other star", "8 hours"], "answer": 0, "explain": "Sunlight takes about eight minutes to travel from the Sun to Earth."},
+    {"q": "Proxima Centauri is about", "options": ["4 light-years away", "4 kilometers away", "inside the Moon", "4 million light-years away"], "answer": 0, "explain": "Proxima Centauri, the nearest star beyond the Sun, is about four light-years away."},
+    {"q": "Light from far stars shows us", "options": ["the past, because the trip takes time", "next year", "only the Moon", "the future, because light travels backward in time"], "answer": 0, "explain": "Light takes time to travel, so light from distant stars shows how they looked in the past."},
+    {"q": "Which is farther?", "options": ["A star 10 light-years away", "The Moon", "The Sun", "A planet in our Solar System"], "answer": 0, "explain": "A star ten light-years away is much farther from Earth than either the Moon or the Sun."},
+    {"q": "What unit is the distance light travels in one year?", "type": "text", "answer": ["light-year", "light year", "a light-year", "a light year"], "explain": "A light-year is the distance light travels in one year."},
+    {"q": "If a star is 10 light-years away, its light left", "options": ["10 years ago", "10 minutes ago", "tomorrow", "10 days ago"], "answer": 0, "explain": "Light from a star ten light-years away takes ten years to reach us."},
+    {"q": "The Moon is about one light-second away, which means moonlight takes about", "options": ["one second", "one year", "one century", "one minute"], "answer": 0, "explain": "A light-second is the distance light travels in one second, so moonlight takes about one second to reach Earth."}
   ]
 }

@@ -1,15 +1,12 @@
 {
   "title": "Water cycle",
-  "info": [
-    "Water moves in a cycle. The Sun warms water so it evaporates.",
-    "Water vapor can form clouds, then fall back down as rain or snow."
-  ],
+  "info": ["Water moves in a cycle. The Sun warms water so it evaporates.", "Water vapor can form clouds, then fall back down as rain or snow."],
   "questions": [
-    { "q": "Water rising into the air as vapor is called", "options": ["evaporation", "freezing", "erosion"], "answer": 0 },
-    { "q": "Rain or snow falling from clouds is called", "options": ["evaporation", "precipitation", "a fossil"], "answer": 1 },
-    { "q": "Clouds are made of", "options": ["tiny water droplets or ice", "solid rock", "fire"], "answer": 0 },
-    { "q": "The Sun's heat helps water", "options": ["evaporate", "turn into metal", "stop existing"], "answer": 0 },
-    { "q": "A large body of salt water is an", "options": ["ocean", "desert", "glacier only"], "answer": 0 },
-    { "q": "Type the name of water vapor turning into droplets to form clouds.", "type": "text", "answer": ["condensation"] }
+    {"q": "Water rising into the air as vapor is called", "options": ["evaporation", "freezing", "erosion", "condensation"], "answer": 0, "explain": "Evaporation is the process in which liquid water becomes water vapor."},
+    {"q": "Rain or snow falling from clouds is called", "options": ["evaporation", "precipitation", "a fossil", "collection"], "answer": 1, "explain": "Precipitation is water that falls from clouds as rain, snow, sleet, or hail."},
+    {"q": "Clouds are made of", "options": ["tiny water droplets or ice", "solid rock", "fire", "dry sand"], "answer": 0, "explain": "Clouds consist of tiny water droplets, ice crystals, or both."},
+    {"q": "The Sun's heat helps water", "options": ["evaporate", "turn into metal", "stop existing", "freeze"], "answer": 0, "explain": "The Sun's heat can change liquid water into vapor through evaporation."},
+    {"q": "A large body of salt water is an", "options": ["ocean", "desert", "glacier only", "pond"], "answer": 0, "explain": "An ocean is a vast body of salt water."},
+    {"q": "Type the name of water vapor turning into droplets to form clouds.", "type": "text", "answer": ["condensation"], "explain": "Condensation occurs when water vapor cools and forms liquid droplets."}
   ]
 }

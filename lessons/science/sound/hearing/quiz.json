@@ -1,63 +1,12 @@
 {
   "title": "Hearing",
-  "info": [
-    "Your outer ear catches sound and leads it inward.",
-    "The eardrum vibrates, and tiny parts deeper in the ear send a message to the brain.",
-    "Very loud sounds can harm hearing. Give your ears a rest from loud noise."
-  ],
+  "info": ["Your outer ear catches sound and leads it inward.", "The eardrum vibrates, and tiny parts deeper in the ear send a message to the brain.", "Very loud sounds can harm hearing. Give your ears a rest from loud noise."],
   "questions": [
-    {
-      "q": "The outer ear helps",
-      "options": [
-        "Digest food",
-        "Catch sound",
-        "See color"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "The eardrum",
-      "options": [
-        "Makes light",
-        "Vibrates when sound arrives",
-        "Is a bone in the knee"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "The brain is what",
-      "options": [
-        "Replaces the ear",
-        "Stops all vibration",
-        "Makes sense of the hearing message"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Very loud sounds can",
-      "options": [
-        "Make ears stronger forever",
-        "Be safe at any volume",
-        "Harm your hearing"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Cupping a hand behind your ear can",
-      "options": [
-        "Turn sound into light",
-        "Empty the eardrum",
-        "Help you catch a little more sound"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Type the thin part of the ear that vibrates.",
-      "type": "text",
-      "answer": [
-        "eardrum",
-        "ear drum"
-      ]
-    }
+    {"q": "The outer ear helps", "options": ["Digest food", "Catch sound", "See color", "Pump blood"], "answer": 1, "explain": "The outer ear gathers sound waves and directs them into the ear canal."},
+    {"q": "The eardrum", "options": ["Makes light", "Vibrates when sound arrives", "Is a bone in the knee", "Changes sound into color"], "answer": 1, "explain": "Sound waves make the eardrum vibrate, passing those vibrations into the middle ear."},
+    {"q": "The brain is what", "options": ["Replaces the ear", "Stops all vibration", "Makes sense of the hearing message", "Stores sound waves as bones"], "answer": 2, "explain": "The brain processes signals from the ears so you can understand what you hear."},
+    {"q": "Very loud sounds can", "options": ["Make ears stronger forever", "Be safe at any volume", "Harm your hearing", "Improve hearing at any volume"], "answer": 2, "explain": "Very loud sounds can damage the delicate structures in your ears and cause hearing loss."},
+    {"q": "Cupping a hand behind your ear can", "options": ["Turn sound into light", "Empty the eardrum", "Help you catch a little more sound", "Stop sound from reaching your ear"], "answer": 2, "explain": "Cupping a hand behind your ear can gather more sound waves toward the ear opening."},
+    {"q": "Type the thin part of the ear that vibrates.", "type": "text", "answer": ["eardrum", "ear drum"], "explain": "The eardrum is a thin membrane that vibrates when sound reaches it."}
   ]
 }

@@ -1,15 +1,12 @@
 {
   "title": "Human body",
-  "info": [
-    "Your body has parts that work together.",
-    "The heart pumps blood. The lungs help you breathe. Bones hold you up and protect organs."
-  ],
+  "info": ["Your body has parts that work together.", "The heart pumps blood. The lungs help you breathe. Bones hold you up and protect organs."],
   "questions": [
-    { "q": "Which organ pumps blood?", "options": ["Lungs", "Heart", "Stomach"], "answer": 1 },
-    { "q": "You breathe air into your", "options": ["bones", "lungs", "hair"], "answer": 1 },
-    { "q": "How many main senses are usually named at school?", "options": ["3", "5", "10"], "answer": 1, "explain": "Sight, hearing, smell, taste, and touch." },
-    { "q": "Which bone protects your brain?", "options": ["Skull", "Knee", "Toe"], "answer": 0 },
-    { "q": "Your stomach helps you", "options": ["digest food", "hear sound", "grow feathers"], "answer": 0 },
-    { "q": "Type the body part you use to smell.", "type": "text", "answer": ["nose"] }
+    {"q": "Which organ pumps blood?", "options": ["Lungs", "Heart", "Stomach", "Liver"], "answer": 1, "explain": "The heart pumps blood through the body."},
+    {"q": "You breathe air into your", "options": ["bones", "lungs", "hair", "teeth"], "answer": 1, "explain": "Air travels into the lungs when you breathe."},
+    {"q": "How many main senses are usually named at school?", "options": ["3", "5", "10", "7"], "answer": 1, "explain": "Sight, hearing, smell, taste, and touch."},
+    {"q": "Which bone protects your brain?", "options": ["Skull", "Knee", "Toe", "Rib"], "answer": 0, "explain": "The skull surrounds and protects the brain."},
+    {"q": "Your stomach helps you", "options": ["digest food", "hear sound", "grow feathers", "make sunlight"], "answer": 0, "explain": "The stomach helps break down food during digestion."},
+    {"q": "Type the body part you use to smell.", "type": "text", "answer": ["nose"], "explain": "You use your nose to smell."}
   ]
 }

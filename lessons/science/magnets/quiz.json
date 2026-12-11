@@ -1,64 +1,12 @@
 {
   "title": "Magnets",
-  "info": [
-    "A magnet pulls on some metals, especially iron and steel.",
-    "Every magnet has a north pole and a south pole. Opposite poles attract. The same poles push apart."
-  ],
+  "info": ["A magnet pulls on some metals, especially iron and steel.", "Every magnet has a north pole and a south pole. Opposite poles attract. The same poles push apart."],
   "questions": [
-    {
-      "q": "Which object will a magnet usually attract?",
-      "options": [
-        "A wooden spoon",
-        "An iron nail",
-        "A plastic cup"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Opposite poles",
-      "options": [
-        "attract",
-        "always break",
-        "turn into water"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Two north poles will",
-      "options": [
-        "push apart",
-        "stick together",
-        "become south poles forever"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A compass needle is",
-      "options": [
-        "a small magnet",
-        "a cup of water",
-        "a light bulb"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Which metal is not attracted to a typical magnet?",
-      "options": [
-        "Iron",
-        "Aluminum",
-        "Steel"
-      ],
-      "answer": 1,
-      "explain": "Aluminum is a metal, but it is not magnetic like iron and steel."
-    },
-    {
-      "q": "Which pole attracts a north pole?",
-      "type": "text",
-      "answer": [
-        "south",
-        "the south pole",
-        "south pole"
-      ]
-    }
+    {"q": "Which object will a magnet usually attract?", "options": ["A wooden spoon", "An iron nail", "A plastic cup", "A paper napkin"], "answer": 1, "explain": "Iron is attracted to magnets, so an iron nail will usually be attracted."},
+    {"q": "Opposite poles", "options": ["attract", "always break", "turn into water", "always disappear"], "answer": 0, "explain": "Opposite magnetic poles attract each other."},
+    {"q": "Two north poles will", "options": ["push apart", "stick together", "become south poles forever", "melt into each other"], "answer": 0, "explain": "Like magnetic poles repel, so two north poles push apart."},
+    {"q": "A compass needle is", "options": ["a small magnet", "a cup of water", "a light bulb", "a wooden stick"], "answer": 0, "explain": "A compass needle is a small magnet that aligns with magnetic fields."},
+    {"q": "Which metal is not attracted to a typical magnet?", "options": ["Iron", "Aluminum", "Steel"], "answer": 1, "explain": "Aluminum is a metal, but it is not magnetic like iron and steel."},
+    {"q": "Which pole attracts a north pole?", "type": "text", "answer": ["south", "the south pole", "south pole"], "explain": "A south pole attracts a north pole because opposite magnetic poles attract."}
   ]
 }

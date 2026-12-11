@@ -1,61 +1,12 @@
 {
   "title": "A circuit",
-  "info": [
-    "Think of a loop: battery, wire, bulb, wire, back to the battery.",
-    "Every part must touch in a complete loop or the electricity cannot travel around."
-  ],
+  "info": ["Think of a loop: battery, wire, bulb, wire, back to the battery.", "Every part must touch in a complete loop or the electricity cannot travel around."],
   "questions": [
-    {
-      "q": "Which set can light a bulb?",
-      "options": [
-        "a bulb alone on the table",
-        "wires with no battery",
-        "battery, wires, and a bulb in a closed loop"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "A gap in the wire",
-      "options": [
-        "makes the bulb brighter",
-        "stops the circuit",
-        "adds voltage by itself"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "The bulb lights when",
-      "options": [
-        "the battery is removed",
-        "the circuit is complete",
-        "the switch is open"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Electricity in this simple loop",
-      "options": [
-        "stops inside the glass and stays",
-        "leaves the battery, goes through the bulb, and returns",
-        "only jumps like a knight"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Adding a closed switch to a working loop",
-      "options": [
-        "always removes the battery",
-        "opens a hole in the bulb",
-        "lets the flow continue"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Type the part that pushes the electricity in a simple torch circuit.",
-      "type": "text",
-      "answer": [
-        "battery"
-      ]
-    }
+    {"q": "Which set can light a bulb?", "options": ["a bulb alone on the table", "wires with no battery", "battery, wires, and a bulb in a closed loop", "battery, wires, and a bulb in an open loop"], "answer": 2, "explain": "A battery, wires, and bulb connected in a closed loop make a complete circuit that can light the bulb."},
+    {"q": "A gap in the wire", "options": ["makes the bulb brighter", "stops the circuit", "adds voltage by itself", "stores electricity in the wire"], "answer": 1, "explain": "A gap breaks the path, stopping electricity from flowing through the circuit."},
+    {"q": "The bulb lights when", "options": ["the battery is removed", "the circuit is complete", "the switch is open", "the circuit is broken"], "answer": 1, "explain": "A complete circuit gives electricity a closed path through the bulb."},
+    {"q": "Electricity in this simple loop", "options": ["stops inside the glass and stays", "leaves the battery, goes through the bulb, and returns", "only jumps like a knight", "stays inside the battery"], "answer": 1, "explain": "In a closed loop, electricity flows through the bulb and back to the battery."},
+    {"q": "Adding a closed switch to a working loop", "options": ["always removes the battery", "opens a hole in the bulb", "lets the flow continue", "stops the flow permanently"], "answer": 2, "explain": "A closed switch completes the path and lets electricity continue flowing."},
+    {"q": "Type the part that pushes the electricity in a simple torch circuit.", "type": "text", "answer": ["battery"], "explain": "The battery supplies energy that pushes electricity through a simple torch circuit."}
   ]
 }

@@ -1,15 +1,12 @@
 {
   "title": "Matter",
-  "info": [
-    "Matter is anything that takes up space. It can be a solid, a liquid, or a gas.",
-    "Ice, water, and steam are all water in different states."
-  ],
+  "info": ["Matter is anything that takes up space. It can be a solid, a liquid, or a gas.", "Ice, water, and steam are all water in different states."],
   "questions": [
-    { "q": "Which is a solid?", "options": ["Juice", "Ice cube", "Air"], "answer": 1 },
-    { "q": "Which is a gas?", "options": ["Steam", "A book", "Milk"], "answer": 0 },
-    { "q": "Water turning into ice is called", "options": ["melting", "freezing", "boiling"], "answer": 1 },
-    { "q": "Ice turning into water is called", "options": ["freezing", "melting", "rusting"], "answer": 1 },
-    { "q": "A liquid takes the shape of", "options": ["its container", "a perfect cube every time", "nothing"], "answer": 0 },
-    { "q": "Type one state of matter.", "type": "text", "answer": ["solid", "liquid", "gas"] }
+    {"q": "Which is a solid?", "options": ["Juice", "Ice cube", "Air", "Steam"], "answer": 1, "explain": "An ice cube is solid because it keeps its shape unless it melts or is changed by force."},
+    {"q": "Which is a gas?", "options": ["Steam", "A book", "Milk", "A wooden chair"], "answer": 0, "explain": "Steam is water in its gaseous state."},
+    {"q": "Water turning into ice is called", "options": ["melting", "freezing", "boiling", "condensing"], "answer": 1, "explain": "Freezing happens when liquid water cools and becomes solid ice."},
+    {"q": "Ice turning into water is called", "options": ["freezing", "melting", "rusting", "evaporating"], "answer": 1, "explain": "Melting happens when solid ice warms and becomes liquid water."},
+    {"q": "A liquid takes the shape of", "options": ["its container", "a perfect cube every time", "nothing", "a fixed shape of its own"], "answer": 0, "explain": "A liquid flows and takes the shape of the container holding it."},
+    {"q": "Type one state of matter.", "type": "text", "answer": ["solid", "liquid", "gas"], "explain": "Solids, liquids, and gases are states of matter."}
   ]
 }

@@ -1,62 +1,12 @@
 {
   "title": "Animal groups",
-  "info": [
-    "Scientists sort animals into groups that share features.",
-    "Mammals have fur or hair and mothers make milk. Birds have feathers. Fish have gills. Reptiles have dry scales. Amphibians often start in water and can live on land later."
-  ],
+  "info": ["Scientists sort animals into groups that share features.", "Mammals have fur or hair and mothers make milk. Birds have feathers. Fish have gills. Reptiles have dry scales. Amphibians often start in water and can live on land later."],
   "questions": [
-    {
-      "q": "A dog is a",
-      "options": [
-        "mammal",
-        "bird",
-        "fish"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Which animal has feathers?",
-      "options": [
-        "Snake",
-        "Robin",
-        "Frog"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Fish breathe with",
-      "options": [
-        "lungs only",
-        "gills",
-        "feathers"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "A frog is an",
-      "options": [
-        "amphibian",
-        "bird",
-        "reptile"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Which has dry scales?",
-      "options": [
-        "Goldfish",
-        "Lizard",
-        "Cow"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "A cat is covered in fur and the mother makes milk. Which group?",
-      "type": "text",
-      "answer": [
-        "mammal",
-        "mammals"
-      ]
-    }
+    {"q": "A dog is a", "options": ["mammal", "bird", "fish", "amphibian"], "answer": 0, "explain": "A dog is a mammal because it has fur and feeds its young milk."},
+    {"q": "Which animal has feathers?", "options": ["Snake", "Robin", "Frog", "Turtle"], "answer": 1, "explain": "A robin has feathers covering its body."},
+    {"q": "Fish breathe with", "options": ["lungs only", "gills", "feathers", "fur"], "answer": 1, "explain": "Fish use gills to take oxygen from water."},
+    {"q": "A frog is an", "options": ["amphibian", "bird", "reptile", "mammal"], "answer": 0, "explain": "Frogs are amphibians because they live part of their lives in water and part on land."},
+    {"q": "Which has dry scales?", "options": ["Goldfish", "Lizard", "Cow", "Dolphin"], "answer": 1, "explain": "A lizard has dry scales covering its body."},
+    {"q": "A cat is covered in fur and the mother makes milk. Which group?", "type": "text", "answer": ["mammal", "mammals"], "explain": "Cats are mammals because they have fur and mothers feed their young with milk."}
   ]
 }

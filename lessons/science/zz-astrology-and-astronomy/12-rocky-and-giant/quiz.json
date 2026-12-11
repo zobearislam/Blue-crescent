@@ -1,72 +1,13 @@
 {
   "title": "Rocky and giant planets",
-  "info": [
-    "Mercury, Venus, Earth, and Mars are smaller rocky planets.",
-    "Jupiter and Saturn are gas giants. Uranus and Neptune are ice giants.",
-    "Venus is the hottest planet because its thick air traps heat. Saturn's rings are mostly ice."
-  ],
+  "info": ["Mercury, Venus, Earth, and Mars are smaller rocky planets.", "Jupiter and Saturn are gas giants. Uranus and Neptune are ice giants.", "Venus is the hottest planet because its thick air traps heat. Saturn's rings are mostly ice."],
   "questions": [
-    {
-      "q": "Which set is the rocky planets?",
-      "options": [
-        "Mercury, Venus, Earth, Mars",
-        "Jupiter, Saturn, Uranus, Neptune",
-        "Earth, Jupiter, Saturn, Pluto"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "The largest planet is",
-      "options": [
-        "Earth",
-        "Jupiter",
-        "Mars"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Saturn is famous for",
-      "options": [
-        "bright icy rings",
-        "being the closest planet to the Sun",
-        "having forests"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Why is Venus hotter than Mercury?",
-      "options": [
-        "Its thick atmosphere traps heat",
-        "It is farther from the Sun so it stores summer",
-        "It is a star"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Mars is",
-      "options": [
-        "a rocky planet past Earth",
-        "a gas giant",
-        "Earth's moon"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Type one gas giant.",
-      "type": "text",
-      "answer": [
-        "jupiter",
-        "saturn"
-      ]
-    },
-    {
-      "q": "Uranus and Neptune are often called",
-      "options": [
-        "ice giants",
-        "moons",
-        "constellations"
-      ],
-      "answer": 0
-    }
+    {"q": "Which set is the rocky planets?", "options": ["Mercury, Venus, Earth, Mars", "Jupiter, Saturn, Uranus, Neptune", "Earth, Jupiter, Saturn, Pluto", "Venus, Earth, Mars, Jupiter"], "answer": 0, "explain": "Mercury, Venus, Earth, and Mars are the four inner rocky planets."},
+    {"q": "The largest planet is", "options": ["Earth", "Jupiter", "Mars", "Saturn"], "answer": 1, "explain": "Jupiter has the greatest diameter and mass of all the planets in our solar system."},
+    {"q": "Saturn is famous for", "options": ["bright icy rings", "being the closest planet to the Sun", "having forests", "being the hottest planet in the solar system"], "answer": 0, "explain": "Saturn is especially well known for its prominent rings, made mostly of ice and rocky particles."},
+    {"q": "Why is Venus hotter than Mercury?", "options": ["Its thick atmosphere traps heat", "It is farther from the Sun so it stores summer", "It is a star", "Its oceans reflect heat back to the Sun"], "answer": 0, "explain": "Venus's dense atmosphere traps heat through a strong greenhouse effect, making its surface hotter than Mercury's."},
+    {"q": "Mars is", "options": ["a rocky planet past Earth", "a gas giant", "Earth's moon", "a rocky planet between Venus and Earth"], "answer": 0, "explain": "Mars is a rocky planet that orbits the Sun beyond Earth's orbit."},
+    {"q": "Type one gas giant.", "type": "text", "answer": ["jupiter", "saturn"], "explain": "Jupiter and Saturn are gas giants with large atmospheres made mostly of hydrogen and helium."},
+    {"q": "Uranus and Neptune are often called", "options": ["ice giants", "moons", "constellations", "dwarf planets"], "answer": 0, "explain": "Uranus and Neptune are called ice giants because their interiors contain substantial icy materials."}
   ]
 }

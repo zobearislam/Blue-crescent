@@ -1,61 +1,12 @@
 {
   "title": "Electricity",
-  "info": [
-    "Electricity can flow around a closed path called a circuit.",
-    "A simple circuit needs a power source, a path, and something to power, such as a bulb. Never poke things into a wall socket."
-  ],
+  "info": ["Electricity can flow around a closed path called a circuit.", "A simple circuit needs a power source, a path, and something to power, such as a bulb. Never poke things into a wall socket."],
   "questions": [
-    {
-      "q": "A circuit is",
-      "options": [
-        "a closed path that electricity can follow",
-        "any open string",
-        "a kind of rock"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A battery in a circuit is",
-      "options": [
-        "an insulator that stops every circuit",
-        "a power source",
-        "a switch only"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "If the loop is open, the bulb",
-      "options": [
-        "gets brighter",
-        "becomes a magnet forever",
-        "stays off"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "A switch turned off",
-      "options": [
-        "adds a second battery always",
-        "opens the circuit and stops the flow",
-        "is the same as a conductor"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Wall sockets are",
-      "options": [
-        "safe toys",
-        "dangerous to poke with fingers or objects",
-        "filled with water on purpose"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Type the closed path electricity flows around.",
-      "type": "text",
-      "answer": [
-        "circuit"
-      ]
-    }
+    {"q": "A circuit is", "options": ["a closed path that electricity can follow", "any open string", "a kind of rock", "a path electricity cannot follow"], "answer": 0, "explain": "A circuit is a closed path that allows electricity to flow."},
+    {"q": "A battery in a circuit is", "options": ["an insulator that stops every circuit", "a power source", "a switch only", "a light source only"], "answer": 1, "explain": "A battery supplies electrical energy to power a circuit."},
+    {"q": "If the loop is open, the bulb", "options": ["gets brighter", "becomes a magnet forever", "stays off", "flashes brighter"], "answer": 2, "explain": "An open loop breaks the circuit, so electricity cannot flow to light the bulb."},
+    {"q": "A switch turned off", "options": ["adds a second battery always", "opens the circuit and stops the flow", "is the same as a conductor", "closes the circuit and starts the flow"], "answer": 1, "explain": "Turning a switch off opens the circuit and interrupts the flow of electricity."},
+    {"q": "Wall sockets are", "options": ["safe toys", "dangerous to poke with fingers or objects", "filled with water on purpose", "safe to touch"], "answer": 1, "explain": "Wall sockets can cause serious electric shock, so never poke them with fingers or objects."},
+    {"q": "Type the closed path electricity flows around.", "type": "text", "answer": ["circuit"], "explain": "A circuit is the closed path around which electricity flows."}
   ]
 }

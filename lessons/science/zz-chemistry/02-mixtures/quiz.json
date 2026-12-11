@@ -1,61 +1,12 @@
 {
   "title": "Mixtures",
-  "info": [
-    "A mixture combines things that are not chemically joined. A salad is a mixture.",
-    "A solution is a mixture where something dissolves, like salt stirred into water."
-  ],
+  "info": ["A mixture combines things that are not chemically joined. A salad is a mixture.", "A solution is a mixture where something dissolves, like salt stirred into water."],
   "questions": [
-    {
-      "q": "A fruit salad is",
-      "options": [
-        "a mixture",
-        "a single atom",
-        "a right angle"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Salt that disappears into water has",
-      "options": [
-        "become a rock",
-        "dissolved",
-        "left the planet"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "A solution is",
-      "options": [
-        "a mixture where one thing dissolves in another",
-        "two solids glued by a new chemical always",
-        "pure water with nothing in it"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "You can often pick the peas out of fried rice because",
-      "options": [
-        "a mixture's parts can stay themselves",
-        "peas dissolve into iron",
-        "rice is an insulator"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Sand and pebbles in a jar are",
-      "options": [
-        "one molecule",
-        "a mixture",
-        "a gas only"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Type the mixture where something dissolves, such as salt in water.",
-      "type": "text",
-      "answer": [
-        "solution"
-      ]
-    }
+    {"q": "A fruit salad is", "options": ["a mixture", "a single atom", "a right angle", "a pure element"], "answer": 0, "explain": "A fruit salad contains different ingredients mixed together."},
+    {"q": "Salt that disappears into water has", "options": ["become a rock", "dissolved", "left the planet", "evaporated"], "answer": 1, "explain": "Salt dissolves when its particles spread through the water to form a solution."},
+    {"q": "A solution is", "options": ["a mixture where one thing dissolves in another", "two solids glued by a new chemical always", "pure water with nothing in it", "a single unmixed substance"], "answer": 0, "explain": "A solution is a mixture in which one substance dissolves in another."},
+    {"q": "You can often pick the peas out of fried rice because", "options": ["a mixture's parts can stay themselves", "peas dissolve into iron", "rice is an insulator", "peas change into water"], "answer": 0, "explain": "In a mixture, ingredients can retain their properties and may be separated physically."},
+    {"q": "Sand and pebbles in a jar are", "options": ["one molecule", "a mixture", "a gas only", "a pure substance"], "answer": 1, "explain": "Sand and pebbles are different materials together, so they form a mixture."},
+    {"q": "Type the mixture where something dissolves, such as salt in water.", "type": "text", "answer": ["solution"], "explain": "A solution forms when one substance dissolves evenly in another, like salt in water."}
   ]
 }

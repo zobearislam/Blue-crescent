@@ -1,64 +1,12 @@
 {
   "title": "Simple machines",
-  "info": [
-    "A simple machine makes work easier.",
-    "Six kinds: lever, wheel and axle, pulley, inclined plane, wedge, and screw.",
-    "A ramp is an inclined plane. A seesaw is a lever."
-  ],
+  "info": ["A simple machine makes work easier.", "Six kinds: lever, wheel and axle, pulley, inclined plane, wedge, and screw.", "A ramp is an inclined plane. A seesaw is a lever."],
   "questions": [
-    {
-      "q": "A ramp is",
-      "options": [
-        "an inclined plane",
-        "a pulley",
-        "a screw"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A seesaw is a",
-      "options": [
-        "lever",
-        "wedge",
-        "wheel"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "A flagpole rope over a wheel is closest to a",
-      "options": [
-        "pulley",
-        "screw",
-        "wedge"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "How many classic simple machines are there?",
-      "options": [
-        "3",
-        "6",
-        "12"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "A doorstop shaped like a triangle is a",
-      "options": [
-        "wedge",
-        "lever",
-        "pulley"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Name the simple machine that is a slanted surface.",
-      "type": "text",
-      "answer": [
-        "inclined plane",
-        "ramp",
-        "a ramp"
-      ]
-    }
+    {"q": "A ramp is", "options": ["an inclined plane", "a pulley", "a screw", "a magnet"], "answer": 0, "explain": "A ramp is an inclined plane, a simple machine with a sloping surface."},
+    {"q": "A seesaw is a", "options": ["lever", "wedge", "wheel", "pulley"], "answer": 0, "explain": "A seesaw pivots around a fulcrum, which makes it a lever."},
+    {"q": "A flagpole rope over a wheel is closest to a", "options": ["pulley", "screw", "wedge", "lever"], "answer": 0, "explain": "A rope moving over a wheel is a pulley that helps raise or lower the flag."},
+    {"q": "How many classic simple machines are there?", "options": ["3", "6", "12", "8"], "answer": 1, "explain": "The six classic simple machines are the lever, wheel and axle, pulley, inclined plane, wedge, and screw."},
+    {"q": "A doorstop shaped like a triangle is a", "options": ["wedge", "lever", "pulley"], "answer": 0, "explain": "A triangular doorstop is a wedge that pushes surfaces apart to hold the door."},
+    {"q": "Name the simple machine that is a slanted surface.", "type": "text", "answer": ["inclined plane", "ramp", "a ramp"], "explain": "An inclined plane is a slanted surface, such as a ramp."}
   ]
 }
