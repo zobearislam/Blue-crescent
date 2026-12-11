@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Dev news admin · Blue Crescent</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=10">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+  .slot{background:#fff;border:3px solid var(--gold);border-radius:14px;padding:12px 14px;margin:12px 0;box-shadow:0 3px 0 var(--gold-deep);color:var(--ink)}
+  .slot h3{margin:0 0 8px;color:var(--royal)}
+  .slot label{display:block;font-weight:800;margin:8px 0 4px;color:var(--soft)}
+  .slot .typed{padding:10px;font-size:1rem}
+  .slot textarea.typed{min-height:90px;resize:vertical}
+  .slot .vis{display:flex;align-items:center;gap:8px;margin-top:10px;font-weight:800;color:var(--ink)}
+  .slot .st{margin-left:10px;font-weight:800;color:var(--soft)}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">🌙 Blue Crescent</a></header>
+<main>
+  <section class="panel">
+    <h1>📢 Dev news &amp; offers</h1>
+    <p class="sub">Four boxes shown around the site. Leave the text empty or untick Show to hide one. Changes appear on the next page load.</p>
+    <div id="authbar" class="row"></div>
+    <div id="status" role="status" hidden></div>
+    <div id="slots"></div>
+  </section>
+</main>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var sb=window.supabase.createClient('https://qdviglvmnqhdamymfwhs.supabase.co','sb_publishable_uS1vL0jWipIXHYhL68fm1A_gBAenhXv');
+var POS={1:'top left',2:'top right',3:'bottom left',4:'bottom right'};
+function say(t,ok){var s=$('status');s.textContent=t||'';s.className=t?(ok?'msg ok':'msg'):'';s.hidden=!t}
+function back(){return location.origin+location.pathname}
+async function signIn(p){var r=await sb.auth.signInWithOAuth({provider:p,options:{redirectTo:back()}});if(r.error)say(r.error.message)}
+async function signOut(){await sb.auth.signOut();start()}
+function bar(user){
+  if(user){$('authbar').innerHTML='<button class="btn ghost" id="out" type="button">Sign out</button>';$('out').onclick=signOut}
+  else{$('authbar').innerHTML='<button class="btn" id="gh" type="button">Sign in with GitHub</button><button class="btn ghost" id="g" type="button">Sign in with Google</button>';$('gh').onclick=function(){signIn('github')};$('g').onclick=function(){signIn('google')}}
+}
+function field(label,el){var l=document.createElement('label');l.textContent=label;var w=document.createDocumentFragment();w.appendChild(l);w.appendChild(el);return w}
+function card(r){
+  var c=document.createElement('div');c.className='slot';
+  var h=document.createElement('h3');h.textContent='Box '+r.slot+' ('+(POS[r.slot]||'')+')';c.appendChild(h);
+  var t=document.createElement('input');t.className='typed';t.maxLength=60;t.value=r.title||'';t.placeholder='Short label, e.g. Hiring coders';
+  var b=document.createElement('textarea');b.className='typed';b.maxLength=600;b.value=r.body||'';b.placeholder='The paragraph shown when someone taps the box';
+  c.appendChild(field('Label (max 60)',t));c.appendChild(field('Paragraph (max 600)',b));
+  var v=document.createElement('label');v.className='vis';var cb=document.createElement('input');cb.type='checkbox';cb.checked=!!r.visible;v.appendChild(cb);v.appendChild(document.createTextNode('Show on the site'));c.appendChild(v);
+  var row=document.createElement('div');row.className='row';
+  var s=document.createElement('button');s.type='button';s.className='btn';s.textContent='Save box '+r.slot;
+  var st=document.createElement('span');st.className='st';
+  s.onclick=async function(){s.disabled=true;st.textContent='Saving...';
+    var x=await sb.from('dev_news_and_offers').update({title:t.value.trim(),body:b.value.trim(),visible:cb.checked}).eq('slot',r.slot);
+    s.disabled=false;st.textContent=x.error?'Error: '+x.error.message:'Saved '+new Date().toLocaleTimeString()};
+  row.appendChild(s);row.appendChild(st);c.appendChild(row);return c;
+}
+async function start(){
+  say('');$('slots').innerHTML='';
+  var s=await sb.auth.getSession();var user=s.data.session&&s.data.session.user;bar(user);
+  if(!user){say('Sign in to edit.');return}
+  var a=await sb.rpc('is_admin');
+  if(a.error||a.data!==true){say('This account is not an admin. Try signing in with GitHub.');return}
+  var r=await sb.from('dev_news_and_offers').select('slot,title,body,visible').order('slot');
+  if(r.error){say('Could not load: '+r.error.message);return}
+  r.data.forEach(function(row){$('slots').appendChild(card(row))});
+}
+sb.auth.onAuthStateChange(function(ev){if(ev==='SIGNED_IN'||ev==='SIGNED_OUT')start()});
+start();
+})();
+</script>
+</body>
+</html>
