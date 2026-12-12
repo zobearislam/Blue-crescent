@@ -1,0 +1,18 @@
+{
+  "title": "Weather",
+  "info": ["In Spanish, tiempo means weather, and ¿Qué tiempo hace? means What is the weather like?", "Spanish often uses hace with weather expressions, such as hace frío for it is cold. "],
+  "questions": [
+    {"q": "What does sol mean?", "options": ["rain", "wind", "sun", "snow"], "answer": 2, "explain": "Sol means sun in Spanish."},
+    {"q": "How do you say rain in Spanish?", "options": ["lluvia", "nube", "nieve", "viento"], "answer": 0, "explain": "Lluvia is the Spanish word for rain."},
+    {"q": "What does hace frío mean?", "options": ["It is sunny.", "It is windy.", "It is hot.", "It is cold."], "answer": 3, "explain": "Hace frío means it is cold."},
+    {"q": "Which Spanish word means wind?", "options": ["calor", "viento", "sol", "lluvia"], "answer": 1, "explain": "Viento means wind in Spanish."},
+    {"q": "What does nieve mean?", "options": ["cloud", "storm", "snow", "rain"], "answer": 2, "explain": "Nieve means snow in Spanish."},
+    {"q": "How do you say It is hot in Spanish?", "options": ["Hace calor.", "Hace frío.", "Está nublado.", "Está lloviendo."], "answer": 0, "explain": "Hace calor means it is hot."},
+    {"q": "What does nube mean?", "options": ["sun", "wind", "snow", "cloud"], "answer": 3, "explain": "Nube means cloud in Spanish."},
+    {"q": "Which phrase means It is raining?", "options": ["Hace sol.", "Está lloviendo.", "Hace viento.", "Nieva."], "answer": 1, "explain": "Está lloviendo means it is raining."},
+    {"q": "What does hace sol mean?", "options": ["It is sunny.", "It is cloudy.", "It is snowing.", "It is cold."], "answer": 0, "explain": "Hace sol means it is sunny."},
+    {"q": "How do you say It is windy in Spanish?", "options": ["Está nublado.", "Hace calor.", "Hace viento.", "Está nevando."], "answer": 2, "explain": "Hace viento means it is windy."},
+    {"q": "What does está nublado mean?", "options": ["It is raining.", "It is cloudy.", "It is sunny.", "It is hot."], "answer": 1, "explain": "Está nublado means it is cloudy."},
+    {"q": "Which Spanish word means storm?", "options": ["tiempo", "nieve", "lluvia", "tormenta"], "answer": 3, "explain": "Tormenta means storm in Spanish."}
+  ]
+}

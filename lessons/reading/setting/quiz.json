@@ -1,0 +1,18 @@
+{
+  "title": "Setting",
+  "info": ["The setting is where and when a story takes place.", "Details about the place, time, and surroundings can help readers picture a story."],
+  "questions": [
+    {"q": "What does the setting tell you?", "options": ["Who tells the story", "Where and when the story happens", "What a character wants", "How a story ends"], "answer": 1, "explain": "The setting tells readers where and when the story happens."},
+    {"q": "Which detail describes a story's setting?", "options": ["Mia felt nervous", "The old library stood beside the river", "Mia hoped to find a clue", "The dog barked loudly"], "answer": 1, "explain": "The library and river describe the place where events happen."},
+    {"q": "Which detail tells when a story takes place?", "options": ["On a snowy mountain", "In a crowded classroom", "At midnight on New Year's Eve", "Inside a small tent"], "answer": 2, "explain": "Midnight on New Year's Eve tells the time."},
+    {"q": "A story happens in a busy city in the year 2050. What are its setting details?", "options": ["The characters and their goals", "The city and the year", "The problem and its solution", "The narrator and the reader"], "answer": 1, "explain": "The city tells where, and the year tells when."},
+    {"q": "Which sentence gives a clue about the setting's weather?", "options": ["The rain tapped against the window", "Noah wanted to win the race", "Lena smiled at her friend", "The team chose a captain"], "answer": 0, "explain": "Rain is a weather detail that helps describe the surroundings."},
+    {"q": "A story begins in a school gym during the afternoon. Which detail could change its setting?", "options": ["The main character feels worried", "The story moves to a beach at night", "A friend gives the main character advice", "The main character solves a puzzle"], "answer": 1, "explain": "Moving to a beach at night changes both the place and the time."},
+    {"q": "Why might an author describe a setting?", "options": ["To help readers imagine where events happen", "To list every character's name", "To explain the meaning of every word", "To tell readers which character is correct"], "answer": 0, "explain": "Setting details help readers picture the story's surroundings."},
+    {"q": "Which phrase describes a setting, not a character?", "options": ["A careful and curious child", "A village beside a quiet lake", "A boy who loves music", "A brave girl with a red hat"], "answer": 1, "explain": "A village beside a lake describes a place."},
+    {"q": "A story takes place in a castle long ago. Which detail best supports the time period?", "options": ["The castle has a tall tower", "A knight rides in with a message", "The walls are made of stone", "The castle stands on a hill"], "answer": 1, "explain": "A knight arriving with a message suggests a time long ago."},
+    {"q": "Which pair gives both a place and a time?", "options": ["A kind teacher and a funny student", "A forest and early morning", "A broken window and a loud crash", "A brave choice and a happy ending"], "answer": 1, "explain": "A forest is a place, and early morning is a time."},
+    {"q": "The story takes place in a silent, empty house. What mood might these setting details help create?", "options": ["A peaceful or spooky mood", "A hungry mood", "A musical mood", "A busy and noisy mood"], "answer": 0, "explain": "A silent, empty house can make a story feel peaceful or spooky."},
+    {"q": "Which question helps you identify a story's setting?", "options": ["What lesson does the story teach?", "Where and when do the events happen?", "Which character speaks the most?", "What is the main problem?"], "answer": 1, "explain": "Asking where and when events happen helps identify the setting."}
+  ]
+}

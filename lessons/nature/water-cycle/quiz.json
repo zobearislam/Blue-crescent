@@ -1,0 +1,18 @@
+{
+  "title": "The Water Cycle",
+  "info": ["The Sun heats water, causing some of it to evaporate into water vapor. Water vapor cools and condenses into clouds, then can fall as precipitation.", "Water collects in places such as rivers, lakes, and oceans, where the cycle can begin again."],
+  "questions": [
+    {"q": "What provides most of the energy that drives the water cycle?", "options": ["The Moon", "The Sun", "Wind", "Clouds"], "answer": 1, "explain": "The Sun heats water and provides most of the energy for the water cycle."},
+    {"q": "What is evaporation?", "options": ["Liquid water changing into water vapor", "Water vapor changing into liquid water", "Water falling from clouds", "Ice changing directly into rock"], "answer": 0, "explain": "Evaporation happens when liquid water changes into water vapor."},
+    {"q": "What happens during condensation?", "options": ["Water flows downhill", "Liquid water turns into ice", "Water vapor cools and becomes liquid droplets", "Rainwater sinks into the ground"], "answer": 2, "explain": "Condensation occurs when water vapor cools and forms liquid water droplets."},
+    {"q": "Which is an example of precipitation?", "options": ["Water vapor rising from a lake", "Rain falling from a cloud", "Water warming in the Sun", "A puddle drying up"], "answer": 1, "explain": "Precipitation is water that falls from clouds, such as rain."},
+    {"q": "What are clouds mostly made of?", "options": ["Smoke and dust only", "Large pieces of ice", "Water droplets or ice crystals", "Warm air"], "answer": 2, "explain": "Clouds form from tiny water droplets or ice crystals in the air."},
+    {"q": "What is runoff?", "options": ["Water flowing over land into streams or other bodies of water", "Water vapor forming in the air", "Rain turning into snow", "Water being taken up by plant roots"], "answer": 0, "explain": "Runoff is water that flows across the land toward streams, lakes, or oceans."},
+    {"q": "How do plants add water vapor to the air?", "options": ["By making clouds", "By freezing rain", "By absorbing sunlight through their leaves", "By releasing water vapor from their leaves"], "answer": 3, "explain": "Plants release water vapor into the air through their leaves, a process called transpiration."},
+    {"q": "What can happen to water after it falls as rain?", "options": ["It can only evaporate at once", "It can collect in rivers, lakes, or oceans", "It always becomes groundwater", "It disappears from the water cycle"], "answer": 1, "explain": "Rainwater can flow into or collect in rivers, lakes, and oceans."},
+    {"q": "What is groundwater?", "options": ["Water stored beneath Earth's surface", "Water floating in clouds", "Water flowing in the ocean only", "Water vapor above a forest"], "answer": 0, "explain": "Groundwater is water found beneath Earth's surface, often in spaces in soil and rock."},
+    {"q": "What usually causes water vapor to condense into droplets?", "options": ["It becomes warmer", "It mixes with sunlight", "It cools", "It flows downhill"], "answer": 2, "explain": "Cooling causes water vapor to condense into liquid droplets."},
+    {"q": "Which change happens when a puddle dries in warm sunlight?", "options": ["Condensation", "Precipitation", "Collection", "Evaporation"], "answer": 3, "explain": "The puddle dries as liquid water evaporates into water vapor."},
+    {"q": "Why is the water cycle called a cycle?", "options": ["Water moves through repeating processes and can return to the same places", "Water moves only from clouds to the ocean", "Water is used up after it rains", "The cycle happens only in winter"], "answer": 0, "explain": "Water moves through repeating processes, so it can cycle through the environment again and again."}
+  ]
+}

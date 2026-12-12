@@ -1,0 +1,18 @@
+{
+  "title": "Body Parts",
+  "info": ["In Spanish, many body-part words have a different form for singular and plural, such as ojo and ojos.", "Spanish nouns have grammatical gender, so words like la mano use feminine articles even though they end in -o."],
+  "questions": [
+    {"q": "What is the Spanish word for “head”?", "options": ["la cabeza", "el cuello", "la cara", "el hombro"], "answer": 0, "explain": "La cabeza means “the head.”"},
+    {"q": "What does “los ojos” mean?", "options": ["the ears", "the eyes", "the hands", "the feet"], "answer": 1, "explain": "Los ojos means “the eyes.”"},
+    {"q": "Which Spanish word means “hand”?", "options": ["el brazo", "la pierna", "la mano", "el dedo"], "answer": 2, "explain": "La mano means “the hand.”"},
+    {"q": "What is the Spanish word for “foot”?", "options": ["la rodilla", "el tobillo", "el dedo", "el pie"], "answer": 3, "explain": "El pie means “the foot.”"},
+    {"q": "What does “la nariz” mean?", "options": ["the nose", "the mouth", "the neck", "the back"], "answer": 0, "explain": "La nariz means “the nose.”"},
+    {"q": "Which Spanish word means “mouth”?", "options": ["la oreja", "la boca", "la mejilla", "la lengua"], "answer": 1, "explain": "La boca means “the mouth.”"},
+    {"q": "What is “el brazo” in English?", "options": ["the leg", "the shoulder", "the arm", "the elbow"], "answer": 2, "explain": "El brazo means “the arm.”"},
+    {"q": "Which Spanish word means “leg”?", "options": ["el pecho", "la espalda", "el cuello", "la pierna"], "answer": 3, "explain": "La pierna means “the leg.”"},
+    {"q": "What does “las orejas” mean?", "options": ["the ears", "the eyes", "the fingers", "the knees"], "answer": 0, "explain": "Las orejas means “the ears.”"},
+    {"q": "What is the Spanish word for “neck”?", "options": ["el hombro", "el cuello", "el pecho", "la cabeza"], "answer": 1, "explain": "El cuello means “the neck.”"},
+    {"q": "Which Spanish word means “finger”?", "options": ["el pie", "la mano", "el dedo", "la muñeca"], "answer": 2, "explain": "El dedo means “the finger.”"},
+    {"q": "What does “la espalda” mean?", "options": ["the stomach", "the chest", "the face", "the back"], "answer": 3, "explain": "La espalda means “the back.”"}
+  ]
+}

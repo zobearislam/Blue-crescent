@@ -1,0 +1,18 @@
+{
+  "title": "The Digestive System",
+  "info": ["The digestive system breaks food into smaller substances that the body can use. Most nutrients are absorbed in the small intestine.", "Food travels through the mouth, esophagus, stomach, small intestine, and large intestine before waste leaves the body."],
+  "questions": [
+    {"q": "Where does digestion begin?", "options": ["In the stomach", "In the mouth", "In the small intestine", "In the large intestine"], "answer": 1, "explain": "Digestion begins in the mouth, where chewing breaks food into smaller pieces and saliva starts breaking down some foods."},
+    {"q": "What is the main job of the esophagus?", "options": ["To absorb most nutrients", "To make bile", "To carry food from the mouth to the stomach", "To remove water from waste"], "answer": 2, "explain": "The esophagus moves swallowed food from the mouth to the stomach."},
+    {"q": "What does the stomach do to food?", "options": ["It mixes food with digestive juices and churns it", "It absorbs most nutrients into the blood", "It makes saliva", "It stores bile"], "answer": 0, "explain": "The stomach churns food and mixes it with digestive juices to help break it down."},
+    {"q": "Where are most nutrients absorbed into the body?", "options": ["In the esophagus", "In the stomach", "In the large intestine", "In the small intestine"], "answer": 3, "explain": "The small intestine absorbs most nutrients from digested food."},
+    {"q": "What is one important job of the large intestine?", "options": ["To chew food", "To absorb water from the remaining material", "To make stomach acid", "To carry food to the stomach"], "answer": 1, "explain": "The large intestine absorbs water from material left after most nutrients have been taken up."},
+    {"q": "Which organ makes bile?", "options": ["The pancreas", "The stomach", "The liver", "The esophagus"], "answer": 2, "explain": "The liver makes bile, which helps the body digest fats."},
+    {"q": "Where is bile stored before it is released into the digestive system?", "options": ["In the gallbladder", "In the small intestine", "In the pancreas", "In the stomach"], "answer": 0, "explain": "The gallbladder stores bile made by the liver."},
+    {"q": "What is the role of saliva in digestion?", "options": ["It absorbs water from waste", "It carries food through the esophagus", "It stores bile", "It moistens food and begins breaking down some starch"], "answer": 3, "explain": "Saliva moistens food and contains an enzyme that begins breaking down starch."},
+    {"q": "What are the tiny finger-like structures in the small intestine called?", "options": ["Tendons", "Villi", "Ribs", "Alveoli"], "answer": 1, "explain": "Villi line the small intestine and help absorb nutrients."},
+    {"q": "How does food move along the digestive tract?", "options": ["By gravity alone", "By the beating of the heart", "By waves of muscle contractions", "By breathing in and out"], "answer": 2, "explain": "Waves of muscle contractions, called peristalsis, push food along the digestive tract."},
+    {"q": "Which organ releases digestive enzymes into the small intestine?", "options": ["The pancreas", "The lungs", "The kidneys", "The heart"], "answer": 0, "explain": "The pancreas releases digestive enzymes into the small intestine to help break down food."},
+    {"q": "What happens to undigested waste at the end of digestion?", "options": ["It returns to the stomach", "It becomes bile", "It is absorbed as a nutrient", "It leaves the body through the anus"], "answer": 3, "explain": "Undigested waste passes out of the body through the anus."}
+  ]
+}

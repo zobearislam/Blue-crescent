@@ -1,0 +1,18 @@
+{
+  "title": "Scales",
+  "info": ["A scale is an ordered set of musical notes, usually arranged from low to high or high to low.", "A major scale follows the pattern whole step, whole step, half step, whole step, whole step, whole step, half step."],
+  "questions": [
+    {"q": "What is a musical scale?", "options": ["A set of notes arranged in order of pitch", "A group of drums played together", "A pattern of loud and quiet sounds", "A song with no repeated notes"], "answer": 0, "explain": "A scale is a set of notes arranged from lower to higher pitch or the reverse."},
+    {"q": "Which notes make up the C major scale?", "options": ["C, D, E, F, G, A, B", "C, D, E, F-sharp, G, A, B", "C, E, G, B, D, F, A", "C, D, E-flat, F, G, A-flat, B-flat"], "answer": 0, "explain": "C major uses the seven natural notes from C through B."},
+    {"q": "Which pattern of steps makes a major scale?", "options": ["Whole, whole, half, whole, whole, whole, half", "Half, whole, whole, half, whole, whole, whole", "Whole, half, whole, whole, half, whole, whole", "Whole, whole, whole, half, whole, half, whole"], "answer": 0, "explain": "A major scale has whole steps except for half steps between its third and fourth notes and its seventh and eighth notes."},
+    {"q": "In common Western equal-tempered music, what is a semitone?", "options": ["The smallest step between two pitches", "A step of two octaves", "The distance between any two scale notes", "A type of musical instrument"], "answer": 0, "explain": "A semitone is the smallest pitch step in common Western equal-tempered music."},
+    {"q": "How many semitones are in an octave?", "options": ["5", "7", "12", "24"], "answer": 2, "explain": "An octave spans 12 semitones in common Western equal-tempered music."},
+    {"q": "What does it mean to play a scale descending?", "options": ["Play its notes from high to low", "Play its notes from low to high", "Play every note twice", "Play only the first and last notes"], "answer": 0, "explain": "A descending scale moves from higher pitches to lower pitches."},
+    {"q": "Which note is in the G major scale?", "options": ["F-sharp", "F-sharp-flat", "B-flat", "C-sharp"], "answer": 0, "explain": "G major includes F-sharp to keep the major-scale step pattern."},
+    {"q": "Which set of notes makes up the A natural minor scale?", "options": ["A, B, C, D, E, F, G", "A, B, C-sharp, D, E, F-sharp, G-sharp", "A, C, E, G, B, D, F", "A, B-flat, C, D, E-flat, F, G"], "answer": 0, "explain": "A natural minor uses the notes A, B, C, D, E, F, and G."},
+    {"q": "In a scale that spans one octave, what is the first note usually called?", "options": ["The root", "The rest", "The tempo", "The beat"], "answer": 0, "explain": "The first note of a scale is its root, or starting note."},
+    {"q": "How many semitones make one whole step?", "options": ["1", "2", "3", "4"], "answer": 1, "explain": "A whole step is made of two semitones."},
+    {"q": "Where are the half steps in a major scale?", "options": ["Between notes 1 and 2, and 5 and 6", "Between notes 2 and 3, and 6 and 7", "Between notes 3 and 4, and 7 and 8", "Between notes 4 and 5, and 7 and 8"], "answer": 2, "explain": "The major-scale pattern places half steps between notes 3 and 4 and between notes 7 and 8."},
+    {"q": "On a piano, which pair of neighboring white keys is a semitone apart?", "options": ["C and D", "D and E", "E and F", "F and G"], "answer": 2, "explain": "E and F are neighboring white keys with no black key between them, so they are a semitone apart."}
+  ]
+}

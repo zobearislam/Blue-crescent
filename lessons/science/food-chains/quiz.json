@@ -1,0 +1,18 @@
+{
+  "title": "Food Chains and Food Webs",
+  "info": ["A food chain shows how energy passes from one organism to another.", "A food web links many food chains in an ecosystem."],
+  "questions": [
+    {"q": "What do arrows in a food chain show?", "options": ["Where animals live", "The direction energy moves", "Which organism is largest", "How many organisms there are"], "answer": 1, "explain": "The arrows point from the organism being eaten to the organism that eats it, showing energy movement."},
+    {"q": "Which organism is a producer?", "options": ["A rabbit", "A mushroom", "A green plant", "A fox"], "answer": 2, "explain": "Green plants make their own food using energy from sunlight."},
+    {"q": "In the chain grass → rabbit → fox, what does the rabbit eat?", "options": ["Grass", "Fox", "Sunlight", "Mushrooms"], "answer": 0, "explain": "The arrow from grass to rabbit shows that the rabbit eats the grass."},
+    {"q": "What is a consumer?", "options": ["An organism that makes its own food", "An organism that breaks rocks into soil", "An organism that gets energy by eating other organisms", "An organism that only lives in water"], "answer": 2, "explain": "Consumers get energy by eating plants or other animals."},
+    {"q": "Which organism is a decomposer?", "options": ["An eagle", "A daisy", "A deer", "A fungus"], "answer": 3, "explain": "Fungi can break down dead organisms and return nutrients to the environment."},
+    {"q": "What usually happens to the amount of available energy as it moves up a food chain?", "options": ["It increases at every step", "It stays exactly the same", "It decreases at each step", "It changes into sunlight"], "answer": 2, "explain": "Organisms use much of the energy they take in, so less is available to the next level."},
+    {"q": "Which food chain starts with a producer?", "options": ["Hawk → snake → mouse", "Grass → grasshopper → frog", "Frog → insect → plant", "Mushroom → grass → rabbit"], "answer": 1, "explain": "Grass is a producer, and the chain shows energy passing from it to consumers."},
+    {"q": "What is a food web?", "options": ["A diagram of one animal's home", "A list of plants in an area", "A set of linked food chains", "A chain showing only predators"], "answer": 2, "explain": "A food web shows how several food chains connect in an ecosystem."},
+    {"q": "In a pond food chain, algae are eaten by small animals, which are eaten by fish. What do the small animals eat?", "options": ["Fish", "Algae", "Sunlight", "Water"], "answer": 1, "explain": "The chain shows energy passing from algae to the small animals."},
+    {"q": "Why can a food web give a fuller picture than a single food chain?", "options": ["It shows many feeding connections", "It shows only the biggest organisms", "It leaves out producers", "It explains how organisms make sunlight"], "answer": 0, "explain": "A food web includes the different food sources and predators in an ecosystem."},
+    {"q": "If the number of rabbits in a grassland falls, what might happen to foxes that eat rabbits?", "options": ["There may be less food for them", "They will become producers", "They will stop needing energy", "There will be more rabbits"], "answer": 0, "explain": "With fewer rabbits available, foxes may have less food."},
+    {"q": "Which statement about a food chain is correct?", "options": ["Every food chain begins with a predator", "An animal can never be part of more than one chain", "Food chains show how energy passes between organisms", "Decomposers are never part of ecosystems"], "answer": 2, "explain": "A food chain represents the transfer of energy as organisms eat other organisms."}
+  ]
+}

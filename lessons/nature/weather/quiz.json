@@ -1,0 +1,18 @@
+{
+  "title": "Weather",
+  "info": ["Weather describes the air and sky at a particular place and time.", "Temperature, wind, clouds, and precipitation are parts of weather."],
+  "questions": [
+    {"q": "What tool measures air temperature?", "options": ["A thermometer", "A rain gauge", "A compass", "A ruler"], "answer": 0, "explain": "A thermometer measures how hot or cold the air is."},
+    {"q": "What is precipitation?", "options": ["The movement of air", "Water that falls from clouds", "The amount of sunlight", "The color of the sky"], "answer": 1, "explain": "Precipitation is water that falls from clouds as rain, snow, sleet, or hail."},
+    {"q": "What causes wind?", "options": ["Clouds changing color", "The Moon getting brighter", "Air moving from place to place", "Rain soaking the ground"], "answer": 2, "explain": "Wind is moving air."},
+    {"q": "Which cloud type often brings steady rain?", "options": ["Cirrus", "Cumulus", "Stratus", "Fog"], "answer": 2, "explain": "Stratus clouds can cover the sky and bring steady rain."},
+    {"q": "What does a rain gauge measure?", "options": ["Wind speed", "Rainfall amount", "Air pressure", "Temperature"], "answer": 1, "explain": "A rain gauge collects and measures the amount of rain."},
+    {"q": "Which instrument shows wind direction?", "options": ["A wind vane", "A thermometer", "A rain gauge", "A barometer"], "answer": 0, "explain": "A wind vane points in the direction the wind is coming from."},
+    {"q": "What is a forecast?", "options": ["A record of yesterday's temperature", "A measurement of rainfall", "A prediction of future weather", "A map of ocean depths"], "answer": 2, "explain": "A weather forecast predicts what the weather may be like."},
+    {"q": "Which form of water is hail?", "options": ["Liquid drops", "Tiny ice pellets", "Water vapor", "Snowflakes"], "answer": 1, "explain": "Hail is made of balls or lumps of ice that fall from clouds."},
+    {"q": "What is the name for water vapor turning into tiny liquid drops?", "options": ["Evaporation", "Melting", "Condensation", "Freezing"], "answer": 2, "explain": "Condensation happens when water vapor cools and becomes liquid drops."},
+    {"q": "Which cloud is usually high, thin, and wispy?", "options": ["Cirrus", "Stratus", "Cumulus", "Nimbostratus"], "answer": 0, "explain": "Cirrus clouds are usually high in the sky and look thin and wispy."},
+    {"q": "What does a barometer measure?", "options": ["Wind direction", "Air pressure", "Cloud height", "Sunlight"], "answer": 1, "explain": "A barometer measures the pressure of the air."},
+    {"q": "Why can lightning be seen before thunder is heard?", "options": ["Lightning travels faster than sound", "Thunder only happens at night", "Clouds block the sound at first", "Lightning makes no sound"], "answer": 0, "explain": "Light travels much faster than sound, so lightning reaches us before thunder."}
+  ]
+}

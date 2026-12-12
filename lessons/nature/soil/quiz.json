@@ -1,0 +1,18 @@
+{
+  "title": "Soil",
+  "info": ["Soil is a mixture of mineral particles, decayed organic matter, water, and air.", "Soil supports many plants and animals, and it can take a long time to form."],
+  "questions": [
+    {"q": "What is humus?", "options": ["Small pieces of rock", "Decayed plant and animal material", "Water trapped in soil", "Air between soil particles"], "answer": 1, "explain": "Humus is organic material formed as plants and animals decay."},
+    {"q": "Which soil particle is usually the largest?", "options": ["Clay", "Silt", "Sand", "Humus"], "answer": 2, "explain": "Sand particles are usually larger than silt and clay particles."},
+    {"q": "What helps plant roots take in water and nutrients from soil?", "options": ["Tiny root hairs", "Flowers", "Seeds", "Bark"], "answer": 0, "explain": "Tiny root hairs increase the area roots use to absorb water and nutrients."},
+    {"q": "What is one important job of earthworms in soil?", "options": ["They turn soil into rock", "They make sunlight", "They loosen and mix the soil", "They stop all water from draining"], "answer": 2, "explain": "Earthworms move through soil and help loosen and mix it."},
+    {"q": "Which type of soil usually lets water drain through it fastest?", "options": ["Clay soil", "Sandy soil", "Soil with no gaps", "Frozen soil"], "answer": 1, "explain": "The larger gaps between sand particles usually let water drain quickly."},
+    {"q": "What is soil erosion?", "options": ["The movement of soil away by wind or water", "The growth of roots into soil", "The mixing of soil with compost", "The freezing of water in soil"], "answer": 0, "explain": "Erosion happens when wind or water carries soil away."},
+    {"q": "Which action can help reduce soil erosion on a slope?", "options": ["Removing all plants", "Leaving soil bare", "Planting vegetation", "Pouring water over the ground"], "answer": 2, "explain": "Plant roots help hold soil in place."},
+    {"q": "What can plant roots get from soil?", "options": ["Sunlight", "Nutrients and water", "Wind", "Clouds"], "answer": 1, "explain": "Roots absorb water and nutrients from the soil."},
+    {"q": "Which soil layer is often rich in humus and has many plant roots?", "options": ["Topsoil", "Solid bedrock", "The deepest rock layer", "A layer of ice"], "answer": 0, "explain": "Topsoil often contains humus and many roots."},
+    {"q": "What is one way soil forms?", "options": ["Rock breaks down over time", "Clouds turn directly into soil", "Sunlight changes into soil", "Plants turn all soil into water"], "answer": 0, "explain": "Weathering breaks rock into smaller particles that can become part of soil."},
+    {"q": "Why is soil air useful to many organisms living underground?", "options": ["It gives them light", "It provides oxygen for breathing", "It makes the soil disappear", "It turns roots into seeds"], "answer": 1, "explain": "Many organisms in soil need oxygen from the air in soil spaces."},
+    {"q": "Which material can improve soil by adding decayed organic matter?", "options": ["Plastic", "Glass", "Compost", "Metal"], "answer": 2, "explain": "Compost contains decayed organic matter that can add humus to soil."}
+  ]
+}

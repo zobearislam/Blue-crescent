@@ -1,0 +1,18 @@
+{
+  "title": "Rocks and Minerals",
+  "info": ["Rocks are made of one or more minerals, while minerals are natural solids with a specific chemical makeup and crystal structure.", "Heat, pressure, melting, cooling, and erosion can change rocks over time."],
+  "questions": [
+    {"q": "Which statement best describes a mineral?", "options": ["A natural solid with a specific chemical makeup and crystal structure", "Any piece of broken rock", "A liquid found underground", "A layer of soil"], "answer": 0, "explain": "Minerals are natural solids with a specific chemical makeup and crystal structure."},
+    {"q": "How does igneous rock form?", "options": ["From layers of sand pressed together", "When melted rock cools and hardens", "When fossils turn into soil", "When rock is worn away by wind"], "answer": 1, "explain": "Igneous rock forms when magma or lava cools and hardens."},
+    {"q": "Which type of rock often forms in layers from compacted sediment?", "options": ["Igneous", "Metamorphic", "Sedimentary", "Molten"], "answer": 2, "explain": "Sedimentary rock forms as layers of sediment are pressed and cemented together."},
+    {"q": "What can change a rock into metamorphic rock?", "options": ["Freezing rain alone", "Being broken into small pieces", "Cooling from lava", "Heat and pressure without melting"], "answer": 3, "explain": "Metamorphic rock forms when existing rock changes under heat and pressure without melting."},
+    {"q": "Which of these is a mineral?", "options": ["Quartz", "Granite", "Sandstone", "Coal"], "answer": 0, "explain": "Quartz is a mineral, while granite, sandstone, and coal are rocks."},
+    {"q": "What does the Mohs scale measure?", "options": ["A rock's age", "A mineral's resistance to scratching", "The weight of a mineral", "The temperature of lava"], "answer": 1, "explain": "The Mohs scale compares how easily minerals can scratch one another."},
+    {"q": "Which rock is a common example of igneous rock?", "options": ["Limestone", "Slate", "Basalt", "Marble"], "answer": 2, "explain": "Basalt forms when lava cools at or near Earth's surface."},
+    {"q": "What is erosion?", "options": ["The melting of rock deep underground", "The growth of crystals in magma", "The pressing together of sediment", "The movement of broken rock and soil by water, wind, ice, or gravity"], "answer": 3, "explain": "Erosion moves weathered material from one place to another."},
+    {"q": "Where are fossils most commonly found?", "options": ["In sedimentary rock", "In fresh lava", "In the center of Earth", "Only in minerals"], "answer": 0, "explain": "Fossils are commonly preserved in sedimentary rock as sediment builds up around remains."},
+    {"q": "What is magma?", "options": ["A type of sediment", "Melted rock beneath Earth's surface", "A mineral found in every rock", "Rock that has been worn smooth"], "answer": 1, "explain": "Magma is melted rock beneath Earth's surface."},
+    {"q": "Which process breaks rock into smaller pieces without moving them?", "options": ["Erosion", "Compaction", "Weathering", "Crystallization"], "answer": 2, "explain": "Weathering breaks rock down where it is, while erosion moves the pieces."},
+    {"q": "What may happen to sedimentary rock deep underground when heat and pressure increase?", "options": ["It always turns into soil", "It becomes a mineral by itself", "It instantly turns into lava", "It may change into metamorphic rock"], "answer": 3, "explain": "Heat and pressure can change sedimentary rock into metamorphic rock without melting it."}
+  ]
+}

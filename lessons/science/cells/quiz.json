@@ -1,0 +1,18 @@
+{
+  "title": "Cells: The Building Blocks of Life",
+  "info": ["All living things are made of one or more cells.", "Cells carry out the processes that living things need to survive."],
+  "questions": [
+    {"q": "What is a cell?", "options": ["A type of rock", "A basic unit of life", "A kind of weather", "A part of the Sun"], "answer": 1, "explain": "A cell is the smallest unit that can carry out the processes of life."},
+    {"q": "Which part of a cell contains its genetic information and controls many cell activities?", "options": ["Cell membrane", "Cytoplasm", "Nucleus", "Cell wall"], "answer": 2, "explain": "In many cells, the nucleus contains genetic information and helps control cell activities."},
+    {"q": "What does the cell membrane do?", "options": ["Controls what enters and leaves the cell", "Makes sunlight", "Stores all the cell's water", "Turns the cell into a tissue"], "answer": 0, "explain": "The cell membrane forms a boundary and controls the movement of substances into and out of the cell."},
+    {"q": "What is the jelly-like material inside a cell called?", "options": ["Chlorophyll", "Cell wall", "Nucleus", "Cytoplasm"], "answer": 3, "explain": "Cytoplasm fills much of the cell and is where many cell activities happen."},
+    {"q": "Which structure gives plant cells extra support and shape?", "options": ["Cell membrane", "Cell wall", "Cytoplasm", "Nucleus"], "answer": 1, "explain": "The cell wall is a firm outer layer that supports plant cells."},
+    {"q": "Which structures in plant cells capture light energy for photosynthesis?", "options": ["Nuclei", "Cell membranes", "Chloroplasts", "Cell walls"], "answer": 2, "explain": "Chloroplasts contain chlorophyll, which helps capture light energy for photosynthesis."},
+    {"q": "Which statement about bacteria is correct?", "options": ["Each bacterium is made of one cell.", "Bacteria have many tissues.", "Bacteria are not living things.", "Every bacterium has a nucleus."], "answer": 0, "explain": "Bacteria are living organisms made of a single cell."},
+    {"q": "What is a tissue?", "options": ["A single cell's outer boundary", "A group of organs", "A group of similar cells working together", "A tiny part inside the nucleus"], "answer": 2, "explain": "A tissue is a group of similar cells that work together to do a job."},
+    {"q": "Which sequence goes from smallest to largest in a living body?", "options": ["Organ, cell, tissue, organ system", "Cell, tissue, organ, organ system", "Tissue, organ system, cell, organ", "Cell, organ, tissue, organ system"], "answer": 1, "explain": "Cells form tissues, tissues form organs, and organs can work together in organ systems."},
+    {"q": "What is the main job of red blood cells?", "options": ["To digest food in the stomach", "To make bones grow longer", "To carry oxygen around the body", "To control the body's movements"], "answer": 2, "explain": "Red blood cells carry oxygen from the lungs to other parts of the body."},
+    {"q": "Which feature is found in plant cells but not animal cells?", "options": ["Cytoplasm", "Cell membrane", "Nucleus", "Cell wall"], "answer": 3, "explain": "Plant cells have a cell wall, while animal cells do not."},
+    {"q": "Why are most cells too small to see without a microscope?", "options": ["They are microscopic and need magnification to be seen clearly.", "They are made only of water.", "They live only inside rocks.", "They have no parts inside them."], "answer": 0, "explain": "Most cells are microscopic, so a microscope is needed to see them clearly."}
+  ]
+}

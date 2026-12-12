@@ -1,0 +1,18 @@
+{
+  "title": "Clothing",
+  "info": ["Spanish clothing words have grammatical gender, so their articles can be el or la.", "For example, camisa is feminine (la camisa), while abrigo is masculine (el abrigo)."],
+  "questions": [
+    {"q": "What is the Spanish word for “shirt”?", "options": ["falda", "camisa", "abrigo", "gorra"], "answer": 1, "explain": "Camisa means “shirt” in Spanish."},
+    {"q": "What does “zapatos” mean?", "options": ["socks", "gloves", "shoes", "hats"], "answer": 2, "explain": "Zapatos is the plural Spanish word for “shoes.”"},
+    {"q": "Which Spanish word means “skirt”?", "options": ["falda", "vestido", "suéter", "camisa"], "answer": 0, "explain": "Falda means “skirt” in Spanish."},
+    {"q": "What is the Spanish word for “coat”?", "options": ["guantes", "calcetines", "pantalones", "abrigo"], "answer": 3, "explain": "Abrigo means “coat” in Spanish."},
+    {"q": "What does “calcetines” mean?", "options": ["shirts", "socks", "skirts", "coats"], "answer": 1, "explain": "Calcetines means “socks.”"},
+    {"q": "Which Spanish word means “pants” or “trousers”?", "options": ["pantalones", "zapatos", "vestido", "gorra"], "answer": 0, "explain": "Pantalones is the Spanish word for “pants” or “trousers.”"},
+    {"q": "What is the Spanish word for “dress”?", "options": ["abrigo", "camisa", "vestido", "falda"], "answer": 2, "explain": "Vestido means “dress” in Spanish."},
+    {"q": "Which Spanish word means “cap”?", "options": ["suéter", "guantes", "calcetines", "gorra"], "answer": 3, "explain": "Gorra means “cap” in Spanish."},
+    {"q": "What does “suéter” mean?", "options": ["sweater", "coat", "shirt", "dress"], "answer": 0, "explain": "Suéter means “sweater” in Spanish."},
+    {"q": "How do you say “I wear a shirt” in Spanish?", "options": ["Tengo una camisa.", "Llevo una camisa.", "Veo una camisa.", "Quiero una camisa."], "answer": 1, "explain": "Llevo una camisa means “I wear a shirt.”"},
+    {"q": "Which phrase means “the shoes” in Spanish?", "options": ["la camisa", "el abrigo", "los zapatos", "las faldas"], "answer": 2, "explain": "Los zapatos means “the shoes”; los is the masculine plural article."},
+    {"q": "What is the Spanish word for “gloves”?", "options": ["gorra", "vestido", "pantalones", "guantes"], "answer": 3, "explain": "Guantes means “gloves” in Spanish."}
+  ]
+}

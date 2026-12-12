@@ -1,0 +1,18 @@
+{
+  "title": "Basketball",
+  "info": ["Basketball is played by two teams that try to score by shooting the ball through the other team’s hoop.", "Players move the ball by passing or dribbling, and a regular team has five players on the court at a time."],
+  "questions": [
+    {"q": "How many players from each team are on the court in a regular basketball game?", "options": ["Four", "Five", "Six", "Seven"], "answer": 1, "explain": "A regular basketball team has five players on the court at a time."},
+    {"q": "What must a player do to move with the ball while running?", "options": ["Dribble it", "Kick it", "Carry it in both hands", "Roll it on the floor"], "answer": 0, "explain": "A player must dribble, or bounce, the ball while moving with it."},
+    {"q": "How many points is a free throw worth?", "options": ["Three", "Two", "One", "Four"], "answer": 2, "explain": "A successful free throw is worth one point."},
+    {"q": "How many points is a shot worth when made from beyond the three-point line?", "options": ["One", "Two", "Three", "Four"], "answer": 2, "explain": "A successful shot from beyond the three-point line is worth three points."},
+    {"q": "What is a rebound?", "options": ["A pass to a teammate", "A shot from far away", "A foul by a defender", "Getting the ball after a missed shot"], "answer": 3, "explain": "A rebound is when a player gains the ball after a shot misses."},
+    {"q": "What is traveling in basketball?", "options": ["Moving your feet illegally while holding the ball", "Passing the ball to a teammate", "Taking a free throw", "Blocking a shot"], "answer": 0, "explain": "Traveling is an illegal movement of the feet while holding the ball."},
+    {"q": "What is the main aim of the defending team?", "options": ["To keep the ball out of play", "To stop the other team from scoring", "To make every pass longer", "To stand under the hoop"], "answer": 1, "explain": "The defending team tries to stop its opponents from scoring."},
+    {"q": "Which action is a way to move the ball to a teammate?", "options": ["Dribbling", "Rebounding", "Passing", "Blocking"], "answer": 2, "explain": "A pass sends the ball from one player to a teammate."},
+    {"q": "How many points is a successful shot worth from inside the three-point line, if it is not a free throw?", "options": ["One", "Three", "Four", "Two"], "answer": 3, "explain": "A regular shot from inside the three-point line is worth two points."},
+    {"q": "What does a referee do during a basketball game?", "options": ["Enforces the rules", "Chooses which team wins", "Scores every basket", "Coaches both teams"], "answer": 0, "explain": "Referees enforce the rules and make decisions during the game."},
+    {"q": "What is a foul?", "options": ["A type of pass", "A rule-breaking action involving illegal contact or behavior", "A shot worth three points", "A player catching a missed shot"], "answer": 1, "explain": "A foul is an action that breaks the rules, often through illegal contact."},
+    {"q": "Where should a player aim when taking a shot?", "options": ["At the center line", "At the referee", "Through the opponent’s hoop", "At the floor beside the hoop"], "answer": 2, "explain": "A team scores by getting the ball through the opponent’s hoop."}
+  ]
+}

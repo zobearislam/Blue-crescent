@@ -1,0 +1,18 @@
+{
+  "title": "Months and Seasons",
+  "info": ["In Spanish, months and seasons usually begin with a lowercase letter, such as enero and verano.", "In the Northern Hemisphere, primavera is spring, verano is summer, otoño is fall, and invierno is winter."],
+  "questions": [
+    {"q": "How do you say “January” in Spanish?", "options": ["junio", "enero", "abril", "octubre"], "answer": 1, "explain": "Enero is the Spanish word for January."},
+    {"q": "Which Spanish month comes after marzo?", "options": ["febrero", "mayo", "abril", "junio"], "answer": 2, "explain": "Abril comes after marzo in the calendar."},
+    {"q": "What does verano mean in English?", "options": ["winter", "spring", "fall", "summer"], "answer": 3, "explain": "Verano means summer."},
+    {"q": "Which Spanish month means “August”?", "options": ["agosto", "julio", "septiembre", "diciembre"], "answer": 0, "explain": "Agosto is the Spanish word for August."},
+    {"q": "Which season is primavera?", "options": ["fall", "spring", "winter", "summer"], "answer": 1, "explain": "Primavera means spring."},
+    {"q": "Which month comes before noviembre?", "options": ["septiembre", "octubre", "diciembre", "agosto"], "answer": 1, "explain": "Octubre comes right before noviembre."},
+    {"q": "How do you say “winter” in Spanish?", "options": ["otoño", "verano", "invierno", "primavera"], "answer": 2, "explain": "Invierno is the Spanish word for winter."},
+    {"q": "Which Spanish month means “May”?", "options": ["marzo", "abril", "junio", "mayo"], "answer": 3, "explain": "Mayo means May."},
+    {"q": "What does otoño mean in English?", "options": ["fall", "summer", "spring", "winter"], "answer": 0, "explain": "Otoño means fall, also called autumn."},
+    {"q": "Which month comes after diciembre?", "options": ["noviembre", "enero", "octubre", "febrero"], "answer": 1, "explain": "Enero begins the next calendar year after diciembre."},
+    {"q": "Which season is verano in English?", "options": ["spring", "winter", "summer", "fall"], "answer": 2, "explain": "Verano means summer."},
+    {"q": "How do you say “March” in Spanish?", "options": ["marzo", "mayo", "junio", "enero"], "answer": 0, "explain": "Marzo is the Spanish word for March."}
+  ]
+}
