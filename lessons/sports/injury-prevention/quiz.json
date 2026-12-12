@@ -1,0 +1,18 @@
+{
+  "title": "Injury Prevention",
+  "info": ["A warm-up prepares your body for exercise and helps you move safely.", "Wearing suitable, well-fitted protective equipment can lower the risk of some injuries."],
+  "questions": [
+    {"q": "What should you do before a sports activity?", "options": ["Start with your fastest move", "Warm up gently", "Skip water", "Wear extra layers in all weather"], "answer": 1, "explain": "A gentle warm-up prepares your body for activity."},
+    {"q": "What should you do if you feel sharp pain while playing?", "options": ["Keep playing until the game ends", "Hide the pain", "Stop and tell a responsible adult", "Run faster"], "answer": 2, "explain": "Stopping and telling an adult helps you get the right care."},
+    {"q": "Which choice can help protect your head in a sport that requires it?", "options": ["A well-fitted helmet", "A loose hat", "A scarf", "A headband"], "answer": 0, "explain": "A helmet that fits properly can help protect your head."},
+    {"q": "When is it important to drink water during exercise?", "options": ["Only after you feel very thirsty", "Before, during, and after activity as needed", "Never during sports", "Only on cold days"], "answer": 1, "explain": "Drinking water before, during, and after activity helps replace fluids."},
+    {"q": "What should you do with sports equipment before using it?", "options": ["Use it even if it is broken", "Check that it is safe and in good condition", "Lend it to someone without asking", "Leave it in the playing area"], "answer": 1, "explain": "Checking equipment can help you spot problems before they cause harm."},
+    {"q": "What is a safe choice if the playing surface is slippery?", "options": ["Run as fast as possible", "Play carefully or wait until it is safe", "Ignore the slippery spots", "Wear smooth shoes"], "answer": 1, "explain": "A slippery surface can increase the risk of falling."},
+    {"q": "Why should you follow the rules of a sport?", "options": ["Rules help keep play fair and safer", "Rules make warm-ups unnecessary", "Rules prevent all injuries", "Rules mean you do not need equipment"], "answer": 0, "explain": "Following the rules can reduce unsafe play."},
+    {"q": "What should you do if you are very tired during exercise?", "options": ["Take a break and tell your coach or adult", "Push yourself as hard as possible", "Stop drinking water", "Ignore how you feel"], "answer": 0, "explain": "Resting when you are very tired can help you avoid unsafe mistakes."},
+    {"q": "How should protective pads fit?", "options": ["So loosely that they slide around", "Securely and comfortably", "Only on one side", "Under shoes"], "answer": 1, "explain": "Pads should stay in place while allowing you to move comfortably."},
+    {"q": "What is a good way to begin a new exercise?", "options": ["Try the hardest version first", "Start gently and increase effort gradually", "Copy the fastest person", "Skip instructions"], "answer": 1, "explain": "Building up gradually gives your body time to adjust."},
+    {"q": "What should you do if someone gets hurt during a game?", "options": ["Move them quickly without asking", "Tell a responsible adult and follow their directions", "Give them medicine from your bag", "Leave them alone"], "answer": 1, "explain": "A responsible adult can decide what help is needed."},
+    {"q": "Why is it important to wear shoes made for your activity?", "options": ["They can provide suitable support and grip", "They guarantee you will not get hurt", "They make rules unnecessary", "They replace a warm-up"], "answer": 0, "explain": "Suitable shoes can help your feet grip and move safely."}
+  ]
+}

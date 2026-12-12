@@ -1,0 +1,18 @@
+{
+  "title": "Spreadsheets",
+  "info": ["A spreadsheet organizes information in rows and columns of cells.", "Formulas can calculate values using cell references, and they usually begin with an equals sign."],
+  "questions": [
+    {"q": "What is a cell in a spreadsheet?", "options": ["A single box where a row and column meet", "A whole page of printed data", "A type of computer", "A group of worksheets"], "answer": 0, "explain": "A cell is one box at the intersection of a row and a column."},
+    {"q": "What do column headings usually use in a spreadsheet?", "options": ["Numbers", "Letters", "Colors", "Symbols only"], "answer": 1, "explain": "Columns are commonly labeled with letters such as A, B, and C."},
+    {"q": "What do row headings usually use in a spreadsheet?", "options": ["Letters", "Colors", "Numbers", "Pictures"], "answer": 2, "explain": "Rows are commonly labeled with numbers such as 1, 2, and 3."},
+    {"q": "Which is a valid cell reference in a spreadsheet that labels columns with letters and rows with numbers?", "options": ["3B", "B-3", "Row B", "B3"], "answer": 3, "explain": "A cell reference puts the column letter before the row number."},
+    {"q": "Which character usually starts a formula in a spreadsheet?", "options": ["=", "#", "&", "@"], "answer": 0, "explain": "Formulas usually begin with an equals sign."},
+    {"q": "What does the SUM function do?", "options": ["Sorts words alphabetically", "Adds numbers together", "Changes text to bold", "Creates a new worksheet"], "answer": 1, "explain": "SUM adds the numbers in the cells or range you specify."},
+    {"q": "In a spreadsheet formula, what does A1 refer to?", "options": ["The first worksheet", "The first row only", "The cell in column A and row 1", "A formula named A1"], "answer": 2, "explain": "A1 identifies the cell where column A and row 1 meet."},
+    {"q": "What is a worksheet?", "options": ["A single cell", "A formula that adds numbers", "A printed chart", "A sheet of cells inside a spreadsheet file"], "answer": 3, "explain": "A worksheet is a grid of cells within a spreadsheet file."},
+    {"q": "What does sorting data do?", "options": ["Arranges data in an order, such as A to Z", "Deletes every empty cell", "Adds a title to each column", "Turns numbers into pictures"], "answer": 0, "explain": "Sorting rearranges data according to an order you choose."},
+    {"q": "What is a chart used for in a spreadsheet?", "options": ["To rename a cell", "To show data visually", "To check spelling only", "To lock the keyboard"], "answer": 1, "explain": "A chart presents data in a visual form, such as bars or lines."},
+    {"q": "If cell A1 contains 4 and cell A2 contains 3, what does =A1+A2 calculate?", "options": ["1", "34", "7", "12"], "answer": 2, "explain": "The formula adds the values in A1 and A2, giving 7."},
+    {"q": "What is a cell range?", "options": ["The name of a spreadsheet file", "A tool for changing font size", "A single column heading", "A group of selected cells"], "answer": 3, "explain": "A cell range is a group of cells, often next to one another."}
+  ]
+}

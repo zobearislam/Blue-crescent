@@ -1,0 +1,18 @@
+{
+  "title": "The Constitution of Bangladesh",
+  "info": ["The Constitution of Bangladesh was adopted on 4 November 1972 and came into force on 16 December 1972.", "It sets out how the country is governed and lists people’s rights and duties."],
+  "questions": [
+    {"q": "On what date did the Constitution of Bangladesh come into force?", "options": ["26 March 1971", "4 November 1972", "16 December 1972", "21 February 1972"], "answer": 2, "explain": "The Constitution came into force on 16 December 1972."},
+    {"q": "Which body adopted the Constitution in 1972?", "options": ["The Constituent Assembly", "The Supreme Court", "The Election Commission", "The Cabinet"], "answer": 0, "explain": "The Constituent Assembly adopted the Constitution."},
+    {"q": "What is the highest law of Bangladesh?", "options": ["A school rule", "The Constitution", "A newspaper", "A local custom"], "answer": 1, "explain": "The Constitution is the highest law of Bangladesh."},
+    {"q": "Which language does the Constitution name as the state language of Bangladesh?", "options": ["English", "Urdu", "Arabic", "Bangla"], "answer": 3, "explain": "Article 3 names Bangla as the state language."},
+    {"q": "Which is one of the four fundamental principles named in the original Constitution?", "options": ["Monarchy", "Colonial rule", "Democracy", "Military rule"], "answer": 2, "explain": "Democracy was one of the four fundamental principles in the original Constitution."},
+    {"q": "Who is the head of state of Bangladesh?", "options": ["The President", "The Prime Minister", "The Chief Justice", "The Speaker"], "answer": 0, "explain": "The President is the head of state."},
+    {"q": "Who leads the government of Bangladesh?", "options": ["The President", "The Prime Minister", "The Speaker", "The Chief Justice"], "answer": 1, "explain": "The Prime Minister leads the government."},
+    {"q": "What is the name of Bangladesh’s national parliament?", "options": ["The Lok Sabha", "The Senate", "The House of Commons", "The Jatiya Sangsad"], "answer": 3, "explain": "Bangladesh’s national parliament is called the Jatiya Sangsad."},
+    {"q": "How many directly elected general seats are there in the Jatiya Sangsad?", "options": ["200", "250", "300", "350"], "answer": 2, "explain": "The Jatiya Sangsad has 300 directly elected general seats."},
+    {"q": "At what age can citizens vote in national elections in Bangladesh?", "options": ["18", "16", "20", "21"], "answer": 0, "explain": "Citizens can vote in national elections from age 18."},
+    {"q": "Which branch of government interprets laws and settles legal disputes?", "options": ["The executive", "The judiciary", "The legislature", "The Election Commission"], "answer": 1, "explain": "The judiciary interprets laws and settles legal disputes."},
+    {"q": "What does the Constitution help protect for the people?", "options": ["Only sports rules", "Only trade agreements", "Only government buildings", "Fundamental rights"], "answer": 3, "explain": "The Constitution sets out fundamental rights for the people."}
+  ]
+}

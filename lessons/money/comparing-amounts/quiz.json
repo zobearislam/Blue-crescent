@@ -1,0 +1,18 @@
+{
+  "title": "Comparing Amounts of Money",
+  "info": ["To compare money amounts, first make sure they use the same currency.", "You can compare amounts by lining up the decimal points or converting them to the same unit."],
+  "questions": [
+    {"q": "Which amount is greater: $4.75 or $4.57?", "options": ["$4.57", "$4.75", "They are equal", "$4.07"], "answer": 1, "explain": "Both amounts have 4 dollars, and 75 cents is more than 57 cents."},
+    {"q": "Which is worth more: 230 cents or $2.20?", "options": ["$2.20", "They are equal", "230 cents", "You cannot compare them"], "answer": 2, "explain": "230 cents is $2.30, which is more than $2.20."},
+    {"q": "Which amount is the smallest?", "options": ["€3.08", "€3.80", "€3.18", "€3.81"], "answer": 0, "explain": "All amounts have 3 euros, and 8 cents is the smallest number of cents."},
+    {"q": "Which pair of amounts is equal?", "options": ["£1.50 and 105 pence", "£2.05 and 250 pence", "£3.20 and 320 pence", "£4.80 and 408 pence"], "answer": 2, "explain": "£3.20 is equal to 320 pence."},
+    {"q": "Sam has $6.25 and Lee has $6.52; who has more?", "options": ["Sam", "They have the same amount", "Neither has money", "Lee"], "answer": 3, "explain": "Both have 6 dollars, and 52 cents is more than 25 cents."},
+    {"q": "Which amount is greater than 450 yen?", "options": ["405 yen", "450 yen", "504 yen", "445 yen"], "answer": 2, "explain": "504 yen is greater than 450 yen."},
+    {"q": "Which list is ordered from least to greatest?", "options": ["$1.09, $1.90, $1.19", "$1.09, $1.19, $1.90", "$1.19, $1.09, $1.90", "$1.90, $1.19, $1.09"], "answer": 1, "explain": "The amounts increase from 9 cents to 19 cents to 90 cents."},
+    {"q": "Mia has 3 coins worth 25 cents each. Which amount is greater than her total?", "options": ["70 cents", "75 cents", "72 cents", "80 cents"], "answer": 3, "explain": "Mia has 75 cents, and 80 cents is greater."},
+    {"q": "Which amount is closest to $5.00?", "options": ["$4.98", "$4.80", "$5.20", "$5.50"], "answer": 0, "explain": "$4.98 is only 2 cents away from $5.00."},
+    {"q": "Which amount is less than £2.40?", "options": ["£2.44", "£2.40", "£2.04", "£2.41"], "answer": 2, "explain": "£2.04 is less than £2.40 because 4 pence is less than 40 pence."},
+    {"q": "A notebook costs €3.45 and a pen costs €1.80. How much more does the notebook cost?", "options": ["€1.55", "€1.65", "€2.65", "€5.25"], "answer": 1, "explain": "Subtracting €1.80 from €3.45 gives €1.65."},
+    {"q": "Which amount is greatest?", "options": ["$8.09", "$8.90", "$8.19", "$8.89"], "answer": 1, "explain": "All amounts have 8 dollars, and 90 cents is the most cents."}
+  ]
+}

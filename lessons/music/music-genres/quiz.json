@@ -1,0 +1,17 @@
+{
+  "title": "Music Genres",
+  "info": ["A music genre is a style of music with features that listeners can recognize.", "Genres can be shaped by their rhythms, instruments, sounds, and history."],
+  "questions": [
+    {"q": "Which genre often features improvisation and swing rhythms?", "options": ["Jazz", "Reggae", "Heavy metal", "Country"], "answer": 0, "explain": "Jazz is known for improvisation and often uses swing rhythms."},
+    {"q": "Which genre grew from African American musical traditions and often uses call-and-response?", "options": ["Pop", "Classical", "Blues", "Reggae"], "answer": 2, "explain": "Blues grew from African American traditions and often uses call-and-response."},
+    {"q": "Which genre often features rapping over a beat?", "options": ["Country", "Classical", "Jazz", "Hip-hop"], "answer": 3, "explain": "Hip-hop often features rapping over a musical beat."},
+    {"q": "Which genre developed in Jamaica and is known for its offbeat guitar or keyboard chords?", "options": ["Reggae", "Blues", "Pop", "Heavy metal"], "answer": 0, "explain": "Reggae developed in Jamaica and often emphasizes offbeat chords."},
+    {"q": "Which genre often tells stories about rural life and may use a banjo or fiddle?", "options": ["Jazz", "Electronic dance music", "Country", "Opera"], "answer": 2, "explain": "Country music often tells stories and may feature instruments such as banjo or fiddle."},
+    {"q": "Which genre is often made with synthesizers and electronic beats for dancing?", "options": ["Folk", "Electronic dance music", "Blues", "Classical"], "answer": 1, "explain": "Electronic dance music often uses synthesizers and electronic beats."},
+    {"q": "Which genre is often written for orchestras and includes works by composers such as Mozart?", "options": ["Hip-hop", "Reggae", "Country", "Classical"], "answer": 3, "explain": "Mozart composed classical music, including works for orchestra."},
+    {"q": "Which genre often uses acoustic instruments and songs passed down through communities?", "options": ["Folk", "Heavy metal", "Electronic dance music", "Hip-hop"], "answer": 0, "explain": "Folk music often uses acoustic instruments and songs shared across generations."},
+    {"q": "Which genre is known for loud, distorted guitars and powerful drumming?", "options": ["Classical", "Reggae", "Heavy metal", "Folk"], "answer": 2, "explain": "Heavy metal is known for loud, distorted guitars and powerful drums."},
+    {"q": "Which genre often features catchy melodies and is made for a wide audience?", "options": ["Blues", "Pop", "Opera", "Country"], "answer": 1, "explain": "Pop music often uses catchy melodies and aims for a wide audience."},
+    {"q": "Which genre combines singing with acting and is often performed on a stage with costumes?", "options": ["Jazz", "Hip-hop", "Reggae", "Opera"], "answer": 3, "explain": "Opera combines music and singing with theatrical acting."}
+  ]
+}

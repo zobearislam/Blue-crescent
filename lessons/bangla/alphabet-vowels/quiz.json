@@ -1,0 +1,18 @@
+{
+  "title": "Bengali Vowels",
+  "info": ["Bengali has 11 traditional vowel letters, including অ, আ, ই, and উ.", "Vowels can also be written as signs attached to consonants, such as া for আ."],
+  "questions": [
+    {"q": "Which Bengali letter is the vowel আ?", "options": ["ই", "আ", "উ", "এ"], "answer": 1, "explain": "আ is the Bengali vowel letter shown in the question."},
+    {"q": "How many traditional vowel letters are there in Bengali?", "options": ["9", "10", "11", "12"], "answer": 2, "explain": "The traditional Bengali vowel list has 11 letters."},
+    {"q": "Which letter is the vowel ঐ?", "options": ["ঔ", "ও", "ঐ", "এ"], "answer": 2, "explain": "ঐ is the Bengali vowel letter with the two-part shape shown."},
+    {"q": "Which vowel letter is written with the sign ি when joined to a consonant?", "options": ["ই", "ঈ", "উ", "ঋ"], "answer": 0, "explain": "The sign ি is the dependent form of the vowel ই."},
+    {"q": "What is the dependent vowel sign for এ?", "options": ["ৈ", "ো", "ে", "ী"], "answer": 2, "explain": "The dependent sign for এ is ে."},
+    {"q": "Which vowel letter has no separate dependent sign in the usual Bengali spelling system?", "options": ["আ", "অ", "ই", "উ"], "answer": 1, "explain": "অ has no separate dependent vowel sign; its sound is usually inherent in a consonant."},
+    {"q": "Which vowel letter is represented by the dependent sign ৃ?", "options": ["ঋ", "ঊ", "ঈ", "ঔ"], "answer": 0, "explain": "The sign ৃ is the dependent form of ঋ."},
+    {"q": "Which option contains only Bengali vowel letters?", "options": ["ক, খ, গ", "আ, ই, উ", "চ, ছ, জ", "ট, ঠ, ড"], "answer": 1, "explain": "আ, ই, and উ are all Bengali vowel letters."},
+    {"q": "What is the dependent vowel sign for আ?", "options": ["ু", "া", "ী", "ে"], "answer": 1, "explain": "The dependent sign for আ is া."},
+    {"q": "Which pair consists of the Bengali vowel letters উ and ঊ?", "options": ["উ, ঊ", "ই, ঈ", "এ, ঐ", "ও, ঔ"], "answer": 0, "explain": "উ and ঊ are the two vowel letters named in the question."},
+    {"q": "Which Bengali vowel letter comes first in the traditional vowel order?", "options": ["আ", "ই", "অ", "উ"], "answer": 2, "explain": "অ is the first letter in the traditional Bengali vowel order."},
+    {"q": "Which dependent vowel sign represents ঔ?", "options": ["ো", "ৈ", "ৌ", "ূ"], "answer": 2, "explain": "The dependent sign for ঔ is ৌ."}
+  ]
+}

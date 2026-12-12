@@ -1,0 +1,18 @@
+{
+  "title": "Clothing",
+  "info": ["In Arabic, قميص (qamīṣ) means “shirt,” and بنطال (binṭāl) means “trousers.”", "Arabic clothing words often have different grammatical genders, so the word for “this” may change with the noun."],
+  "questions": [
+    {"q": "What does قميص (qamīṣ) mean?", "options": ["A hat", "A shirt", "A shoe", "A coat"], "answer": 1, "explain": "قميص (qamīṣ) means “shirt” in Arabic."},
+    {"q": "Which Arabic word means “hat”?", "options": ["حذاء", "جورب", "قبعة", "فستان"], "answer": 2, "explain": "قبعة (qubbaʿa) means “hat.”"},
+    {"q": "What does حذاء (ḥidhāʾ) mean?", "options": ["A shoe", "A scarf", "A skirt", "A belt"], "answer": 0, "explain": "حذاء (ḥidhāʾ) means “shoe.”"},
+    {"q": "Which word means “dress” in Arabic?", "options": ["معطف", "بنطال", "قميص", "فستان"], "answer": 3, "explain": "فستان (fustān) means “dress.”"},
+    {"q": "What does جورب (jawrab) mean?", "options": ["A coat", "A sock", "A hat", "A shirt"], "answer": 1, "explain": "جورب (jawrab) means “sock.”"},
+    {"q": "Which Arabic word means “coat”?", "options": ["تنورة", "حزام", "معطف", "حذاء"], "answer": 2, "explain": "معطف (miʿṭaf) means “coat.”"},
+    {"q": "What does تنورة (tannūra) mean?", "options": ["A skirt", "A belt", "A shoe", "A scarf"], "answer": 0, "explain": "تنورة (tannūra) means “skirt.”"},
+    {"q": "Which word means “belt” in Arabic?", "options": ["وشاح", "قبعة", "جورب", "حزام"], "answer": 3, "explain": "حزام (ḥizām) means “belt.”"},
+    {"q": "What does وشاح (wishāḥ) mean?", "options": ["A dress", "A scarf", "Trousers", "Glasses"], "answer": 1, "explain": "وشاح (wishāḥ) means “scarf.”"},
+    {"q": "Which Arabic word means “trousers”?", "options": ["فستان", "قميص", "بنطال", "معطف"], "answer": 2, "explain": "بنطال (binṭāl) means “trousers.”"},
+    {"q": "What does نظارات (naẓẓārāt) mean?", "options": ["Glasses", "Socks", "Hats", "Shoes"], "answer": 0, "explain": "نظارات (naẓẓārāt) means “glasses.”"},
+    {"q": "Which Arabic word means “clothes”?", "options": ["حذاء", "وشاح", "تنورة", "ملابس"], "answer": 3, "explain": "ملابس (malābis) means “clothes.”"}
+  ]
+}

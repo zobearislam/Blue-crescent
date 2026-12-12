@@ -1,0 +1,18 @@
+{
+  "title": "Latitude and Longitude",
+  "info": ["Latitude measures how far north or south a place is from the Equator, while longitude measures how far east or west it is from the Prime Meridian.", "Coordinates are usually written with latitude first and longitude second. Both are measured in degrees."],
+  "questions": [
+    {"q": "What does latitude measure?", "options": ["Distance east or west of the Prime Meridian", "Distance north or south of the Equator", "Height above sea level", "Distance from the nearest coast"], "answer": 1, "explain": "Latitude tells how far north or south a place is from the Equator."},
+    {"q": "What is the latitude of the Equator?", "options": ["90°N", "180°", "0°", "90°S"], "answer": 2, "explain": "The Equator is the line at 0° latitude."},
+    {"q": "What does longitude measure?", "options": ["Distance east or west of the Prime Meridian", "Distance north or south of the Equator", "Depth below sea level", "Distance from the North Pole"], "answer": 0, "explain": "Longitude tells how far east or west a place is from the Prime Meridian."},
+    {"q": "Which line is at 0° longitude?", "options": ["The Equator", "The International Date Line", "The Tropic of Cancer", "The Prime Meridian"], "answer": 3, "explain": "The Prime Meridian is the line at 0° longitude."},
+    {"q": "Which direction words are used with latitude?", "options": ["East and west", "North and south", "Up and down", "Left and right"], "answer": 1, "explain": "Latitude is described as north or south of the Equator."},
+    {"q": "Which direction words are used with longitude?", "options": ["North and south", "Up and down", "East and west", "Left and right"], "answer": 2, "explain": "Longitude is described as east or west of the Prime Meridian."},
+    {"q": "What is the usual order when writing latitude and longitude coordinates?", "options": ["Longitude, then latitude", "Latitude, then longitude", "Altitude, then latitude", "Latitude, then altitude"], "answer": 1, "explain": "Coordinates are usually written with latitude before longitude."},
+    {"q": "Which coordinate marks the North Pole?", "options": ["0° latitude", "90°S latitude", "180° longitude", "90°N latitude"], "answer": 3, "explain": "The North Pole is at 90° north latitude."},
+    {"q": "What is the greatest possible value of latitude, north or south?", "options": ["90°", "180°", "360°", "45°"], "answer": 0, "explain": "Latitude ranges from 0° at the Equator to 90° at either pole."},
+    {"q": "What is the greatest possible value of longitude when using the usual range?", "options": ["90°", "180°", "270°", "360°"], "answer": 1, "explain": "Longitude is measured up to 180° east or west of the Prime Meridian."},
+    {"q": "A place at 25°N is in which half of Earth?", "options": ["The Southern Hemisphere", "The Western Hemisphere", "The Northern Hemisphere", "The Eastern Hemisphere"], "answer": 2, "explain": "A north latitude places a location in the Northern Hemisphere."},
+    {"q": "Which kind of imaginary lines run from the North Pole to the South Pole?", "options": ["Lines of latitude", "The Equator only", "Tropic lines", "Lines of longitude"], "answer": 3, "explain": "Lines of longitude run from pole to pole."}
+  ]
+}

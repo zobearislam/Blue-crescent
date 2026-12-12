@@ -1,0 +1,18 @@
+{
+  "title": "Mesopotamia",
+  "info": ["Mesopotamia was an ancient region between the Tigris and Euphrates rivers, mostly in what is now Iraq. Its people built cities and used irrigation to grow crops in the dry land.", "The Sumerians developed one of the earliest known writing systems, called cuneiform. Later, King Hammurabi of Babylon became known for a written collection of laws. "],
+  "questions": [
+    {"q": "Which two rivers gave Mesopotamia its name and helped its people farm?", "options": ["The Nile and the Congo", "The Tigris and the Euphrates", "The Indus and the Ganges", "The Yellow River and the Yangtze"], "answer": 1, "explain": "Mesopotamia means a land between rivers, and the Tigris and Euphrates flowed through it."},
+    {"q": "In which modern country was most of ancient Mesopotamia located?", "options": ["Greece", "Egypt", "Iraq", "India"], "answer": 2, "explain": "Most of ancient Mesopotamia lies within modern Iraq."},
+    {"q": "What was cuneiform?", "options": ["A system of writing", "A type of boat", "A farming tool", "A kind of law court"], "answer": 0, "explain": "Cuneiform was a writing system made with wedge-shaped marks."},
+    {"q": "Which people developed cuneiform in ancient Mesopotamia?", "options": ["The Romans", "The Phoenicians", "The Persians", "The Sumerians"], "answer": 3, "explain": "The Sumerians developed one of the earliest known writing systems, cuneiform."},
+    {"q": "What was a ziggurat?", "options": ["A large stepped temple", "A river boat", "A kind of writing", "A farming canal"], "answer": 0, "explain": "A ziggurat was a large stepped building used as a temple."},
+    {"q": "Which ruler of Babylon is famous for a written collection of laws?", "options": ["Alexander the Great", "Hammurabi", "Julius Caesar", "Ramses II"], "answer": 1, "explain": "Hammurabi ruled Babylon and is known for a collection of written laws."},
+    {"q": "Why did Mesopotamian farmers build canals and irrigation systems?", "options": ["To make metal tools", "To carry messages between cities", "To bring river water to their fields", "To stop people from crossing the rivers"], "answer": 2, "explain": "Irrigation carried water from rivers to fields, helping crops grow."},
+    {"q": "What is a city-state?", "options": ["A village ruled by a distant empire", "A city and the land around it with its own government", "A group of traveling traders", "A temple built beside a river"], "answer": 1, "explain": "A city-state was an independent city together with the surrounding land it governed."},
+    {"q": "What did Mesopotamians often write on to keep records?", "options": ["Clay tablets", "Glass windows", "Silk cloth", "Stone bowls"], "answer": 0, "explain": "Many Mesopotamian records were pressed into soft clay tablets."},
+    {"q": "Which statement about Mesopotamia is accurate?", "options": ["It was an island in the Atlantic Ocean.", "It was a region between the Tigris and Euphrates rivers.", "It was a kingdom in northern Europe.", "It was a city built beside the Nile."], "answer": 1, "explain": "Mesopotamia was the region between the Tigris and Euphrates rivers."},
+    {"q": "What was one important use of writing in Mesopotamia?", "options": ["Recording trade and goods", "Making river water salty", "Building irrigation canals by itself", "Predicting every earthquake"], "answer": 0, "explain": "Writing helped people keep records of trade, goods, and other information."},
+    {"q": "Which city was the center of Hammurabi's kingdom?", "options": ["Athens", "Rome", "Babylon", "Memphis"], "answer": 2, "explain": "Hammurabi ruled from Babylon, a major city in Mesopotamia."}
+  ]
+}

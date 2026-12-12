@@ -1,0 +1,18 @@
+{
+  "title": "The Arabic Alphabet",
+  "info": ["Arabic has 28 basic letters and is written from right to left.", "The shape of some Arabic letters changes depending on where they appear in a word."],
+  "questions": [
+    {"q": "How many basic letters are in the Arabic alphabet?", "options": ["26", "28", "30", "32"], "answer": 1, "explain": "The Arabic alphabet has 28 basic letters."},
+    {"q": "In which direction is Arabic usually written?", "options": ["Left to right", "Top to bottom", "Right to left", "Bottom to top"], "answer": 2, "explain": "Arabic writing moves from the right side of the page toward the left."},
+    {"q": "What can happen to the shape of an Arabic letter in a word?", "options": ["It can change based on its position.", "It always becomes uppercase.", "It turns into a number.", "It is always written separately."], "answer": 0, "explain": "Some Arabic letters have different forms at the beginning, middle, or end of a word."},
+    {"q": "Which letter is the first letter of the Arabic alphabet?", "options": ["ب", "ت", "ج", "ا"], "answer": 3, "explain": "Alif (ا) is the first letter in the usual order of the Arabic alphabet."},
+    {"q": "What is one purpose of the dots on many Arabic letters?", "options": ["They show where a word ends.", "They help distinguish one letter from another.", "They show that a letter is a vowel.", "They mark a capital letter."], "answer": 1, "explain": "Dots can distinguish letters that have similar shapes, such as ب and ت."},
+    {"q": "Which statement about uppercase letters in Arabic is correct?", "options": ["Every Arabic letter has an uppercase form.", "Only names use uppercase letters.", "Arabic has no uppercase and lowercase letter forms.", "Arabic uses uppercase letters at the start of sentences."], "answer": 2, "explain": "Arabic letters do not have separate uppercase and lowercase forms."},
+    {"q": "What are short-vowel marks used for?", "options": ["To show short vowel sounds.", "To show the direction of writing.", "To separate every letter.", "To turn letters into numbers."], "answer": 0, "explain": "Short-vowel marks show sounds such as a, i, and u."},
+    {"q": "Which Arabic letter is called baa?", "options": ["ت", "ب", "ث", "ن"], "answer": 1, "explain": "The letter ب is called baa."},
+    {"q": "Which letter is called miim?", "options": ["ل", "ن", "م", "ه"], "answer": 2, "explain": "The letter م is called miim."},
+    {"q": "Which pair shows the Arabic letters alif and baa, in that order?", "options": ["ا ب", "ب ا", "ت ث", "ج ح"], "answer": 0, "explain": "Alif is ا and baa is ب."},
+    {"q": "What is generally true about spaces between Arabic words?", "options": ["Words are separated by spaces.", "Every letter has a space on both sides.", "Spaces are never used.", "Only the first word has a space."], "answer": 0, "explain": "Arabic words are generally separated from one another by spaces."},
+    {"q": "Which letter is called siin?", "options": ["ش", "ص", "س", "ض"], "answer": 2, "explain": "The letter س is called siin."}
+  ]
+}

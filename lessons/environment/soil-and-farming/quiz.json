@@ -1,0 +1,18 @@
+{
+  "title": "Soil and Farming",
+  "info": ["Soil contains minerals, water, air, and living things. Many crops grow best in soil that has enough nutrients and water.", "Farmers can protect soil by planting cover crops and rotating crops. These practices can help reduce erosion and keep soil healthy."],
+  "questions": [
+    {"q": "Which living things help break down dead plants in soil?", "options": ["Earthworms and microbes", "Rocks and sand", "Clouds and birds", "Sunlight and wind"], "answer": 0, "explain": "Earthworms and microbes help break down dead material in soil."},
+    {"q": "What do plant roots take in from soil?", "options": ["Only sunlight", "Water and nutrients", "Only air", "Seeds and stones"], "answer": 1, "explain": "Roots take in water and nutrients from the soil."},
+    {"q": "What is soil erosion?", "options": ["Soil getting warmer", "Seeds growing underground", "Soil being carried away by water or wind", "Water soaking into soil"], "answer": 2, "explain": "Erosion happens when water or wind carries soil away."},
+    {"q": "Why do many farmers rotate crops?", "options": ["To make every field dry", "To stop plants from needing water", "To remove all soil organisms", "To help manage soil nutrients and pests"], "answer": 3, "explain": "Changing the crops grown in a field can help manage nutrients and pests."},
+    {"q": "Which material can add organic matter to soil?", "options": ["Compost", "Plastic", "Glass", "Metal"], "answer": 0, "explain": "Compost is made from decayed organic material that can enrich soil."},
+    {"q": "What does a cover crop do?", "options": ["Covers harvested crops in a barn", "Grows on soil between or alongside main crops", "Turns soil into rock", "Stops all rain from reaching soil"], "answer": 1, "explain": "A cover crop grows to cover and protect the soil."},
+    {"q": "Which action can help reduce soil erosion on a slope?", "options": ["Removing all plants", "Leaving soil bare", "Planting vegetation", "Pouring oil on the ground"], "answer": 2, "explain": "Plant roots help hold soil in place on slopes."},
+    {"q": "What is irrigation?", "options": ["Removing weeds by hand", "Harvesting crops", "Adding compost to soil", "Supplying water to crops"], "answer": 3, "explain": "Irrigation is the practice of supplying water to crops."},
+    {"q": "Which soil type often lets water drain through it quickly?", "options": ["Sandy soil", "Clay soil", "Frozen soil", "Waterlogged soil"], "answer": 0, "explain": "The larger spaces between sand grains usually let water drain quickly."},
+    {"q": "What can earthworms do that benefits soil?", "options": ["Turn soil into fertilizer instantly", "Make small spaces that help air and water move through soil", "Stop crops from growing", "Remove all nutrients from soil"], "answer": 1, "explain": "Earthworms create small channels that help air and water move through soil."},
+    {"q": "Why do plants need nitrogen?", "options": ["To make soil disappear", "To turn roots into stones", "To support healthy growth", "To keep rain from falling"], "answer": 2, "explain": "Nitrogen is a nutrient that plants need for healthy growth."},
+    {"q": "Which practice can help keep soil covered after a main crop is harvested?", "options": ["Burning all plant remains", "Removing every root", "Leaving the field bare", "Growing a cover crop"], "answer": 3, "explain": "A cover crop protects the soil by keeping it covered with plants."}
+  ]
+}

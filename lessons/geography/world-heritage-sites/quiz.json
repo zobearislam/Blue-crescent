@@ -1,0 +1,18 @@
+{
+  "title": "World Heritage Sites",
+  "info": ["UNESCO World Heritage Sites are places recognized for their important cultural or natural value. They can be found in countries around the world.", "Some sites are cultural, some are natural, and a few are both. UNESCO works with countries to help protect them."],
+  "questions": [
+    {"q": "Which country is home to Petra, an ancient city carved into rock?", "options": ["Egypt", "Jordan", "Greece", "India"], "answer": 1, "explain": "Petra is an ancient city in Jordan."},
+    {"q": "The Great Wall is a famous World Heritage Site in which country?", "options": ["China", "Japan", "India", "Thailand"], "answer": 0, "explain": "The Great Wall stretches across parts of China."},
+    {"q": "Machu Picchu is in which country?", "options": ["Chile", "Mexico", "Peru", "Brazil"], "answer": 2, "explain": "Machu Picchu is an Inca site in Peru."},
+    {"q": "Which country is home to the Taj Mahal?", "options": ["Nepal", "Pakistan", "Bangladesh", "India"], "answer": 3, "explain": "The Taj Mahal is in Agra, India."},
+    {"q": "The Galápagos Islands belong to which country?", "options": ["Ecuador", "Colombia", "Costa Rica", "Peru"], "answer": 0, "explain": "The Galápagos Islands are part of Ecuador."},
+    {"q": "In which country can you visit the ancient temple complex of Angkor?", "options": ["Laos", "Cambodia", "Vietnam", "Myanmar"], "answer": 1, "explain": "Angkor is a historic temple complex in Cambodia."},
+    {"q": "The ancient Acropolis is in which city?", "options": ["Rome", "Istanbul", "Athens", "Cairo"], "answer": 2, "explain": "The Acropolis is a famous ancient site in Athens, Greece."},
+    {"q": "Which country is home to the Serengeti National Park?", "options": ["Kenya", "Uganda", "Zambia", "Tanzania"], "answer": 3, "explain": "The Serengeti National Park is in Tanzania."},
+    {"q": "The Great Barrier Reef lies off the coast of which country?", "options": ["Australia", "South Africa", "Indonesia", "New Zealand"], "answer": 0, "explain": "The Great Barrier Reef is off Australia's northeastern coast."},
+    {"q": "Which country contains the historic city of Venice?", "options": ["Spain", "Italy", "France", "Croatia"], "answer": 1, "explain": "Venice is a historic city in Italy."},
+    {"q": "Yellowstone National Park is in which country?", "options": ["Canada", "Australia", "United States", "South Africa"], "answer": 2, "explain": "Yellowstone National Park is in the United States."},
+    {"q": "The Pyramids of Giza are in which country?", "options": ["Sudan", "Morocco", "Jordan", "Egypt"], "answer": 3, "explain": "The Pyramids of Giza are in Egypt."}
+  ]
+}

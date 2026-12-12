@@ -1,0 +1,18 @@
+{
+  "title": "Breathing and Lungs",
+  "info": ["Your lungs take oxygen from the air and pass it into your blood.", "When you breathe out, your body removes carbon dioxide, a waste gas."],
+  "questions": [
+    {"q": "What gas does your body need from the air to make energy?", "options": ["Carbon dioxide", "Oxygen", "Water vapor", "Nitrogen"], "answer": 1, "explain": "Your cells use oxygen to help release energy from food."},
+    {"q": "Which organs take in oxygen when you breathe?", "options": ["Kidneys", "Stomach", "Lungs", "Liver"], "answer": 2, "explain": "The lungs move oxygen from the air into the blood."},
+    {"q": "What muscle helps your lungs fill with air?", "options": ["Diaphragm", "Biceps", "Heart", "Tongue"], "answer": 0, "explain": "The diaphragm moves down as you breathe in, helping air enter your lungs."},
+    {"q": "What waste gas do you breathe out?", "options": ["Oxygen", "Helium", "Hydrogen", "Carbon dioxide"], "answer": 3, "explain": "Your body makes carbon dioxide and removes it when you breathe out."},
+    {"q": "What are the tiny air sacs in the lungs called?", "options": ["Alveoli", "Ribs", "Nostrils", "Vocal cords"], "answer": 0, "explain": "Alveoli are tiny sacs where oxygen and carbon dioxide move between air and blood."},
+    {"q": "What happens to your breathing during exercise?", "options": ["It stops", "It often becomes faster", "It always becomes slower", "It does not change"], "answer": 1, "explain": "Working muscles need more oxygen, so breathing often becomes faster."},
+    {"q": "Which part of the body carries oxygen from the lungs to cells?", "options": ["Skin", "Bones", "Blood", "Hair"], "answer": 2, "explain": "Blood carries oxygen from the lungs to the body's cells."},
+    {"q": "What does the nose do to some of the air you breathe in?", "options": ["Turns it into oxygen", "Removes all germs", "Stores it for later", "Filters, warms, and moistens it"], "answer": 3, "explain": "The nose can filter particles and warm and moisten the air."},
+    {"q": "Which tube carries air from the throat toward the lungs?", "options": ["Trachea", "Esophagus", "Artery", "Ureter"], "answer": 0, "explain": "The trachea, also called the windpipe, carries air toward the lungs."},
+    {"q": "What usually happens to the diaphragm when you breathe in?", "options": ["It rises and relaxes", "It disappears", "It contracts and moves down", "It closes the lungs"], "answer": 2, "explain": "When you breathe in, the diaphragm contracts and moves down, making more space in the chest."},
+    {"q": "Which habit helps protect your lungs?", "options": ["Breathing in smoke", "Avoiding tobacco smoke", "Holding your breath often", "Staying in dusty air"], "answer": 1, "explain": "Avoiding tobacco smoke helps protect the lungs from harmful chemicals."},
+    {"q": "Where does oxygen move from the air into the blood?", "options": ["In the stomach", "In the nose only", "In the heart chambers", "In the alveoli"], "answer": 3, "explain": "Oxygen passes from the air in the alveoli into nearby blood vessels."}
+  ]
+}

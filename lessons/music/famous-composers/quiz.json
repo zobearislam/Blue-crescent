@@ -1,0 +1,18 @@
+{
+  "title": "Famous Composers",
+  "info": ["Composers create music for voices and instruments. Many famous composers lived hundreds of years ago.", "Different composers wrote different kinds of music, from operas to symphonies."],
+  "questions": [
+    {"q": "Which composer wrote the opera The Magic Flute?", "options": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Frédéric Chopin", "Antonio Vivaldi"], "answer": 1, "explain": "Mozart composed the opera The Magic Flute."},
+    {"q": "Which composer wrote the Four Seasons, a set of violin concertos?", "options": ["Johann Sebastian Bach", "Claude Debussy", "George Frideric Handel", "Antonio Vivaldi"], "answer": 3, "explain": "Vivaldi wrote four violin concertos known as the Four Seasons."},
+    {"q": "Which composer became deaf later in life but continued to compose?", "options": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "George Frideric Handel", "Frédéric Chopin"], "answer": 0, "explain": "Beethoven continued composing even after he lost his hearing."},
+    {"q": "Which composer was born in Poland and became famous for piano music?", "options": ["Johann Sebastian Bach", "Pyotr Ilyich Tchaikovsky", "Frédéric Chopin", "Antonio Vivaldi"], "answer": 2, "explain": "Chopin was born in Poland and is especially known for his piano compositions."},
+    {"q": "Who composed the ballet The Nutcracker?", "options": ["George Frideric Handel", "Pyotr Ilyich Tchaikovsky", "Claude Debussy", "Johann Sebastian Bach"], "answer": 1, "explain": "Tchaikovsky composed the ballet The Nutcracker."},
+    {"q": "Which composer wrote the oratorio Messiah?", "options": ["Wolfgang Amadeus Mozart", "Ludwig van Beethoven", "Antonio Vivaldi", "George Frideric Handel"], "answer": 3, "explain": "Handel composed the oratorio Messiah."},
+    {"q": "Which composer is known for the Brandenburg Concertos?", "options": ["Johann Sebastian Bach", "Frédéric Chopin", "Pyotr Ilyich Tchaikovsky", "Claude Debussy"], "answer": 0, "explain": "Bach wrote a collection of six works called the Brandenburg Concertos."},
+    {"q": "Which composer wrote the orchestral piece Prélude à l'après-midi d'un faune?", "options": ["George Frideric Handel", "Wolfgang Amadeus Mozart", "Claude Debussy", "Ludwig van Beethoven"], "answer": 2, "explain": "Debussy composed Prélude à l'après-midi d'un faune."},
+    {"q": "Which composer wrote the opera The Marriage of Figaro?", "options": ["Antonio Vivaldi", "Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Frédéric Chopin"], "answer": 1, "explain": "Mozart composed the opera The Marriage of Figaro."},
+    {"q": "Which composer wrote the Moonlight Sonata?", "options": ["Pyotr Ilyich Tchaikovsky", "George Frideric Handel", "Claude Debussy", "Ludwig van Beethoven"], "answer": 3, "explain": "Beethoven composed the piano work commonly known as the Moonlight Sonata."},
+    {"q": "Which composer wrote the opera Carmen?", "options": ["Georges Bizet", "Johann Sebastian Bach", "Frédéric Chopin", "Antonio Vivaldi"], "answer": 0, "explain": "Georges Bizet composed the opera Carmen."},
+    {"q": "Which composer wrote the ballet Swan Lake?", "options": ["Wolfgang Amadeus Mozart", "Claude Debussy", "Pyotr Ilyich Tchaikovsky", "George Frideric Handel"], "answer": 2, "explain": "Tchaikovsky composed the ballet Swan Lake."}
+  ]
+}

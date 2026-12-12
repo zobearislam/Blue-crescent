@@ -1,0 +1,18 @@
+{
+  "title": "Transportation",
+  "info": ["In French, un train means “a train” and un bus means “a bus.”", "The French word for “by bicycle” is à vélo."],
+  "questions": [
+    {"q": "What does une voiture mean?", "options": ["A bicycle", "A car", "A train", "A boat"], "answer": 1, "explain": "Une voiture is the French word for “a car.”"},
+    {"q": "How do you say “a train” in French?", "options": ["Un train", "Un avion", "Un vélo", "Un bateau"], "answer": 0, "explain": "Un train means “a train.”"},
+    {"q": "What does un avion mean?", "options": ["A bus", "A boat", "An airplane", "A bicycle"], "answer": 2, "explain": "Un avion is the French word for “an airplane.”"},
+    {"q": "Which French phrase means “by bicycle”?", "options": ["En voiture", "À pied", "En train", "À vélo"], "answer": 3, "explain": "À vélo means “by bicycle.”"},
+    {"q": "What does un bateau mean?", "options": ["A boat", "A car", "A motorcycle", "A bus"], "answer": 0, "explain": "Un bateau is the French word for “a boat.”"},
+    {"q": "How do you say “a bus” in French?", "options": ["Un métro", "Un bus", "Un train", "Un avion"], "answer": 1, "explain": "Un bus means “a bus.”"},
+    {"q": "What does à pied mean?", "options": ["By car", "By train", "On foot", "By boat"], "answer": 2, "explain": "À pied means “on foot.”"},
+    {"q": "Which French word means “a bicycle”?", "options": ["Une moto", "Une voiture", "Un bateau", "Un vélo"], "answer": 3, "explain": "Un vélo means “a bicycle.”"},
+    {"q": "What does une moto mean?", "options": ["A motorcycle", "An airplane", "A train", "A bicycle"], "answer": 0, "explain": "Une moto is the French word for “a motorcycle.”"},
+    {"q": "How do you say “by car” in French?", "options": ["À vélo", "En voiture", "À pied", "En bateau"], "answer": 1, "explain": "En voiture means “by car.”"},
+    {"q": "What does le métro mean?", "options": ["The bus", "The bicycle", "The subway", "The airplane"], "answer": 2, "explain": "Le métro means “the subway.”"},
+    {"q": "Which French phrase means “by train”?", "options": ["En avion", "En bus", "À vélo", "En train"], "answer": 3, "explain": "En train means “by train.”"}
+  ]
+}

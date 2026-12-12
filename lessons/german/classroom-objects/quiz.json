@@ -1,0 +1,18 @@
+{
+  "title": "Classroom Objects",
+  "info": ["German nouns always begin with a capital letter.", "The German word for “book” is “das Buch.”"],
+  "questions": [
+    {"q": "What does “der Stuhl” mean?", "options": ["the desk", "the chair", "the book", "the pencil"], "answer": 1, "explain": "“Der Stuhl” means “the chair.”"},
+    {"q": "How do you say “the book” in German?", "options": ["das Heft", "der Tisch", "das Buch", "die Tasche"], "answer": 2, "explain": "“Das Buch” means “the book.”"},
+    {"q": "What does “der Tisch” mean?", "options": ["the table", "the ruler", "the pen", "the door"], "answer": 0, "explain": "“Der Tisch” means “the table.”"},
+    {"q": "How do you say “the pencil” in German?", "options": ["die Schere", "das Lineal", "der Radiergummi", "der Bleistift"], "answer": 3, "explain": "“Der Bleistift” means “the pencil.”"},
+    {"q": "What does “das Heft” mean?", "options": ["the notebook", "the chair", "the schoolbag", "the board"], "answer": 0, "explain": "“Das Heft” means “the notebook.”"},
+    {"q": "How do you say “the ruler” in German?", "options": ["der Stift", "das Lineal", "die Kreide", "das Fenster"], "answer": 1, "explain": "“Das Lineal” means “the ruler.”"},
+    {"q": "What does “die Tasche” mean?", "options": ["the book", "the desk", "the schoolbag", "the pencil"], "answer": 2, "explain": "“Die Tasche” means “the bag.”"},
+    {"q": "How do you say “the eraser” in German?", "options": ["der Radiergummi", "das Heft", "die Tür", "der Stuhl"], "answer": 0, "explain": "“Der Radiergummi” means “the eraser.”"},
+    {"q": "What does “die Tafel” mean?", "options": ["the window", "the board", "the ruler", "the notebook"], "answer": 1, "explain": "“Die Tafel” means “the board.”"},
+    {"q": "How do you say “the pen” in German?", "options": ["der Tisch", "das Buch", "der Stift", "die Tasche"], "answer": 2, "explain": "“Der Stift” means “the pen.”"},
+    {"q": "What does “das Fenster” mean?", "options": ["the door", "the chair", "the board", "the window"], "answer": 3, "explain": "“Das Fenster” means “the window.”"},
+    {"q": "How do you say “the door” in German?", "options": ["die Tür", "der Bleistift", "das Lineal", "das Heft"], "answer": 0, "explain": "“Die Tür” means “the door.”"}
+  ]
+}

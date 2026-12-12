@@ -1,0 +1,18 @@
+{
+  "title": "Home and Furniture",
+  "info": ["In French, maison means “house” and chambre means “bedroom.”", "French nouns have grammatical gender, so learn each noun with its article, such as une table."],
+  "questions": [
+    {"q": "What does la maison mean?", "options": ["The house", "The chair", "The kitchen", "The window"], "answer": 0, "explain": "La maison means “the house.”"},
+    {"q": "How do you say “the table” in French?", "options": ["Le lit", "La table", "La porte", "Le canapé"], "answer": 1, "explain": "La table means “the table.”"},
+    {"q": "What does une chaise mean?", "options": ["A bed", "A door", "A chair", "A room"], "answer": 2, "explain": "Une chaise means “a chair.”"},
+    {"q": "Which French word means “the bed”?", "options": ["La fenêtre", "Le jardin", "La cuisine", "Le lit"], "answer": 3, "explain": "Le lit means “the bed.”"},
+    {"q": "What does la cuisine mean?", "options": ["The kitchen", "The bathroom", "The garden", "The sofa"], "answer": 0, "explain": "La cuisine means “the kitchen.”"},
+    {"q": "How do you say “the window” in French?", "options": ["Le mur", "La fenêtre", "La chambre", "Le fauteuil"], "answer": 1, "explain": "La fenêtre means “the window.”"},
+    {"q": "What does une porte mean?", "options": ["A lamp", "A table", "A door", "A house"], "answer": 2, "explain": "Une porte means “a door.”"},
+    {"q": "Which French word means “the sofa”?", "options": ["Le tapis", "La lampe", "Le plafond", "Le canapé"], "answer": 3, "explain": "Le canapé means “the sofa.”"},
+    {"q": "What does la chambre mean?", "options": ["The bedroom", "The kitchen", "The wall", "The chair"], "answer": 0, "explain": "La chambre means “the bedroom.”"},
+    {"q": "How do you say “the lamp” in French?", "options": ["Le miroir", "La lampe", "Le bureau", "La porte"], "answer": 1, "explain": "La lampe means “the lamp.”"},
+    {"q": "What does un miroir mean?", "options": ["A rug", "A shelf", "A mirror", "A window"], "answer": 2, "explain": "Un miroir means “a mirror.”"},
+    {"q": "Which French word means “the garden”?", "options": ["La cuisine", "Le lit", "La table", "Le jardin"], "answer": 3, "explain": "Le jardin means “the garden.”"}
+  ]
+}

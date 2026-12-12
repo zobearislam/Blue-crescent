@@ -1,0 +1,18 @@
+{
+  "title": "Time and Schedules",
+  "info": ["In German, you can say “Es ist ... Uhr” to tell the time, and “um” to give a scheduled time.", "German weekday names begin with a capital letter."],
+  "questions": [
+    {"q": "What does “Guten Morgen” mean?", "options": ["Good night", "Good morning", "Good evening", "Good afternoon"], "answer": 1, "explain": "“Guten Morgen” is the German greeting for “Good morning.”"},
+    {"q": "What does “Wie spät ist es?” mean?", "options": ["Where is the school?", "What day is it?", "What time is it?", "When is the train?"], "answer": 2, "explain": "“Wie spät ist es?” asks what time it is."},
+    {"q": "What time is “Es ist drei Uhr”?", "options": ["Three o’clock", "Two o’clock", "Four o’clock", "Half past three"], "answer": 0, "explain": "“Drei Uhr” means three o’clock."},
+    {"q": "What time is “halb vier” in German?", "options": ["4:30", "3:15", "3:30", "4:00"], "answer": 2, "explain": "“Halb vier” means half an hour before four, or 3:30."},
+    {"q": "What time is “Viertel nach fünf”?", "options": ["5:45", "5:15", "4:15", "6:15"], "answer": 1, "explain": "“Viertel nach fünf” means a quarter past five, or 5:15."},
+    {"q": "What does “um acht Uhr” mean?", "options": ["At eight o’clock", "For eight hours", "After eight o’clock", "At seven o’clock"], "answer": 0, "explain": "“Um acht Uhr” means “at eight o’clock.”"},
+    {"q": "Which German word means “Monday”?", "options": ["Freitag", "Sonntag", "Montag", "Dienstag"], "answer": 2, "explain": "“Montag” is the German word for Monday."},
+    {"q": "Which German word means “Wednesday”?", "options": ["Donnerstag", "Mittwoch", "Dienstag", "Samstag"], "answer": 1, "explain": "“Mittwoch” is the German word for Wednesday."},
+    {"q": "What does “das Wochenende” mean?", "options": ["The school day", "The timetable", "The morning", "The weekend"], "answer": 3, "explain": "“Das Wochenende” means “the weekend.”"},
+    {"q": "What does “Der Zug fährt um neun Uhr” mean?", "options": ["The train arrives at nine o’clock.", "The train leaves at nine o’clock.", "The bus leaves at nine o’clock.", "The train leaves at ten o’clock."], "answer": 1, "explain": "“Der Zug fährt” means “the train leaves,” and “um neun Uhr” means “at nine o’clock.”"},
+    {"q": "What does “jeden Tag” mean?", "options": ["Every week", "Every evening", "Every day", "Every month"], "answer": 2, "explain": "“Jeden Tag” means “every day.”"},
+    {"q": "What does “von acht bis zwei” mean?", "options": ["From eight to two", "From two to eight", "At eight past two", "From eight until three"], "answer": 0, "explain": "“Von ... bis ...” means “from ... to ...,” so this means “from eight to two.”"}
+  ]
+}

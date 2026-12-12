@@ -1,0 +1,18 @@
+{
+  "title": "Foreign Currency",
+  "info": ["Foreign currency is money used in a country different from your own. An exchange rate tells you how much of one currency you get for another.", "Exchange rates can change, and banks or exchange services may charge fees. Check the rate and any fee before exchanging money."],
+  "questions": [
+    {"q": "What is foreign currency?", "options": ["Money used in another country", "A ticket for a train", "A card that stores photos", "A type of bank account"], "answer": 0, "explain": "Foreign currency is money used in a country different from your own."},
+    {"q": "What does an exchange rate tell you?", "options": ["How heavy a coin is", "How much of one currency you get for another", "How old a banknote is", "How many people live in a country"], "answer": 1, "explain": "An exchange rate compares the value of two currencies."},
+    {"q": "One US dollar exchanges for 2 euros, with no fee. How many euros do you get for 3 US dollars?", "options": ["5 euros", "2 euros", "6 euros", "3 euros"], "answer": 2, "explain": "At 2 euros per dollar, 3 dollars exchange for 6 euros."},
+    {"q": "A shop lists a price as £4. Which currency symbol is shown?", "options": ["The euro symbol (€)", "The yen symbol (¥)", "The dollar symbol ($)", "The pound symbol (£)"], "answer": 3, "explain": "The symbol £ is used for the pound sterling."},
+    {"q": "Which is a sensible step before exchanging money for a trip?", "options": ["Check the exchange rate and any fees", "Assume every service uses the same rate", "Exchange money without checking the amount", "Throw away the receipt"], "answer": 0, "explain": "Checking the rate and fees helps you understand how much money you will receive."},
+    {"q": "A currency exchange service charges a fee. What does that mean?", "options": ["It guarantees the rate will improve", "It takes an extra amount for providing the service", "It gives you free money", "It changes coins into banknotes at no cost"], "answer": 1, "explain": "A fee is an extra amount charged for a service."},
+    {"q": "Which currency is used in Japan?", "options": ["The euro", "The pound sterling", "The yen", "The Canadian dollar"], "answer": 2, "explain": "Japan's currency is the yen."},
+    {"q": "A rate is 1 euro for every 2 US dollars, with no fee. How many euros do you get for 8 US dollars?", "options": ["16 euros", "8 euros", "2 euros", "4 euros"], "answer": 3, "explain": "At 2 dollars per euro, 8 dollars exchange for 4 euros."},
+    {"q": "Why might the amount you get for your money change from one day to another?", "options": ["Exchange rates can change", "Coins become heavier overnight", "Banknotes change color every day", "Countries stop using numbers"], "answer": 0, "explain": "Exchange rates can move up or down over time."},
+    {"q": "Which statement about a currency symbol is correct?", "options": ["Every currency has the same symbol", "A symbol can help show which currency a price uses", "A symbol tells you the item's weight", "A symbol always shows the exchange fee"], "answer": 1, "explain": "Currency symbols help identify the currency used for a price."},
+    {"q": "You have 10 units of a currency and spend 6 units. How much remains?", "options": ["16 units", "6 units", "4 units", "3 units"], "answer": 2, "explain": "Subtracting 6 from 10 leaves 4 units."},
+    {"q": "What should you do if you are unsure whether a foreign price is affordable?", "options": ["Guess without checking", "Spend all your money at once", "Ignore the price", "Convert it to a currency you understand and compare it with your budget"], "answer": 3, "explain": "Converting the price and comparing it with your budget helps you decide what you can afford."}
+  ]
+}

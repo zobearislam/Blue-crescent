@@ -1,0 +1,18 @@
+{
+  "title": "Pawn Promotion",
+  "info": ["When a pawn reaches the farthest rank, it must be promoted immediately to a queen, rook, bishop, or knight of its own color.", "You may choose a piece even if you already have one of that kind on the board."],
+  "questions": [
+    {"q": "What happens when a pawn reaches the farthest rank?", "options": ["It must be promoted", "It stays a pawn", "It is removed from the board", "It becomes a king"], "answer": 0, "explain": "A pawn reaching the farthest rank must be replaced by a piece of its own color."},
+    {"q": "Which piece can a pawn become when it is promoted?", "options": ["A king", "A queen, rook, bishop, or knight", "Only a queen", "A piece of either color"], "answer": 1, "explain": "A pawn can promote to a queen, rook, bishop, or knight of its own color."},
+    {"q": "A White pawn reaches rank 8. What can it promote to?", "options": ["A black queen", "A white king", "A white knight", "A black rook"], "answer": 2, "explain": "White pawns promote on rank 8, and the new piece must be white."},
+    {"q": "Can a pawn promote to a king?", "options": ["Yes, if you have no king", "Yes, but only on the last rank", "No", "Only if it captures a piece"], "answer": 2, "explain": "A pawn cannot promote to a king."},
+    {"q": "Does a pawn have to promote to a queen?", "options": ["Yes, every time", "No, it can choose a rook, bishop, or knight too", "Only if the queen has been captured", "Only when it gives check"], "answer": 1, "explain": "A queen is one choice, but a pawn may instead promote to a rook, bishop, or knight."},
+    {"q": "Can you promote to a queen if your original queen is still on the board?", "options": ["No", "Yes", "Only if the original queen is in check", "Only if you trade the original queen"], "answer": 1, "explain": "You may promote to a queen even when you already have one."},
+    {"q": "A Black pawn reaches rank 1. Which promotion is allowed?", "options": ["A white bishop", "A black bishop", "A black king", "A white knight"], "answer": 1, "explain": "Black pawns promote on rank 1 and must become a black piece other than a king."},
+    {"q": "When does the pawn become its chosen piece?", "options": ["At the start of the next turn", "Immediately when it reaches the farthest rank", "Only after the opponent moves", "After the game ends"], "answer": 1, "explain": "Promotion happens immediately as part of the move that takes the pawn to the farthest rank."},
+    {"q": "Can a pawn promote on a move where it captures an enemy piece?", "options": ["No, promotion must be a non-capture", "Yes, if the capture takes it to the farthest rank", "Only if it captures a queen", "Only when the captured piece is a pawn"], "answer": 1, "explain": "A pawn may capture onto the farthest rank and promote in the same move."},
+    {"q": "Which piece is not a legal promotion choice?", "options": ["Rook", "Bishop", "Knight", "King"], "answer": 3, "explain": "A pawn may promote to a queen, rook, bishop, or knight, but not to a king."},
+    {"q": "A pawn reaches the farthest rank while you already have two queens. What may you choose?", "options": ["Only a knight", "A queen, rook, bishop, or knight", "No promotion is allowed", "Only a rook"], "answer": 1, "explain": "You may choose any of the four promotion pieces, even if you already have several queens."},
+    {"q": "What color is the piece created by a pawn promotion?", "options": ["Always white", "Always black", "The same color as the pawn", "The color of the captured piece"], "answer": 2, "explain": "A pawn promotes to a piece of its own color."}
+  ]
+}

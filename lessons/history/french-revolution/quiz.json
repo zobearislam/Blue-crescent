@@ -1,0 +1,18 @@
+{
+  "title": "The French Revolution",
+  "info": ["The French Revolution began in 1789, when people challenged the king and the unfair social system.", "It ended in 1799, when Napoleon Bonaparte took power in a coup."],
+  "questions": [
+    {"q": "Which country did the French Revolution take place in?", "options": ["Spain", "France", "Italy", "Austria"], "answer": 1, "explain": "The French Revolution took place in France."},
+    {"q": "In what year did the French Revolution begin?", "options": ["1776", "1815", "1789", "1848"], "answer": 2, "explain": "The French Revolution began in 1789."},
+    {"q": "What was the name of the prison stormed by revolutionaries on July 14, 1789?", "options": ["The Bastille", "The Tower of London", "The Louvre", "The Palace of Versailles"], "answer": 0, "explain": "Revolutionaries stormed the Bastille, a prison in Paris."},
+    {"q": "Who was the king of France when the Revolution began?", "options": ["Napoleon Bonaparte", "Louis XIV", "Charles X", "Louis XVI"], "answer": 3, "explain": "Louis XVI was king when the Revolution began."},
+    {"q": "What were the three estates in French society before the Revolution?", "options": ["Farmers, soldiers, and merchants", "Clergy, nobles, and commoners", "Kings, queens, and princes", "Teachers, workers, and judges"], "answer": 1, "explain": "French society was divided into the clergy, the nobility, and the commoners."},
+    {"q": "Which group made up most of the French population before the Revolution?", "options": ["The clergy", "The nobility", "The commoners", "The royal family"], "answer": 2, "explain": "The commoners made up most of the population."},
+    {"q": "What did the Declaration of the Rights of Man and of the Citizen support?", "options": ["The idea that people had rights and were equal under the law", "The return of feudal duties", "The rule of France by another country", "The end of all written laws"], "answer": 0, "explain": "The declaration set out rights and principles of equality under the law."},
+    {"q": "What happened to Louis XVI in 1793?", "options": ["He became emperor", "He escaped to America", "He gave up the throne and lived in exile", "He was executed"], "answer": 3, "explain": "Louis XVI was executed by guillotine in January 1793."},
+    {"q": "What was the Reign of Terror?", "options": ["A period when France was ruled by Napoleon", "A period of mass arrests and executions during the Revolution", "A war between France and Britain", "A time when the Bastille was built"], "answer": 1, "explain": "During the Reign of Terror, many people were arrested and executed as enemies of the Revolution."},
+    {"q": "Which device was used for many executions during the Revolution?", "options": ["A cannon", "A longbow", "A guillotine", "A catapult"], "answer": 2, "explain": "The guillotine was used for many executions during the Revolution."},
+    {"q": "What form of government did France establish in 1792?", "options": ["A republic", "An empire", "A military alliance", "A constitutional monarchy"], "answer": 0, "explain": "France became a republic in 1792, ending the monarchy."},
+    {"q": "How did Napoleon Bonaparte take power in France in 1799?", "options": ["He was elected king by the people", "He inherited the throne from Louis XVI", "He led a peasant revolt", "He carried out a coup"], "answer": 3, "explain": "Napoleon took power in a coup in 1799."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Places and Directions",
+  "info": ["In Arabic, أَيْنَ (ayna) means “where,” and مِنْ فَضْلِكَ (min faḍlik) means “please” when speaking to a boy or man.", "Arabic direction words include يَمِين (yamīn), “right,” and يَسَار (yasār), “left.”"],
+  "questions": [
+    {"q": "What does مَدْرَسَة (madrasa) mean?", "options": ["Hospital", "School", "Market", "House"], "answer": 1, "explain": "مَدْرَسَة means “school” in Arabic."},
+    {"q": "Which Arabic word means “house”?", "options": ["مَسْجِد", "مَكْتَبَة", "مُسْتَشْفَى", "بَيْت"], "answer": 3, "explain": "بَيْت (bayt) means “house.”"},
+    {"q": "What does سُوق (sūq) mean?", "options": ["Market", "School", "Mosque", "Street"], "answer": 0, "explain": "سُوق means “market” in Arabic."},
+    {"q": "Which Arabic word means “mosque”?", "options": ["مَدْرَسَة", "مُسْتَشْفَى", "مَسْجِد", "بَيْت"], "answer": 2, "explain": "مَسْجِد (masjid) means “mosque.”"},
+    {"q": "What does مُسْتَشْفَى (mustashfā) mean?", "options": ["Market", "Hospital", "Library", "House"], "answer": 1, "explain": "مُسْتَشْفَى means “hospital” in Arabic."},
+    {"q": "Which Arabic phrase means “Where is the school?”", "options": ["أَيْنَ البَيْت؟", "أَيْنَ السُّوق؟", "أَيْنَ المَسْجِد؟", "أَيْنَ المَدْرَسَة؟"], "answer": 3, "explain": "أَيْنَ المَدْرَسَة؟ means “Where is the school?”"},
+    {"q": "What does يَمِين (yamīn) mean when giving directions?", "options": ["Right", "Left", "Near", "Straight ahead"], "answer": 0, "explain": "يَمِين means “right.”"},
+    {"q": "Which Arabic word means “left”?", "options": ["يَمِين", "قَرِيب", "يَسَار", "بَعِيد"], "answer": 2, "explain": "يَسَار (yasār) means “left.”"},
+    {"q": "What does إِلَى الأَمَام (ilā al-amām) mean?", "options": ["Turn left", "Go straight ahead", "Turn right", "Go back"], "answer": 1, "explain": "إِلَى الأَمَام means “straight ahead.”"},
+    {"q": "Which Arabic word means “near”?", "options": ["بَعِيد", "يَسَار", "يَمِين", "قَرِيب"], "answer": 3, "explain": "قَرِيب (qarīb) means “near.”"},
+    {"q": "What does بَعِيد (baʿīd) mean?", "options": ["Far", "Near", "Right", "Left"], "answer": 0, "explain": "بَعِيد means “far.”"},
+    {"q": "Which Arabic phrase means “Where is the market?”", "options": ["أَيْنَ المَدْرَسَة؟", "أَيْنَ البَيْت؟", "أَيْنَ السُّوق؟", "أَيْنَ المُسْتَشْفَى؟"], "answer": 2, "explain": "أَيْنَ السُّوق؟ means “Where is the market?”"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Hobbies and Sports",
+  "info": ["In German, many sports use the verb spielen, such as Fußball spielen (to play soccer).", "The verb gern means that you like doing something, as in Ich schwimme gern (I like swimming)."],
+  "questions": [
+    {"q": "How do you say “to play soccer” in German?", "options": ["Basketball spielen", "Fußball spielen", "Tennis spielen", "Volleyball spielen"], "answer": 1, "explain": "Fußball spielen means “to play soccer.”"},
+    {"q": "What does schwimmen mean?", "options": ["to dance", "to sing", "to swim", "to read"], "answer": 2, "explain": "Schwimmen means “to swim.”"},
+    {"q": "How do you say “to read” in German?", "options": ["lesen", "laufen", "malen", "singen"], "answer": 0, "explain": "Lesen means “to read.”"},
+    {"q": "What does Musik hören mean?", "options": ["to play music", "to listen to music", "to write music", "to sing music"], "answer": 1, "explain": "Musik hören means “to listen to music.”"},
+    {"q": "How do you say “to dance” in German?", "options": ["fotografieren", "schwimmen", "tanzen", "zeichnen"], "answer": 2, "explain": "Tanzen means “to dance.”"},
+    {"q": "What does Fahrrad fahren mean?", "options": ["to ride a bicycle", "to play a sport", "to go swimming", "to take photos"], "answer": 0, "explain": "Fahrrad fahren means “to ride a bicycle.”"},
+    {"q": "How do you say “to play tennis” in German?", "options": ["Tennis machen", "Tennis spielen", "Tennis fahren", "Tennis hören"], "answer": 1, "explain": "Tennis spielen means “to play tennis.”"},
+    {"q": "What does malen mean?", "options": ["to run", "to read", "to paint", "to dance"], "answer": 2, "explain": "Malen means “to paint.”"},
+    {"q": "How do you say “to sing” in German?", "options": ["singen", "spielen", "schwimmen", "fotografieren"], "answer": 0, "explain": "Singen means “to sing.”"},
+    {"q": "What does joggen mean?", "options": ["to cycle", "to jog", "to draw", "to listen"], "answer": 1, "explain": "Joggen means “to jog.”"},
+    {"q": "How do you say “to take photos” in German?", "options": ["tanzen", "lesen", "fotografieren", "laufen"], "answer": 2, "explain": "Fotografieren means “to take photos.”"},
+    {"q": "What does gern mean in Ich spiele gern Basketball?", "options": ["yesterday", "quickly", "outside", "with pleasure"], "answer": 3, "explain": "Gern shows that the speaker likes playing basketball."}
+  ]
+}

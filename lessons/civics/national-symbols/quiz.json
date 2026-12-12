@@ -1,0 +1,18 @@
+{
+  "title": "National Symbols",
+  "info": ["National symbols represent a country and may reflect its history, values, or people.", "Flags, anthems, and emblems are common national symbols, but each country has its own."],
+  "questions": [
+    {"q": "Which symbol is the national flag of Japan?", "options": ["A blue cross on white", "A red circle on white", "A white star on green", "A yellow sun on blue"], "answer": 1, "explain": "Japan's flag has a red circle on a white background."},
+    {"q": "What does the 50 stars on the United States flag represent?", "options": ["The country's 50 states", "The country's 50 rivers", "The country's 50 presidents", "The country's 50 largest cities"], "answer": 0, "explain": "Each star represents one of the 50 states."},
+    {"q": "Which leaf appears on Canada's national flag?", "options": ["Oak leaf", "Palm leaf", "Maple leaf", "Olive leaf"], "answer": 2, "explain": "Canada's flag features a red maple leaf."},
+    {"q": "What is the name of India's flag?", "options": ["The Star Banner", "The Tricolour", "The Sun Flag", "The Unity Flag"], "answer": 1, "explain": "India's flag is commonly called the Tricolour because it has three horizontal color bands."},
+    {"q": "Which animal appears on Mexico's coat of arms?", "options": ["A lion holding a crown", "A bear beside a tree", "An eagle holding a snake", "A horse beneath a star"], "answer": 2, "explain": "Mexico's coat of arms shows an eagle holding a snake while perched on a cactus."},
+    {"q": "What is the national anthem of Australia called?", "options": ["God Save the King", "Waltzing Matilda", "Advance Australia Fair", "Southern Cross"], "answer": 2, "explain": "Advance Australia Fair is Australia's national anthem."},
+    {"q": "Which three colors are on the flag of France?", "options": ["Blue, white, and red", "Green, white, and orange", "Black, yellow, and red", "Red, white, and green"], "answer": 0, "explain": "The French flag has blue, white, and red vertical bands."},
+    {"q": "What is unusual about Nepal's national flag?", "options": ["It has no colors", "It is shaped like two joined triangles", "It has a round shape", "It has no symbols"], "answer": 1, "explain": "Nepal's flag has two joined triangular shapes instead of a rectangular outline."},
+    {"q": "Which words appear on Brazil's national flag?", "options": ["Peace and Justice", "One Country, One People", "Order and Progress", "Liberty and Hope"], "answer": 2, "explain": "Brazil's flag bears the Portuguese words Ordem e Progresso, meaning “Order and Progress.”"},
+    {"q": "What is the national anthem of the United Kingdom called?", "options": ["Rule Britannia", "Land of Hope and Glory", "God Save the King", "Jerusalem"], "answer": 2, "explain": "God Save the King is the United Kingdom's national anthem."},
+    {"q": "Which symbol is found at the center of the flag of India?", "options": ["A blue wheel", "A golden lion", "A green tree", "A red star"], "answer": 0, "explain": "India's flag has a blue wheel called the Ashoka Chakra at its center."},
+    {"q": "Which colors make up the flag of Canada?", "options": ["Blue and yellow", "Green and white", "Black, red, and gold", "Red and white"], "answer": 3, "explain": "Canada's flag has red side bands and a red maple leaf on a white field."}
+  ]
+}

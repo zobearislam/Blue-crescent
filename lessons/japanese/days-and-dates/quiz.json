@@ -1,0 +1,18 @@
+{
+  "title": "Days and Dates",
+  "info": ["Japanese weekdays end in ようび (yōbi), meaning “day of the week.”", "Some dates have special readings, such as ついたち (tsuitachi) for the first day of a month."],
+  "questions": [
+    {"q": "Which Japanese word means Monday?", "options": ["火曜日 (kayōbi)", "月曜日 (getsuyōbi)", "水曜日 (suiyōbi)", "木曜日 (mokuyōbi)"], "answer": 1, "explain": "月曜日 (getsuyōbi) means Monday."},
+    {"q": "Which Japanese word means Friday?", "options": ["土曜日 (doyōbi)", "日曜日 (nichiyōbi)", "木曜日 (mokuyōbi)", "金曜日 (kinyōbi)"], "answer": 3, "explain": "金曜日 (kinyōbi) means Friday."},
+    {"q": "Which Japanese word means Sunday?", "options": ["日曜日 (nichiyōbi)", "月曜日 (getsuyōbi)", "火曜日 (kayōbi)", "土曜日 (doyōbi)"], "answer": 0, "explain": "日曜日 (nichiyōbi) means Sunday."},
+    {"q": "Which Japanese word means Wednesday?", "options": ["金曜日 (kinyōbi)", "火曜日 (kayōbi)", "水曜日 (suiyōbi)", "土曜日 (doyōbi)"], "answer": 2, "explain": "水曜日 (suiyōbi) means Wednesday."},
+    {"q": "How do you say “the first day of the month” in Japanese?", "options": ["ふつか (futsuka)", "ついたち (tsuitachi)", "みっか (mikka)", "よっか (yokka)"], "answer": 1, "explain": "ついたち (tsuitachi) is the special reading for the first day of a month."},
+    {"q": "How do you say “the third day of the month” in Japanese?", "options": ["いつか (itsuka)", "ふつか (futsuka)", "みっか (mikka)", "むいか (muika)"], "answer": 2, "explain": "みっか (mikka) means the third day of the month."},
+    {"q": "How do you say “the eighth day of the month” in Japanese?", "options": ["ようか (yōka)", "なのか (nanoka)", "ここのか (kokonoka)", "とおか (tōka)"], "answer": 0, "explain": "ようか (yōka) means the eighth day of the month."},
+    {"q": "How do you say “the tenth day of the month” in Japanese?", "options": ["ここのか (kokonoka)", "はつか (hatsuka)", "じゅうよっか (jūyokka)", "とおか (tōka)"], "answer": 3, "explain": "とおか (tōka) means the tenth day of the month."},
+    {"q": "How do you say “the fourteenth day of the month” in Japanese?", "options": ["はつか (hatsuka)", "じゅうよっか (jūyokka)", "よっか (yokka)", "にじゅうよっか (nijūyokka)"], "answer": 1, "explain": "じゅうよっか (jūyokka) means the fourteenth day of the month."},
+    {"q": "How do you say “the twentieth day of the month” in Japanese?", "options": ["とおか (tōka)", "じゅうよっか (jūyokka)", "はつか (hatsuka)", "にじゅうよっか (nijūyokka)"], "answer": 2, "explain": "はつか (hatsuka) means the twentieth day of the month."},
+    {"q": "How do you say “the twenty-fourth day of the month” in Japanese?", "options": ["にじゅうよっか (nijūyokka)", "じゅうよっか (jūyokka)", "よっか (yokka)", "はつか (hatsuka)"], "answer": 0, "explain": "にじゅうよっか (nijūyokka) means the twenty-fourth day of the month."},
+    {"q": "Which Japanese word means Tuesday?", "options": ["月曜日 (getsuyōbi)", "木曜日 (mokuyōbi)", "水曜日 (suiyōbi)", "火曜日 (kayōbi)"], "answer": 3, "explain": "火曜日 (kayōbi) means Tuesday."}
+  ]
+}

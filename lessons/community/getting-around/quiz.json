@@ -1,0 +1,18 @@
+{
+  "title": "Getting Around the Community",
+  "info": ["A map uses symbols and labels to show places and routes.", "When you travel, follow local safety rules and ask a trusted adult if you need help."],
+  "questions": [
+    {"q": "What does a map key explain?", "options": ["The weather today", "The meaning of symbols on the map", "The names of everyone nearby", "The times buses arrive"], "answer": 1, "explain": "A map key tells you what the map's symbols mean."},
+    {"q": "Which place is usually the best source for borrowing books?", "options": ["A fire station", "A grocery store", "A library", "A post office"], "answer": 2, "explain": "Libraries lend books for people to read."},
+    {"q": "What should you do before crossing at a marked crosswalk?", "options": ["Look for traffic and follow the crossing signal", "Run without looking", "Stand in the road", "Look only behind you"], "answer": 0, "explain": "Check for traffic and obey the crossing signal before crossing."},
+    {"q": "What does a bus route map show?", "options": ["The price of every shop item", "The location of all homes", "The daily weather forecast", "The paths buses travel and their stops"], "answer": 3, "explain": "A bus route map shows where buses go and where they stop."},
+    {"q": "Which place is meant for reporting a fire or asking for fire help?", "options": ["A museum", "A fire station", "A playground", "A market"], "answer": 1, "explain": "Firefighters work at fire stations and respond to fires."},
+    {"q": "If you are lost in a public place, who is a safer person to ask for help?", "options": ["A stranger who asks you to leave with them", "Someone you cannot see clearly", "A uniformed worker at an information desk", "A person who tells you to keep it secret"], "answer": 2, "explain": "A uniformed worker at an information desk is there to assist visitors."},
+    {"q": "What is a pedestrian?", "options": ["A person traveling on foot", "A person driving a bus", "A person repairing a road", "A person selling tickets"], "answer": 0, "explain": "A pedestrian is someone who travels by walking."},
+    {"q": "What should you check to find out when a train leaves?", "options": ["A restaurant menu", "A street sign for parking", "A library book label", "The station schedule"], "answer": 3, "explain": "A station schedule lists train departure times."},
+    {"q": "Which community place is most likely to have a doctor or nurse to help sick people?", "options": ["A sports field", "A clinic", "A bus stop", "A town square"], "answer": 1, "explain": "A clinic provides medical care from health workers."},
+    {"q": "On most maps, what does a compass rose show?", "options": ["The height of buildings", "The number of streets", "Directions such as north and south", "The speed of traffic"], "answer": 2, "explain": "A compass rose shows directions on a map."},
+    {"q": "Where should you wait for a bus?", "options": ["At a bus stop", "In the middle of the road", "On a driveway", "Behind a moving bus"], "answer": 0, "explain": "Bus stops are the designated places for passengers to wait."},
+    {"q": "What is the safest choice if a traffic light shows a red signal for pedestrians?", "options": ["Cross quickly before cars arrive", "Follow the person who crosses", "Walk around the signal into traffic", "Wait until the signal allows you to cross"], "answer": 3, "explain": "Wait for the pedestrian signal that allows you to cross safely."}
+  ]
+}

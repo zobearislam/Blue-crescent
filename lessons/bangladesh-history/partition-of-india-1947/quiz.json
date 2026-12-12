@@ -1,0 +1,18 @@
+{
+  "title": "The Partition of India in 1947",
+  "info": ["In 1947, British rule ended and British India was divided into the independent countries of India and Pakistan. East Bengal became part of Pakistan and was later known as East Pakistan.", "The border was drawn mainly with religious majorities in mind, but millions of people moved across it and many suffered violence and loss."],
+  "questions": [
+    {"q": "Which two countries were created when British India was partitioned in 1947?", "options": ["India and Bangladesh", "India and Pakistan", "Pakistan and Nepal", "India and Sri Lanka"], "answer": 1, "explain": "The 1947 partition created the independent countries of India and Pakistan."},
+    {"q": "What was East Bengal called after it became part of Pakistan in 1947?", "options": ["West Pakistan", "East India", "East Pakistan", "Bangladesh"], "answer": 2, "explain": "East Bengal became East Pakistan, which later became Bangladesh in 1971."},
+    {"q": "Which country did West Bengal become part of in 1947?", "options": ["India", "Pakistan", "Nepal", "Burma"], "answer": 0, "explain": "West Bengal remained part of India after partition."},
+    {"q": "Who was the last British viceroy of India, whose plan led to partition?", "options": ["Winston Churchill", "Jawaharlal Nehru", "Clement Attlee", "Lord Mountbatten"], "answer": 3, "explain": "Lord Mountbatten was the last British viceroy and oversaw the transfer of power."},
+    {"q": "What was the main basis used to divide much of British India into India and Pakistan?", "options": ["Language spoken in each area", "Religious majorities in each area", "Mountain ranges", "The choice of local kings"], "answer": 1, "explain": "The division was based largely on areas with Hindu or Muslim majorities."},
+    {"q": "Which boundary marked much of the new border between India and Pakistan?", "options": ["The Durand Line", "The McMahon Line", "The Radcliffe Line", "The Maginot Line"], "answer": 2, "explain": "The Radcliffe Line divided parts of British India between India and Pakistan."},
+    {"q": "On which date did Pakistan become independent in 1947?", "options": ["14 August", "15 August", "26 January", "16 December"], "answer": 0, "explain": "Pakistan became independent on 14 August 1947."},
+    {"q": "On which date did India become independent in 1947?", "options": ["14 August", "26 March", "16 December", "15 August"], "answer": 3, "explain": "India became independent on 15 August 1947."},
+    {"q": "What happened to many people during the partition?", "options": ["They all stayed in their homes", "Many moved across the new borders", "They were sent to Europe", "They moved only by choice and without danger"], "answer": 1, "explain": "Millions of people moved across the new borders, and many faced violence and hardship."},
+    {"q": "Which region became East Pakistan in 1947?", "options": ["Punjab", "Sindh", "East Bengal", "Balochistan"], "answer": 2, "explain": "East Bengal became the eastern part of Pakistan, known as East Pakistan."},
+    {"q": "What was the name of the country that included both East Bengal and western regions after partition?", "options": ["Pakistan", "India", "Bangladesh", "Ceylon"], "answer": 0, "explain": "Pakistan included East Bengal in the east and several western regions."},
+    {"q": "In which year did East Pakistan become the independent country of Bangladesh?", "options": ["1947", "1952", "1965", "1971"], "answer": 3, "explain": "East Pakistan became independent Bangladesh in 1971."}
+  ]
+}

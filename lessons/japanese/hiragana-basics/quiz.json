@@ -1,0 +1,18 @@
+{
+  "title": "Hiragana Basics",
+  "info": ["Hiragana is one of the Japanese writing systems, and each character usually represents a sound.", "The five basic vowel sounds are a, i, u, e, and o. You can combine them with other sounds to read many hiragana characters."],
+  "questions": [
+    {"q": "What sound does あ represent?", "options": ["i", "a", "u", "e"], "answer": 1, "explain": "あ represents the sound a."},
+    {"q": "What sound does き represent?", "options": ["ka", "ki", "ku", "ke"], "answer": 1, "explain": "き represents the sound ki."},
+    {"q": "Which hiragana represents the sound su?", "options": ["せ", "そ", "す", "さ"], "answer": 2, "explain": "す represents the sound su."},
+    {"q": "Which sound does ね represent?", "options": ["na", "ni", "nu", "ne"], "answer": 3, "explain": "ね represents the sound ne."},
+    {"q": "What sound does こ represent?", "options": ["ko", "ka", "ki", "ku"], "answer": 0, "explain": "こ represents the sound ko."},
+    {"q": "Which hiragana represents the vowel sound e?", "options": ["い", "お", "え", "あ"], "answer": 2, "explain": "え represents the vowel sound e."},
+    {"q": "What sound does ま represent?", "options": ["mi", "mu", "me", "ma"], "answer": 3, "explain": "ま represents the sound ma."},
+    {"q": "Which sound does ゆ represent?", "options": ["ya", "yo", "yu", "wa"], "answer": 2, "explain": "ゆ represents the sound yu."},
+    {"q": "Which hiragana represents the sound ta?", "options": ["ち", "つ", "て", "た"], "answer": 3, "explain": "た represents the sound ta."},
+    {"q": "What sound does り represent?", "options": ["ra", "ri", "ru", "re"], "answer": 1, "explain": "り represents the sound ri."},
+    {"q": "What sound does ん usually represent?", "options": ["n", "ya", "wa", "o"], "answer": 0, "explain": "ん represents a syllabic n sound."},
+    {"q": "Which sound does の represent?", "options": ["ni", "ne", "no", "na"], "answer": 2, "explain": "の represents the sound no."}
+  ]
+}

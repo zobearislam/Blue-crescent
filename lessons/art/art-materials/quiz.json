@@ -1,0 +1,18 @@
+{
+  "title": "Art Materials",
+  "info": ["Artists use different materials to make lines, colors, shapes, and textures. Choosing the right material can help an artist create the effect they want."],
+  "questions": [
+    {"q": "Which tool is commonly used to draw dark lines on paper?", "options": ["A sponge", "A pencil", "A paintbrush", "A palette"], "answer": 1, "explain": "A pencil makes lines on paper and can create light or dark marks."},
+    {"q": "What does an artist use a palette for?", "options": ["To cut paper", "To hold finished drawings", "To mix paints", "To sharpen pencils"], "answer": 2, "explain": "A palette is a surface where artists place and mix paints."},
+    {"q": "Which material is usually used to make a watercolor painting?", "options": ["Watercolor paint", "Modeling clay", "Charcoal", "Chalk"], "answer": 0, "explain": "Watercolor paint is designed to be mixed with water and brushed onto a surface."},
+    {"q": "What is charcoal mainly used for in art?", "options": ["Building a sculpture", "Making a drawing", "Sticking paper together", "Washing brushes"], "answer": 1, "explain": "Charcoal is a drawing material that makes dark marks."},
+    {"q": "Which tool is best for spreading paint onto a canvas?", "options": ["A ruler", "An eraser", "A pencil sharpener", "A paintbrush"], "answer": 3, "explain": "A paintbrush carries and spreads paint across a surface."},
+    {"q": "What is modeling clay useful for making?", "options": ["Three-dimensional forms", "Thin lines on paper", "A flat wash of color", "A paper collage"], "answer": 0, "explain": "Modeling clay can be shaped into forms that have height, width, and depth."},
+    {"q": "Which material can an artist use to stick paper shapes onto a collage?", "options": ["Water", "Glue", "Charcoal", "Pastel"], "answer": 1, "explain": "Glue holds paper pieces together on a collage."},
+    {"q": "What is an eraser used for?", "options": ["Mixing paint", "Cutting card", "Removing pencil marks", "Making clay softer"], "answer": 2, "explain": "An eraser can remove many pencil marks from paper."},
+    {"q": "Which tool can help an artist cut paper safely and neatly?", "options": ["A paintbrush", "A sponge", "A palette knife", "Scissors"], "answer": 3, "explain": "Scissors are made for cutting paper and other thin materials."},
+    {"q": "What kind of mark can a sponge make with paint?", "options": ["A dotted or textured mark", "A sharp pencil line", "A cut edge", "A clay shape"], "answer": 0, "explain": "A sponge's uneven surface can leave a textured paint mark."},
+    {"q": "Which material is often used to make a colorful drawing with a waxy feel?", "options": ["Watercolor paper", "Colored pencils", "Crayons", "Glue"], "answer": 2, "explain": "Crayons contain wax and are used to draw with color."},
+    {"q": "What should an artist use to clean watercolor paint from a brush?", "options": ["A ruler", "Water", "A pencil", "Modeling clay"], "answer": 1, "explain": "Water can rinse watercolor paint from a brush."}
+  ]
+}

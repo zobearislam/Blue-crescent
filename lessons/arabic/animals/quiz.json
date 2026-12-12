@@ -1,0 +1,18 @@
+{
+  "title": "Animals",
+  "info": ["In Arabic, قِطَّة means “cat” and كَلْب means “dog.”", "Arabic animal names can look different from English words, so learn each word with its meaning."],
+  "questions": [
+    {"q": "What does قِطَّة mean?", "options": ["Dog", "Cat", "Horse", "Fish"], "answer": 1, "explain": "قِطَّة is the Arabic word for “cat.”"},
+    {"q": "Which Arabic word means “dog”?", "options": ["فِيل", "أَرْنَب", "كَلْب", "أَسَد"], "answer": 2, "explain": "كَلْب means “dog” in Arabic."},
+    {"q": "What does أَسَد mean?", "options": ["Lion", "Bird", "Cow", "Rabbit"], "answer": 0, "explain": "أَسَد is the Arabic word for “lion.”"},
+    {"q": "Which Arabic word means “elephant”?", "options": ["سَمَكَة", "ذِئْب", "قِرْد", "فِيل"], "answer": 3, "explain": "فِيل means “elephant” in Arabic."},
+    {"q": "What does طَائِر mean?", "options": ["Horse", "Bird", "Cat", "Wolf"], "answer": 1, "explain": "طَائِر is the Arabic word for “bird.”"},
+    {"q": "Which Arabic word means “fish”?", "options": ["بَقَرَة", "زَرَافَة", "سَمَكَة", "كَلْب"], "answer": 2, "explain": "سَمَكَة means “fish” in Arabic."},
+    {"q": "What does حِصَان mean?", "options": ["Horse", "Monkey", "Elephant", "Lion"], "answer": 0, "explain": "حِصَان is the Arabic word for “horse.”"},
+    {"q": "Which Arabic word means “rabbit”?", "options": ["طَائِر", "فِيل", "ذِئْب", "أَرْنَب"], "answer": 3, "explain": "أَرْنَب means “rabbit” in Arabic."},
+    {"q": "What does بَقَرَة mean?", "options": ["Giraffe", "Cow", "Fish", "Dog"], "answer": 1, "explain": "بَقَرَة is the Arabic word for “cow.”"},
+    {"q": "Which Arabic word means “wolf”?", "options": ["قِطَّة", "حِصَان", "ذِئْب", "قِرْد"], "answer": 2, "explain": "ذِئْب means “wolf” in Arabic."},
+    {"q": "What does زَرَافَة mean?", "options": ["Giraffe", "Rabbit", "Bird", "Lion"], "answer": 0, "explain": "زَرَافَة is the Arabic word for “giraffe.”"},
+    {"q": "Which Arabic word means “monkey”?", "options": ["سَمَكَة", "بَقَرَة", "أَسَد", "قِرْد"], "answer": 3, "explain": "قِرْد means “monkey” in Arabic."}
+  ]
+}

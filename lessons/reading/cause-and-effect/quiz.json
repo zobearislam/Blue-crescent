@@ -1,0 +1,18 @@
+{
+  "title": "Cause and Effect",
+  "info": ["A cause is why something happens, and an effect is what happens as a result.", "Words like “because” and “so” can help you spot causes and effects."],
+  "questions": [
+    {"q": "Mia wore a raincoat because it was raining. What was the cause?", "options": ["Mia wore a raincoat", "It was raining", "Mia went outside", "Her raincoat was wet"], "answer": 1, "explain": "The rain caused Mia to wear a raincoat."},
+    {"q": "The sun melted the snow. What was the effect?", "options": ["The sun came out", "It was winter", "The snow melted", "The snow was cold"], "answer": 2, "explain": "The snow melting was the result of the sun's warmth."},
+    {"q": "The bus was late, so Leo missed the first part of class. What caused Leo to miss the first part?", "options": ["The bus was late", "Leo went to class", "The class began", "Leo took a seat"], "answer": 0, "explain": "The late bus caused Leo to miss the beginning of class."},
+    {"q": "A strong wind knocked a branch down. What happened because of the wind?", "options": ["The wind stopped", "A tree grew", "The branch was green", "A branch fell"], "answer": 3, "explain": "The branch falling was the effect of the strong wind."},
+    {"q": "Nora practiced the piano every day, so she played the song well. What was the effect of practicing?", "options": ["Nora found a piano", "Nora played the song well", "Nora practiced every day", "The song was long"], "answer": 1, "explain": "Playing the song well was the result of Nora's practice."},
+    {"q": "The sidewalk was icy, so Ben walked carefully. What was the cause of Ben walking carefully?", "options": ["Ben wore boots", "Ben walked to school", "The sidewalk was icy", "Ben was in a hurry"], "answer": 2, "explain": "The icy sidewalk caused Ben to walk carefully."},
+    {"q": "A glass fell off the table and broke. Which event was the cause?", "options": ["The glass broke", "The table was clean", "Someone washed the glass", "The glass fell off the table"], "answer": 3, "explain": "The glass falling caused it to break."},
+    {"q": "Because the plants did not get water, they wilted. What was the effect?", "options": ["The plants wilted", "The plants needed water", "Someone watered the plants", "The soil was dry"], "answer": 0, "explain": "The plants wilting was the result of not getting water."},
+    {"q": "The alarm rang, so Sam woke up. What caused Sam to wake up?", "options": ["Sam got dressed", "The alarm rang", "Sam ate breakfast", "It was morning"], "answer": 1, "explain": "The ringing alarm caused Sam to wake up."},
+    {"q": "A heavy box was difficult to lift. What made it difficult to lift?", "options": ["It was in a room", "It was a box", "It was heavy", "Someone moved it"], "answer": 2, "explain": "The box's weight caused it to be difficult to lift."},
+    {"q": "The team scored a goal, and the crowd cheered. What was the effect of the goal?", "options": ["The team played a game", "The crowd cheered", "The goal was scored", "The crowd sat down"], "answer": 1, "explain": "The crowd's cheering happened as a result of the goal."},
+    {"q": "Since the shop was closed, Ava went home. Why did Ava go home?", "options": ["Ava was tired", "Ava finished shopping", "The shop was closed", "Ava took a bus"], "answer": 2, "explain": "The shop being closed caused Ava to go home."}
+  ]
+}

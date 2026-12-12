@@ -1,0 +1,18 @@
+{
+  "title": "Food and Drink",
+  "info": ["Japanese food words are often written in hiragana or katakana.", "パン (pan) means bread, while おちゃ (ocha) means tea."],
+  "questions": [
+    {"q": "Which Japanese word means water?", "options": ["おちゃ", "みず", "ぎゅうにゅう", "パン"], "answer": 1, "explain": "みず (mizu) means water."},
+    {"q": "Which Japanese word means bread?", "options": ["さかな", "たまご", "パン", "やさい"], "answer": 2, "explain": "パン (pan) means bread."},
+    {"q": "Which Japanese word means tea?", "options": ["おちゃ", "にく", "くだもの", "みず"], "answer": 0, "explain": "おちゃ (ocha) means tea."},
+    {"q": "Which Japanese word means fish?", "options": ["ぎゅうにゅう", "ごはん", "りんご", "さかな"], "answer": 3, "explain": "さかな (sakana) means fish."},
+    {"q": "Which Japanese word means egg?", "options": ["たまご", "パン", "みず", "にく"], "answer": 0, "explain": "たまご (tamago) means egg."},
+    {"q": "Which Japanese word means meat?", "options": ["やさい", "にく", "おちゃ", "さかな"], "answer": 1, "explain": "にく (niku) means meat."},
+    {"q": "Which Japanese word means vegetables?", "options": ["りんご", "ごはん", "やさい", "ぎゅうにゅう"], "answer": 2, "explain": "やさい (yasai) means vegetables."},
+    {"q": "Which Japanese word means fruit?", "options": ["パン", "たまご", "みず", "くだもの"], "answer": 3, "explain": "くだもの (kudamono) means fruit."},
+    {"q": "Which Japanese word means milk?", "options": ["ぎゅうにゅう", "おちゃ", "にく", "りんご"], "answer": 0, "explain": "ぎゅうにゅう (gyuunyuu) means milk."},
+    {"q": "Which Japanese word means cooked rice?", "options": ["さかな", "ごはん", "やさい", "パン"], "answer": 1, "explain": "ごはん (gohan) means cooked rice."},
+    {"q": "Which Japanese word means apple?", "options": ["たまご", "くだもの", "りんご", "みず"], "answer": 2, "explain": "りんご (ringo) means apple."},
+    {"q": "Which Japanese word means sushi?", "options": ["にく", "おちゃ", "ぎゅうにゅう", "すし"], "answer": 3, "explain": "すし (sushi) means sushi."}
+  ]
+}

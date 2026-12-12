@@ -1,0 +1,18 @@
+{
+  "title": "Places in Our Community",
+  "info": ["A community has places where people learn, get help, shop, and spend time together.", "Different places have different purposes, such as a library for reading and a fire station for firefighters. "],
+  "questions": [
+    {"q": "Where do students usually go to learn with a teacher?", "options": ["A school", "A fire station", "A grocery store", "A post office"], "answer": 0, "explain": "A school is a place where students learn with teachers."},
+    {"q": "Where can you borrow books to read?", "options": ["A hospital", "A library", "A bakery", "A police station"], "answer": 1, "explain": "Libraries lend books for people to read."},
+    {"q": "Where do firefighters usually work and keep fire engines?", "options": ["A park", "A bank", "A fire station", "A museum"], "answer": 2, "explain": "Firefighters work at a fire station and keep their equipment there."},
+    {"q": "Where can people buy food and household items?", "options": ["A school", "A courthouse", "A bus stop", "A grocery store"], "answer": 3, "explain": "A grocery store sells food and other everyday items."},
+    {"q": "Where can a person go for medical care when they are sick or hurt?", "options": ["A hospital", "A library", "A train station", "A theater"], "answer": 0, "explain": "A hospital provides medical care for people who are sick or hurt."},
+    {"q": "Where do police officers often work?", "options": ["A bakery", "A police station", "A playground", "A post office"], "answer": 1, "explain": "A police station is a workplace for police officers."},
+    {"q": "Where can people send letters and packages?", "options": ["A museum", "A restaurant", "A post office", "A school"], "answer": 2, "explain": "A post office helps people send letters and packages."},
+    {"q": "Where can people watch a play or a live performance?", "options": ["A fire station", "A grocery store", "A clinic", "A theater"], "answer": 3, "explain": "A theater is a place where people can watch performances."},
+    {"q": "Where can people enjoy outdoor play and open green space?", "options": ["A park", "A bank", "A hospital", "A post office"], "answer": 0, "explain": "A park is a public outdoor space for recreation."},
+    {"q": "Where can people keep money or ask about a bank account?", "options": ["A bakery", "A bank", "A museum", "A bus stop"], "answer": 1, "explain": "A bank provides services for money and bank accounts."},
+    {"q": "Where can visitors see objects from the past or learn about art and history?", "options": ["A grocery store", "A police station", "A museum", "A fire station"], "answer": 2, "explain": "Museums display objects and share information about subjects such as art and history."},
+    {"q": "Where do people go to catch a bus?", "options": ["A library", "A bakery", "A hospital", "A bus stop"], "answer": 3, "explain": "A bus stop is a place where passengers wait to board a bus."}
+  ]
+}

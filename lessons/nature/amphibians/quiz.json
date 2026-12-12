@@ -1,0 +1,18 @@
+{
+  "title": "Amphibians",
+  "info": ["Amphibians are cold-blooded vertebrates, and many have moist skin that can help them breathe.", "Many amphibians lay eggs in water, and their young often change form as they grow."],
+  "questions": [
+    {"q": "Which animal is an amphibian?", "options": ["A frog", "A lizard", "A robin", "A trout"], "answer": 0, "explain": "A frog is an amphibian, while lizards, robins, and trout belong to other animal groups."},
+    {"q": "What does cold-blooded mean for an amphibian?", "options": ["Its body temperature changes with its surroundings", "It can live only in cold places", "Its blood is always cold", "It makes its own body heat like a bird"], "answer": 0, "explain": "An amphibian's body temperature usually changes as the temperature around it changes."},
+    {"q": "Where do many amphibians lay their eggs?", "options": ["In nests in trees", "In water", "In dry sand", "Inside hard-shelled eggs on land"], "answer": 1, "explain": "Many amphibians lay eggs in water, though some species have different ways of reproducing."},
+    {"q": "What is a young frog called?", "options": ["A cub", "A chick", "A tadpole", "A pup"], "answer": 2, "explain": "A young frog that lives in water is called a tadpole."},
+    {"q": "What happens during metamorphosis?", "options": ["An animal changes form as it grows", "An animal learns to hunt", "An animal changes its habitat for one day", "An animal stops growing"], "answer": 0, "explain": "Metamorphosis is a major change in an animal's body as it develops."},
+    {"q": "Which body covering is common in amphibians?", "options": ["Feathers", "Dry scales", "Fur", "Moist skin"], "answer": 3, "explain": "Many amphibians have moist skin rather than feathers, fur, or dry scales."},
+    {"q": "Which group includes salamanders?", "options": ["Amphibians", "Reptiles", "Birds", "Mammals"], "answer": 0, "explain": "Salamanders are amphibians, like frogs and toads."},
+    {"q": "What is one way some adult amphibians can take in oxygen?", "options": ["Through their feathers", "Through their skin", "Through their fur", "Through their scales"], "answer": 1, "explain": "Some adult amphibians can absorb oxygen through their moist skin."},
+    {"q": "Which animal is a caecilian?", "options": ["A type of fish", "A type of bird", "A legless amphibian", "A kind of lizard"], "answer": 2, "explain": "Caecilians are legless amphibians that often live underground or in water."},
+    {"q": "What do tadpoles usually use to swim?", "options": ["Wings", "Legs only", "Fins", "Their tails"], "answer": 3, "explain": "Tadpoles usually swim by moving their tails from side to side."},
+    {"q": "Which statement about amphibian eggs is usually true?", "options": ["They are often soft and lack a hard shell", "They always have a hard shell", "They are made of fur", "They hatch into adult animals immediately"], "answer": 0, "explain": "Many amphibian eggs are soft and do not have the hard shells common in birds."},
+    {"q": "Why do many amphibians live near water?", "options": ["They need water to make feathers", "They need water to keep their bodies warm", "Their eggs or young often develop in water", "They can only eat plants that grow underwater"], "answer": 2, "explain": "Many amphibians depend on water because their eggs or young develop there."}
+  ]
+}

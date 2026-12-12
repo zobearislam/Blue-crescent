@@ -1,0 +1,18 @@
+{
+  "title": "Noise Pollution",
+  "info": ["Noise pollution is unwanted or harmful sound from sources such as traffic, construction, and loud music. Too much noise can disturb sleep, make it harder to concentrate, and damage hearing.", "Noise levels are measured in decibels (dB). People can reduce noise by lowering volume, using quieter equipment, and wearing ear protection in loud places."],
+  "questions": [
+    {"q": "What is noise pollution?", "options": ["Unwanted or harmful sound", "Clean air in a park", "Light from a streetlamp", "Waste in a river"], "answer": 0, "explain": "Noise pollution is unwanted or harmful sound."},
+    {"q": "Which activity can create noise pollution?", "options": ["Reading quietly", "Planting a flower", "Construction work", "Walking on grass"], "answer": 2, "explain": "Construction work often uses loud machines."},
+    {"q": "What unit is used to measure sound levels?", "options": ["Litres", "Decibels", "Metres", "Degrees"], "answer": 1, "explain": "Sound levels are measured in decibels, shortened to dB."},
+    {"q": "Which is a possible effect of too much noise?", "options": ["Cleaner water", "More daylight", "Faster plant growth", "Trouble sleeping"], "answer": 3, "explain": "Loud or ongoing noise can disturb sleep."},
+    {"q": "What is a sensible way to reduce noise at home?", "options": ["Turn down the music", "Open every window", "Use a louder speaker", "Bang on the walls"], "answer": 0, "explain": "Lowering the music volume reduces the sound made at home."},
+    {"q": "Why can very loud sound be dangerous to hearing?", "options": ["It changes the color of the eyes", "It makes ears grow larger", "It can damage parts of the ear", "It improves balance permanently"], "answer": 2, "explain": "Very loud sound can harm the ear and cause hearing loss."},
+    {"q": "Which place is most likely to have traffic noise?", "options": ["A quiet library", "A busy road", "An empty classroom", "A still pond"], "answer": 1, "explain": "Many vehicles on a busy road make traffic noise."},
+    {"q": "What can people wear to help protect their hearing in a loud place?", "options": ["Sunglasses", "A scarf", "Sandals", "Earplugs"], "answer": 3, "explain": "Earplugs can reduce how much sound reaches the ears."},
+    {"q": "How might loud noise affect a student's learning?", "options": ["It can make it harder to concentrate", "It always improves memory", "It makes books easier to read", "It guarantees higher marks"], "answer": 0, "explain": "Noise can distract students and make concentration harder."},
+    {"q": "Which is a quieter choice when possible?", "options": ["Using a horn for fun", "Playing music at top volume", "Walking instead of using a noisy vehicle for a short trip", "Running a loud machine all day"], "answer": 2, "explain": "Walking instead of taking a noisy vehicle can avoid adding vehicle sound."},
+    {"q": "How can noise affect some animals?", "options": ["It always gives them more food", "It can disturb their communication or behavior", "It turns them into different species", "It makes them immune to danger"], "answer": 1, "explain": "Noise can interfere with how some animals communicate and behave."},
+    {"q": "Which action helps reduce noise from music?", "options": ["Move the speaker closer to neighbors", "Play it outside at night", "Increase the volume", "Keep the volume low"], "answer": 3, "explain": "Keeping music volume low makes less noise for other people."}
+  ]
+}

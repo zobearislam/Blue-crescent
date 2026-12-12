@@ -1,0 +1,18 @@
+{
+  "title": "Simple Sentences",
+  "info": ["In many Bangla sentences, the verb comes at the end.", "Bangla has different words for “you” depending on politeness."],
+  "questions": [
+    {"q": "What does “আমি” mean?", "options": ["You", "I", "We", "He or she"], "answer": 1, "explain": "“আমি” is the Bangla word for “I.”"},
+    {"q": "Which Bangla word means “water”?", "options": ["বই", "ভাত", "পানি", "স্কুল"], "answer": 2, "explain": "“পানি” means “water.”"},
+    {"q": "What does “আমি ভাত খাই” mean?", "options": ["I eat rice.", "I read a book.", "I drink water.", "I go to school."], "answer": 0, "explain": "“আমি” means “I,” “ভাত” means “rice,” and “খাই” means “eat.”"},
+    {"q": "Which Bangla word means “book”?", "options": ["পানি", "বই", "ভাত", "বাড়ি"], "answer": 1, "explain": "“বই” means “book.”"},
+    {"q": "What does “সে স্কুলে যায়” mean?", "options": ["We go to school.", "You go to school.", "I go to school.", "He or she goes to school."], "answer": 3, "explain": "“সে” means “he” or “she,” and “স্কুলে যায়” means “goes to school.”"},
+    {"q": "Which sentence means “I am well”?", "options": ["আমি ভালো আছি।", "আমি ভাত খাই।", "সে স্কুলে যায়।", "এটা আমার বই।"], "answer": 0, "explain": "“আমি ভালো আছি” means “I am well.”"},
+    {"q": "What does “তুমি” mean?", "options": ["I", "We", "You", "They"], "answer": 2, "explain": "“তুমি” means “you” in an informal or familiar way."},
+    {"q": "Which sentence means “This is my book”?", "options": ["এটা আমার বই।", "আমি বই পড়ি।", "সে বই খায়।", "তুমি স্কুলে যাও।"], "answer": 0, "explain": "“এটা আমার বই” means “This is my book.”"},
+    {"q": "In “আমি যাই না” (I do not go), what does “না” do?", "options": ["It makes the sentence a question.", "It shows negation.", "It means “book.”", "It means “we.”"], "answer": 1, "explain": "“না” makes the statement negative."},
+    {"q": "Which word means the polite form of “you”?", "options": ["আমি", "সে", "তুমি", "আপনি"], "answer": 3, "explain": "“আপনি” is a polite form of “you.”"},
+    {"q": "What does “আমরা” mean?", "options": ["We", "You", "I", "He or she"], "answer": 0, "explain": "“আমরা” means “we.”"},
+    {"q": "Which is the usual word order in many simple Bangla sentences?", "options": ["Verb, subject, object", "Object, verb, subject", "Subject, object, verb", "Subject, verb, object"], "answer": 2, "explain": "Many simple Bangla sentences put the subject first and the verb at the end."}
+  ]
+}

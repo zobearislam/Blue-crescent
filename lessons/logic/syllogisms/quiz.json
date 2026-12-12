@@ -1,0 +1,18 @@
+{
+  "title": "Syllogisms",
+  "info": ["A syllogism uses two premises to support a conclusion.", "A conclusion is valid if it must be true whenever the premises are true."],
+  "questions": [
+    {"q": "All cats are mammals. All mammals are animals. Which conclusion must follow?", "options": ["All animals are cats.", "All cats are animals.", "Some cats are not animals.", "All mammals are cats."], "answer": 1, "explain": "Every cat is a mammal, and every mammal is an animal, so every cat is an animal."},
+    {"q": "No reptiles are mammals. All snakes are reptiles. Which conclusion must follow?", "options": ["Some snakes are mammals.", "No snakes are mammals.", "All mammals are snakes.", "Some reptiles are mammals."], "answer": 1, "explain": "Snakes are reptiles, and no reptiles are mammals, so no snakes are mammals."},
+    {"q": "Some artists are cyclists. All cyclists wear helmets. Which conclusion must follow?", "options": ["All artists wear helmets.", "Some artists wear helmets.", "No artists wear helmets.", "Some helmet-wearers are not cyclists."], "answer": 1, "explain": "The artists who are cyclists wear helmets, so some artists wear helmets."},
+    {"q": "All roses are flowers. Some flowers are red. Which conclusion must follow?", "options": ["Some roses are red.", "All flowers are roses.", "Some flowers are red.", "No roses are red."], "answer": 2, "explain": "The premise directly states that some flowers are red."},
+    {"q": "All A are B. No B are C. Which conclusion must follow?", "options": ["Some A are C.", "No A are C.", "All C are A.", "Some B are C."], "answer": 1, "explain": "Since every A is a B and no B is a C, no A can be a C."},
+    {"q": "Some musicians are teachers. No teachers are pilots. Which conclusion must follow?", "options": ["Some musicians are not pilots.", "No musicians are teachers.", "All musicians are pilots.", "Some pilots are teachers."], "answer": 0, "explain": "The musicians who are teachers cannot be pilots, so some musicians are not pilots."},
+    {"q": "All squares are rectangles. Some rectangles are blue. Which conclusion must follow?", "options": ["Some squares are blue.", "All rectangles are squares.", "All squares are rectangles.", "No squares are rectangles."], "answer": 2, "explain": "The first premise directly states that all squares are rectangles."},
+    {"q": "No poets are robots. Some writers are poets. Which conclusion must follow?", "options": ["Some writers are robots.", "All writers are poets.", "Some writers are not robots.", "No writers are poets."], "answer": 2, "explain": "The writers who are poets cannot be robots, so some writers are not robots."},
+    {"q": "All dogs are pets. Some pets are friendly. Which conclusion must follow?", "options": ["Some dogs are friendly.", "All friendly things are dogs.", "Some pets are friendly.", "No dogs are pets."], "answer": 2, "explain": "The premise directly states that some pets are friendly."},
+    {"q": "Some X are Y. Which conclusion must follow?", "options": ["All X are Y.", "Some Y are X.", "No X are Y.", "All Y are X."], "answer": 1, "explain": "If some X are Y, those same things are also some Y that are X."},
+    {"q": "All A are B. Some C are A. Which conclusion must follow?", "options": ["Some C are B.", "All C are B.", "No C are B.", "Some B are not A."], "answer": 0, "explain": "The C that are A must also be B because all A are B."},
+    {"q": "No A are B. All C are B. Which conclusion must follow?", "options": ["Some C are A.", "All A are C.", "No C are A.", "Some B are A."], "answer": 2, "explain": "All C are B, and no A are B, so no C can be A."}
+  ]
+}

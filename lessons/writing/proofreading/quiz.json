@@ -1,0 +1,16 @@
+{
+  "title": "Proofreading",
+  "info": ["Proofreading means checking writing for mistakes in spelling, grammar, punctuation, and capital letters.", "Read each sentence carefully, and check that its words and punctuation make sense."],
+  "questions": [
+    {"q": "Which sentence is spelled correctly?", "options": ["I recieved a letter yesterday.", "I received a letter yesterday.", "I receved a letter yesterday.", "I recived a letter yesterday."], "answer": 1, "explain": "“Received” is the correct spelling."},
+    {"q": "Which sentence has the correct capital letters?", "options": ["my friend lives in Canada.", "My friend lives in canada.", "My friend lives in Canada.", "My Friend lives in Canada."], "answer": 2, "explain": "A sentence begins with a capital letter, and “Canada” is a country name."},
+    {"q": "Which sentence uses “their” correctly?", "options": ["Their going to the park.", "The dogs wagged their tails.", "I put the book over their.", "Their is my pencil."], "answer": 1, "explain": "“Their” shows that the tails belong to the dogs."},
+    {"q": "Which sentence is grammatically correct?", "options": ["She walk to school every day.", "She walking to school every day.", "She walks to school every day.", "She walked to school every day tomorrow."], "answer": 2, "explain": "With “she” in the present tense, the verb is “walks.”"},
+    {"q": "Which sentence has the correct comma placement?", "options": ["We packed apples, sandwiches, and water.", "We packed, apples sandwiches and water.", "We packed apples sandwiches, and water.", "We packed apples sandwiches and, water."], "answer": 0, "explain": "Commas separate the items in this list."},
+    {"q": "Which sentence has the correct spelling?", "options": ["The weather is beautifull today.", "The weather is beutiful today.", "The weather is beautiful today.", "The weather is beautifal today."], "answer": 2, "explain": "“Beautiful” is spelled b-e-a-u-t-i-f-u-l."},
+    {"q": "Which sentence uses “there” correctly?", "options": ["There are three books on the desk.", "Put the bag over there are.", "There going to arrive soon.", "Their are three books on the desk."], "answer": 0, "explain": "“There” introduces the statement that three books are on the desk."},
+    {"q": "Which sentence has the correct subject and verb?", "options": ["The birds sings in the tree.", "The birds sing in the tree.", "The birds is singing in the tree.", "The birds was sing in the tree."], "answer": 1, "explain": "The plural subject “birds” agrees with the verb “sing.”"},
+    {"q": "Which sentence uses a full stop correctly?", "options": ["We finished our homework", "We finished our homework.", "We finished. our homework.", "We. finished our homework."], "answer": 1, "explain": "A full stop belongs at the end of a statement."},
+    {"q": "Which sentence is written correctly?", "options": ["On monday, we visited the museum.", "On Monday we visited the museum", "On Monday, we visited the museum.", "On monday we visited the museum."], "answer": 2, "explain": "“Monday” needs a capital letter, and the introductory phrase is followed by a comma."}
+  ]
+}

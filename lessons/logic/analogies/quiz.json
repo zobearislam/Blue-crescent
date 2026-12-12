@@ -1,0 +1,18 @@
+{
+  "title": "Logical Analogies",
+  "info": ["An analogy compares two pairs that have the same kind of connection.", "To solve one, find how the first pair is connected, then use that connection for the second pair."],
+  "questions": [
+    {"q": "Bird is to nest as bee is to ___.", "options": ["web", "cave", "hive", "pond"], "answer": 2, "explain": "A nest is a bird's home, and a hive is a bee's home."},
+    {"q": "Puppy is to dog as kitten is to ___.", "options": ["cat", "rabbit", "horse", "sheep"], "answer": 0, "explain": "A puppy is a young dog, and a kitten is a young cat."},
+    {"q": "Hand is to glove as foot is to ___.", "options": ["hat", "scarf", "belt", "sock"], "answer": 3, "explain": "A glove covers a hand, and a sock covers a foot."},
+    {"q": "Clock is to time as thermometer is to ___.", "options": ["distance", "temperature", "weight", "speed"], "answer": 1, "explain": "A clock measures time, and a thermometer measures temperature."},
+    {"q": "Scissors are to cutting as pencil is to ___.", "options": ["writing", "folding", "digging", "measuring"], "answer": 0, "explain": "Scissors are used for cutting, and a pencil is used for writing."},
+    {"q": "Up is to down as left is to ___.", "options": ["forward", "near", "right", "above"], "answer": 2, "explain": "Up and down are opposites, and left and right are opposites."},
+    {"q": "Seed is to plant as egg is to ___.", "options": ["nest", "bird", "feather", "wing"], "answer": 1, "explain": "A seed can grow into a plant, and an egg can hatch into a bird."},
+    {"q": "Fish is to water as bird is to ___.", "options": ["soil", "ice", "sand", "air"], "answer": 3, "explain": "Fish live in water, and birds move through the air."},
+    {"q": "Author is to book as composer is to ___.", "options": ["song", "paintbrush", "stage", "camera"], "answer": 0, "explain": "An author creates a book, and a composer creates music such as a song."},
+    {"q": "Wheel is to car as wing is to ___.", "options": ["boat", "train", "bird", "bicycle"], "answer": 2, "explain": "A wheel is a part of a car, and a wing is a part of a bird."},
+    {"q": "Teacher is to school as doctor is to ___.", "options": ["library", "hospital", "farm", "theater"], "answer": 1, "explain": "A teacher often works at a school, and a doctor often works at a hospital."},
+    {"q": "Day is to night as summer is to ___.", "options": ["spring", "morning", "sunshine", "winter"], "answer": 3, "explain": "Day and night are contrasting times, and summer and winter are contrasting seasons."}
+  ]
+}
