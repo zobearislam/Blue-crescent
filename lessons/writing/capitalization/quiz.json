@@ -1,0 +1,17 @@
+{
+  "title": "Capitalization",
+  "info": ["Capitalize the first word of a sentence and the pronoun I.", "Capitalize names of people, places, days, months, and holidays."],
+  "questions": [
+    {"q": "Choose the correctly capitalized sentence.", "options": ["we visited Paris in June.", "We visited paris in June.", "We visited Paris in June.", "We visited Paris in june."], "answer": 2, "explain": "The first word, the place name Paris, and the month June all begin with capital letters."},
+    {"q": "Which word should be capitalized in this sentence: “My cousin lives in brazil.”?", "options": ["cousin", "lives", "in", "brazil"], "answer": 3, "explain": "Brazil is the name of a country, so it begins with a capital letter."},
+    {"q": "Choose the correctly capitalized sentence.", "options": ["We have music lessons on monday.", "We have music lessons on Monday.", "we have music lessons on Monday.", "We have Music lessons on Monday."], "answer": 1, "explain": "The first word and the name of the day Monday begin with capital letters."},
+    {"q": "Choose the correctly capitalized sentence.", "options": ["My brother and I made a kite.", "My brother and i made a kite.", "my brother and I made a kite.", "My Brother and I made a kite."], "answer": 0, "explain": "The first word and the pronoun I must be capitalized."},
+    {"q": "Which word should be capitalized in this sentence: “We speak french at home.”?", "options": ["speak", "at", "home", "french"], "answer": 3, "explain": "The name of a language, French, begins with a capital letter."},
+    {"q": "Choose the correctly capitalized sentence.", "options": ["We celebrate halloween in October.", "We celebrate Halloween in october.", "We celebrate Halloween in October.", "we celebrate Halloween in October."], "answer": 2, "explain": "The holiday Halloween, the month October, and the first word are capitalized."},
+    {"q": "Which word should be capitalized in this sentence: “I met maya at the park.”?", "options": ["met", "maya", "at", "park"], "answer": 1, "explain": "Maya is a person's name, so it begins with a capital letter."},
+    {"q": "Choose the correctly capitalized sentence.", "options": ["Our class visited the grand canyon.", "Our class visited the Grand canyon.", "Our class visited the Grand Canyon.", "Our Class visited the Grand Canyon."], "answer": 2, "explain": "The first word and both words in the place name Grand Canyon are capitalized."},
+    {"q": "Choose the correctly capitalized sentence.", "options": ["My birthday is in august.", "My birthday is in August.", "my birthday is in August.", "My Birthday is in August."], "answer": 1, "explain": "The first word and the month August begin with capital letters."},
+    {"q": "Choose the correctly capitalized sentence.", "options": ["The dog ran across maple street.", "The dog ran across Maple street.", "The dog ran across Maple Street.", "The Dog ran across Maple Street."], "answer": 2, "explain": "The first word and both words in the street name Maple Street are capitalized."},
+    {"q": "Choose the correctly capitalized sentence.", "options": ["I will visit my uncle in april.", "i will visit my uncle in April.", "I will visit my Uncle in April.", "I will visit my uncle in April."], "answer": 3, "explain": "The first word, I, and the month April are capitalized, but uncle is not a name here."}
+  ]
+}

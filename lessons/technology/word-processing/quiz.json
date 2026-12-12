@@ -1,0 +1,18 @@
+{
+  "title": "Word Processing",
+  "info": ["A word processor is a program used to create and edit text documents.", "You can format text, check spelling, and save your work in a word processor."],
+  "questions": [
+    {"q": "What is a word processor mainly used for?", "options": ["Editing photos", "Creating and editing text documents", "Playing music", "Browsing websites"], "answer": 1, "explain": "A word processor helps you create and edit documents that contain text."},
+    {"q": "Which action makes text darker and thicker?", "options": ["Underline", "Italic", "Bold", "Align"], "answer": 2, "explain": "Bold formatting makes text look darker and thicker."},
+    {"q": "What does the spelling checker help you find?", "options": ["Possible spelling mistakes", "The document's file name", "The page size", "The computer's battery level"], "answer": 0, "explain": "A spelling checker highlights words that may be spelled incorrectly."},
+    {"q": "Which command stores your changes to a document?", "options": ["Print", "Copy", "Undo", "Save"], "answer": 3, "explain": "Save stores the document and its latest changes."},
+    {"q": "What does the Undo command usually do?", "options": ["Closes the program", "Reverses the last action", "Makes text bigger", "Creates a new folder"], "answer": 1, "explain": "Undo reverses the most recent action you made."},
+    {"q": "Which feature places text in the middle between the page margins?", "options": ["Left align", "Right align", "Center align", "Spell check"], "answer": 2, "explain": "Center alignment places text in the middle between the margins."},
+    {"q": "What is a paragraph?", "options": ["A group of sentences about a topic", "A type of computer mouse", "A page number", "A document's file name"], "answer": 0, "explain": "A paragraph is a group of sentences or lines that form a section of text."},
+    {"q": "Which tool can change the size of letters?", "options": ["Page number", "Font size", "Word count", "Print preview"], "answer": 1, "explain": "The font size setting changes how large or small letters appear."},
+    {"q": "What does Copy do to selected text?", "options": ["Deletes it permanently", "Moves it to another page", "Makes a duplicate while leaving the original", "Checks it for spelling mistakes"], "answer": 2, "explain": "Copy makes a duplicate of selected text without removing the original."},
+    {"q": "Which command sends a document to a printer?", "options": ["Paste", "Find", "Rename", "Print"], "answer": 3, "explain": "Print sends the document to a printer so it can be printed on paper."},
+    {"q": "What is a font?", "options": ["The design or style of letters", "A way to save a file", "A tool for checking page numbers", "A type of paragraph"], "answer": 0, "explain": "A font is the design or style used for letters and other characters."},
+    {"q": "What does Paste usually do after you copy text?", "options": ["Changes the font", "Adds the copied text where the cursor is", "Closes the document", "Underlines every word"], "answer": 1, "explain": "Paste inserts copied text at the cursor's location."}
+  ]
+}

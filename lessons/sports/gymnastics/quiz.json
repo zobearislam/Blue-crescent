@@ -1,0 +1,18 @@
+{
+  "title": "Gymnastics",
+  "info": ["Gymnastics uses strength, balance, flexibility, and controlled movement.", "In artistic gymnastics, events include floor exercise, vault, and apparatus such as the balance beam and parallel bars."],
+  "questions": [
+    {"q": "What skill helps a gymnast stay steady on a narrow beam?", "options": ["Balancing", "Dribbling", "Serving", "Paddling"], "answer": 0, "explain": "Balancing helps a gymnast stay steady on the beam."},
+    {"q": "What does a gymnast run toward before a vault?", "options": ["A net", "A vaulting table", "A hoop", "A goal"], "answer": 1, "explain": "A gymnast runs toward the vaulting table before performing a vault."},
+    {"q": "Which apparatus is a long, narrow raised surface?", "options": ["Floor mat", "Parallel bars", "Balance beam", "Vaulting table"], "answer": 2, "explain": "The balance beam is a narrow raised surface used in artistic gymnastics."},
+    {"q": "What should gymnasts do before practicing to prepare their bodies?", "options": ["Skip warm-ups", "Eat a large meal", "Hold their breath", "Warm up"], "answer": 3, "explain": "A warm-up prepares the body for exercise."},
+    {"q": "Which event is performed on a padded floor area?", "options": ["Floor exercise", "Vault", "Balance beam", "Uneven bars"], "answer": 0, "explain": "Floor exercise takes place on a padded floor area."},
+    {"q": "What is a safe way to finish many gymnastics skills?", "options": ["Fall forward", "Land with control", "Close your eyes", "Run off the mat"], "answer": 1, "explain": "A controlled landing helps a gymnast finish a skill safely."},
+    {"q": "Which apparatus has two bars set at different heights?", "options": ["Balance beam", "Vaulting table", "Uneven bars", "Rings"], "answer": 2, "explain": "The uneven bars have two bars set at different heights."},
+    {"q": "What does flexibility help a gymnast do?", "options": ["Lift heavier weights only", "Run without stopping", "Make louder sounds", "Move joints through a wide range"], "answer": 3, "explain": "Flexibility helps the body move through a wide range of motion."},
+    {"q": "Which event uses a springboard to help a gymnast reach the vaulting table?", "options": ["Vault", "Floor exercise", "Balance beam", "Pommel horse"], "answer": 0, "explain": "In vault, a gymnast uses a springboard before reaching the vaulting table."},
+    {"q": "What is an important reason to use mats during practice?", "options": ["To make music louder", "To cushion landings", "To measure height", "To mark the score"], "answer": 1, "explain": "Mats provide cushioning when gymnasts land."},
+    {"q": "Which quality helps a gymnast hold the body steady during a pose?", "options": ["Speed", "Loudness", "Control", "Thirst"], "answer": 2, "explain": "Control helps a gymnast hold a pose steadily."},
+    {"q": "In artistic gymnastics, what is a routine?", "options": ["A type of shoe", "A warm drink", "A piece of equipment", "A planned series of movements"], "answer": 3, "explain": "A routine is a planned series of movements performed in an event."}
+  ]
+}

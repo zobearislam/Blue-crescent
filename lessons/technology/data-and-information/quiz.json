@@ -1,0 +1,18 @@
+{
+  "title": "Data and Information",
+  "info": ["Data is a collection of facts, such as numbers, words, or measurements. Information is data that has been organized so it is useful or meaningful.", "Computers store data using bits, and each bit has a value of 0 or 1. A byte is usually made up of 8 bits."],
+  "questions": [
+    {"q": "Which is an example of data?", "options": ["A conclusion about the class", "The number 18", "A plan for a project", "A rule for a game"], "answer": 1, "explain": "The number 18 is a fact that can be recorded as data."},
+    {"q": "What is information?", "options": ["A random collection of symbols", "A computer part", "Data organized to be useful", "A type of keyboard"], "answer": 2, "explain": "Information is data arranged or explained so it has meaning."},
+    {"q": "What values can a single bit have?", "options": ["0 or 1", "1 or 2", "Any letter", "Any number from 0 to 9"], "answer": 0, "explain": "A bit stores one of two values: 0 or 1."},
+    {"q": "How many bits are usually in one byte?", "options": ["2", "4", "16", "8"], "answer": 3, "explain": "A byte is usually made up of 8 bits."},
+    {"q": "A weather station records a temperature of 12°C. What is the temperature reading?", "options": ["A computer program", "Data", "A chart", "A password"], "answer": 1, "explain": "The recorded temperature is a measured fact, so it is data."},
+    {"q": "A table shows that Monday was the warmest day of the week. What does this show?", "options": ["A single bit", "An unrecorded guess", "Information from organized data", "A file name"], "answer": 2, "explain": "The table organizes temperature data to show a useful conclusion."},
+    {"q": "Which one is a type of data?", "options": ["Text", "A chair", "A screen button", "A computer desk"], "answer": 0, "explain": "Text is a type of data that computers can store and process."},
+    {"q": "Why might a chart be used to show data?", "options": ["To make the data disappear", "To turn data into a password", "To stop people reading the data", "To make patterns easier to see"], "answer": 3, "explain": "A chart can help people compare values and notice patterns."},
+    {"q": "A list contains the same student's age as both 12 and 15. What is the main problem?", "options": ["The list has too many columns", "The data may be inaccurate", "The data is written as text", "The list is sorted"], "answer": 1, "explain": "Two different ages for the same student suggest that at least one value may be wrong."},
+    {"q": "Which example is personal data?", "options": ["The shape of a triangle", "The color of a blank page", "A student's home address", "The number of sides on a square"], "answer": 2, "explain": "A home address can identify or locate a person, so it is personal data."},
+    {"q": "What does sorting data do?", "options": ["Arranges it in a chosen order", "Deletes every value", "Changes numbers into pictures", "Makes a copy of each item"], "answer": 0, "explain": "Sorting arranges data, for example from smallest to largest."},
+    {"q": "A class counts its favorite fruits and records the totals. What could the totals help the class find out?", "options": ["Each student's home address", "The computer's brand", "The size of every fruit", "Which fruit was chosen most often"], "answer": 3, "explain": "Comparing the totals shows which fruit received the most votes."}
+  ]
+}

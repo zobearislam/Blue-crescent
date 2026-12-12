@@ -1,0 +1,18 @@
+{
+  "title": "Contractions",
+  "info": ["A contraction joins words by leaving out one or more letters and marking the missing letters with an apostrophe.", "Contractions such as “can't” and “they're” are common in informal writing."],
+  "questions": [
+    {"q": "Which words make the contraction “I'm”?", "options": ["I am", "I will", "I have", "I would"], "answer": 0, "explain": "“I'm” is formed from “I am.”"},
+    {"q": "Which contraction means “she will”?", "options": ["she's", "she'll", "she'd", "she've"], "answer": 1, "explain": "“She'll” is the contraction for “she will.”"},
+    {"q": "Which words make the contraction “don't”?", "options": ["does not", "did not", "do not", "was not"], "answer": 2, "explain": "“Don't” is formed from “do not.”"},
+    {"q": "Which contraction means “we have”?", "options": ["we'll", "we're", "we'd", "we've"], "answer": 3, "explain": "“We've” is the contraction for “we have.”"},
+    {"q": "Which words make the contraction “isn't”?", "options": ["is not", "it is", "has not", "does not"], "answer": 0, "explain": "“Isn't” is formed from “is not.”"},
+    {"q": "Which contraction means “they are”?", "options": ["they'll", "they're", "they've", "they'd"], "answer": 1, "explain": "“They're” is the contraction for “they are.”"},
+    {"q": "Which words make the contraction “could've”?", "options": ["could be", "could do", "could have", "could will"], "answer": 2, "explain": "“Could've” is formed from “could have.”"},
+    {"q": "Which sentence uses “its” correctly?", "options": ["It's tail is fluffy.", "The cat licked it's paw.", "Its raining outside.", "The dog wagged its tail."], "answer": 3, "explain": "“Its” shows that the tail belongs to the dog, while “it's” means “it is” or “it has.”"},
+    {"q": "Which contraction means “would not”?", "options": ["wouldn't", "would've", "wouldn't've", "would've not"], "answer": 0, "explain": "“Wouldn't” is the contraction for “would not.”"},
+    {"q": "Which words make the contraction “you're”?", "options": ["you were", "you are", "you have", "you will"], "answer": 1, "explain": "“You're” is formed from “you are.”"},
+    {"q": "Which contraction means “has not”?", "options": ["hadn't", "haven't", "hasn't", "isn't"], "answer": 2, "explain": "“Hasn't” is the contraction for “has not.”"},
+    {"q": "Which sentence correctly uses the contraction for “they will”?", "options": ["Their going to the park.", "There'll friends arrive soon.", "Theyre coming after lunch.", "They'll arrive after lunch."], "answer": 3, "explain": "“They'll” is the correct contraction for “they will.”"}
+  ]
+}
