@@ -1,0 +1,18 @@
+{
+  "title": "Strings and Text",
+  "info": ["A string is text stored in a program.", "In Python, strings are written between matching quotation marks."],
+  "questions": [
+    {"q": "Which option is a Python string containing the word cat?", "options": ["cat", "'cat'", "cat'", "cat\""], "answer": 1, "explain": "Matching quotation marks around cat make it a string."},
+    {"q": "In Python, what is len(\"cat\")?", "options": ["2", "4", "3", "cat"], "answer": 2, "explain": "The string cat has three characters."},
+    {"q": "What does \"sun\" + \"set\" make in Python?", "options": ["sunset", "sun set", "sun+set", "set"], "answer": 0, "explain": "The + operator joins the two strings without adding a space."},
+    {"q": "In Python, what is \"robot\"[0]?", "options": ["o", "b", "t", "r"], "answer": 3, "explain": "Python counts string positions from 0, so position 0 is r."},
+    {"q": "In Python, what is \"map\"[2]?", "options": ["m", "p", "a", "map"], "answer": 1, "explain": "The character at position 2 in map is p."},
+    {"q": "What does \"hello\".upper() return in Python?", "options": ["Hello", "hello", "HELLO", "upper"], "answer": 2, "explain": "The upper method changes each letter to uppercase."},
+    {"q": "What does \"WOW\".lower() return in Python?", "options": ["wow", "WOW", "Wow", "lower"], "answer": 0, "explain": "The lower method changes each letter to lowercase."},
+    {"q": "In Python, what is len(\"hi there\")?", "options": ["7", "8", "9", "2"], "answer": 1, "explain": "The string has eight characters because the space counts too."},
+    {"q": "Which Python string contains the text I'm ready?", "options": ["'I'm ready'", "\"I'm ready\"", "\"I'm ready'", "'I'm ready\""], "answer": 1, "explain": "Double quotation marks can surround text that contains an apostrophe."},
+    {"q": "What does \"ha\" * 3 make in Python?", "options": ["ha3", "ha ha ha", "hahaha", "3ha"], "answer": 2, "explain": "Multiplying a string by 3 repeats it three times."},
+    {"q": "In Python, what is len(\"\")?", "options": ["1", "None", "An error", "0"], "answer": 3, "explain": "An empty string contains zero characters."},
+    {"q": "What does \"red blue\".replace(\"red\", \"green\") return in Python?", "options": ["green blue", "red green", "green red", "red blue"], "answer": 0, "explain": "The replace method changes red to green and keeps the rest of the string."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Objects and Properties",
+  "info": ["In JavaScript, an object groups related data using named properties.", "A property has a name and a value, such as `color: \"blue\"`. "],
+  "questions": [
+    {"q": "In `let pet = {name: \"Milo\"};`, what is the object’s property name?", "options": ["Milo", "pet", "name", "let"], "answer": 2, "explain": "`name` is the property name, and `Milo` is its value."},
+    {"q": "In `let book = {title: \"Stars\"};`, what value does `book.title` have?", "options": ["title", "book", "undefined", "Stars"], "answer": 3, "explain": "The `title` property of `book` has the value `Stars`."},
+    {"q": "Which code creates an object with a `score` property set to 10?", "options": ["let game = {score: 10};", "let game = score: 10;", "let game = [score, 10];", "let game = (score = 10);"], "answer": 0, "explain": "Curly braces with a property name and value create an object."},
+    {"q": "Given `let car = {color: \"red\"};`, which line changes the color to blue?", "options": ["car.color == \"blue\";", "car.color = \"blue\";", "car = color: \"blue\";", "car.color: \"blue\";"], "answer": 1, "explain": "The assignment updates the value of the `color` property."},
+    {"q": "In `let user = {name: \"Ava\", age: 12};`, how many properties does `user` have?", "options": ["One", "Three", "Two", "Zero"], "answer": 2, "explain": "The object has the two properties `name` and `age`."},
+    {"q": "Given `let lamp = {on: true};`, what does `lamp.on` evaluate to?", "options": ["false", "\"on\"", "undefined", "true"], "answer": 3, "explain": "The value stored in the `on` property is `true`."},
+    {"q": "In JavaScript, what does `person[\"name\"]` access?", "options": ["The property named `name`", "A property named `person`", "The first property in the object", "A new object"], "answer": 0, "explain": "Square brackets with a string access the property with that name."},
+    {"q": "Given `let dog = {name: \"Pip\"};`, what is the value of `dog.age` before an `age` property is added?", "options": ["0", "undefined", "null", "false"], "answer": 1, "explain": "Reading a property that is not present returns `undefined` in JavaScript."},
+    {"q": "Which value is stored in the `ready` property here: `let task = {ready: false};`?", "options": ["task", "ready", "false", "true"], "answer": 2, "explain": "The value written after the colon is stored in the property."},
+    {"q": "Given `let box = {size: 5};`, which expression reads the value of `size`?", "options": ["box:size", "size.box", "box(size)", "box.size"], "answer": 3, "explain": "Dot notation reads a property by writing the object name, a dot, and the property name."},
+    {"q": "Which object has a property named `city` with the string value `Lima`?", "options": ["{city: \"Lima\"}", "{Lima: \"city\"}", "[city, \"Lima\"]", "city = {\"Lima\"}"], "answer": 0, "explain": "In this object, `city` is the property name and `Lima` is its string value."},
+    {"q": "Given `let player = {points: 4}; player.points = 7;`, what is `player.points` afterward?", "options": ["4", "7", "points", "undefined"], "answer": 1, "explain": "The assignment replaces the old value with `7`."}
+  ]
+}

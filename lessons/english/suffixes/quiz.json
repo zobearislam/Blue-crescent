@@ -1,0 +1,18 @@
+{
+  "title": "Suffixes",
+  "info": ["A suffix is a group of letters added to the end of a word.", "Suffixes can change a word’s meaning or its part of speech."],
+  "questions": [
+    {"q": "Which suffix turns “kind” into the noun “kindness”?", "options": ["-ful", "-ness", "-less", "-ly"], "answer": 1, "explain": "Adding “-ness” to “kind” makes the noun “kindness”."},
+    {"q": "What does the suffix “-ful” mean in “hopeful”?", "options": ["Without hope", "Full of hope", "A person who hopes", "The act of hoping"], "answer": 1, "explain": "“Hopeful” means full of hope."},
+    {"q": "Which word is made by adding “-er” to “teach”?", "options": ["Teaching", "Teachful", "Teacher", "Teachless"], "answer": 2, "explain": "Adding “-er” to “teach” makes “teacher,” a person who teaches."},
+    {"q": "Which suffix turns “quick” into the adverb “quickly”?", "options": ["-ly", "-ness", "-ment", "-er"], "answer": 0, "explain": "The suffix “-ly” changes “quick” into the adverb “quickly”."},
+    {"q": "Which suffix means “without” in the word “careless”?", "options": ["-ful", "-er", "-less", "-ly"], "answer": 2, "explain": "“Careless” means without care."},
+    {"q": "What word do you get by adding “-able” to “read”?", "options": ["Reader", "Readable", "Reading", "Readless"], "answer": 1, "explain": "Adding “-able” to “read” makes “readable,” meaning able to be read."},
+    {"q": "Which suffix makes “enjoy” into the noun “enjoyment”?", "options": ["-ful", "-ly", "-er", "-ment"], "answer": 3, "explain": "The suffix “-ment” makes the noun “enjoyment” from “enjoy”."},
+    {"q": "Which word contains the suffix “-ist”?", "options": ["Artist", "Artful", "Artwork", "Artless"], "answer": 0, "explain": "“Artist” ends with the suffix “-ist,” which can name a person who practices an activity."},
+    {"q": "Which spelling correctly adds “-ing” to “run”?", "options": ["Runing", "Runned", "Running", "Runly"], "answer": 2, "explain": "The final consonant is doubled before “-ing,” making “running”."},
+    {"q": "Which suffix means “full of” in “helpful”?", "options": ["-less", "-ful", "-ment", "-ist"], "answer": 1, "explain": "“Helpful” means full of help or giving help."},
+    {"q": "Which word has the suffix “-less”?", "options": ["Fearless", "Fearful", "Fearfully", "Fearer"], "answer": 0, "explain": "“Fearless” ends with “-less” and means without fear."},
+    {"q": "In “darkness,” what is the base word before the suffix?", "options": ["Darkness", "-ness", "Dark", "Darker"], "answer": 2, "explain": "“Dark” is the base word, and “-ness” is the suffix."}
+  ]
+}

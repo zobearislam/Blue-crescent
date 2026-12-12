@@ -1,0 +1,18 @@
+{
+  "title": "Context Clues",
+  "info": ["Context clues are words or details around an unfamiliar word that help you work out its meaning.", "Look for examples, contrasts, and explanations in the sentence or nearby sentences."],
+  "questions": [
+    {"q": "Mia felt famished after the long hike, so she ate two sandwiches. What does “famished” mean?", "options": ["Very hungry", "Sleepy", "Angry", "Excited"], "answer": 0, "explain": "Eating two sandwiches after a hike suggests Mia was very hungry."},
+    {"q": "The path was narrow, with room for only one person to walk at a time. What does “narrow” mean?", "options": ["Very long", "Not wide", "Hard to find", "Newly built"], "answer": 1, "explain": "A path that fits only one person at a time is not wide."},
+    {"q": "Unlike her usually quiet brother, Ava was talkative at dinner and told many stories. What does “talkative” mean?", "options": ["Shy", "Tired", "Fond of talking", "Good at cooking"], "answer": 2, "explain": "Ava told many stories, so she was fond of talking."},
+    {"q": "The glass vase was fragile, so Dad wrapped it carefully to stop it from breaking. What does “fragile” mean?", "options": ["Heavy", "Colorful", "Expensive", "Easily broken"], "answer": 3, "explain": "Dad wrapped the vase to keep it from breaking, so it is easily broken."},
+    {"q": "The desert was arid; it had very little rain, and few plants could grow there. What does “arid” mean?", "options": ["Very dry", "Very cold", "Full of trees", "Close to the sea"], "answer": 0, "explain": "The sentence says the desert had very little rain, so it was very dry."},
+    {"q": "The puppy was timid, hiding behind the chair when visitors came in. What does “timid” mean?", "options": ["Playful", "Shy or fearful", "Hungry", "Noisy"], "answer": 1, "explain": "Hiding from visitors suggests the puppy was shy or fearful."},
+    {"q": "The twins look identical; even their teacher sometimes mixes up their names. What does “identical” mean?", "options": ["Much taller", "Very different", "Exactly alike", "Easy to recognize"], "answer": 2, "explain": "The teacher mixes them up because they look exactly alike."},
+    {"q": "We had to postpone the picnic because of the storm, so we moved it to Saturday. What does “postpone” mean?", "options": ["Cancel forever", "Prepare early", "Make larger", "Delay until later"], "answer": 3, "explain": "Moving the picnic to Saturday means delaying it until later."},
+    {"q": "The directions were vague, so we were unsure which street to take. What does “vague” mean?", "options": ["Not clear", "Very short", "Easy to follow", "Written in red"], "answer": 0, "explain": "The directions left them unsure, so they were not clear."},
+    {"q": "Nora was reluctant to speak in front of the class, but she agreed after her friend encouraged her. What does “reluctant” mean?", "options": ["Eager", "Unwilling or hesitant", "Proud", "Ready to leave"], "answer": 1, "explain": "Nora needed encouragement before agreeing, so she was hesitant."},
+    {"q": "The coach praised Leo for his diligent practice; he had worked on the skill every day. What does “diligent” mean?", "options": ["Careless", "Lucky", "Hardworking and careful", "Naturally talented"], "answer": 2, "explain": "Practicing every day shows that Leo worked hard and carefully."},
+    {"q": "The road was slippery after the rain, and our shoes slid across its wet surface. What does “slippery” mean?", "options": ["Covered in dust", "Too narrow to walk on", "Filled with holes", "Hard to stand or walk on without sliding"], "answer": 3, "explain": "The shoes slid on the wet road, so it was hard to walk on without sliding."}
+  ]
+}

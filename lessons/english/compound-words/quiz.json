@@ -1,0 +1,18 @@
+{
+  "title": "Compound Words",
+  "info": ["A compound word is made by joining two smaller words to create a word with its own meaning.", "Compound words can be written as one word, as two words, or with a hyphen."],
+  "questions": [
+    {"q": "Which word is a compound word?", "options": ["garden", "sunflower", "yellow", "quickly"], "answer": 1, "explain": "Sunflower joins sun and flower to name a kind of plant."},
+    {"q": "Which two smaller words make the word toothbrush?", "options": ["tooth and brush", "too and throb", "tooth and hush", "top and brush"], "answer": 0, "explain": "Toothbrush is formed from tooth and brush."},
+    {"q": "Which is a compound word written as two separate words?", "options": ["raincoat", "notebook", "ice cream", "sunlight"], "answer": 2, "explain": "Ice cream is a compound written as two separate words."},
+    {"q": "Which word is made from rain and bow?", "options": ["rainfall", "rainbow", "raincoat", "rainstorm"], "answer": 1, "explain": "Rainbow joins rain and bow."},
+    {"q": "Which word is not a compound word?", "options": ["bedroom", "football", "cupcake", "window"], "answer": 3, "explain": "Window is not formed by joining two smaller words in modern English."},
+    {"q": "What does the word snowman name?", "options": ["A man who sells snow", "A tool for moving snow", "A figure made from snow", "A cold day"], "answer": 2, "explain": "Snowman joins snow and man to name a figure made from snow."},
+    {"q": "Which compound word is usually written with a hyphen?", "options": ["well-known", "toothbrush", "bedroom", "playground"], "answer": 0, "explain": "Well-known is commonly written as a hyphenated compound."},
+    {"q": "Which two words make the compound word notebook?", "options": ["note and book", "no and table", "net and book", "note and look"], "answer": 0, "explain": "Notebook joins note and book."},
+    {"q": "Which word means a room where you sleep?", "options": ["bathroom", "bedroom", "classroom", "playroom"], "answer": 1, "explain": "Bedroom joins bed and room and names a room for sleeping."},
+    {"q": "Which pair makes the compound word lunchtime?", "options": ["lunch and time", "launch and team", "lunch and lime", "land and time"], "answer": 0, "explain": "Lunchtime joins lunch and time."},
+    {"q": "Which is a compound word written as one word?", "options": ["high school", "mother-in-law", "raincoat", "ice cream"], "answer": 2, "explain": "Raincoat joins rain and coat into one word."},
+    {"q": "In the compound word playground, what does play mean?", "options": ["A place to sleep", "An activity for fun", "A type of ground", "A kind of food"], "answer": 1, "explain": "Playground joins play and ground and names a place where people play."}
+  ]
+}

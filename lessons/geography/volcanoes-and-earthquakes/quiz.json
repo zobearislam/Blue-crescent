@@ -1,0 +1,18 @@
+{
+  "title": "Volcanoes and Earthquakes",
+  "info": ["Volcanoes form when melted rock, called magma, reaches Earth’s surface as lava.", "Earthquakes happen when rocks suddenly move along cracks in Earth’s crust, releasing energy as shaking."],
+  "questions": [
+    {"q": "What is molten rock called while it is beneath Earth’s surface?", "options": ["Ash", "Lava", "Magma", "Steam"], "answer": 2, "explain": "Molten rock beneath Earth’s surface is called magma."},
+    {"q": "What is magma called after it reaches Earth’s surface?", "options": ["Lava", "Mantle", "Crust", "Ash"], "answer": 0, "explain": "Magma is called lava once it reaches the surface."},
+    {"q": "Which layer of Earth do people live on?", "options": ["The inner core", "The outer core", "The mantle", "The crust"], "answer": 3, "explain": "People live on Earth’s outer layer, the crust."},
+    {"q": "What is the place underground where an earthquake begins called?", "options": ["The crater", "The focus", "The delta", "The vent"], "answer": 1, "explain": "An earthquake begins at a point underground called its focus."},
+    {"q": "What is the point on Earth’s surface directly above an earthquake’s focus called?", "options": ["The epicenter", "The fault line", "The crater", "The mantle"], "answer": 0, "explain": "The epicenter is the surface point directly above an earthquake’s focus."},
+    {"q": "What is a crack in Earth’s crust where rocks can move called?", "options": ["A river basin", "A volcanic cone", "A fault", "A glacier"], "answer": 2, "explain": "A fault is a crack or zone in Earth’s crust where rocks can move."},
+    {"q": "Which instrument records ground shaking during an earthquake?", "options": ["A thermometer", "A compass", "A rain gauge", "A seismograph"], "answer": 3, "explain": "A seismograph records movements of the ground."},
+    {"q": "What is the opening at the top of many volcanoes called?", "options": ["A delta", "A crater", "A trench", "A valley"], "answer": 1, "explain": "The bowl-shaped opening at the top of many volcanoes is called a crater."},
+    {"q": "Which material can a volcano send into the air during an eruption?", "options": ["Volcanic ash", "Sea salt", "Snow", "Soil from a river"], "answer": 0, "explain": "An eruption can send tiny pieces of volcanic rock and glass, called ash, into the air."},
+    {"q": "What is a large sea wave caused by an underwater earthquake sometimes called?", "options": ["A tide", "A current", "A tsunami", "A whirlpool"], "answer": 2, "explain": "An underwater earthquake can displace seawater and create a tsunami."},
+    {"q": "Where do many earthquakes and volcanoes occur?", "options": ["Only in deserts", "Only at the North Pole", "Only in the middle of continents", "Near the edges of tectonic plates"], "answer": 3, "explain": "Many earthquakes and volcanoes occur where tectonic plates meet or interact."},
+    {"q": "Which action is generally safest during strong earthquake shaking indoors?", "options": ["Run toward a window", "Drop, cover, and hold on", "Use an elevator", "Stand beside a tall bookcase"], "answer": 1, "explain": "Dropping, taking cover under sturdy furniture, and holding on helps protect you from falling objects."}
+  ]
+}

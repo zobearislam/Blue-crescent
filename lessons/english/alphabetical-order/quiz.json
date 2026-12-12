@@ -1,0 +1,18 @@
+{
+  "title": "Alphabetical Order",
+  "info": ["Alphabetical order arranges words by the order of their letters in the alphabet.", "If two words start with the same letters, compare the next letters to decide which comes first."],
+  "questions": [
+    {"q": "Which list is in alphabetical order?", "options": ["banana, apple, cherry", "apple, banana, cherry", "cherry, banana, apple", "apple, cherry, banana"], "answer": 1, "explain": "Apple starts with A, banana with B, and cherry with C."},
+    {"q": "Which list puts these words in alphabetical order: cat, car, cap?", "options": ["car, cap, cat", "cat, cap, car", "cap, car, cat", "cap, cat, car"], "answer": 2, "explain": "The first two letters are the same, and P comes before R, which comes before T."},
+    {"q": "Which word comes first in alphabetical order: dog, door, doll?", "options": ["door", "doll", "dog", "They come in the same place"], "answer": 2, "explain": "The words begin with D and O, and G comes before L and O."},
+    {"q": "Which list is in alphabetical order?", "options": ["fish, fan, fun", "fun, fish, fan", "fan, fun, fish", "fan, fish, fun"], "answer": 3, "explain": "Fan comes before fish because A comes before I, and fish comes before fun because I comes before U."},
+    {"q": "Which word comes between ant and bat in alphabetical order?", "options": ["ape", "bee", "zoo", "all"], "answer": 0, "explain": "Ant comes first, ape comes next, and bat comes after both."},
+    {"q": "Which list is in alphabetical order?", "options": ["blue, black, brown", "brown, blue, black", "black, blue, brown", "black, brown, blue"], "answer": 2, "explain": "Black comes before blue, and blue comes before brown."},
+    {"q": "Which word comes last in alphabetical order: kite, king, kind?", "options": ["kind", "king", "They all come last", "kite"], "answer": 3, "explain": "Kind and king come before kite because N comes before T."},
+    {"q": "Which list puts these words in alphabetical order: sun, sock, sand?", "options": ["sock, sand, sun", "sand, sock, sun", "sun, sand, sock", "sand, sun, sock"], "answer": 1, "explain": "Sand comes before sock because A comes before O, and sock comes before sun because O comes before U."},
+    {"q": "Which word comes first in alphabetical order: grape, grass, great?", "options": ["grass", "great", "grape", "They come in the same place"], "answer": 2, "explain": "After the shared letters G and R, A comes before E and S."},
+    {"q": "Which list is in alphabetical order?", "options": ["chair, chalk, chain", "chalk, chair, chain", "chain, chair, chalk", "chair, chain, chalk"], "answer": 2, "explain": "Chain comes before chair because N comes before R, and both come before chalk because I comes before L."},
+    {"q": "Which word comes between map and may in alphabetical order?", "options": ["mat", "man", "mix", "all"], "answer": 0, "explain": "Map comes first, mat comes next, and may comes last."},
+    {"q": "Which list is in alphabetical order?", "options": ["rain, rabbit, raise", "raise, rain, rabbit", "rabbit, raise, rain", "rabbit, rain, raise"], "answer": 3, "explain": "Rabbit comes first, and rain comes before raise because N comes before S."}
+  ]
+}

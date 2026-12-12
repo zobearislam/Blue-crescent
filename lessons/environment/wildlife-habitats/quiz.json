@@ -1,0 +1,18 @@
+{
+  "title": "Wildlife and Habitats",
+  "info": ["A habitat is the natural place where a plant or animal lives and gets what it needs to survive.", "Different species depend on one another and on their habitat for food, water, shelter, and space."],
+  "questions": [
+    {"q": "Which habitat is known for having very little rainfall?", "options": ["Rainforest", "Desert", "Wetland", "Coral reef"], "answer": 1, "explain": "Deserts receive very little rainfall compared with most other habitats."},
+    {"q": "What do plants use sunlight to make?", "options": ["Soil", "Rocks", "Food", "Rain"], "answer": 2, "explain": "Plants use sunlight to make food through a process called photosynthesis."},
+    {"q": "Which animal is adapted to living in a cold Arctic habitat?", "options": ["Polar bear", "Camel", "Toucan", "Frog"], "answer": 0, "explain": "Polar bears have thick fur and body fat that help them stay warm in the Arctic."},
+    {"q": "What is a food chain?", "options": ["A list of animals that live in one place", "A path showing how energy passes between living things", "A map of a habitat", "A group of plants of the same kind"], "answer": 1, "explain": "A food chain shows how energy passes from one living thing to another through feeding."},
+    {"q": "Which habitat is mostly covered by trees and receives heavy rainfall?", "options": ["Desert", "Grassland", "Tundra", "Tropical rainforest"], "answer": 3, "explain": "Tropical rainforests are warm, tree-filled habitats with heavy rainfall."},
+    {"q": "What is an adaptation?", "options": ["A feature that helps a living thing survive in its habitat", "A place where an animal sleeps", "A kind of weather", "A change in the seasons"], "answer": 0, "explain": "An adaptation is a feature or behavior that helps an organism survive in its environment."},
+    {"q": "Which animal is a herbivore?", "options": ["Lion", "Eagle", "Rabbit", "Shark"], "answer": 2, "explain": "A rabbit is a herbivore because it eats plants."},
+    {"q": "What can happen when a habitat is destroyed?", "options": ["All species become larger", "Animals may lose food and shelter", "The habitat gains more water", "Plants stop needing sunlight"], "answer": 1, "explain": "Habitat destruction can remove the food and shelter that animals need."},
+    {"q": "Which habitat is made up of shallow water and water-loving plants?", "options": ["Wetland", "Mountain peak", "Desert", "Open ocean"], "answer": 0, "explain": "Wetlands have water-saturated ground and often support water-loving plants."},
+    {"q": "What is biodiversity?", "options": ["The amount of rainfall in a place", "The number of rocks in a habitat", "The variety of living things in an area", "The movement of water through soil"], "answer": 2, "explain": "Biodiversity means the variety of living organisms in a place."},
+    {"q": "Which action can help protect wildlife habitats?", "options": ["Leaving litter in a forest", "Cutting down every tree", "Draining a wetland", "Creating a protected nature area"], "answer": 3, "explain": "Protected nature areas help keep habitats safe for wildlife."},
+    {"q": "In a food chain, what is the main source of energy for most ecosystems?", "options": ["The Moon", "The Sun", "The soil", "The wind"], "answer": 1, "explain": "The Sun provides energy that plants capture and pass through many food chains."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Home and Rooms",
+  "info": ["German nouns begin with a capital letter and have a grammatical gender: der, die, or das.", "A home can be called ein Haus (a house) or eine Wohnung (an apartment)."],
+  "questions": [
+    {"q": "What does das Haus mean?", "options": ["the room", "the house", "the kitchen", "the apartment"], "answer": 1, "explain": "Das Haus means “the house.”"},
+    {"q": "What does die Küche mean?", "options": ["the bathroom", "the bedroom", "the kitchen", "the living room"], "answer": 2, "explain": "Die Küche means “the kitchen.”"},
+    {"q": "Which German word means “the bedroom”?", "options": ["das Schlafzimmer", "das Badezimmer", "das Wohnzimmer", "das Fenster"], "answer": 0, "explain": "Das Schlafzimmer means “the bedroom.”"},
+    {"q": "What does die Tür mean?", "options": ["the chair", "the bed", "the table", "the door"], "answer": 3, "explain": "Die Tür means “the door.”"},
+    {"q": "Which German word means “the window”?", "options": ["der Tisch", "das Fenster", "der Stuhl", "das Zimmer"], "answer": 1, "explain": "Das Fenster means “the window.”"},
+    {"q": "What does das Badezimmer mean?", "options": ["the kitchen", "the living room", "the bathroom", "the bedroom"], "answer": 2, "explain": "Das Badezimmer means “the bathroom.”"},
+    {"q": "Which German word means “the table”?", "options": ["der Tisch", "das Bett", "die Tür", "das Haus"], "answer": 0, "explain": "Der Tisch means “the table.”"},
+    {"q": "What does der Stuhl mean?", "options": ["the window", "the room", "the bed", "the chair"], "answer": 3, "explain": "Der Stuhl means “the chair.”"},
+    {"q": "Which German word means “the living room”?", "options": ["die Küche", "das Wohnzimmer", "das Schlafzimmer", "die Wohnung"], "answer": 1, "explain": "Das Wohnzimmer means “the living room.”"},
+    {"q": "What does das Bett mean?", "options": ["the table", "the chair", "the bed", "the door"], "answer": 2, "explain": "Das Bett means “the bed.”"},
+    {"q": "Which German word means “the apartment”?", "options": ["die Wohnung", "das Haus", "das Zimmer", "das Fenster"], "answer": 0, "explain": "Die Wohnung means “the apartment.”"},
+    {"q": "What does das Zimmer mean?", "options": ["the kitchen", "the bathroom", "the house", "the room"], "answer": 3, "explain": "Das Zimmer means “the room.”"}
+  ]
+}

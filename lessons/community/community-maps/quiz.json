@@ -1,0 +1,18 @@
+{
+  "title": "Maps of Our Community",
+  "info": ["A map is a drawing that shows places and how they are arranged. A map key explains what the symbols on a map mean.", "A compass rose shows directions, and a scale helps compare map distances with real distances. Maps can help people find places in their community. "],
+  "questions": [
+    {"q": "What does a map show?", "options": ["How places are arranged", "How people sound", "What the weather will be next year", "How old a building is"], "answer": 0, "explain": "A map shows places and where they are in relation to one another."},
+    {"q": "What does a map key explain?", "options": ["The map's age", "The meaning of map symbols", "The names of mapmakers", "The direction of the wind"], "answer": 1, "explain": "A map key tells you what the symbols on a map represent."},
+    {"q": "What does a compass rose show?", "options": ["Street names", "Building heights", "Directions", "Population sizes"], "answer": 2, "explain": "A compass rose shows directions such as north, south, east, and west."},
+    {"q": "Which direction is usually at the top of a standard map?", "options": ["South", "East", "West", "North"], "answer": 3, "explain": "On most maps, north is shown at the top."},
+    {"q": "On a map, what might a small picture of a tree represent?", "options": ["A park or wooded area", "A bus stop", "A hospital", "A river"], "answer": 0, "explain": "A tree symbol can mark a park or an area with many trees."},
+    {"q": "What does a map scale help you do?", "options": ["Find the map's title", "Compare map distances with real distances", "Identify every symbol", "Choose a direction"], "answer": 1, "explain": "A scale shows how distances on the map compare with distances in real life."},
+    {"q": "A library is west of a school. In which direction should you travel from the school to reach the library?", "options": ["North", "East", "West", "South"], "answer": 2, "explain": "The library is west of the school, so travel west from the school."},
+    {"q": "Which map would be most useful for finding streets and buildings in a town?", "options": ["A map of ocean currents", "A map of mountain ranges", "A map of world climates", "A town street map"], "answer": 3, "explain": "A town street map shows local streets and places."},
+    {"q": "What does a blue line often represent on a map?", "options": ["A river or stream", "A road", "A school boundary", "A walking trail"], "answer": 0, "explain": "Blue lines commonly represent rivers or streams on maps."},
+    {"q": "Why might someone use a map of their community?", "options": ["To learn a song", "To find a nearby clinic", "To measure their height", "To check a plant's age"], "answer": 1, "explain": "A community map can help someone locate a nearby clinic."},
+    {"q": "If a map shows a bus symbol beside a street, what does it most likely mark?", "options": ["A playground", "A river crossing", "A bus stop", "A grocery store"], "answer": 2, "explain": "A bus symbol beside a street can mark a bus stop."},
+    {"q": "What should you check first to understand an unfamiliar symbol on a map?", "options": ["The compass rose", "The map scale", "The map border", "The map key"], "answer": 3, "explain": "The map key explains what the map's symbols mean."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Body Parts",
+  "info": ["In French, body-part words often have a different grammatical gender from English words.", "For example, “la tête” means “the head,” and “le nez” means “the nose.”"],
+  "questions": [
+    {"q": "How do you say “the head” in French?", "options": ["le pied", "la tête", "la main", "le bras"], "answer": 1, "explain": "“La tête” is French for “the head.”"},
+    {"q": "Which French word means “the eye”?", "options": ["la bouche", "le nez", "l’œil", "l’oreille"], "answer": 2, "explain": "“L’œil” means “the eye.”"},
+    {"q": "How do you say “the nose” in French?", "options": ["le nez", "le genou", "le doigt", "le dos"], "answer": 0, "explain": "“Le nez” is French for “the nose.”"},
+    {"q": "Which French word means “the mouth”?", "options": ["la jambe", "la main", "le bras", "la bouche"], "answer": 3, "explain": "“La bouche” means “the mouth.”"},
+    {"q": "How do you say “the hand” in French?", "options": ["le pied", "la main", "la tête", "le cou"], "answer": 1, "explain": "“La main” is French for “the hand.”"},
+    {"q": "Which French word means “the foot”?", "options": ["le bras", "le doigt", "le pied", "le genou"], "answer": 2, "explain": "“Le pied” means “the foot.”"},
+    {"q": "How do you say “the arm” in French?", "options": ["le bras", "la jambe", "le dos", "le nez"], "answer": 0, "explain": "“Le bras” is French for “the arm.”"},
+    {"q": "Which French word means “the leg”?", "options": ["la main", "le cou", "l’œil", "la jambe"], "answer": 3, "explain": "“La jambe” means “the leg.”"},
+    {"q": "How do you say “the ear” in French?", "options": ["la bouche", "l’oreille", "le pied", "le doigt"], "answer": 1, "explain": "“L’oreille” is French for “the ear.”"},
+    {"q": "Which French word means “the finger”?", "options": ["le genou", "le bras", "le doigt", "la tête"], "answer": 2, "explain": "“Le doigt” means “the finger.”"},
+    {"q": "How do you say “the knee” in French?", "options": ["le genou", "le dos", "le nez", "le cou"], "answer": 0, "explain": "“Le genou” is French for “the knee.”"},
+    {"q": "Which French word means “hair” on a person’s head?", "options": ["les oreilles", "les mains", "les jambes", "les cheveux"], "answer": 3, "explain": "“Les cheveux” means the hair on a person’s head."}
+  ]
+}
