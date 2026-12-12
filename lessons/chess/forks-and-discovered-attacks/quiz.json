@@ -1,0 +1,18 @@
+{
+  "title": "Forks and Discovered Attacks",
+  "info": ["A fork attacks two or more enemy pieces at the same time.", "A discovered attack happens when one piece moves and reveals an attack from a piece behind it."],
+  "questions": [
+    {"q": "What makes a move a fork?", "options": ["It attacks two or more enemy pieces at once", "It moves a piece back to its starting square", "It protects two friendly pawns", "It puts the king in check without attacking anything else"], "answer": 0, "explain": "A fork attacks at least two enemy targets with one move."},
+    {"q": "Which piece can often fork pieces by jumping over other pieces?", "options": ["Rook", "Bishop", "Knight", "Queen"], "answer": 2, "explain": "A knight can jump over pieces and attack targets on different squares."},
+    {"q": "What happens in a discovered attack?", "options": ["A pawn promotes to a queen", "A piece moves and opens a line for a piece behind it", "A king moves two squares", "A rook captures a piece diagonally"], "answer": 1, "explain": "The moving piece uncovers an attack from a piece behind it."},
+    {"q": "Which pieces can make a discovered attack along a straight line?", "options": ["King and knight", "Pawn and knight", "King and pawn", "Rook, bishop, or queen"], "answer": 3, "explain": "Rooks, bishops, and queens can attack along lines that another piece may block."},
+    {"q": "A knight moves and reveals a rook attacking the enemy queen. What is this?", "options": ["A discovered attack", "Castling", "A stalemate", "Promotion"], "answer": 0, "explain": "The knight's move opens the rook's line of attack."},
+    {"q": "What is a discovered check?", "options": ["A check made only by a pawn", "A check that can never be blocked", "A move that reveals a line attack on the enemy king", "A move that puts your own king in check"], "answer": 2, "explain": "A discovered check occurs when a move uncovers an attack on the enemy king."},
+    {"q": "In a double check, how many pieces give check at the same time?", "options": ["One", "Two", "Three", "None"], "answer": 1, "explain": "A double check means two pieces are checking the king at once."},
+    {"q": "What is the only kind of move that can answer a double check?", "options": ["Capture a pawn", "Block one checking line", "Move a rook", "Move the king"], "answer": 3, "explain": "The king must move because one move cannot capture or block both checks."},
+    {"q": "A bishop moves and reveals a rook's attack on the enemy king. What has the bishop revealed?", "options": ["A discovered check", "A fork", "A stalemate", "A pin"], "answer": 0, "explain": "The bishop's move uncovers the rook's attack on the king."},
+    {"q": "A knight attacks the enemy king and a rook at the same time. What tactic is this?", "options": ["Castling", "A discovered attack", "A fork", "En passant"], "answer": 2, "explain": "The knight attacks two targets at once, so it is a fork."},
+    {"q": "Why can a fork be useful?", "options": ["It makes your pieces move faster", "The opponent may not be able to save every attacked piece", "It removes your own king from the board", "It stops the opponent from making any move"], "answer": 1, "explain": "When two targets are attacked, the opponent may be unable to protect both."},
+    {"q": "A piece moves out of a rook's way, and the rook attacks an enemy bishop. What was blocking the rook?", "options": ["The enemy king", "The rook itself", "An empty square", "The piece that moved"], "answer": 3, "explain": "The moved piece was on the line between the rook and the bishop."}
+  ]
+}

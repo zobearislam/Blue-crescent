@@ -1,0 +1,18 @@
+{
+  "title": "Citizenship",
+  "info": ["Citizenship is legal membership in a country, and each country has its own rules for becoming a citizen.", "Citizens may have rights and responsibilities, which can differ from one country to another."],
+  "questions": [
+    {"q": "What does citizenship mean?", "options": ["Being a legal member of a country", "Living in any house you choose", "Having a job in a town", "Belonging to a sports team"], "answer": 0, "explain": "Citizenship is a legal relationship between a person and a country."},
+    {"q": "Which is an example of taking part in community life?", "options": ["Ignoring local concerns", "Damaging public spaces", "Joining a community clean-up", "Stopping others from sharing ideas"], "answer": 2, "explain": "A community clean-up is one way people can help their local area."},
+    {"q": "What is a law?", "options": ["A personal preference", "A rule made and enforced by a government", "A suggestion from a friend", "A tradition followed by one family"], "answer": 1, "explain": "Laws are rules made and enforced by government."},
+    {"q": "Why do people pay taxes?", "options": ["To choose their neighbors", "To avoid following laws", "To replace all community volunteering", "To help fund public services"], "answer": 3, "explain": "Taxes help governments pay for services used by the public."},
+    {"q": "What is one way people can share their views with public officials?", "options": ["Write a respectful letter", "Damage a public building", "Spread a rumor", "Prevent others from speaking"], "answer": 0, "explain": "A respectful letter lets people explain their views to officials."},
+    {"q": "What does voting allow eligible citizens to do?", "options": ["Make every law by themselves", "Choose representatives or decide on public questions", "Ignore the results of elections", "Guarantee that everyone agrees"], "answer": 1, "explain": "Voting lets eligible citizens help choose representatives or decide certain public questions."},
+    {"q": "Which action shows respect for people with different opinions?", "options": ["Insulting them", "Refusing to listen", "Listening politely", "Forcing them to agree"], "answer": 2, "explain": "Listening politely shows respect even when people disagree."},
+    {"q": "What is a responsibility?", "options": ["A kind of election", "A public building", "A personal wish", "A duty or task a person is expected to do"], "answer": 3, "explain": "A responsibility is a duty or task someone is expected to carry out."},
+    {"q": "Which statement about citizenship rules is accurate?", "options": ["They are exactly the same in every country", "They can differ from one country to another", "They are decided by each school", "They never change"], "answer": 1, "explain": "Each country sets its own rules about citizenship."},
+    {"q": "What is a public service?", "options": ["A service provided for the community, such as a public library", "A private hobby done at home", "A rule made by a sports club", "A product sold only to one person"], "answer": 0, "explain": "A public library is an example of a service provided for the community."},
+    {"q": "Which action helps keep a shared public space welcoming?", "options": ["Leaving litter behind", "Breaking shared equipment", "Taking care of the space", "Blocking the entrance"], "answer": 2, "explain": "Taking care of a shared space helps everyone use it."},
+    {"q": "What is one purpose of an election?", "options": ["To make people have the same opinions", "To replace all laws", "To decide which citizens may have rights", "To let voters choose between candidates"], "answer": 3, "explain": "Elections give voters a chance to choose among candidates."}
+  ]
+}

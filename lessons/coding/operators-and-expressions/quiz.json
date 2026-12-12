@@ -1,0 +1,18 @@
+{
+  "title": "Operators and Expressions",
+  "info": ["An operator is a symbol or word that performs an action, such as adding or comparing values.", "An expression combines values and operators to produce a result."],
+  "questions": [
+    {"q": "What is the result of 8 + 5?", "options": ["12", "13", "14", "15"], "answer": 1, "explain": "Adding 5 to 8 gives 13."},
+    {"q": "What is the result of 4 × 3?", "options": ["7", "10", "12", "14"], "answer": 2, "explain": "Four groups of 3 make 12."},
+    {"q": "What is the result of 17 − 9?", "options": ["6", "7", "8", "9"], "answer": 2, "explain": "Subtracting 9 from 17 gives 8."},
+    {"q": "What is the result of 20 ÷ 5?", "options": ["2", "4", "5", "15"], "answer": 1, "explain": "Twenty divided into 5 equal groups gives 4 in each group."},
+    {"q": "In many programming languages, what is the result of 14 % 4, where % means the remainder after division?", "options": ["2", "3", "4", "3.5"], "answer": 0, "explain": "Four goes into 14 three times with 2 left over."},
+    {"q": "Using the usual rule that multiplication comes before addition, what is 2 + 3 × 4?", "options": ["20", "14", "24", "11"], "answer": 1, "explain": "First 3 × 4 is 12, then 2 + 12 is 14."},
+    {"q": "What is the result of (2 + 3) × 4?", "options": ["14", "18", "20", "24"], "answer": 2, "explain": "The parentheses give 5 first, and 5 × 4 is 20."},
+    {"q": "If x is 6, what is the value of x + 2?", "options": ["4", "6", "7", "8"], "answer": 3, "explain": "Replacing x with 6 gives 6 + 2, which is 8."},
+    {"q": "What does the comparison 7 > 4 mean, and what result does it give?", "options": ["7 is less than 4; true", "7 is greater than 4; true", "7 equals 4; false", "7 is greater than 4; false"], "answer": 1, "explain": "Seven is greater than four, so the comparison is true."},
+    {"q": "What result does the comparison 5 == 5 give in many programming languages?", "options": ["true", "false", "10", "an error"], "answer": 0, "explain": "The comparison checks whether the two values are equal, and they are."},
+    {"q": "If true AND false means both values must be true, what is the result of true AND false?", "options": ["true", "false", "0", "an error"], "answer": 1, "explain": "An AND expression is true only when both values are true."},
+    {"q": "If true OR false means at least one value must be true, what is the result of true OR false?", "options": ["false", "an error", "true", "neither true nor false"], "answer": 2, "explain": "An OR expression is true when at least one value is true."}
+  ]
+}

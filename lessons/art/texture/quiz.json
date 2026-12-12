@@ -1,0 +1,18 @@
+{
+  "title": "Texture",
+  "info": ["Texture is how a surface looks or feels, such as smooth, rough, soft, or bumpy.", "Artists can show real texture with materials or create the look of texture with lines, shapes, and shading."],
+  "questions": [
+    {"q": "What does texture describe in art?", "options": ["The size of an artwork", "How a surface looks or feels", "The name of an artist", "The time an artwork was made"], "answer": 1, "explain": "Texture describes the way a surface looks or feels."},
+    {"q": "Which surface feels rough?", "options": ["A polished mirror", "A smooth glass", "A piece of sandpaper", "A satin ribbon"], "answer": 2, "explain": "Sandpaper has a rough surface that you can feel."},
+    {"q": "What is real texture?", "options": ["A surface you can physically touch", "A shadow painted on a wall", "A color that looks bright", "A shape drawn on paper"], "answer": 0, "explain": "Real texture is part of a surface that can be physically felt."},
+    {"q": "How can an artist make a flat drawing look furry?", "options": ["Use only one straight line", "Leave the page blank", "Draw a smooth circle", "Add many short, soft-looking strokes"], "answer": 3, "explain": "Many short strokes can suggest the appearance of fur."},
+    {"q": "Which material is most likely to have a smooth texture?", "options": ["Tree bark", "A polished stone", "A rough brick", "A dried leaf"], "answer": 1, "explain": "A polished stone often has a smooth surface."},
+    {"q": "What is visual texture?", "options": ["A surface that is always soft", "A material used only for sculpture", "The look of texture in a flat image", "A pattern that cannot be seen"], "answer": 2, "explain": "Visual texture looks textured in an image but may feel flat."},
+    {"q": "Which tool could make raised lines in wet clay?", "options": ["A stylus pressed into the clay", "A paper clip used as a bookmark", "A lamp placed nearby", "A ruler held above the clay"], "answer": 0, "explain": "Pressing a stylus into wet clay can create lines you can feel."},
+    {"q": "Which word best describes the texture of velvet?", "options": ["Crumbly", "Sharp", "Bumpy", "Soft"], "answer": 3, "explain": "Velvet usually feels soft to the touch."},
+    {"q": "What can shading help an artist show?", "options": ["The sound of an object", "The look of bumps and hollows", "The weight of the paper", "The age of the viewer"], "answer": 1, "explain": "Shading can make bumps and hollows look visible in a flat image."},
+    {"q": "Which artwork method can create real texture on paper?", "options": ["Looking at the paper", "Naming the paper", "Gluing fabric onto the paper", "Measuring the paper"], "answer": 2, "explain": "Glued fabric adds a raised surface that can be felt."},
+    {"q": "What kind of texture might repeated small dots suggest in a drawing?", "options": ["A speckled surface", "A perfectly blank surface", "A loud sound", "A large empty space"], "answer": 0, "explain": "Repeated dots can make a surface look speckled."},
+    {"q": "Why might an artist use different textures in one artwork?", "options": ["To make every area look identical", "To remove all surface detail", "To hide every shape", "To create contrast and interest"], "answer": 3, "explain": "Different textures can contrast with one another and make an artwork more interesting."}
+  ]
+}
