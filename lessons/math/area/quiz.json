@@ -1,0 +1,18 @@
+{
+  "title": "Area",
+  "info": ["Area measures the amount of space inside a flat shape.", "Area is measured in square units, such as square centimetres or square metres."],
+  "questions": [
+    {"q": "What does area measure?", "options": ["The distance around a shape", "The space inside a flat shape", "The number of corners", "The length of one side"], "answer": 1, "explain": "Area tells us how much space is inside a flat shape."},
+    {"q": "A rectangle is 7 cm long and 4 cm wide. What is its area?", "options": ["28 cm²", "22 cm²", "11 cm²", "14 cm²"], "answer": 0, "explain": "The area of a rectangle is length times width, so 7 × 4 = 28 cm²."},
+    {"q": "A square has sides that are 5 m long. What is its area?", "options": ["10 m²", "20 m²", "25 m²", "30 m²"], "answer": 2, "explain": "The area of a square is side times side, so 5 × 5 = 25 m²."},
+    {"q": "A triangle has a base of 8 cm and a perpendicular height of 3 cm. What is its area?", "options": ["24 cm²", "11 cm²", "16 cm²", "12 cm²"], "answer": 3, "explain": "The area of a triangle is half its base times its height, so 8 × 3 ÷ 2 = 12 cm²."},
+    {"q": "A rectangle has an area of 36 cm² and a length of 9 cm. What is its width?", "options": ["3 cm", "4 cm", "6 cm", "9 cm"], "answer": 1, "explain": "The width is the area divided by the length, so 36 ÷ 9 = 4 cm."},
+    {"q": "What is the area of a rectangle that is 3 cm by 6 cm?", "options": ["18 cm²", "9 cm²", "18 cm", "12 cm²"], "answer": 0, "explain": "Multiply the side lengths to get 3 × 6 = 18 cm²."},
+    {"q": "A parallelogram has a base of 10 cm and a perpendicular height of 4 cm. What is its area?", "options": ["28 cm²", "14 cm²", "40 cm²", "20 cm²"], "answer": 2, "explain": "The area of a parallelogram is base times perpendicular height, so 10 × 4 = 40 cm²."},
+    {"q": "A square has an area of 49 cm². How long is each side?", "options": ["6 cm", "7 cm", "8 cm", "24.5 cm"], "answer": 1, "explain": "Since 7 × 7 = 49, each side is 7 cm long."},
+    {"q": "A triangle has a base of 10 m and a perpendicular height of 6 m. What is its area?", "options": ["60 m²", "16 m²", "20 m²", "30 m²"], "answer": 3, "explain": "The area is half of 10 × 6, which is 30 m²."},
+    {"q": "A rectangular carpet is 5 m long and 3 m wide. What area does it cover?", "options": ["15 m²", "8 m²", "15 m", "16 m²"], "answer": 0, "explain": "The carpet's area is 5 × 3 = 15 m²."},
+    {"q": "A rectangle has an area of 24 cm² and a width of 4 cm. What is its length?", "options": ["4 cm", "5 cm", "6 cm", "20 cm"], "answer": 2, "explain": "The length is 24 ÷ 4 = 6 cm."},
+    {"q": "How many square centimetres are in 1 square metre?", "options": ["100", "1,000", "100,000", "10,000"], "answer": 3, "explain": "One metre is 100 centimetres, so 1 m² equals 100 × 100 = 10,000 cm²."}
+  ]
+}

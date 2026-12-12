@@ -1,0 +1,18 @@
+{
+  "title": "Common Verbs",
+  "info": ["Japanese verbs often come at the end of a sentence.", "Many Japanese verbs have a plain form and a polite form, such as たべる (taberu) and たべます (tabemasu), both meaning “eat.”"],
+  "questions": [
+    {"q": "What does たべる (taberu) mean?", "options": ["to drink", "to eat", "to sleep", "to read"], "answer": 1, "explain": "たべる (taberu) means “to eat.”"},
+    {"q": "Which Japanese verb means “to drink”?", "options": ["のむ (nomu)", "みる (miru)", "いく (iku)", "かく (kaku)"], "answer": 0, "explain": "のむ (nomu) means “to drink.”"},
+    {"q": "What does いく (iku) mean?", "options": ["to buy", "to write", "to go", "to listen"], "answer": 2, "explain": "いく (iku) means “to go.”"},
+    {"q": "Which verb means “to read”?", "options": ["はなす (hanasu)", "ねる (neru)", "おきる (okiru)", "よむ (yomu)"], "answer": 3, "explain": "よむ (yomu) means “to read.”"},
+    {"q": "What does みる (miru) mean?", "options": ["to see or watch", "to speak", "to wake up", "to do"], "answer": 0, "explain": "みる (miru) means “to see” or “to watch.”"},
+    {"q": "Which Japanese verb means “to write”?", "options": ["きく (kiku)", "かく (kaku)", "かう (kau)", "のむ (nomu)"], "answer": 1, "explain": "かく (kaku) means “to write.”"},
+    {"q": "What does はなす (hanasu) mean?", "options": ["to sleep", "to go", "to speak", "to eat"], "answer": 2, "explain": "はなす (hanasu) means “to speak.”"},
+    {"q": "Which verb means “to sleep”?", "options": ["おきる (okiru)", "よむ (yomu)", "みる (miru)", "ねる (neru)"], "answer": 3, "explain": "ねる (neru) means “to sleep.”"},
+    {"q": "What does おきる (okiru) mean?", "options": ["to wake up", "to drink", "to buy", "to write"], "answer": 0, "explain": "おきる (okiru) means “to wake up.”"},
+    {"q": "Which Japanese verb means “to buy”?", "options": ["する (suru)", "かう (kau)", "いく (iku)", "きく (kiku)"], "answer": 1, "explain": "かう (kau) means “to buy.”"},
+    {"q": "What does する (suru) mean?", "options": ["to read", "to watch", "to do", "to sleep"], "answer": 2, "explain": "する (suru) means “to do.”"},
+    {"q": "Which verb can mean “to listen”?", "options": ["たべる (taberu)", "はなす (hanasu)", "かく (kaku)", "きく (kiku)"], "answer": 3, "explain": "きく (kiku) means “to listen.”"}
+  ]
+}

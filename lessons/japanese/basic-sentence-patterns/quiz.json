@@ -1,0 +1,18 @@
+{
+  "title": "Basic Sentence Patterns",
+  "info": ["In a basic Japanese sentence, the verb usually comes at the end.", "The particle は marks the topic, and を often marks the direct object."],
+  "questions": [
+    {"q": "How do you say “I am a student” in polite Japanese?", "options": ["私は学生です。", "私は学生をです。", "私が学生にです。", "学生は私をです。"], "answer": 0, "explain": "学生です means “am a student,” and は marks 私 as the topic."},
+    {"q": "How do you say “This is a book” in polite Japanese?", "options": ["これを本です。", "これは本です。", "これに本です。", "これが本をです。"], "answer": 1, "explain": "これは本です means “This is a book,” with は marking “this” as the topic."},
+    {"q": "How do you ask “Is this water?” in polite Japanese?", "options": ["これは水をです。", "これに水ですか。", "これは水ですか。", "これが水をですか。"], "answer": 2, "explain": "Adding か to これは水です makes it a polite question."},
+    {"q": "How do you say “I eat sushi” in polite Japanese?", "options": ["私はすしに食べます。", "私はすしが食べます。", "私は食べますすしを。", "私はすしを食べます。"], "answer": 3, "explain": "を marks すし as the thing being eaten, and 食べます comes at the end."},
+    {"q": "Which sentence says “I go to school,” using に for “to”?", "options": ["学校に行きます。", "学校を行きます。", "学校で行きます。", "学校が行きます。"], "answer": 0, "explain": "に marks 学校 as the destination of 行きます."},
+    {"q": "How do you say “I study Japanese at school” in polite Japanese?", "options": ["学校に日本語を勉強します。", "学校で日本語を勉強します。", "学校を日本語で勉強します。", "学校が日本語を勉強します。"], "answer": 1, "explain": "で marks 学校 as the place where the studying happens."},
+    {"q": "How do you say “There is a cat in the room”?", "options": ["部屋を猫がいます。", "部屋で猫があります。", "部屋に猫がいます。", "部屋は猫をいます。"], "answer": 2, "explain": "います is used for living things, and に marks where the cat is."},
+    {"q": "How do you say “There is a book on the desk”?", "options": ["机の上で本がいます。", "机の上を本があります。", "机の上は本をあります。", "机の上に本があります。"], "answer": 3, "explain": "あります is used for things, and に marks where the book is."},
+    {"q": "Which is the polite way to say “I am not a student”?", "options": ["私は学生ではありません。", "私は学生をありません。", "私は学生がではありません。", "私は学生にありません。"], "answer": 0, "explain": "ではありません is a polite negative form for です."},
+    {"q": "How do you say “This is not a cat” in polite Japanese?", "options": ["これは猫がではありません。", "これは猫ではありません。", "これは猫をありません。", "これは猫にではありません。"], "answer": 1, "explain": "これは猫ではありません means “This is not a cat.”"},
+    {"q": "How do you ask “What is this?” in polite Japanese?", "options": ["これは何をですか。", "これに何ですか。", "これは何ですか。", "これが何をですか。"], "answer": 2, "explain": "何 means “what,” and ですか makes the sentence a polite question."},
+    {"q": "How do you say “That mountain is high” in polite Japanese?", "options": ["あの山を高いです。", "あの山に高いです。", "あの山が高くです。", "あの山は高いです。"], "answer": 3, "explain": "は marks あの山 as the topic, and 高いです means “is high.”"}
+  ]
+}

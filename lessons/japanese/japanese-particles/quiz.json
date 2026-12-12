@@ -1,0 +1,18 @@
+{
+  "title": "Japanese Particles",
+  "info": ["Japanese particles are short words that show how other words work in a sentence.", "は marks the topic and is pronounced wa when used as a particle."],
+  "questions": [
+    {"q": "Choose the particle that completes: わたし___学生です。 (I am a student.)", "options": ["を", "は", "で", "に"], "answer": 1, "explain": "は marks わたし, or “I,” as the topic."},
+    {"q": "Choose the particle that completes: 庭に猫___います。 (There is a cat in the garden.)", "options": ["が", "の", "と", "を"], "answer": 0, "explain": "が marks the cat as the thing that exists."},
+    {"q": "Choose the particle that completes: パン___食べます。 (I eat bread.)", "options": ["へ", "で", "を", "が"], "answer": 2, "explain": "を marks パン as the thing being eaten."},
+    {"q": "Choose the particle that completes: 学校___勉強します。 (I study at school.)", "options": ["で", "に", "は", "の"], "answer": 0, "explain": "で marks the place where the studying happens."},
+    {"q": "Choose the particle that completes: 7時___起きます。 (I get up at seven o’clock.)", "options": ["を", "に", "と", "が"], "answer": 1, "explain": "に marks the specific time when something happens."},
+    {"q": "Choose the particle that completes: これは友だち___本です。 (This is my friend’s book.)", "options": ["へ", "から", "で", "の"], "answer": 3, "explain": "の connects 友だち and 本 to show that the book belongs to the friend."},
+    {"q": "In 友だちと映画を見ます (I watch a movie with a friend), what does と mean?", "options": ["at", "with", "from", "also"], "answer": 1, "explain": "と means “with” when it names someone who joins an activity."},
+    {"q": "In 私も行きます (I will go too), which particle means “also” or “too”?", "options": ["か", "を", "も", "に"], "answer": 2, "explain": "も adds the meaning “also” or “too.”"},
+    {"q": "Choose the particle that completes: どこ___行きますか。 (Where are you going?)", "options": ["へ", "の", "を", "で"], "answer": 0, "explain": "へ follows どこ in this sentence to mark the direction of travel."},
+    {"q": "Choose the particle that completes: 東京から大阪___行きます。 (I go from Tokyo to Osaka.)", "options": ["と", "まで", "が", "は"], "answer": 1, "explain": "まで marks the destination or endpoint, Osaka."},
+    {"q": "Choose the particle that completes: 9時___5時まで働きます。 (I work from nine to five.)", "options": ["から", "も", "へ", "を"], "answer": 0, "explain": "から marks the starting point in time, nine o’clock."},
+    {"q": "In これは本ですか (Is this a book?), which particle makes the sentence a question?", "options": ["が", "か", "で", "の"], "answer": 1, "explain": "か at the end of this sentence marks it as a question."}
+  ]
+}

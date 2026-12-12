@@ -1,0 +1,18 @@
+{
+  "title": "Symmetry",
+  "info": ["A shape has line symmetry if one half matches the other when folded along a line.", "A shape has rotational symmetry if it matches itself after a turn smaller than a full turn."],
+  "questions": [
+    {"q": "What is a line of symmetry?", "options": ["A line that divides a shape into two matching halves", "A line that makes a shape longer", "A line that joins two corners", "A line around the outside of a shape"], "answer": 0, "explain": "Folding along a line of symmetry makes the two halves match exactly."},
+    {"q": "How many lines of symmetry does a square have?", "options": ["2", "3", "4", "1"], "answer": 2, "explain": "A square has two lines through opposite sides and two diagonal lines of symmetry."},
+    {"q": "How many lines of symmetry does a non-square rectangle have?", "options": ["4", "2", "1", "0"], "answer": 1, "explain": "A non-square rectangle has one vertical and one horizontal line of symmetry."},
+    {"q": "How many lines of symmetry does an equilateral triangle have?", "options": ["1", "2", "3", "4"], "answer": 2, "explain": "Each line from a corner to the midpoint of the opposite side is a line of symmetry."},
+    {"q": "Which shape has no line of symmetry?", "options": ["A circle", "A square", "A scalene triangle", "An equilateral triangle"], "answer": 2, "explain": "A scalene triangle has three different side lengths and no line that divides it into matching halves."},
+    {"q": "How many lines of symmetry does a circle have?", "options": ["1", "2", "4", "Infinitely many"], "answer": 3, "explain": "Every line through the centre of a circle divides it into matching halves."},
+    {"q": "A regular pentagon has how many lines of symmetry?", "options": ["5", "4", "3", "2"], "answer": 0, "explain": "A regular pentagon has one line of symmetry for each of its five corners."},
+    {"q": "What is the order of rotational symmetry of a square?", "options": ["2", "3", "4", "1"], "answer": 2, "explain": "A square matches itself four times during one full turn, including its starting position."},
+    {"q": "A shape matches itself after a half-turn. What does this show?", "options": ["It has no symmetry", "It has rotational symmetry", "It must be a circle", "It has exactly one line of symmetry"], "answer": 1, "explain": "A half-turn is a turn of 180 degrees, so matching after it shows rotational symmetry."},
+    {"q": "A point is reflected across the x-axis. Where does (3, 2) move?", "options": ["(-3, 2)", "(2, 3)", "(3, -2)", "(-3, -2)"], "answer": 2, "explain": "Reflecting across the x-axis keeps the x-coordinate and changes the sign of the y-coordinate."},
+    {"q": "Which shape has rotational symmetry of order 2?", "options": ["A non-square rectangle", "A regular pentagon", "An equilateral triangle", "A non-equilateral isosceles triangle"], "answer": 0, "explain": "A non-square rectangle matches itself after a half-turn and has order 2."},
+    {"q": "Which statement about a regular hexagon is correct?", "options": ["It has exactly 2 lines of symmetry", "It has exactly 4 lines of symmetry", "It has 6 lines of symmetry", "It has no lines of symmetry"], "answer": 2, "explain": "A regular hexagon has six lines of symmetry, with one passing through each pair of opposite corners or side midpoints."}
+  ]
+}

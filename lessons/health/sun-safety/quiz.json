@@ -1,0 +1,18 @@
+{
+  "title": "Sun Safety",
+  "info": ["Ultraviolet (UV) rays from the sun can harm your skin and eyes, even on cloudy days.", "Shade, protective clothing, a wide-brimmed hat, sunglasses, and sunscreen can help protect you. "],
+  "questions": [
+    {"q": "What can UV rays do to your skin?", "options": ["Make it stronger", "Cause damage", "Keep it cool", "Stop it from aging"], "answer": 1, "explain": "UV rays can damage skin and may cause sunburn."},
+    {"q": "When should you use sun protection?", "options": ["Only when it is very hot", "Only at the beach", "On sunny days and cloudy days", "Only in the afternoon"], "answer": 2, "explain": "UV rays can reach your skin even when clouds cover the sun."},
+    {"q": "Which sunscreen is a good choice for everyday protection?", "options": ["Broad-spectrum sunscreen with SPF 30 or higher", "Sunscreen with no SPF label", "Sunscreen meant only for after sun exposure", "Any lotion that feels thick"], "answer": 0, "explain": "Broad-spectrum SPF 30 or higher sunscreen helps protect against both UVA and UVB rays."},
+    {"q": "How often should you reapply sunscreen when spending time outdoors?", "options": ["Once in the morning", "Every 30 minutes", "Only if your skin feels hot", "About every two hours"], "answer": 3, "explain": "Sunscreen should generally be reapplied about every two hours and after swimming or sweating."},
+    {"q": "Which hat gives good protection for your face, ears, and neck?", "options": ["A baseball cap worn backward", "A wide-brimmed hat", "A knitted cap", "A visor"], "answer": 1, "explain": "A wide brim can shade your face, ears, and neck."},
+    {"q": "What is a helpful way to protect your eyes from the sun?", "options": ["Look down at the ground", "Wear sunglasses that block UV rays", "Close your eyes outdoors", "Wear clear glasses"], "answer": 1, "explain": "Sunglasses that block UV rays help protect your eyes."},
+    {"q": "Which place usually offers the most protection from direct sunlight?", "options": ["Under a tree or shade shelter", "In the middle of a sunny field", "Beside a bright window", "On a sunlit pavement"], "answer": 0, "explain": "Shade reduces direct exposure to the sun, though some UV rays can still reach you."},
+    {"q": "What is a sunburn?", "options": ["A sign that your skin is getting healthier", "A skin injury caused by too much UV exposure", "A way to get more vitamin C", "A reaction that only happens in hot weather"], "answer": 1, "explain": "Sunburn is skin damage caused by too much UV exposure."},
+    {"q": "Which clothing choice can help protect your skin outdoors?", "options": ["A sleeveless shirt", "A thin mesh top", "A long-sleeved shirt that covers your skin", "No shirt"], "answer": 2, "explain": "Clothing that covers your skin helps reduce its exposure to UV rays."},
+    {"q": "When are UV rays often strongest during the day?", "options": ["Around midday", "Just before sunrise", "Late at night", "At midnight"], "answer": 0, "explain": "UV rays are often strongest around midday, so shade is especially helpful then."},
+    {"q": "What does a tan usually mean?", "options": ["Your skin has been protected from all UV rays", "Your skin has reacted to UV exposure", "Your skin cannot get sunburned", "Your body has made sunscreen"], "answer": 1, "explain": "A tan is a sign that your skin has reacted to UV exposure."},
+    {"q": "What should you do after swimming if you are still outdoors?", "options": ["Put on a warm sweater instead of sunscreen", "Wait until you feel sunburned", "Reapply sunscreen", "Use sunglasses as sunscreen"], "answer": 2, "explain": "Swimming can remove sunscreen, so reapply it before continuing outdoor activities."}
+  ]
+}

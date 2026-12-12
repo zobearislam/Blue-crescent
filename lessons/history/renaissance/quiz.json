@@ -1,0 +1,18 @@
+{
+  "title": "The Renaissance",
+  "info": ["The Renaissance was a period of renewed interest in art, learning, and ideas from ancient Greece and Rome. It began in Italy in the 1300s and later spread to other parts of Europe.", "Renaissance artists used techniques such as perspective to make paintings look more lifelike. Scholars also studied subjects like history, science, and literature."],
+  "questions": [
+    {"q": "Where did the Renaissance begin?", "options": ["France", "Italy", "England", "Spain"], "answer": 1, "explain": "The Renaissance began in Italy, especially in cities such as Florence."},
+    {"q": "What does the word “Renaissance” mean?", "options": ["A great journey", "A new kingdom", "A rebirth", "A golden ship"], "answer": 2, "explain": "“Renaissance” means “rebirth” and refers to renewed interest in art and learning."},
+    {"q": "Which ancient cultures inspired many Renaissance scholars and artists?", "options": ["The Greeks and Romans", "The Vikings and Celts", "The Aztecs and Incas", "The Mongols and Huns"], "answer": 0, "explain": "Renaissance thinkers studied ideas and works from ancient Greece and Rome."},
+    {"q": "Which artist painted the Mona Lisa?", "options": ["Michelangelo", "Raphael", "Donatello", "Leonardo da Vinci"], "answer": 3, "explain": "Leonardo da Vinci painted the Mona Lisa."},
+    {"q": "What is perspective in art used to do?", "options": ["Make colors disappear", "Create the appearance of depth", "Show only one person", "Make a painting smaller"], "answer": 1, "explain": "Perspective helps artists make flat pictures look as if they have depth."},
+    {"q": "Who sculpted the statue of David in Florence?", "options": ["Leonardo da Vinci", "Raphael", "Michelangelo", "Jan van Eyck"], "answer": 2, "explain": "Michelangelo sculpted the famous marble statue of David."},
+    {"q": "What invention helped books become more widely available in Europe?", "options": ["The printing press", "The steam engine", "The telescope", "The compass"], "answer": 0, "explain": "The printing press made it possible to produce books more quickly and in larger numbers."},
+    {"q": "Who is often credited with developing a movable-type printing press in Europe?", "options": ["Galileo Galilei", "Nicolaus Copernicus", "Marco Polo", "Johannes Gutenberg"], "answer": 3, "explain": "Johannes Gutenberg is often credited with developing a movable-type printing press in Europe."},
+    {"q": "What did Renaissance humanists place special importance on studying?", "options": ["Only farming tools", "Human life, learning, and classical texts", "Only the lives of kings", "The construction of castles"], "answer": 1, "explain": "Humanists studied people and classical works to better understand human life and learning."},
+    {"q": "Which family became a powerful supporter of artists and scholars in Florence?", "options": ["The Tudor family", "The Habsburg family", "The Medici family", "The Bourbon family"], "answer": 2, "explain": "The Medici family used its wealth and influence to support artists and scholars in Florence."},
+    {"q": "Which Renaissance artist painted the ceiling of the Sistine Chapel?", "options": ["Michelangelo", "Leonardo da Vinci", "Donatello", "Titian"], "answer": 0, "explain": "Michelangelo painted the ceiling of the Sistine Chapel in Rome."},
+    {"q": "Which scientist argued that Earth moves around the Sun?", "options": ["Isaac Newton", "Andreas Vesalius", "Ptolemy", "Nicolaus Copernicus"], "answer": 3, "explain": "Nicolaus Copernicus argued that Earth and the other planets move around the Sun."}
+  ]
+}

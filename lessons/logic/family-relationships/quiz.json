@@ -1,0 +1,18 @@
+{
+  "title": "Family Relationships",
+  "info": ["A parent is a mother or father, and a sibling is a brother or sister.", "A grandparent is the parent of someone's parent; an aunt or uncle is the sibling of someone's parent."],
+  "questions": [
+    {"q": "Mia is Leo's sister. Leo is Ava's brother. What is Mia to Ava?", "options": ["Her aunt", "Her sister", "Her cousin", "Her mother"], "answer": 1, "explain": "Mia and Ava are both siblings of Leo, so Mia is Ava's sister."},
+    {"q": "Omar is Nina's father, and Nina is Ben's mother. What is Omar to Ben?", "options": ["His uncle", "His father", "His brother", "His grandfather"], "answer": 3, "explain": "Omar is the father of Ben's mother, so he is Ben's grandfather."},
+    {"q": "Ella is Max's mother, and Max is Zoe's father. What is Ella to Zoe?", "options": ["Her grandmother", "Her aunt", "Her sister", "Her cousin"], "answer": 0, "explain": "Ella is the mother of Zoe's father, so she is Zoe's grandmother."},
+    {"q": "Sam is Tara's brother, and Tara is Kai's mother. What is Sam to Kai?", "options": ["His grandfather", "His cousin", "His uncle", "His brother"], "answer": 2, "explain": "Sam is the brother of Kai's mother, so he is Kai's uncle."},
+    {"q": "Ana is Luis's daughter, and Luis is Rosa's son. What is Rosa to Ana?", "options": ["Her grandmother", "Her aunt", "Her sister", "Her mother"], "answer": 0, "explain": "Rosa is the mother of Ana's father, so she is Ana's grandmother."},
+    {"q": "Ivy is Noah's mother. Noah is Liam's brother. What is Ivy to Liam?", "options": ["His aunt", "His mother", "His grandmother", "His cousin"], "answer": 1, "explain": "Noah and Liam are brothers, so their mother Ivy is also Liam's mother."},
+    {"q": "Ben is Ava's father, and Ava is Cal's sister. What is Ben to Cal?", "options": ["His uncle", "His grandfather", "His father", "His brother"], "answer": 2, "explain": "Ava and Cal are siblings, so Ava's father Ben is also Cal's father."},
+    {"q": "Maya is Jo's daughter. Jo is Eli's sister. What is Maya to Eli?", "options": ["His niece", "His sister", "His cousin", "His grandmother"], "answer": 0, "explain": "Maya is the daughter of Eli's sister, so she is Eli's niece."},
+    {"q": "Finn is Grace's son, and Grace is Peter's daughter. What is Peter to Finn?", "options": ["His uncle", "His brother", "His father", "His grandfather"], "answer": 3, "explain": "Peter is the father of Finn's mother, so he is Finn's grandfather."},
+    {"q": "Rex and June are Pat's children. Rex is a boy. What is Rex to June?", "options": ["Her brother", "Her uncle", "Her father", "Her cousin"], "answer": 0, "explain": "Rex is a boy who shares a parent with June, so he is her brother."},
+    {"q": "Lily is Mark's mother, and Mark is Nia's brother. What is Lily to Nia?", "options": ["Her aunt", "Her mother", "Her grandmother", "Her cousin"], "answer": 1, "explain": "Mark and Nia are siblings, so their mother Lily is also Nia's mother."},
+    {"q": "Ava is Ben's daughter. Ben's sister is Dana, and Dana is Cal's mother. What are Ava and Cal to each other?", "options": ["Aunt and nephew", "Mother and son", "Sisters", "Cousins"], "answer": 3, "explain": "Their parents Ben and Dana are siblings, so Ava and Cal are cousins."}
+  ]
+}

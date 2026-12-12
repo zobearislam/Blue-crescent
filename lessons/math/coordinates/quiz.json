@@ -1,0 +1,18 @@
+{
+  "title": "Coordinates",
+  "info": ["A point on a grid is named by an ordered pair, written (x, y).", "Move along the x-axis first, then move along the y-axis to plot a point."],
+  "questions": [
+    {"q": "What is the x-coordinate in the point (4, 7)?", "options": ["7", "4", "11", "3"], "answer": 1, "explain": "The x-coordinate is the first number in an ordered pair."},
+    {"q": "Which point has x-coordinate 2 and y-coordinate 5?", "options": ["(5, 2)", "(2, 5)", "(2, 2)", "(5, 5)"], "answer": 1, "explain": "The x-coordinate comes first, so the point is (2, 5)."},
+    {"q": "In which quadrant is the point (3, 4)?", "options": ["Quadrant II", "Quadrant III", "Quadrant I", "Quadrant IV"], "answer": 2, "explain": "Both coordinates are positive, so the point is in Quadrant I."},
+    {"q": "Which point lies on the x-axis?", "options": ["(0, 6)", "(3, 0)", "(2, 5)", "(-1, 4)"], "answer": 1, "explain": "A point on the x-axis has a y-coordinate of 0."},
+    {"q": "What is the y-coordinate in (-2, 6)?", "options": ["-2", "8", "2", "6"], "answer": 3, "explain": "The y-coordinate is the second number in an ordered pair."},
+    {"q": "Starting at (0, 0), move 3 units right and 2 units up; where do you end?", "options": ["(2, 3)", "(-3, 2)", "(3, 2)", "(3, -2)"], "answer": 2, "explain": "Moving right makes x positive, and moving up makes y positive."},
+    {"q": "Which point is in Quadrant IV?", "options": ["(-4, 2)", "(4, -2)", "(-4, -2)", "(4, 2)"], "answer": 1, "explain": "Quadrant IV contains points with positive x-coordinates and negative y-coordinates."},
+    {"q": "What is the x-coordinate of any point on the y-axis?", "options": ["0", "1", "It depends on the y-coordinate", "-1"], "answer": 0, "explain": "Every point on the y-axis has an x-coordinate of 0."},
+    {"q": "Which point is 5 units left of the origin and 1 unit up?", "options": ["(5, 1)", "(-1, 5)", "(-5, 1)", "(-5, -1)"], "answer": 2, "explain": "Left of the origin gives x = -5, and up gives y = 1."},
+    {"q": "What is the distance between (2, 3) and (2, 7) along the grid?", "options": ["2 units", "4 units", "5 units", "10 units"], "answer": 1, "explain": "The x-coordinates are the same, and the y-coordinates differ by 4."},
+    {"q": "Which point is the origin?", "options": ["(1, 1)", "(0, 1)", "(1, 0)", "(0, 0)"], "answer": 3, "explain": "The origin is where the axes meet, at (0, 0)."},
+    {"q": "A point is 4 units right and 3 units down from the origin; what are its coordinates?", "options": ["(-4, -3)", "(3, -4)", "(4, -3)", "(4, 3)"], "answer": 2, "explain": "Right gives a positive x-coordinate, while down gives a negative y-coordinate."}
+  ]
+}

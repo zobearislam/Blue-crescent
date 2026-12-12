@@ -1,0 +1,18 @@
+{
+  "title": "Negative Numbers",
+  "info": ["Negative numbers are less than zero and are often used to show values below a starting point, such as temperatures below 0°C.", "On a number line, numbers get smaller as you move left and larger as you move right. "],
+  "questions": [
+    {"q": "Which number is less than zero?", "options": ["4", "0", "-3", "7"], "answer": 2, "explain": "-3 is less than zero."},
+    {"q": "Which number is greatest?", "options": ["-6", "-2", "-9", "-4"], "answer": 1, "explain": "-2 is greatest because it is closest to zero."},
+    {"q": "What is -3 + 5?", "options": ["-8", "-2", "8", "2"], "answer": 3, "explain": "Starting at -3 and moving 5 steps right gives 2."},
+    {"q": "What is 4 + (-7)?", "options": ["-3", "3", "11", "-11"], "answer": 0, "explain": "Adding -7 means moving 7 steps left from 4, which gives -3."},
+    {"q": "What is -6 - 2?", "options": ["-4", "8", "-8", "4"], "answer": 2, "explain": "Subtracting 2 from -6 gives -8."},
+    {"q": "What is -5 - (-3)?", "options": ["-8", "-2", "2", "8"], "answer": 1, "explain": "Subtracting -3 is the same as adding 3, so the result is -2."},
+    {"q": "What is the absolute value of -9?", "options": ["-9", "0", "18", "9"], "answer": 3, "explain": "The absolute value is the distance from zero, so |-9| is 9."},
+    {"q": "Which number is farthest from zero?", "options": ["-8", "6", "3", "-5"], "answer": 0, "explain": "-8 is 8 units from zero, farther than the other choices."},
+    {"q": "The temperature is -2°C and drops by 4°C; what is the new temperature?", "options": ["2°C", "-6°C", "6°C", "-2°C"], "answer": 1, "explain": "Dropping 4 degrees from -2°C gives -6°C."},
+    {"q": "Which list is in order from least to greatest?", "options": ["-1, -4, 0, 3", "0, -1, -4, 3", "-4, -1, 0, 3", "3, 0, -1, -4"], "answer": 2, "explain": "Numbers increase as you move right on a number line, so -4, -1, 0, 3 is the correct order."},
+    {"q": "What is (-3) × 4?", "options": ["12", "-7", "7", "-12"], "answer": 3, "explain": "A negative number multiplied by a positive number gives a negative result, and 3 × 4 = 12."},
+    {"q": "What is (-20) ÷ (-5)?", "options": ["4", "-4", "15", "-15"], "answer": 0, "explain": "Dividing two negative numbers gives a positive result, and 20 ÷ 5 = 4."}
+  ]
+}
