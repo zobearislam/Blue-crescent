@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives Extension — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: ∫ e^x dx is",
+      "options": [
+        "e^x",
+        "e^x + C",
+        "xe^x+C",
+        "ln x+C"
+      ],
+      "answer": 1,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Try this: ∫ 1/x dx is",
+      "options": [
+        "-1/x²+C",
+        "e^x+C",
+        "ln|x| + C",
+        "x+C"
+      ],
+      "answer": 2,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Try this: +C represents",
+      "options": [
+        "curve name",
+        "constant of integration",
+        "complex number",
+        "coefficient"
+      ],
+      "answer": 1,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Try this: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a slope",
+        "a function family",
+        "a number"
+      ],
+      "answer": 3,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Try this: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "6",
+        "5",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    }
+  ]
+}

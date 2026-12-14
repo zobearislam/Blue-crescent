@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Step by step — Quiz 1",
+  "questions": [
+    {
+      "q": "∫ 5x^4 dx is",
+      "options": [
+        "x^4+C",
+        "5x^5+C",
+        "x^5 + C",
+        "20x^3+C"
+      ],
+      "answer": 2,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Riemann sums approximate",
+      "options": [
+        "a slope",
+        "a root",
+        "a limit only",
+        "area under a curve"
+      ],
+      "answer": 3,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "∫ sec²x dx is",
+      "options": [
+        "cos x+C",
+        "sin x+C",
+        "sec x+C",
+        "tan x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Area below x-axis in integral is counted as",
+      "options": [
+        "positive",
+        "zero",
+        "negative",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Signed area."
+    },
+    {
+      "q": "∫_0^1 x dx equals",
+      "options": [
+        "1",
+        "1/2",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "x²/2 from 0 to 1."
+    }
+  ]
+}

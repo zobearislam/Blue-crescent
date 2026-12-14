@@ -1,0 +1,60 @@
+{
+  "title": "Substitution intro Brain stretch — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ 1/x dx is",
+      "options": [
+        "-1/x²+C",
+        "x+C",
+        "e^x+C",
+        "ln|x| + C"
+      ],
+      "answer": 3,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Review: +C represents",
+      "options": [
+        "coefficient",
+        "complex number",
+        "curve name",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Review: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a slope",
+        "a function family",
+        "a number"
+      ],
+      "answer": 3,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Review: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    },
+    {
+      "q": "Review: Fundamental Theorem connects",
+      "options": [
+        "addition and subtraction",
+        "sets and logic",
+        "algebra and trig only",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    }
+  ]
+}

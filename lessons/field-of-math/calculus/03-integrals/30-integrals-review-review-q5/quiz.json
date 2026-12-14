@@ -1,0 +1,60 @@
+{
+  "title": "Integrals review Review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Riemann sums approximate",
+      "options": [
+        "a limit only",
+        "area under a curve",
+        "a root",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Review: ∫ sec²x dx is",
+      "options": [
+        "sec x+C",
+        "tan x + C",
+        "sin x+C",
+        "cos x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: Area below x-axis in integral is counted as",
+      "options": [
+        "zero",
+        "negative",
+        "positive",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Review: ∫_0^1 x dx equals",
+      "options": [
+        "2",
+        "1/2",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Review: Indefinite integral returns",
+      "options": [
+        "only C",
+        "only a number",
+        "a graph only",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    }
+  ]
+}

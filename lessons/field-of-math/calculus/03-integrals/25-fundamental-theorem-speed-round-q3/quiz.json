@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Speed round — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: ∫ 5x^4 dx is",
+      "options": [
+        "x^5 + C",
+        "20x^3+C",
+        "5x^5+C",
+        "x^4+C"
+      ],
+      "answer": 0,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Practice: Riemann sums approximate",
+      "options": [
+        "a limit only",
+        "a root",
+        "area under a curve",
+        "a slope"
+      ],
+      "answer": 2,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Practice: ∫ sec²x dx is",
+      "options": [
+        "tan x + C",
+        "cos x+C",
+        "sin x+C",
+        "sec x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: Area below x-axis in integral is counted as",
+      "options": [
+        "positive",
+        "zero",
+        "undefined",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Practice: ∫_0^1 x dx equals",
+      "options": [
+        "0",
+        "1/2",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "x²/2 from 0 to 1."
+    }
+  ]
+}

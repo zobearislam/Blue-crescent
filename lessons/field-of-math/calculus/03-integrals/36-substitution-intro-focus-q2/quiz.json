@@ -1,0 +1,60 @@
+{
+  "title": "Substitution intro Focus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: +C represents",
+      "options": [
+        "curve name",
+        "constant of integration",
+        "complex number",
+        "coefficient"
+      ],
+      "answer": 1,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Quick check: A definite integral gives",
+      "options": [
+        "a function family",
+        "a number",
+        "a slope",
+        "a matrix"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Quick check: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "5",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "2*3."
+    },
+    {
+      "q": "Quick check: Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "sets and logic",
+        "addition and subtraction",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Quick check: If F'(x)=f(x), F is an",
+      "options": [
+        "antiderivative",
+        "derivative",
+        "limit",
+        "asymptote"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    }
+  ]
+}

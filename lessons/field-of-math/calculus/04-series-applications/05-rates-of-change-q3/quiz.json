@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1",
+        "1.5",
+        "∞",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Practice: Common difference of 5,8,11,14 is",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "+3."
+    },
+    {
+      "q": "Practice: Common ratio of 2,6,18,54 is",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "x3."
+    },
+    {
+      "q": "Practice: A divergent series",
+      "options": [
+        "equals zero",
+        "does not settle to a finite sum",
+        "is finite always",
+        "always negative"
+      ],
+      "answer": 1,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Practice: Second derivative can indicate",
+      "options": [
+        "color",
+        "concavity",
+        "mode",
+        "median"
+      ],
+      "answer": 1,
+      "explain": "Curvature."
+    }
+  ]
+}

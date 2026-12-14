@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric — Quiz 1",
+  "questions": [
+    {
+      "q": "Geometric series converges when |r|",
+      "options": [
+        "> 1",
+        "= 1",
+        "= 2",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Derivative gives velocity when position depends on",
+      "options": [
+        "color",
+        "volume",
+        "mass",
+        "time"
+      ],
+      "answer": 3,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Optimization finds",
+      "options": [
+        "random values",
+        "max/min values",
+        "only slopes",
+        "only areas"
+      ],
+      "answer": 1,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Tangent line has same",
+      "options": [
+        "area",
+        "slope as curve at point",
+        "y-intercept always",
+        "length"
+      ],
+      "answer": 1,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Slope of y=x² at x=3 is",
+      "options": [
+        "3",
+        "9",
+        "6",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "2x=6."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Speed round — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "sets and logic",
+        "addition and subtraction",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Quick check: If F'(x)=f(x), F is an",
+      "options": [
+        "derivative",
+        "asymptote",
+        "limit",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: ∫ 0 dx is",
+      "options": [
+        "C",
+        "0",
+        "1",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: ∫ 5x^4 dx is",
+      "options": [
+        "20x^3+C",
+        "x^4+C",
+        "x^5 + C",
+        "5x^5+C"
+      ],
+      "answer": 2,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Quick check: Riemann sums approximate",
+      "options": [
+        "a root",
+        "a slope",
+        "a limit only",
+        "area under a curve"
+      ],
+      "answer": 3,
+      "explain": "Rectangles."
+    }
+  ]
+}

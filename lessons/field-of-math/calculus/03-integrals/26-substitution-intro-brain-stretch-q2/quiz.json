@@ -1,0 +1,60 @@
+{
+  "title": "Substitution intro Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫_0^1 x dx equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Quick check: Indefinite integral returns",
+      "options": [
+        "a graph only",
+        "only a number",
+        "only C",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 2x dx is",
+      "options": [
+        "x² + C",
+        "x+C",
+        "2x²+C",
+        "2+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 3 dx is",
+      "options": [
+        "3+C",
+        "x+C",
+        "0",
+        "3x + C"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Integral of x dx is",
+      "options": [
+        "x²/2 + C",
+        "x²+C",
+        "1+C",
+        "2x+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    }
+  ]
+}

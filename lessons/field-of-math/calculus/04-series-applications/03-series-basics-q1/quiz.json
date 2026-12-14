@@ -1,0 +1,60 @@
+{
+  "title": "Series basics — Quiz 1",
+  "questions": [
+    {
+      "q": "Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "2",
+        "1.5",
+        "1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Common difference of 5,8,11,14 is",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "+3."
+    },
+    {
+      "q": "Common ratio of 2,6,18,54 is",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "x3."
+    },
+    {
+      "q": "A divergent series",
+      "options": [
+        "is finite always",
+        "equals zero",
+        "does not settle to a finite sum",
+        "always negative"
+      ],
+      "answer": 2,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Second derivative can indicate",
+      "options": [
+        "concavity",
+        "mode",
+        "color",
+        "median"
+      ],
+      "answer": 0,
+      "explain": "Curvature."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Accumulation Challenge plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Indefinite integral returns",
+      "options": [
+        "only C",
+        "a function + C",
+        "a graph only",
+        "only a number"
+      ],
+      "answer": 1,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 2x dx is",
+      "options": [
+        "2x²+C",
+        "x² + C",
+        "x+C",
+        "2+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 3 dx is",
+      "options": [
+        "3x + C",
+        "3+C",
+        "0",
+        "x+C"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Integral of x dx is",
+      "options": [
+        "1+C",
+        "x²+C",
+        "2x+C",
+        "x²/2 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Integral of x² dx is",
+      "options": [
+        "3x²+C",
+        "2x+C",
+        "x³/3 + C",
+        "x³+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

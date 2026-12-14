@@ -1,0 +1,60 @@
+{
+  "title": "Integrals review Final review — Quiz 1",
+  "questions": [
+    {
+      "q": "Integral of x² dx is",
+      "options": [
+        "x³/3 + C",
+        "x³+C",
+        "2x+C",
+        "3x²+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "∫ cos x dx is",
+      "options": [
+        "-sin x+C",
+        "sin x + C",
+        "tan x+C",
+        "cos x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "∫ sin x dx is",
+      "options": [
+        "-sin x+C",
+        "sin x+C",
+        "cos x+C",
+        "-cos x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "∫ e^x dx is",
+      "options": [
+        "e^x",
+        "ln x+C",
+        "xe^x+C",
+        "e^x + C"
+      ],
+      "answer": 3,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "∫ 1/x dx is",
+      "options": [
+        "e^x+C",
+        "x+C",
+        "ln|x| + C",
+        "-1/x²+C"
+      ],
+      "answer": 2,
+      "explain": "Log antiderivative."
+    }
+  ]
+}

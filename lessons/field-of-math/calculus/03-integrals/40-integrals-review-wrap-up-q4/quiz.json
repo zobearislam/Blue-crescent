@@ -1,0 +1,60 @@
+{
+  "title": "Integrals review Wrap-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Integral of x dx is",
+      "options": [
+        "x²+C",
+        "2x+C",
+        "x²/2 + C",
+        "1+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Integral of x² dx is",
+      "options": [
+        "x³+C",
+        "3x²+C",
+        "2x+C",
+        "x³/3 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: ∫ cos x dx is",
+      "options": [
+        "sin x + C",
+        "cos x+C",
+        "tan x+C",
+        "-sin x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: ∫ sin x dx is",
+      "options": [
+        "sin x+C",
+        "cos x+C",
+        "-sin x+C",
+        "-cos x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: ∫ e^x dx is",
+      "options": [
+        "e^x + C",
+        "ln x+C",
+        "xe^x+C",
+        "e^x"
+      ],
+      "answer": 0,
+      "explain": "Own antiderivative."
+    }
+  ]
+}

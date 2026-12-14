@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Test prep — Quiz 1",
+  "questions": [
+    {
+      "q": "∫ cos x dx is",
+      "options": [
+        "tan x+C",
+        "sin x + C",
+        "cos x+C",
+        "-sin x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "∫ sin x dx is",
+      "options": [
+        "-cos x + C",
+        "sin x+C",
+        "cos x+C",
+        "-sin x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "∫ e^x dx is",
+      "options": [
+        "ln x+C",
+        "e^x + C",
+        "xe^x+C",
+        "e^x"
+      ],
+      "answer": 1,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "∫ 1/x dx is",
+      "options": [
+        "e^x+C",
+        "ln|x| + C",
+        "-1/x²+C",
+        "x+C"
+      ],
+      "answer": 1,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "+C represents",
+      "options": [
+        "complex number",
+        "constant of integration",
+        "curve name",
+        "coefficient"
+      ],
+      "answer": 1,
+      "explain": "Family of antiderivatives."
+    }
+  ]
+}

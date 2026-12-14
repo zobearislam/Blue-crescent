@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives Skills lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "2*3."
+    },
+    {
+      "q": "Quick check: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "sets and logic",
+        "addition and subtraction",
+        "algebra and trig only"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Quick check: If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "antiderivative",
+        "limit",
+        "derivative"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: ∫ 0 dx is",
+      "options": [
+        "0",
+        "C",
+        "1",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: ∫ 5x^4 dx is",
+      "options": [
+        "x^4+C",
+        "20x^3+C",
+        "5x^5+C",
+        "x^5 + C"
+      ],
+      "answer": 3,
+      "explain": "Reverse power rule."
+    }
+  ]
+}

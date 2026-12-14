@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Spotlight — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: ∫ 1/x dx is",
+      "options": [
+        "x+C",
+        "ln|x| + C",
+        "-1/x²+C",
+        "e^x+C"
+      ],
+      "answer": 1,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Try this: +C represents",
+      "options": [
+        "complex number",
+        "curve name",
+        "constant of integration",
+        "coefficient"
+      ],
+      "answer": 2,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Try this: A definite integral gives",
+      "options": [
+        "a function family",
+        "a slope",
+        "a matrix",
+        "a number"
+      ],
+      "answer": 3,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Try this: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "6",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    },
+    {
+      "q": "Try this: Fundamental Theorem connects",
+      "options": [
+        "addition and subtraction",
+        "algebra and trig only",
+        "sets and logic",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    }
+  ]
+}

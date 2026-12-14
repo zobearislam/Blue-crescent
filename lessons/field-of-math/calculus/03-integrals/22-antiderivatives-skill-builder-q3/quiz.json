@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives Skill builder — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: ∫ 0 dx is",
+      "options": [
+        "C",
+        "0",
+        "x",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: ∫ 5x^4 dx is",
+      "options": [
+        "x^4+C",
+        "x^5 + C",
+        "20x^3+C",
+        "5x^5+C"
+      ],
+      "answer": 1,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Practice: Riemann sums approximate",
+      "options": [
+        "area under a curve",
+        "a limit only",
+        "a slope",
+        "a root"
+      ],
+      "answer": 0,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Practice: ∫ sec²x dx is",
+      "options": [
+        "cos x+C",
+        "sin x+C",
+        "sec x+C",
+        "tan x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: Area below x-axis in integral is counted as",
+      "options": [
+        "undefined",
+        "positive",
+        "zero",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Signed area."
+    }
+  ]
+}

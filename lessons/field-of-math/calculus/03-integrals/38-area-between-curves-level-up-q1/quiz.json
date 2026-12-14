@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Level up — Quiz 1",
+  "questions": [
+    {
+      "q": "Indefinite integral returns",
+      "options": [
+        "only a number",
+        "only C",
+        "a graph only",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Integral of 2x dx is",
+      "options": [
+        "2x²+C",
+        "x² + C",
+        "2+C",
+        "x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Integral of 3 dx is",
+      "options": [
+        "x+C",
+        "3x + C",
+        "0",
+        "3+C"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Integral of x dx is",
+      "options": [
+        "x²+C",
+        "1+C",
+        "2x+C",
+        "x²/2 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Integral of x² dx is",
+      "options": [
+        "x³+C",
+        "2x+C",
+        "x³/3 + C",
+        "3x²+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

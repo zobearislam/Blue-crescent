@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Concept check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "derivative",
+        "limit",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: ∫ 0 dx is",
+      "options": [
+        "1",
+        "x",
+        "0",
+        "C"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: ∫ 5x^4 dx is",
+      "options": [
+        "x^5 + C",
+        "x^4+C",
+        "20x^3+C",
+        "5x^5+C"
+      ],
+      "answer": 0,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Quick check: Riemann sums approximate",
+      "options": [
+        "a limit only",
+        "a root",
+        "area under a curve",
+        "a slope"
+      ],
+      "answer": 2,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Quick check: ∫ sec²x dx is",
+      "options": [
+        "cos x+C",
+        "sec x+C",
+        "sin x+C",
+        "tan x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    }
+  ]
+}

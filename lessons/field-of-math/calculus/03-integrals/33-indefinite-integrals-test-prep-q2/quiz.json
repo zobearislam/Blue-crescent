@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Test prep — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫ 1/x dx is",
+      "options": [
+        "ln|x| + C",
+        "x+C",
+        "-1/x²+C",
+        "e^x+C"
+      ],
+      "answer": 0,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Quick check: +C represents",
+      "options": [
+        "coefficient",
+        "constant of integration",
+        "complex number",
+        "curve name"
+      ],
+      "answer": 1,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Quick check: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a number",
+        "a slope",
+        "a function family"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Quick check: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "6",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    },
+    {
+      "q": "Quick check: Fundamental Theorem connects",
+      "options": [
+        "addition and subtraction",
+        "algebra and trig only",
+        "sets and logic",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    }
+  ]
+}

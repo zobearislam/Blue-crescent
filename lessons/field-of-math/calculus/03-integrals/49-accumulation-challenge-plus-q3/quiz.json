@@ -1,0 +1,60 @@
+{
+  "title": "Accumulation Challenge plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Integral of x dx is",
+      "options": [
+        "1+C",
+        "x²/2 + C",
+        "2x+C",
+        "x²+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Integral of x² dx is",
+      "options": [
+        "2x+C",
+        "x³/3 + C",
+        "3x²+C",
+        "x³+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: ∫ cos x dx is",
+      "options": [
+        "tan x+C",
+        "sin x + C",
+        "cos x+C",
+        "-sin x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: ∫ sin x dx is",
+      "options": [
+        "cos x+C",
+        "-cos x + C",
+        "-sin x+C",
+        "sin x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: ∫ e^x dx is",
+      "options": [
+        "e^x + C",
+        "xe^x+C",
+        "ln x+C",
+        "e^x"
+      ],
+      "answer": 0,
+      "explain": "Own antiderivative."
+    }
+  ]
+}

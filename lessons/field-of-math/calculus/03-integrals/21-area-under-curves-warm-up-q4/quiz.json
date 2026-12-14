@@ -1,0 +1,60 @@
+{
+  "title": "Area under curves Warm-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A definite integral gives",
+      "options": [
+        "a function family",
+        "a number",
+        "a matrix",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Try this: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "6",
+        "5",
+        "3",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "2*3."
+    },
+    {
+      "q": "Try this: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "sets and logic",
+        "algebra and trig only",
+        "addition and subtraction"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Try this: If F'(x)=f(x), F is an",
+      "options": [
+        "antiderivative",
+        "derivative",
+        "limit",
+        "asymptote"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "Try this: ∫ 0 dx is",
+      "options": [
+        "x",
+        "0",
+        "C",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    }
+  ]
+}

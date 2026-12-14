@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Level up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: +C represents",
+      "options": [
+        "constant of integration",
+        "curve name",
+        "coefficient",
+        "complex number"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Try this: A definite integral gives",
+      "options": [
+        "a slope",
+        "a matrix",
+        "a number",
+        "a function family"
+      ],
+      "answer": 2,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Try this: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "6",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "2*3."
+    },
+    {
+      "q": "Try this: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "addition and subtraction",
+        "algebra and trig only",
+        "sets and logic"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Try this: If F'(x)=f(x), F is an",
+      "options": [
+        "derivative",
+        "antiderivative",
+        "limit",
+        "asymptote"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    }
+  ]
+}

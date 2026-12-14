@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Level up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Integral of x dx is",
+      "options": [
+        "1+C",
+        "x²+C",
+        "x²/2 + C",
+        "2x+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Integral of x² dx is",
+      "options": [
+        "2x+C",
+        "x³+C",
+        "3x²+C",
+        "x³/3 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: ∫ cos x dx is",
+      "options": [
+        "tan x+C",
+        "sin x + C",
+        "cos x+C",
+        "-sin x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ sin x dx is",
+      "options": [
+        "sin x+C",
+        "-sin x+C",
+        "cos x+C",
+        "-cos x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ e^x dx is",
+      "options": [
+        "e^x + C",
+        "e^x",
+        "ln x+C",
+        "xe^x+C"
+      ],
+      "answer": 0,
+      "explain": "Own antiderivative."
+    }
+  ]
+}

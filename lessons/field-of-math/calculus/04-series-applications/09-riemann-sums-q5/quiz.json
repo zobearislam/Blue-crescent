@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Derivative gives velocity when position depends on",
+      "options": [
+        "mass",
+        "color",
+        "volume",
+        "time"
+      ],
+      "answer": 3,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Review: Optimization finds",
+      "options": [
+        "random values",
+        "only areas",
+        "max/min values",
+        "only slopes"
+      ],
+      "answer": 2,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Review: Tangent line has same",
+      "options": [
+        "area",
+        "y-intercept always",
+        "slope as curve at point",
+        "length"
+      ],
+      "answer": 2,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Review: Slope of y=x² at x=3 is",
+      "options": [
+        "12",
+        "3",
+        "9",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Review: If velocity is positive, position is",
+      "options": [
+        "decreasing",
+        "increasing",
+        "negative",
+        "constant"
+      ],
+      "answer": 1,
+      "explain": "Moving forward."
+    }
+  ]
+}

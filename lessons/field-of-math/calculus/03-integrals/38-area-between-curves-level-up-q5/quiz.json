@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Level up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Fundamental Theorem connects",
+      "options": [
+        "addition and subtraction",
+        "algebra and trig only",
+        "derivatives and integrals",
+        "sets and logic"
+      ],
+      "answer": 2,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Review: If F'(x)=f(x), F is an",
+      "options": [
+        "limit",
+        "asymptote",
+        "derivative",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: ∫ 0 dx is",
+      "options": [
+        "x",
+        "0",
+        "1",
+        "C"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: ∫ 5x^4 dx is",
+      "options": [
+        "20x^3+C",
+        "x^5 + C",
+        "5x^5+C",
+        "x^4+C"
+      ],
+      "answer": 1,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Review: Riemann sums approximate",
+      "options": [
+        "a limit only",
+        "a root",
+        "area under a curve",
+        "a slope"
+      ],
+      "answer": 2,
+      "explain": "Rectangles."
+    }
+  ]
+}

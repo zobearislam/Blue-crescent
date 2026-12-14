@@ -1,0 +1,60 @@
+{
+  "title": "Area under curves Basics plus — Quiz 1",
+  "questions": [
+    {
+      "q": "Integral of 2x dx is",
+      "options": [
+        "2+C",
+        "x² + C",
+        "x+C",
+        "2x²+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Integral of 3 dx is",
+      "options": [
+        "3x + C",
+        "x+C",
+        "3+C",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Integral of x dx is",
+      "options": [
+        "x²/2 + C",
+        "1+C",
+        "x²+C",
+        "2x+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Integral of x² dx is",
+      "options": [
+        "x³+C",
+        "2x+C",
+        "x³/3 + C",
+        "3x²+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "∫ cos x dx is",
+      "options": [
+        "-sin x+C",
+        "tan x+C",
+        "cos x+C",
+        "sin x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    }
+  ]
+}

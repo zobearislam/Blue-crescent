@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Geometric sequence has constant",
+      "options": [
+        "slope",
+        "sum",
+        "ratio",
+        "difference"
+      ],
+      "answer": 2,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Practice: Next in 2,4,6,8,... is",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "+2."
+    },
+    {
+      "q": "Practice: Next in 3,6,12,24,... is",
+      "options": [
+        "27",
+        "36",
+        "30",
+        "48"
+      ],
+      "answer": 3,
+      "explain": "x2."
+    },
+    {
+      "q": "Practice: A series is the",
+      "options": [
+        "product of terms",
+        "difference of terms",
+        "sum of terms",
+        "list of terms"
+      ],
+      "answer": 2,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Practice: Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "8",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    }
+  ]
+}

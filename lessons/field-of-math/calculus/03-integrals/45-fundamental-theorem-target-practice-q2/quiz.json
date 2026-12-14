@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Target practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "sets and logic",
+        "addition and subtraction",
+        "algebra and trig only"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Quick check: If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "antiderivative",
+        "derivative",
+        "limit"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: ∫ 0 dx is",
+      "options": [
+        "C",
+        "1",
+        "x",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: ∫ 5x^4 dx is",
+      "options": [
+        "5x^5+C",
+        "x^4+C",
+        "20x^3+C",
+        "x^5 + C"
+      ],
+      "answer": 3,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Quick check: Riemann sums approximate",
+      "options": [
+        "a root",
+        "a limit only",
+        "a slope",
+        "area under a curve"
+      ],
+      "answer": 3,
+      "explain": "Rectangles."
+    }
+  ]
+}
