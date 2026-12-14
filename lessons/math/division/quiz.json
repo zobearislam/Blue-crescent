@@ -59,6 +59,59 @@
       ],
       "answer": 1,
       "explain": "A number divided by 1 stays the same."
+    },
+    {
+      "q": "15 ÷ 3 =",
+      "options": [
+        "3",
+        "5",
+        "12"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "16 ÷ 4 =",
+      "options": [
+        "4",
+        "12",
+        "20"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "If 3 × 4 = 12, then 12 ÷ 4 =",
+      "options": [
+        "4",
+        "8",
+        "3"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What is 20 ÷ 5?",
+      "options": [
+        "5",
+        "15",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "5 × 4 = 20, so 20 ÷ 5 = 4."
+    },
+    {
+      "q": "What is 14 ÷ 2?",
+      "type": "text",
+      "answer": [
+        "7",
+        "seven"
+      ]
+    },
+    {
+      "q": "What is 9 ÷ 3?",
+      "type": "text",
+      "answer": [
+        "3",
+        "three"
+      ]
     }
   ]
 }

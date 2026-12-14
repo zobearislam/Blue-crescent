@@ -5,11 +5,111 @@
     "A quarter past means 15 minutes after the hour. Half past means 30 minutes after the hour."
   ],
   "questions": [
-    { "q": "How many minutes are in one hour?", "options": ["30", "60", "100"], "answer": 1 },
-    { "q": "How many hours are in one day?", "options": ["12", "24", "60"], "answer": 1 },
-    { "q": "What time is a quarter past 3?", "options": ["3:15", "3:45", "3:30"], "answer": 0 },
-    { "q": "What time is half past 7?", "options": ["7:15", "7:30", "7:45"], "answer": 1 },
-    { "q": "How many days are in a week?", "options": ["5", "7", "12"], "answer": 1 },
-    { "q": "Type how many seconds are in one minute.", "type": "text", "answer": ["60", "sixty"] }
+    {
+      "q": "How many minutes are in one hour?",
+      "options": [
+        "30",
+        "60",
+        "100"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How many hours are in one day?",
+      "options": [
+        "12",
+        "24",
+        "60"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What time is a quarter past 3?",
+      "options": [
+        "3:15",
+        "3:45",
+        "3:30"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What time is half past 7?",
+      "options": [
+        "7:15",
+        "7:30",
+        "7:45"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How many days are in a week?",
+      "options": [
+        "5",
+        "7",
+        "12"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Type how many seconds are in one minute.",
+      "type": "text",
+      "answer": [
+        "60",
+        "sixty"
+      ]
+    },
+    {
+      "q": "How many seconds are in one minute?",
+      "options": [
+        "24",
+        "60",
+        "100"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What time is a quarter past 6?",
+      "options": [
+        "6:15",
+        "6:30",
+        "6:45"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How many minutes are in half an hour?",
+      "options": [
+        "15",
+        "30",
+        "60"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What time is half past 4?",
+      "options": [
+        "4:15",
+        "4:45",
+        "4:30"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How many minutes are in two hours?",
+      "type": "text",
+      "answer": [
+        "120",
+        "one hundred twenty",
+        "one hundred and twenty"
+      ]
+    },
+    {
+      "q": "What time is a quarter past 9?",
+      "type": "text",
+      "answer": [
+        "9:15",
+        "nine fifteen"
+      ]
+    }
   ]
 }

@@ -58,6 +58,59 @@
         "30",
         "thirty"
       ]
+    },
+    {
+      "q": "What is 3 × 6?",
+      "options": [
+        "18",
+        "9",
+        "36"
+      ],
+      "answer": 0,
+      "explain": "3 sixes are 18."
+    },
+    {
+      "q": "What is 9 × 2?",
+      "options": [
+        "11",
+        "18",
+        "92"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is 4 × 4?",
+      "options": [
+        "8",
+        "44",
+        "16"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What is 6 × 3?",
+      "options": [
+        "18",
+        "9",
+        "63"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Type the answer: 2 × 7",
+      "type": "text",
+      "answer": [
+        "14",
+        "fourteen"
+      ]
+    },
+    {
+      "q": "Type the answer: 3 × 5",
+      "type": "text",
+      "answer": [
+        "15",
+        "fifteen"
+      ]
     }
   ]
 }

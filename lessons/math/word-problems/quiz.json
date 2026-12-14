@@ -57,6 +57,59 @@
         "3",
         "three"
       ]
+    },
+    {
+      "q": "Nora finds 9 shells and then finds 4 more. How many shells does she have?",
+      "options": [
+        "5",
+        "12",
+        "13"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "There are 3 plates with 5 grapes on each plate. How many grapes are there?",
+      "options": [
+        "15",
+        "8",
+        "35"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "There are 18 balloons. 7 pop. How many balloons are left?",
+      "options": [
+        "25",
+        "11",
+        "10"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "12 cookies are shared equally among 3 friends. How many cookies does each friend get?",
+      "options": [
+        "9",
+        "15",
+        "36",
+        "4"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Mia has 10 blocks and gets 6 more. How many blocks does she have now?",
+      "type": "text",
+      "answer": [
+        "16",
+        "sixteen"
+      ]
+    },
+    {
+      "q": "There are 4 baskets with 2 pears in each basket. How many pears are there?",
+      "type": "text",
+      "answer": [
+        "8",
+        "eight"
+      ]
     }
   ]
 }

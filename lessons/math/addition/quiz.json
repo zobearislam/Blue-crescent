@@ -57,6 +57,56 @@
       "answer": [
         "12"
       ]
+    },
+    {
+      "q": "6 + 3 =",
+      "options": [
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which sign means add?",
+      "options": [
+        "−",
+        "+",
+        "×"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "4 + 2 equals",
+      "options": [
+        "6",
+        "42",
+        "2"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Which addition has the same sum as 3 + 8?",
+      "options": [
+        "8 + 3",
+        "8 − 3",
+        "3 + 3"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Type the sum of 4 and 5.",
+      "type": "text",
+      "answer": [
+        "9"
+      ]
+    },
+    {
+      "q": "Type the sum of 6 and 6.",
+      "type": "text",
+      "answer": [
+        "12"
+      ]
     }
   ]
 }

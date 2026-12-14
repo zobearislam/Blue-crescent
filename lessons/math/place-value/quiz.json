@@ -58,6 +58,59 @@
         "6",
         "six"
       ]
+    },
+    {
+      "q": "What is the value of the 3 in 634?",
+      "options": [
+        "3",
+        "30",
+        "300"
+      ],
+      "answer": 2,
+      "explain": "The 3 is in the hundreds place, so it is worth 300."
+    },
+    {
+      "q": "Which digit is in the ones place in 271?",
+      "options": [
+        "1",
+        "7",
+        "2"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "In 46, the 4 is worth 40. If it moves one place left, what is it worth?",
+      "options": [
+        "4",
+        "400",
+        "40"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which number has a 9 in the tens place?",
+      "options": [
+        "294",
+        "429",
+        "942"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How many hundreds are in 800?",
+      "type": "text",
+      "answer": [
+        "8",
+        "eight"
+      ]
+    },
+    {
+      "q": "What is the value of the 6 in 263?",
+      "type": "text",
+      "answer": [
+        "60",
+        "sixty"
+      ]
     }
   ]
 }

@@ -57,6 +57,56 @@
       "answer": [
         "9"
       ]
+    },
+    {
+      "q": "12 − 5 =",
+      "options": [
+        "8",
+        "7",
+        "6"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which sign means subtraction?",
+      "options": [
+        "+",
+        "×",
+        "−"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "14 − 4 =",
+      "options": [
+        "10",
+        "18",
+        "9"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "If 11 − 3 = 8, which addition checks it?",
+      "options": [
+        "8 + 3 = 11",
+        "8 + 11 = 3",
+        "3 + 11 = 8"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Type the difference of 13 and 5.",
+      "type": "text",
+      "answer": [
+        "8"
+      ]
+    },
+    {
+      "q": "Type the difference of 10 and 2.",
+      "type": "text",
+      "answer": [
+        "8"
+      ]
     }
   ]
 }
