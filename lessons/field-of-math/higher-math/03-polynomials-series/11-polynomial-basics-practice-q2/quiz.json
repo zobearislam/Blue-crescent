@@ -1,0 +1,60 @@
+{
+  "title": "Polynomial basics Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "2",
+        "1",
+        "1.5",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Quick check: Arithmetic series sum formula uses",
+      "options": [
+        "n!",
+        "n(a1+an)/2",
+        "a1-an",
+        "a*r^n"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Quick check: Factor x²+5x+6",
+      "options": [
+        "(x-2)(x-3)",
+        "(x+1)(x+6)",
+        "(x+2)(x+3)",
+        "(x+5)(x+1)"
+      ],
+      "answer": 2,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Quick check: Expand (x+1)²",
+      "options": [
+        "x²+2x+1",
+        "2x+2",
+        "x²+x+1",
+        "x²+1"
+      ],
+      "answer": 0,
+      "explain": "Square."
+    },
+    {
+      "q": "Quick check: A monomial has",
+      "options": [
+        "1 term",
+        "0 terms",
+        "3 terms",
+        "2 terms"
+      ],
+      "answer": 0,
+      "explain": "One."
+    }
+  ]
+}

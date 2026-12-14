@@ -1,0 +1,60 @@
+{
+  "title": "Geometric series — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A polynomial root makes value",
+      "options": [
+        "∞",
+        "x",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Review: x²−1 factors as",
+      "options": [
+        "(x−1)(x+1)",
+        "(x−1)²",
+        "x(x-1)",
+        "(x+1)²"
+      ],
+      "answer": 0,
+      "explain": "Difference of squares."
+    },
+    {
+      "q": "Review: (x+2)(x+3) equals",
+      "options": [
+        "x²+6",
+        "x²+6x+5",
+        "2x+5",
+        "x²+5x+6"
+      ],
+      "answer": 3,
+      "explain": "FOIL."
+    },
+    {
+      "q": "Review: A binomial has",
+      "options": [
+        "4",
+        "2 terms",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Two."
+    },
+    {
+      "q": "Review: A trinomial has",
+      "options": [
+        "3 terms",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Three."
+    }
+  ]
+}

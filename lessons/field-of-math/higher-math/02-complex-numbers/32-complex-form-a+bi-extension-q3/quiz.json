@@ -1,0 +1,60 @@
+{
+  "title": "Complex form a+bi Extension — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: (5+2i)-(3+i)",
+      "options": [
+        "2+3i",
+        "2-i",
+        "8+3i",
+        "2+i"
+      ],
+      "answer": 3,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Practice: Conjugate of 3+4i is",
+      "options": [
+        "-3+4i",
+        "-3-4i",
+        "4+3i",
+        "3-4i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Practice: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²i",
+        "2abi",
+        "a²+b²",
+        "a²-b²"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "Practice: |3+4i| equals",
+      "options": [
+        "25",
+        "1",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Practice: Real part of 7-2i is",
+      "options": [
+        "-2",
+        "7",
+        "5",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    }
+  ]
+}

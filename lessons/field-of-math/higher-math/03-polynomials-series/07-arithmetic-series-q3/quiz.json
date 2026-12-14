@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic series — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: x³*x² equals",
+      "options": [
+        "x⁶",
+        "2x⁵",
+        "x^9",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Practice: (x²)³ equals",
+      "options": [
+        "3x²",
+        "x⁶",
+        "x⁵",
+        "x^8"
+      ],
+      "answer": 1,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Practice: A degree 3 polynomial has at most",
+      "options": [
+        "2",
+        "4",
+        "3 roots",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Practice: If (x-2) is a factor, f(2) is",
+      "options": [
+        "2",
+        "-2",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Practice: 0! equals",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "Convention."
+    }
+  ]
+}

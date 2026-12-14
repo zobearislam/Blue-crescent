@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude of complex numbers Focus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: |1+i| equals",
+      "options": [
+        "1",
+        "2",
+        "√2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "Review: (3i)(2i) equals",
+      "options": [
+        "6",
+        "6i",
+        "-6i",
+        "-6"
+      ],
+      "answer": 3,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Review: Pure imaginary number example",
+      "options": [
+        "5i",
+        "5",
+        "0",
+        "5+i? no 5i"
+      ],
+      "answer": 0,
+      "explain": "No real part."
+    },
+    {
+      "q": "Review: i is defined as",
+      "options": [
+        "-1",
+        "1",
+        "√(-1)",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "Review: i² equals",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    }
+  ]
+}

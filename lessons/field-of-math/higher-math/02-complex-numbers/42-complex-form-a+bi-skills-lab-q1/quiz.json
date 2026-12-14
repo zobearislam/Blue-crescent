@@ -1,0 +1,60 @@
+{
+  "title": "Complex form a+bi Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "Real part of 7-2i is",
+      "options": [
+        "5",
+        "7",
+        "-2",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    },
+    {
+      "q": "Imaginary part of 7-2i is",
+      "options": [
+        "7",
+        "-2",
+        "-7",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "i^4 equals",
+      "options": [
+        "-1",
+        "-i",
+        "1",
+        "i"
+      ],
+      "answer": 2,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "i^3 equals",
+      "options": [
+        "-i",
+        "1",
+        "i",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "(1+i)(1-i) equals",
+      "options": [
+        "2i",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1 - (-1)=2."
+    }
+  ]
+}

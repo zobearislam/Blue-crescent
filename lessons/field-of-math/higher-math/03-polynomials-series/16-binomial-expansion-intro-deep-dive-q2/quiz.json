@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro Deep dive — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: x³*x² equals",
+      "options": [
+        "x⁵",
+        "x^9",
+        "2x⁵",
+        "x⁶"
+      ],
+      "answer": 0,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Quick check: (x²)³ equals",
+      "options": [
+        "x^8",
+        "3x²",
+        "x⁶",
+        "x⁵"
+      ],
+      "answer": 2,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Quick check: A degree 3 polynomial has at most",
+      "options": [
+        "2",
+        "3 roots",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Quick check: If (x-2) is a factor, f(2) is",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-2"
+      ],
+      "answer": 1,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Quick check: 0! equals",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "Convention."
+    }
+  ]
+}

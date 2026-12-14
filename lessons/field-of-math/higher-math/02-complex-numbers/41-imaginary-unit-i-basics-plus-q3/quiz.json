@@ -1,0 +1,60 @@
+{
+  "title": "Imaginary unit i Basics plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: |3+4i| equals",
+      "options": [
+        "7",
+        "25",
+        "1",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Practice: Real part of 7-2i is",
+      "options": [
+        "5",
+        "2",
+        "-2",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Real component."
+    },
+    {
+      "q": "Practice: Imaginary part of 7-2i is",
+      "options": [
+        "7",
+        "-2",
+        "2",
+        "-7"
+      ],
+      "answer": 1,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Practice: i^4 equals",
+      "options": [
+        "-i",
+        "-1",
+        "i",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Practice: i^3 equals",
+      "options": [
+        "-i",
+        "-1",
+        "1",
+        "i"
+      ],
+      "answer": 0,
+      "explain": "i^2*i."
+    }
+  ]
+}

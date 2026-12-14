@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude of complex numbers Focus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (2i)^2 equals",
+      "options": [
+        "4",
+        "-2",
+        "4i",
+        "-4"
+      ],
+      "answer": 3,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Try this: i^1 equals",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "answer": 1,
+      "explain": "i."
+    },
+    {
+      "q": "Try this: Conjugate of -2+5i is",
+      "options": [
+        "-2-5i",
+        "2-5i",
+        "2+5i",
+        "-2+5i"
+      ],
+      "answer": 0,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "Try this: |1+i| equals",
+      "options": [
+        "1",
+        "2",
+        "√2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "Try this: (3i)(2i) equals",
+      "options": [
+        "6i",
+        "-6",
+        "6",
+        "-6i"
+      ],
+      "answer": 1,
+      "explain": "6*i^2=-6."
+    }
+  ]
+}

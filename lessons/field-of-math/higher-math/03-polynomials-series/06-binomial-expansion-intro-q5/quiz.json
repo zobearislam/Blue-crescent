@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Constant term of 3x²+5 is",
+      "options": [
+        "0",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "No x."
+    },
+    {
+      "q": "Review: x³*x² equals",
+      "options": [
+        "x^9",
+        "x⁶",
+        "2x⁵",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Review: (x²)³ equals",
+      "options": [
+        "x⁵",
+        "x^8",
+        "x⁶",
+        "3x²"
+      ],
+      "answer": 2,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Review: A degree 3 polynomial has at most",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "3 roots"
+      ],
+      "answer": 3,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Review: If (x-2) is a factor, f(2) is",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "-2"
+      ],
+      "answer": 2,
+      "explain": "Factor theorem."
+    }
+  ]
+}

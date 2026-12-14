@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A binomial has",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2 terms"
+      ],
+      "answer": 3,
+      "explain": "Two."
+    },
+    {
+      "q": "Try this: A trinomial has",
+      "options": [
+        "3 terms",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Three."
+    },
+    {
+      "q": "Try this: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "5",
+        "4",
+        "-1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Try this: Constant term of 3x²+5 is",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "No x."
+    },
+    {
+      "q": "Try this: x³*x² equals",
+      "options": [
+        "x^9",
+        "2x⁵",
+        "x⁶",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    }
+  ]
+}

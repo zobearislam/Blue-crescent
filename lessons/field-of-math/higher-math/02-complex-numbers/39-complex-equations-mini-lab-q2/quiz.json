@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations Mini lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: i^4 equals",
+      "options": [
+        "1",
+        "-i",
+        "-1",
+        "i"
+      ],
+      "answer": 0,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Quick check: i^3 equals",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "answer": 3,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Quick check: (1+i)(1-i) equals",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "2i"
+      ],
+      "answer": 0,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Quick check: Complex number form",
+      "options": [
+        "ab",
+        "a/b",
+        "ix",
+        "a+bi"
+      ],
+      "answer": 3,
+      "explain": "Standard."
+    },
+    {
+      "q": "Quick check: On complex plane, real axis is",
+      "options": [
+        "horizontal",
+        "diagonal",
+        "none",
+        "vertical"
+      ],
+      "answer": 0,
+      "explain": "Real horizontal."
+    }
+  ]
+}

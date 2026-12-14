@@ -1,0 +1,60 @@
+{
+  "title": "Remainder theorem Core skills — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A binomial has",
+      "options": [
+        "3",
+        "2 terms",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Two."
+    },
+    {
+      "q": "Practice: A trinomial has",
+      "options": [
+        "3 terms",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Three."
+    },
+    {
+      "q": "Practice: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "-1",
+        "4",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Practice: Constant term of 3x²+5 is",
+      "options": [
+        "2",
+        "5",
+        "0",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "No x."
+    },
+    {
+      "q": "Practice: x³*x² equals",
+      "options": [
+        "x^9",
+        "x⁵",
+        "2x⁵",
+        "x⁶"
+      ],
+      "answer": 1,
+      "explain": "Add exponents."
+    }
+  ]
+}

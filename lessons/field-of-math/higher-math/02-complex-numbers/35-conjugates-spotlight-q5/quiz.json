@@ -1,0 +1,60 @@
+{
+  "title": "Conjugates Spotlight — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: i^3 equals",
+      "options": [
+        "i",
+        "-i",
+        "-1",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Review: (1+i)(1-i) equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "2i"
+      ],
+      "answer": 0,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Review: Complex number form",
+      "options": [
+        "ab",
+        "ix",
+        "a+bi",
+        "a/b"
+      ],
+      "answer": 2,
+      "explain": "Standard."
+    },
+    {
+      "q": "Review: On complex plane, real axis is",
+      "options": [
+        "none",
+        "vertical",
+        "horizontal",
+        "diagonal"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Review: (2i)^2 equals",
+      "options": [
+        "4",
+        "-2",
+        "4i",
+        "-4"
+      ],
+      "answer": 3,
+      "explain": "4*i^2=-4."
+    }
+  ]
+}

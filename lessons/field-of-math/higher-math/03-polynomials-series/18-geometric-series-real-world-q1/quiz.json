@@ -1,0 +1,60 @@
+{
+  "title": "Geometric series Real-world — Quiz 1",
+  "questions": [
+    {
+      "q": "The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "-5",
+        "1",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "x=0."
+    },
+    {
+      "q": "Degree of 4x³+2x−1 is",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Highest power."
+    },
+    {
+      "q": "A polynomial root makes value",
+      "options": [
+        "0",
+        "∞",
+        "1",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    },
+    {
+      "q": "x²−1 factors as",
+      "options": [
+        "(x−1)²",
+        "x(x-1)",
+        "(x+1)²",
+        "(x−1)(x+1)"
+      ],
+      "answer": 3,
+      "explain": "Difference of squares."
+    },
+    {
+      "q": "(x+2)(x+3) equals",
+      "options": [
+        "x²+6",
+        "2x+5",
+        "x²+5x+6",
+        "x²+6x+5"
+      ],
+      "answer": 2,
+      "explain": "FOIL."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Polynomial basics Practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Expand (x+1)²",
+      "options": [
+        "x²+1",
+        "x²+x+1",
+        "x²+2x+1",
+        "2x+2"
+      ],
+      "answer": 2,
+      "explain": "Square."
+    },
+    {
+      "q": "Practice: A monomial has",
+      "options": [
+        "2 terms",
+        "1 term",
+        "3 terms",
+        "0 terms"
+      ],
+      "answer": 1,
+      "explain": "One."
+    },
+    {
+      "q": "Practice: If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "0 and 4",
+        "2 and -2",
+        "4 and -4"
+      ],
+      "answer": 2,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Practice: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "1",
+        "5",
+        "-5"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    },
+    {
+      "q": "Practice: Degree of 4x³+2x−1 is",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Highest power."
+    }
+  ]
+}

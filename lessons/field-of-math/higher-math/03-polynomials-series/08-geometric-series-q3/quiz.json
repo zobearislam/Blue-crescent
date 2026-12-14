@@ -1,0 +1,60 @@
+{
+  "title": "Geometric series — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Factor x²+5x+6",
+      "options": [
+        "(x+2)(x+3)",
+        "(x+1)(x+6)",
+        "(x+5)(x+1)",
+        "(x-2)(x-3)"
+      ],
+      "answer": 0,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Practice: Expand (x+1)²",
+      "options": [
+        "x²+1",
+        "2x+2",
+        "x²+x+1",
+        "x²+2x+1"
+      ],
+      "answer": 3,
+      "explain": "Square."
+    },
+    {
+      "q": "Practice: A monomial has",
+      "options": [
+        "0 terms",
+        "3 terms",
+        "2 terms",
+        "1 term"
+      ],
+      "answer": 3,
+      "explain": "One."
+    },
+    {
+      "q": "Practice: If f(x)=x²-4, roots are",
+      "options": [
+        "4 and -4",
+        "0 and 4",
+        "2 only",
+        "2 and -2"
+      ],
+      "answer": 3,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Practice: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "5",
+        "-5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "x=0."
+    }
+  ]
+}

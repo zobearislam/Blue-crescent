@@ -1,0 +1,60 @@
+{
+  "title": "Imaginary unit i Basics plus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: i^4 equals",
+      "options": [
+        "i",
+        "-i",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Try this: i^3 equals",
+      "options": [
+        "-i",
+        "i",
+        "1",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Try this: (1+i)(1-i) equals",
+      "options": [
+        "1",
+        "2i",
+        "0",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Try this: Complex number form",
+      "options": [
+        "a+bi",
+        "a/b",
+        "ix",
+        "ab"
+      ],
+      "answer": 0,
+      "explain": "Standard."
+    },
+    {
+      "q": "Try this: On complex plane, real axis is",
+      "options": [
+        "horizontal",
+        "diagonal",
+        "none",
+        "vertical"
+      ],
+      "answer": 0,
+      "explain": "Real horizontal."
+    }
+  ]
+}

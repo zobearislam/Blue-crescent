@@ -1,0 +1,60 @@
+{
+  "title": "Complex plane Extra practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Complex number form",
+      "options": [
+        "ab",
+        "ix",
+        "a+bi",
+        "a/b"
+      ],
+      "answer": 2,
+      "explain": "Standard."
+    },
+    {
+      "q": "On complex plane, real axis is",
+      "options": [
+        "vertical",
+        "none",
+        "diagonal",
+        "horizontal"
+      ],
+      "answer": 3,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "(2i)^2 equals",
+      "options": [
+        "4",
+        "-2",
+        "4i",
+        "-4"
+      ],
+      "answer": 3,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "i^1 equals",
+      "options": [
+        "-1",
+        "-i",
+        "i",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "i."
+    },
+    {
+      "q": "Conjugate of -2+5i is",
+      "options": [
+        "2+5i",
+        "-2-5i",
+        "-2+5i",
+        "2-5i"
+      ],
+      "answer": 1,
+      "explain": "Flip imaginary."
+    }
+  ]
+}

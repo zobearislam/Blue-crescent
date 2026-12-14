@@ -1,0 +1,60 @@
+{
+  "title": "Conjugates Target practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Imaginary part of 7-2i is",
+      "options": [
+        "-2",
+        "-7",
+        "7",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "i^4 equals",
+      "options": [
+        "-i",
+        "i",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "i^3 equals",
+      "options": [
+        "-1",
+        "i",
+        "-i",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "(1+i)(1-i) equals",
+      "options": [
+        "2i",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Complex number form",
+      "options": [
+        "a/b",
+        "a+bi",
+        "ix",
+        "ab"
+      ],
+      "answer": 1,
+      "explain": "Standard."
+    }
+  ]
+}

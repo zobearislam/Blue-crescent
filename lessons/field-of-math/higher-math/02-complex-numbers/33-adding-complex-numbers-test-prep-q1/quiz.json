@@ -1,0 +1,60 @@
+{
+  "title": "Adding complex numbers Test prep — Quiz 1",
+  "questions": [
+    {
+      "q": "Conjugate of 3+4i is",
+      "options": [
+        "-3+4i",
+        "3-4i",
+        "-3-4i",
+        "4+3i"
+      ],
+      "answer": 1,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "(a+bi)(a-bi) equals",
+      "options": [
+        "a²+b²",
+        "a²-b²i",
+        "2abi",
+        "a²-b²"
+      ],
+      "answer": 0,
+      "explain": "Real result."
+    },
+    {
+      "q": "|3+4i| equals",
+      "options": [
+        "7",
+        "1",
+        "25",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Real part of 7-2i is",
+      "options": [
+        "5",
+        "-2",
+        "2",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Real component."
+    },
+    {
+      "q": "Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "-2",
+        "7",
+        "-7"
+      ],
+      "answer": 1,
+      "explain": "Coefficient of i."
+    }
+  ]
+}

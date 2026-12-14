@@ -1,0 +1,60 @@
+{
+  "title": "Imaginary unit i Foundations — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Conjugate of -2+5i is",
+      "options": [
+        "2+5i",
+        "-2-5i",
+        "2-5i",
+        "-2+5i"
+      ],
+      "answer": 1,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "Practice: |1+i| equals",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "√2"
+      ],
+      "answer": 3,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "Practice: (3i)(2i) equals",
+      "options": [
+        "6i",
+        "-6i",
+        "6",
+        "-6"
+      ],
+      "answer": 3,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Practice: Pure imaginary number example",
+      "options": [
+        "5",
+        "5+i? no 5i",
+        "5i",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "No real part."
+    },
+    {
+      "q": "Practice: i is defined as",
+      "options": [
+        "-1",
+        "0",
+        "√(-1)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "i²=-1."
+    }
+  ]
+}

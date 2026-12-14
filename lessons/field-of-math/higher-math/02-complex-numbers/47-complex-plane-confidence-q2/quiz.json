@@ -1,0 +1,60 @@
+{
+  "title": "Complex plane Confidence — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²",
+        "a²+b²",
+        "2abi",
+        "a²-b²i"
+      ],
+      "answer": 1,
+      "explain": "Real result."
+    },
+    {
+      "q": "Quick check: |3+4i| equals",
+      "options": [
+        "5",
+        "1",
+        "7",
+        "25"
+      ],
+      "answer": 0,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Quick check: Real part of 7-2i is",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "-2"
+      ],
+      "answer": 2,
+      "explain": "Real component."
+    },
+    {
+      "q": "Quick check: Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "-2",
+        "7",
+        "-7"
+      ],
+      "answer": 1,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Quick check: i^4 equals",
+      "options": [
+        "1",
+        "-i",
+        "-1",
+        "i"
+      ],
+      "answer": 0,
+      "explain": "Cycle of 4."
+    }
+  ]
+}

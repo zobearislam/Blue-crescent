@@ -1,0 +1,60 @@
+{
+  "title": "Polynomials review — Quiz 1",
+  "questions": [
+    {
+      "q": "(x+2)(x+3) equals",
+      "options": [
+        "x²+6",
+        "x²+5x+6",
+        "2x+5",
+        "x²+6x+5"
+      ],
+      "answer": 1,
+      "explain": "FOIL."
+    },
+    {
+      "q": "A binomial has",
+      "options": [
+        "4",
+        "2 terms",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Two."
+    },
+    {
+      "q": "A trinomial has",
+      "options": [
+        "3 terms",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Three."
+    },
+    {
+      "q": "Leading coefficient of 5x⁴−x is",
+      "options": [
+        "-1",
+        "4",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Constant term of 3x²+5 is",
+      "options": [
+        "0",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "No x."
+    }
+  ]
+}
