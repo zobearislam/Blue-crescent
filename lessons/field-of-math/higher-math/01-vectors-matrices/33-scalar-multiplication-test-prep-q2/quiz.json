@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication Test prep — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Identity matrix behaves like",
+      "options": [
+        "additive 0",
+        "multiplicative 1",
+        "zero matrix",
+        "a vector"
+      ],
+      "answer": 1,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Quick check: Matrices must match in size for",
+      "options": [
+        "any multiplication",
+        "none",
+        "determinant of any",
+        "addition"
+      ],
+      "answer": 3,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Quick check: det([[1,0],[0,1]]) is",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: A unit vector has magnitude",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Quick check: Zero vector magnitude is",
+      "options": [
+        "-1",
+        "undefined",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "No length."
+    }
+  ]
+}

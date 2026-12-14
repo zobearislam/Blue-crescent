@@ -1,0 +1,60 @@
+{
+  "title": "Vectors review Mastery — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Scalar means a",
+      "options": [
+        "matrix",
+        "vector",
+        "single number",
+        "direction only"
+      ],
+      "answer": 2,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Practice: A vector has",
+      "options": [
+        "neither",
+        "only direction",
+        "magnitude and direction",
+        "only magnitude"
+      ],
+      "answer": 2,
+      "explain": "Both."
+    },
+    {
+      "q": "Practice: Magnitude of (3,4) is",
+      "options": [
+        "1",
+        "7",
+        "5",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Practice: (1,2)+(3,4) equals",
+      "options": [
+        "(2,2)",
+        "(3,8)",
+        "(4,8)",
+        "(4,6)"
+      ],
+      "answer": 3,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Practice: 2*(3,1) equals",
+      "options": [
+        "(6,1)",
+        "(3,2)",
+        "(6,2)",
+        "(5,3)"
+      ],
+      "answer": 2,
+      "explain": "Scale components."
+    }
+  ]
+}

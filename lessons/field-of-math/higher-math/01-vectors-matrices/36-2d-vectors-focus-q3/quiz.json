@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Focus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Zero vector magnitude is",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "No length."
+    },
+    {
+      "q": "Practice: Transpose swaps",
+      "options": [
+        "values randomly",
+        "signs",
+        "determinant only",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Practice: Matrix multiplication is usually",
+      "options": [
+        "impossible",
+        "undefined",
+        "not commutative",
+        "commutative"
+      ],
+      "answer": 2,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Practice: (5,0) points along",
+      "options": [
+        "y-axis",
+        "negative x-axis",
+        "positive x-axis",
+        "origin"
+      ],
+      "answer": 2,
+      "explain": "X component only."
+    },
+    {
+      "q": "Practice: A 3x3 matrix is",
+      "options": [
+        "square",
+        "rectangular only",
+        "scalar",
+        "a vector"
+      ],
+      "answer": 0,
+      "explain": "Same rows/cols."
+    }
+  ]
+}

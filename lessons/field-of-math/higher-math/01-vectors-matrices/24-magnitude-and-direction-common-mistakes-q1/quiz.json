@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction Common mistakes — Quiz 1",
+  "questions": [
+    {
+      "q": "Magnitude of (3,4) is",
+      "options": [
+        "12",
+        "5",
+        "7",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "(1,2)+(3,4) equals",
+      "options": [
+        "(2,2)",
+        "(4,8)",
+        "(3,8)",
+        "(4,6)"
+      ],
+      "answer": 3,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "2*(3,1) equals",
+      "options": [
+        "(5,3)",
+        "(6,2)",
+        "(3,2)",
+        "(6,1)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Dot product (1,2)·(3,4) is",
+      "options": [
+        "14",
+        "11",
+        "7",
+        "10"
+      ],
+      "answer": 1,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Perpendicular vectors have dot product",
+      "options": [
+        "2",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Orthogonal."
+    }
+  ]
+}

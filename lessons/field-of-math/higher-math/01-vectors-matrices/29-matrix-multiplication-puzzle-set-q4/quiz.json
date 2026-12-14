@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Puzzle set — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Perpendicular vectors have dot product",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Try this: A 2x3 matrix has",
+      "options": [
+        "5 rows",
+        "2 rows, 3 columns",
+        "6 rows",
+        "3 rows, 2 cols"
+      ],
+      "answer": 1,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Try this: Identity matrix behaves like",
+      "options": [
+        "zero matrix",
+        "multiplicative 1",
+        "a vector",
+        "additive 0"
+      ],
+      "answer": 1,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Try this: Matrices must match in size for",
+      "options": [
+        "determinant of any",
+        "none",
+        "any multiplication",
+        "addition"
+      ],
+      "answer": 3,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Try this: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    }
+  ]
+}

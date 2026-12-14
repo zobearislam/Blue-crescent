@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Real-world — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Perpendicular vectors have dot product",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Practice: A 2x3 matrix has",
+      "options": [
+        "2 rows, 3 columns",
+        "5 rows",
+        "3 rows, 2 cols",
+        "6 rows"
+      ],
+      "answer": 0,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Practice: Identity matrix behaves like",
+      "options": [
+        "a vector",
+        "zero matrix",
+        "additive 0",
+        "multiplicative 1"
+      ],
+      "answer": 3,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Practice: Matrices must match in size for",
+      "options": [
+        "determinant of any",
+        "none",
+        "addition",
+        "any multiplication"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Practice: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    }
+  ]
+}

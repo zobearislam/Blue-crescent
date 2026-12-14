@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? Practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: det([[2,0],[0,3]]) is",
+      "options": [
+        "0",
+        "6",
+        "1",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Practice: Vector (0,0) is the",
+      "options": [
+        "identity",
+        "unit vector",
+        "basis",
+        "zero vector"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    },
+    {
+      "q": "Practice: (-1,2)+(1,-2) equals",
+      "options": [
+        "(1,1)",
+        "(0,0)",
+        "(-2,4)",
+        "(2,4)"
+      ],
+      "answer": 1,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Practice: Scalar means a",
+      "options": [
+        "vector",
+        "single number",
+        "direction only",
+        "matrix"
+      ],
+      "answer": 1,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Practice: A vector has",
+      "options": [
+        "neither",
+        "only magnitude",
+        "only direction",
+        "magnitude and direction"
+      ],
+      "answer": 3,
+      "explain": "Both."
+    }
+  ]
+}

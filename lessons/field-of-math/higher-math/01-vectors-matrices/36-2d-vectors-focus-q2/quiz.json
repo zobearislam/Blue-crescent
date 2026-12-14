@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Focus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Matrices must match in size for",
+      "options": [
+        "any multiplication",
+        "none",
+        "addition",
+        "determinant of any"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Quick check: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: A unit vector has magnitude",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Quick check: Zero vector magnitude is",
+      "options": [
+        "undefined",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No length."
+    },
+    {
+      "q": "Quick check: Transpose swaps",
+      "options": [
+        "signs",
+        "determinant only",
+        "values randomly",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    }
+  ]
+}

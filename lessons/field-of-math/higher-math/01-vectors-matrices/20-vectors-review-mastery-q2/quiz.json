@@ -1,0 +1,60 @@
+{
+  "title": "Vectors review Mastery — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: det([[2,0],[0,3]]) is",
+      "options": [
+        "5",
+        "0",
+        "6",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Quick check: Vector (0,0) is the",
+      "options": [
+        "zero vector",
+        "unit vector",
+        "identity",
+        "basis"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    },
+    {
+      "q": "Quick check: (-1,2)+(1,-2) equals",
+      "options": [
+        "(2,4)",
+        "(0,0)",
+        "(1,1)",
+        "(-2,4)"
+      ],
+      "answer": 1,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Quick check: Scalar means a",
+      "options": [
+        "direction only",
+        "single number",
+        "vector",
+        "matrix"
+      ],
+      "answer": 1,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Quick check: A vector has",
+      "options": [
+        "neither",
+        "only direction",
+        "only magnitude",
+        "magnitude and direction"
+      ],
+      "answer": 3,
+      "explain": "Both."
+    }
+  ]
+}

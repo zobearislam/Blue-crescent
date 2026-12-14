@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Checkpoint — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: det([[1,0],[0,1]]) is",
+      "options": [
+        "1",
+        "2",
+        "-1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: A unit vector has magnitude",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Quick check: Zero vector magnitude is",
+      "options": [
+        "0",
+        "undefined",
+        "1",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "No length."
+    },
+    {
+      "q": "Quick check: Transpose swaps",
+      "options": [
+        "values randomly",
+        "signs",
+        "determinant only",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Quick check: Matrix multiplication is usually",
+      "options": [
+        "commutative",
+        "undefined",
+        "impossible",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    }
+  ]
+}

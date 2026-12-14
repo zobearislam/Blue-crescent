@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Level up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Zero vector magnitude is",
+      "options": [
+        "0",
+        "undefined",
+        "1",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "No length."
+    },
+    {
+      "q": "Review: Transpose swaps",
+      "options": [
+        "signs",
+        "determinant only",
+        "values randomly",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Review: Matrix multiplication is usually",
+      "options": [
+        "impossible",
+        "undefined",
+        "not commutative",
+        "commutative"
+      ],
+      "answer": 2,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Review: (5,0) points along",
+      "options": [
+        "origin",
+        "y-axis",
+        "negative x-axis",
+        "positive x-axis"
+      ],
+      "answer": 3,
+      "explain": "X component only."
+    },
+    {
+      "q": "Review: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "a vector",
+        "square",
+        "scalar"
+      ],
+      "answer": 2,
+      "explain": "Same rows/cols."
+    }
+  ]
+}

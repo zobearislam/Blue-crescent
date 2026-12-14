@@ -1,0 +1,60 @@
+{
+  "title": "Vectors review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A 2x3 matrix has",
+      "options": [
+        "3 rows, 2 cols",
+        "5 rows",
+        "6 rows",
+        "2 rows, 3 columns"
+      ],
+      "answer": 3,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Quick check: Identity matrix behaves like",
+      "options": [
+        "a vector",
+        "multiplicative 1",
+        "zero matrix",
+        "additive 0"
+      ],
+      "answer": 1,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Quick check: Matrices must match in size for",
+      "options": [
+        "addition",
+        "none",
+        "determinant of any",
+        "any multiplication"
+      ],
+      "answer": 0,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Quick check: det([[1,0],[0,1]]) is",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: A unit vector has magnitude",
+      "options": [
+        "-1",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Unit length."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition Skill builder — Quiz 1",
+  "questions": [
+    {
+      "q": "Identity matrix behaves like",
+      "options": [
+        "additive 0",
+        "a vector",
+        "multiplicative 1",
+        "zero matrix"
+      ],
+      "answer": 2,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Matrices must match in size for",
+      "options": [
+        "none",
+        "determinant of any",
+        "addition",
+        "any multiplication"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "det([[1,0],[0,1]]) is",
+      "options": [
+        "2",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "A unit vector has magnitude",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Zero vector magnitude is",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "No length."
+    }
+  ]
+}

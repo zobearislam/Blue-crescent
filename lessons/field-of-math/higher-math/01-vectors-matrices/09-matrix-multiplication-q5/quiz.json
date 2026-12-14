@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Matrices must match in size for",
+      "options": [
+        "none",
+        "determinant of any",
+        "addition",
+        "any multiplication"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Review: det([[1,0],[0,1]]) is",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: A unit vector has magnitude",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Review: Zero vector magnitude is",
+      "options": [
+        "0",
+        "undefined",
+        "-1",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "No length."
+    },
+    {
+      "q": "Review: Transpose swaps",
+      "options": [
+        "values randomly",
+        "signs",
+        "rows and columns",
+        "determinant only"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    }
+  ]
+}

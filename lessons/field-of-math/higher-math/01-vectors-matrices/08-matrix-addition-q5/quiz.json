@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Magnitude of (3,4) is",
+      "options": [
+        "1",
+        "7",
+        "5",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Review: (1,2)+(3,4) equals",
+      "options": [
+        "(2,2)",
+        "(3,8)",
+        "(4,6)",
+        "(4,8)"
+      ],
+      "answer": 2,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Review: 2*(3,1) equals",
+      "options": [
+        "(6,2)",
+        "(3,2)",
+        "(5,3)",
+        "(6,1)"
+      ],
+      "answer": 0,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Review: Dot product (1,2)·(3,4) is",
+      "options": [
+        "7",
+        "10",
+        "14",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Review: Perpendicular vectors have dot product",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Orthogonal."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Vectors review Review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: A unit vector has magnitude",
+      "options": [
+        "1",
+        "-1",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Practice: Zero vector magnitude is",
+      "options": [
+        "undefined",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No length."
+    },
+    {
+      "q": "Practice: Transpose swaps",
+      "options": [
+        "rows and columns",
+        "signs",
+        "determinant only",
+        "values randomly"
+      ],
+      "answer": 0,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Practice: Matrix multiplication is usually",
+      "options": [
+        "impossible",
+        "not commutative",
+        "undefined",
+        "commutative"
+      ],
+      "answer": 1,
+      "explain": "AB != BA."
+    }
+  ]
+}

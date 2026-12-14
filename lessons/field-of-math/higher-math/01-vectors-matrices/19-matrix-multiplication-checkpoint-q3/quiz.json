@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Checkpoint — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Transpose swaps",
+      "options": [
+        "rows and columns",
+        "determinant only",
+        "values randomly",
+        "signs"
+      ],
+      "answer": 0,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Practice: Matrix multiplication is usually",
+      "options": [
+        "commutative",
+        "undefined",
+        "not commutative",
+        "impossible"
+      ],
+      "answer": 2,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Practice: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "positive x-axis",
+        "origin",
+        "y-axis"
+      ],
+      "answer": 1,
+      "explain": "X component only."
+    },
+    {
+      "q": "Practice: A 3x3 matrix is",
+      "options": [
+        "scalar",
+        "a vector",
+        "rectangular only",
+        "square"
+      ],
+      "answer": 3,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Practice: det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "5",
+        "0",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3-0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Dot product — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Zero vector magnitude is",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "No length."
+    },
+    {
+      "q": "Quick check: Transpose swaps",
+      "options": [
+        "signs",
+        "values randomly",
+        "rows and columns",
+        "determinant only"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Quick check: Matrix multiplication is usually",
+      "options": [
+        "commutative",
+        "undefined",
+        "impossible",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Quick check: (5,0) points along",
+      "options": [
+        "y-axis",
+        "negative x-axis",
+        "origin",
+        "positive x-axis"
+      ],
+      "answer": 3,
+      "explain": "X component only."
+    },
+    {
+      "q": "Quick check: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "square",
+        "scalar",
+        "a vector"
+      ],
+      "answer": 1,
+      "explain": "Same rows/cols."
+    }
+  ]
+}

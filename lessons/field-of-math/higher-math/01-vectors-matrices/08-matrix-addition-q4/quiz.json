@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (-1,2)+(1,-2) equals",
+      "options": [
+        "(-2,4)",
+        "(2,4)",
+        "(0,0)",
+        "(1,1)"
+      ],
+      "answer": 2,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Try this: Scalar means a",
+      "options": [
+        "single number",
+        "matrix",
+        "direction only",
+        "vector"
+      ],
+      "answer": 0,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Try this: A vector has",
+      "options": [
+        "magnitude and direction",
+        "only direction",
+        "neither",
+        "only magnitude"
+      ],
+      "answer": 0,
+      "explain": "Both."
+    },
+    {
+      "q": "Try this: Magnitude of (3,4) is",
+      "options": [
+        "12",
+        "7",
+        "1",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Try this: (1,2)+(3,4) equals",
+      "options": [
+        "(2,2)",
+        "(4,6)",
+        "(3,8)",
+        "(4,8)"
+      ],
+      "answer": 1,
+      "explain": "Componentwise."
+    }
+  ]
+}

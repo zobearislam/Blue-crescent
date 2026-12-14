@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Level up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Matrices must match in size for",
+      "options": [
+        "any multiplication",
+        "none",
+        "determinant of any",
+        "addition"
+      ],
+      "answer": 3,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Try this: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "-1",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: A unit vector has magnitude",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Try this: Zero vector magnitude is",
+      "options": [
+        "0",
+        "-1",
+        "undefined",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "No length."
+    },
+    {
+      "q": "Try this: Transpose swaps",
+      "options": [
+        "rows and columns",
+        "determinant only",
+        "signs",
+        "values randomly"
+      ],
+      "answer": 0,
+      "explain": "Flip over diagonal."
+    }
+  ]
+}

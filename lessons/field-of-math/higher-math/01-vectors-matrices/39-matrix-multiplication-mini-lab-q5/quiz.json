@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Mini lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: (-1,2)+(1,-2) equals",
+      "options": [
+        "(2,4)",
+        "(1,1)",
+        "(-2,4)",
+        "(0,0)"
+      ],
+      "answer": 3,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Review: Scalar means a",
+      "options": [
+        "matrix",
+        "direction only",
+        "vector",
+        "single number"
+      ],
+      "answer": 3,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Review: A vector has",
+      "options": [
+        "only direction",
+        "only magnitude",
+        "neither",
+        "magnitude and direction"
+      ],
+      "answer": 3,
+      "explain": "Both."
+    },
+    {
+      "q": "Review: Magnitude of (3,4) is",
+      "options": [
+        "7",
+        "12",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Review: (1,2)+(3,4) equals",
+      "options": [
+        "(4,6)",
+        "(4,8)",
+        "(2,2)",
+        "(3,8)"
+      ],
+      "answer": 0,
+      "explain": "Componentwise."
+    }
+  ]
+}

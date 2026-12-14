@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? Warm-up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: 2*(3,1) equals",
+      "options": [
+        "(6,2)",
+        "(6,1)",
+        "(5,3)",
+        "(3,2)"
+      ],
+      "answer": 0,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Quick check: Dot product (1,2)·(3,4) is",
+      "options": [
+        "11",
+        "7",
+        "10",
+        "14"
+      ],
+      "answer": 0,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Quick check: Perpendicular vectors have dot product",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Quick check: A 2x3 matrix has",
+      "options": [
+        "6 rows",
+        "5 rows",
+        "2 rows, 3 columns",
+        "3 rows, 2 cols"
+      ],
+      "answer": 2,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Quick check: Identity matrix behaves like",
+      "options": [
+        "a vector",
+        "multiplicative 1",
+        "additive 0",
+        "zero matrix"
+      ],
+      "answer": 1,
+      "explain": "AI=IA=A."
+    }
+  ]
+}
