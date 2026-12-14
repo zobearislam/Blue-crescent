@@ -1,0 +1,60 @@
+{
+  "title": "Unit circle Basics plus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Max value of sin(x) is",
+      "options": [
+        "π",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Try this: Min value of cos(x) is",
+      "options": [
+        "−1",
+        "−π",
+        "−2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Try this: arcsin(1) (principal) is",
+      "options": [
+        "π",
+        "π/2",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Try this: arccos(0) is",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "π/2"
+      ],
+      "answer": 3,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Try this: arctan(1) is",
+      "options": [
+        "1",
+        "π",
+        "π/2",
+        "π/4"
+      ],
+      "answer": 3,
+      "explain": "tan(π/4)=1."
+    }
+  ]
+}

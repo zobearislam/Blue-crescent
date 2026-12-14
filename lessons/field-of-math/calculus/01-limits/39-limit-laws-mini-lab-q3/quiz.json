@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws Mini lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→5)(2x) equals",
+      "options": [
+        "7",
+        "10",
+        "2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "10."
+    },
+    {
+      "q": "Practice: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "0",
+        "∞",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Practice: Squeeze theorem uses",
+      "options": [
+        "two bounding functions",
+        "integrals",
+        "matrices",
+        "derivatives"
+      ],
+      "answer": 0,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Practice: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "zero",
+        "does not exist",
+        "their sum",
+        "a"
+      ],
+      "answer": 1,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Practice: lim(x→−1)(x+1) equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "-1+1=0."
+    }
+  ]
+}

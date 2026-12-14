@@ -1,0 +1,60 @@
+{
+  "title": "Median — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A sample is",
+      "options": [
+        "the whole population",
+        "an error",
+        "a subset of a population",
+        "a graph"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Try this: Population is",
+      "options": [
+        "a sample",
+        "a chart",
+        "the whole group of interest",
+        "a statistic"
+      ],
+      "answer": 2,
+      "explain": "Full group."
+    },
+    {
+      "q": "Try this: A bar chart is good for",
+      "options": [
+        "derivatives",
+        "continuous only",
+        "proofs",
+        "categorical data"
+      ],
+      "answer": 3,
+      "explain": "Categories."
+    },
+    {
+      "q": "Try this: Mean of 10,10,10 is",
+      "options": [
+        "10",
+        "0",
+        "1",
+        "30"
+      ],
+      "answer": 0,
+      "explain": "Same values."
+    },
+    {
+      "q": "Try this: Mean of 2,4,6 is",
+      "options": [
+        "12",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Average."
+    }
+  ]
+}

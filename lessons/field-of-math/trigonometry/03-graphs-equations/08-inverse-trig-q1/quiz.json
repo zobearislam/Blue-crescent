@@ -1,0 +1,60 @@
+{
+  "title": "Inverse trig — Quiz 1",
+  "questions": [
+    {
+      "q": "Max value of sin(x) is",
+      "options": [
+        "π",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Min value of cos(x) is",
+      "options": [
+        "−1",
+        "−π",
+        "−2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "arcsin(1) (principal) is",
+      "options": [
+        "1",
+        "π/2",
+        "0",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "arccos(0) is",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "π/2"
+      ],
+      "answer": 3,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "arctan(1) is",
+      "options": [
+        "π/2",
+        "π/4",
+        "π",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "tan(π/4)=1."
+    }
+  ]
+}

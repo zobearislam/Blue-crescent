@@ -1,0 +1,60 @@
+{
+  "title": "Dependent events Think it through — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: P(not A) when P(A)=0.3",
+      "options": [
+        "0",
+        "1.3",
+        "0.7",
+        "0.3"
+      ],
+      "answer": 2,
+      "explain": "Complement."
+    },
+    {
+      "q": "Practice: Two coin flips outcomes count",
+      "options": [
+        "4",
+        "8",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Practice: Permutation cares about",
+      "options": [
+        "shape only",
+        "order",
+        "color only",
+        "no order"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Practice: Combination cares about",
+      "options": [
+        "speed",
+        "selection not order",
+        "order",
+        "size only"
+      ],
+      "answer": 1,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Practice: Expected value is",
+      "options": [
+        "max",
+        "min",
+        "mode",
+        "long-run average"
+      ],
+      "answer": 3,
+      "explain": "Weighted average."
+    }
+  ]
+}

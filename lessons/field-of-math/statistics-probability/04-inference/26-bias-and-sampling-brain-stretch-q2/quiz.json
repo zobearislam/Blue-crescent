@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Double-blind means",
+      "options": [
+        "two samples",
+        "two means",
+        "participants and researchers unaware",
+        "two tests"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Quick check: A confounding variable",
+      "options": [
+        "is the answer",
+        "affects both variables",
+        "is controlled always",
+        "is irrelevant"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Quick check: Confidence interval estimates a",
+      "options": [
+        "name",
+        "graph",
+        "population parameter",
+        "single sample point only"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Quick check: Null hypothesis is",
+      "options": [
+        "always false",
+        "a graph",
+        "the answer",
+        "default claim to test"
+      ],
+      "answer": 3,
+      "explain": "H0."
+    },
+    {
+      "q": "Quick check: Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "H0 true",
+        "bias proof",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

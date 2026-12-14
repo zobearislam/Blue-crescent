@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "∫ 1/x dx is",
+      "options": [
+        "ln|x| + C",
+        "-1/x²+C",
+        "x+C",
+        "e^x+C"
+      ],
+      "answer": 0,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "+C represents",
+      "options": [
+        "curve name",
+        "coefficient",
+        "constant of integration",
+        "complex number"
+      ],
+      "answer": 2,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "A definite integral gives",
+      "options": [
+        "a slope",
+        "a function family",
+        "a matrix",
+        "a number"
+      ],
+      "answer": 3,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "2*3."
+    },
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "addition and subtraction",
+        "algebra and trig only",
+        "sets and logic"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    }
+  ]
+}

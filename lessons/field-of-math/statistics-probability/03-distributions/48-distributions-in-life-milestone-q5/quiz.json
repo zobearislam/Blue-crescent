@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Milestone — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: In normal distribution mean=median=",
+      "options": [
+        "1 always",
+        "mode",
+        "0 always",
+        "range"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Review: Z-score measures",
+      "options": [
+        "raw score only",
+        "range",
+        "standard deviations from mean",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Review: z=0 means value is",
+      "options": [
+        "missing",
+        "above",
+        "at the mean",
+        "below"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    },
+    {
+      "q": "Review: 68% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "2 SD",
+        "0 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Review: 95% within",
+      "options": [
+        "1 SD",
+        "4 SD",
+        "3 SD",
+        "2 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    }
+  ]
+}

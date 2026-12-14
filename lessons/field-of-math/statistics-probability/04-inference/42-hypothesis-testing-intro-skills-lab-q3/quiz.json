@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Skills lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: p=0.03 with alpha 0.05 means",
+      "options": [
+        "prove H0",
+        "no test",
+        "reject H0",
+        "fail to reject"
+      ],
+      "answer": 2,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Practice: Type I error is",
+      "options": [
+        "typo",
+        "keeping false H0",
+        "rejecting a true H0",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Practice: Type II error is",
+      "options": [
+        "a typo",
+        "failing to reject a false H0",
+        "rejecting true H0",
+        "a bias fix"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Practice: A survey collects",
+      "options": [
+        "self-reported data",
+        "no data",
+        "proofs",
+        "only lab measurements"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    },
+    {
+      "q": "Practice: Blind study reduces",
+      "options": [
+        "math",
+        "sample size",
+        "placebo/observer bias",
+        "truth"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    }
+  ]
+}

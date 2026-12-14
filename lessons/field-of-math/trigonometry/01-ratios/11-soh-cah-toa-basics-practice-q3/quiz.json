@@ -1,0 +1,60 @@
+{
+  "title": "SOH-CAH-TOA basics Practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: csc(θ) is the reciprocal of",
+      "options": [
+        "sin(θ)",
+        "sec(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Practice: sec(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "tan(θ)",
+        "cot(θ)"
+      ],
+      "answer": 0,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Practice: cot(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "tan(θ)",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Practice: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/5",
+        "13/12",
+        "12/13",
+        "5/13"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Practice: In a right triangle, sin(θ) equals",
+      "options": [
+        "opposite / adjacent",
+        "hypotenuse / opposite",
+        "adjacent / hypotenuse",
+        "opposite / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    }
+  ]
+}

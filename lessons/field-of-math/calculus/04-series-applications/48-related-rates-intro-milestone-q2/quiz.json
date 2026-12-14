@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro Milestone — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If velocity is positive, position is",
+      "options": [
+        "negative",
+        "increasing",
+        "decreasing",
+        "constant"
+      ],
+      "answer": 1,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Quick check: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "matrix",
+        "integral",
+        "derivative"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Quick check: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "2",
+        "1.5",
+        "∞",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Quick check: Common difference of 5,8,11,14 is",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "+3."
+    },
+    {
+      "q": "Quick check: Common ratio of 2,6,18,54 is",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "x3."
+    }
+  ]
+}

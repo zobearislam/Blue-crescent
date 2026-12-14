@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Core skills — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: In normal distribution mean=median=",
+      "options": [
+        "0 always",
+        "mode",
+        "1 always",
+        "range"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Quick check: Z-score measures",
+      "options": [
+        "range",
+        "raw score only",
+        "median",
+        "standard deviations from mean"
+      ],
+      "answer": 3,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Quick check: z=0 means value is",
+      "options": [
+        "below",
+        "missing",
+        "above",
+        "at the mean"
+      ],
+      "answer": 3,
+      "explain": "At center."
+    },
+    {
+      "q": "Quick check: 68% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "0 SD",
+        "2 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Quick check: 95% within",
+      "options": [
+        "2 SD",
+        "3 SD",
+        "4 SD",
+        "1 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    }
+  ]
+}

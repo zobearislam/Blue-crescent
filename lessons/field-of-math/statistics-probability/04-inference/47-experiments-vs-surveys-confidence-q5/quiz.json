@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Confidence — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Type I error is",
+      "options": [
+        "typo",
+        "bias",
+        "rejecting a true H0",
+        "keeping false H0"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Review: Type II error is",
+      "options": [
+        "a bias fix",
+        "failing to reject a false H0",
+        "rejecting true H0",
+        "a typo"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Review: A survey collects",
+      "options": [
+        "proofs",
+        "no data",
+        "only lab measurements",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Review: Blind study reduces",
+      "options": [
+        "truth",
+        "sample size",
+        "placebo/observer bias",
+        "math"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Review: Double-blind means",
+      "options": [
+        "two samples",
+        "two means",
+        "participants and researchers unaware",
+        "two tests"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    }
+  ]
+}

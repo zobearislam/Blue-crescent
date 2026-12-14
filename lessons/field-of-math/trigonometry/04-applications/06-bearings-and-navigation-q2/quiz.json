@@ -1,0 +1,60 @@
+{
+  "title": "Bearings & navigation — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A 30-60-90 triangle has sides in ratio",
+      "options": [
+        "1 : 1 : √2",
+        "1 : √3 : 2",
+        "1 : 2 : 2",
+        "3 : 4 : 5"
+      ],
+      "answer": 1,
+      "explain": "Special triangle."
+    },
+    {
+      "q": "Quick check: To solve SAS triangle, first use",
+      "options": [
+        "Area formula",
+        "Law of Sines",
+        "Law of Cosines",
+        "Pythagorean theorem only"
+      ],
+      "answer": 2,
+      "explain": "SAS needs cosine rule."
+    },
+    {
+      "q": "Quick check: A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "5 m",
+        "5√3 m",
+        "10 m",
+        "10√3 m"
+      ],
+      "answer": 1,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "Quick check: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "10",
+        "48",
+        "14",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Quick check: A triangle with sides 5,12,13 is",
+      "options": [
+        "right-angled",
+        "acute",
+        "obtuse",
+        "impossible"
+      ],
+      "answer": 0,
+      "explain": "5²+12²=13²."
+    }
+  ]
+}

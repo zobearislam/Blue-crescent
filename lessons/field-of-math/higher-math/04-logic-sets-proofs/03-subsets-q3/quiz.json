@@ -1,0 +1,60 @@
+{
+  "title": "Subsets — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A set is a collection of",
+      "options": [
+        "repeats only",
+        "numbers only",
+        "graphs",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "Practice: A ∪ B contains elements in",
+      "options": [
+        "A only",
+        "both only",
+        "A or B or both",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "Practice: A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "A or B",
+        "neither",
+        "both A and B"
+      ],
+      "answer": 3,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Practice: Empty set symbol",
+      "options": [
+        "{0}",
+        "E",
+        "0",
+        "∅"
+      ],
+      "answer": 3,
+      "explain": "Empty."
+    },
+    {
+      "q": "Practice: Subset A ⊆ B means",
+      "options": [
+        "A equals B only",
+        "no elements",
+        "every element of A is in B",
+        "A is bigger"
+      ],
+      "answer": 2,
+      "explain": "Subset."
+    }
+  ]
+}

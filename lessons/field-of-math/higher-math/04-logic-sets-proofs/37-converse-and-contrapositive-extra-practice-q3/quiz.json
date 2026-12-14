@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Extra practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "both are false",
+        "one is true",
+        "both true"
+      ],
+      "answer": 1,
+      "explain": "OR."
+    },
+    {
+      "q": "Practice: Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "some cats sleep",
+        "no cats sleep",
+        "all cats wake"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Practice: A set is a collection of",
+      "options": [
+        "numbers only",
+        "graphs",
+        "distinct objects",
+        "repeats only"
+      ],
+      "answer": 2,
+      "explain": "Elements."
+    },
+    {
+      "q": "Practice: A ∪ B contains elements in",
+      "options": [
+        "neither",
+        "both only",
+        "A only",
+        "A or B or both"
+      ],
+      "answer": 3,
+      "explain": "Union."
+    },
+    {
+      "q": "Practice: A ∩ B contains elements in",
+      "options": [
+        "A or B",
+        "neither",
+        "both A and B",
+        "A only"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Mean Basics plus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If all values equal, range is",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    },
+    {
+      "q": "Try this: Mean is sensitive to",
+      "options": [
+        "outliers",
+        "bin width",
+        "none",
+        "alphabet"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Try this: Q1 is the",
+      "options": [
+        "50th",
+        "100th",
+        "75th",
+        "25th percentile"
+      ],
+      "answer": 3,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Try this: Q2 is the",
+      "options": [
+        "min",
+        "median",
+        "mean",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Try this: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a pie",
+        "one value",
+        "a definition"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Deep dive — Quiz 1",
+  "questions": [
+    {
+      "q": "Range of sin(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−1, 1]",
+        "[0,1]",
+        "[−2,2]"
+      ],
+      "answer": 1,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Range of cos(x) is",
+      "options": [
+        "[0,1]",
+        "[−π,π]",
+        "(−∞,∞)",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0 only",
+        "π/2",
+        "π/2, 3π/2",
+        "0, π"
+      ],
+      "answer": 3,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2 only",
+        "π/2, 3π/2",
+        "0, π",
+        "0 only"
+      ],
+      "answer": 1,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Max value of sin(x) is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Peak is 1."
+    }
+  ]
+}

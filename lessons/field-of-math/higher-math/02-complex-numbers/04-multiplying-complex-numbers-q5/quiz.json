@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: On complex plane, real axis is",
+      "options": [
+        "vertical",
+        "diagonal",
+        "none",
+        "horizontal"
+      ],
+      "answer": 3,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Review: (2i)^2 equals",
+      "options": [
+        "4",
+        "-2",
+        "-4",
+        "4i"
+      ],
+      "answer": 2,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Review: i^1 equals",
+      "options": [
+        "-1",
+        "1",
+        "i",
+        "-i"
+      ],
+      "answer": 2,
+      "explain": "i."
+    },
+    {
+      "q": "Review: Conjugate of -2+5i is",
+      "options": [
+        "-2+5i",
+        "-2-5i",
+        "2+5i",
+        "2-5i"
+      ],
+      "answer": 1,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "Review: |1+i| equals",
+      "options": [
+        "0",
+        "√2",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "sqrt(1+1)."
+    }
+  ]
+}

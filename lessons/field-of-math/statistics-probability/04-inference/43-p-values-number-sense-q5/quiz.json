@@ -1,0 +1,60 @@
+{
+  "title": "P-values Number sense — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Experiment uses control to help show",
+      "options": [
+        "nothing",
+        "bias",
+        "causation",
+        "correlation only"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Review: Margin of error shows",
+      "options": [
+        "range only",
+        "math error",
+        "estimate uncertainty",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Review: Larger sample gives usually",
+      "options": [
+        "larger margin",
+        "more bias",
+        "smaller margin of error",
+        "no effect"
+      ],
+      "answer": 2,
+      "explain": "More precision."
+    },
+    {
+      "q": "Review: Statistical significance isn't always",
+      "options": [
+        "a number",
+        "reported",
+        "practical importance",
+        "computed"
+      ],
+      "answer": 2,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Review: Control group is for",
+      "options": [
+        "nothing",
+        "bias",
+        "error",
+        "comparison"
+      ],
+      "answer": 3,
+      "explain": "Baseline."
+    }
+  ]
+}

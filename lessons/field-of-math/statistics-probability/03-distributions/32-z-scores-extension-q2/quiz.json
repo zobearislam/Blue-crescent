@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores Extension — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Normal distribution shape",
+      "options": [
+        "line",
+        "U-shape only",
+        "square",
+        "bell curve"
+      ],
+      "answer": 3,
+      "explain": "Bell."
+    },
+    {
+      "q": "Quick check: In normal distribution mean=median=",
+      "options": [
+        "range",
+        "1 always",
+        "0 always",
+        "mode"
+      ],
+      "answer": 3,
+      "explain": "Center."
+    },
+    {
+      "q": "Quick check: Z-score measures",
+      "options": [
+        "raw score only",
+        "range",
+        "standard deviations from mean",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Quick check: z=0 means value is",
+      "options": [
+        "below",
+        "missing",
+        "at the mean",
+        "above"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    },
+    {
+      "q": "Quick check: 68% within",
+      "options": [
+        "1 SD",
+        "2 SD",
+        "0 SD",
+        "3 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    }
+  ]
+}

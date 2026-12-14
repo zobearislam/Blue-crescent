@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces Extension — Quiz 1",
+  "questions": [
+    {
+      "q": "How many outcomes for one die roll?",
+      "options": [
+        "1",
+        "6",
+        "12",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Six faces."
+    },
+    {
+      "q": "If P(A)=1, A is",
+      "options": [
+        "unlikely",
+        "random",
+        "certain",
+        "impossible"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "If P(A)=0, A is",
+      "options": [
+        "impossible",
+        "likely",
+        "even",
+        "certain"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Probability of a certain event",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "Probability of impossible event",
+      "options": [
+        "0",
+        "1",
+        "0.5",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    }
+  ]
+}

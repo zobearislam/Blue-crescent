@@ -1,0 +1,60 @@
+{
+  "title": "Mixed ratio practice Mini lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: The hypotenuse is the side",
+      "options": [
+        "opposite the right angle",
+        "adjacent to the right angle",
+        "shortest side",
+        "any side"
+      ],
+      "answer": 0,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Try this: csc(θ) is the reciprocal of",
+      "options": [
+        "sin(θ)",
+        "tan(θ)",
+        "cos(θ)",
+        "sec(θ)"
+      ],
+      "answer": 0,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Try this: sec(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "cot(θ)",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Try this: cot(θ) is the reciprocal of",
+      "options": [
+        "sin(θ)",
+        "sec(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 3,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Try this: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "12/13",
+        "13/12",
+        "13/5",
+        "5/13"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal of 5/13."
+    }
+  ]
+}

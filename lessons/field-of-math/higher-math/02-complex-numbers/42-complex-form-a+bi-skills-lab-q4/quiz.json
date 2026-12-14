@@ -1,0 +1,60 @@
+{
+  "title": "Complex form a+bi Skills lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Conjugate of -2+5i is",
+      "options": [
+        "-2+5i",
+        "2+5i",
+        "-2-5i",
+        "2-5i"
+      ],
+      "answer": 2,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "Try this: |1+i| equals",
+      "options": [
+        "√2",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "Try this: (3i)(2i) equals",
+      "options": [
+        "6",
+        "-6i",
+        "6i",
+        "-6"
+      ],
+      "answer": 3,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Try this: Pure imaginary number example",
+      "options": [
+        "5",
+        "5i",
+        "5+i? no 5i",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "No real part."
+    },
+    {
+      "q": "Try this: i is defined as",
+      "options": [
+        "1",
+        "0",
+        "√(-1)",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "i²=-1."
+    }
+  ]
+}

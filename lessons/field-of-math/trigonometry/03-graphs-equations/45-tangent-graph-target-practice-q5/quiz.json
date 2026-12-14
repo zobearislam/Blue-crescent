@@ -1,0 +1,60 @@
+{
+  "title": "Tangent graph Target practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: The period of sin(x) is",
+      "options": [
+        "2π",
+        "4π",
+        "π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of cos(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "π",
+        "4π"
+      ],
+      "answer": 0,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of tan(x) is",
+      "options": [
+        "π",
+        "2π",
+        "3π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Review: The amplitude of y=3sin(x) is",
+      "options": [
+        "6",
+        "π",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Review: The amplitude of y=−2cos(x) is",
+      "options": [
+        "4",
+        "1",
+        "−2",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |−2|."
+    }
+  ]
+}

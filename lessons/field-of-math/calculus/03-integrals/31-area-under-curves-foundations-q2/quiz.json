@@ -1,0 +1,60 @@
+{
+  "title": "Area under curves Foundations — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫ 0 dx is",
+      "options": [
+        "1",
+        "0",
+        "C",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: ∫ 5x^4 dx is",
+      "options": [
+        "20x^3+C",
+        "x^4+C",
+        "5x^5+C",
+        "x^5 + C"
+      ],
+      "answer": 3,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Quick check: Riemann sums approximate",
+      "options": [
+        "a root",
+        "a limit only",
+        "area under a curve",
+        "a slope"
+      ],
+      "answer": 2,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Quick check: ∫ sec²x dx is",
+      "options": [
+        "cos x+C",
+        "tan x + C",
+        "sin x+C",
+        "sec x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Area below x-axis in integral is counted as",
+      "options": [
+        "undefined",
+        "positive",
+        "negative",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Signed area."
+    }
+  ]
+}

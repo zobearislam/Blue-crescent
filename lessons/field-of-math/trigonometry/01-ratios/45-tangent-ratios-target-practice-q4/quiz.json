@@ -1,0 +1,60 @@
+{
+  "title": "Tangent ratios Target practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: sec(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "tan(θ)",
+        "cot(θ)"
+      ],
+      "answer": 0,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Try this: cot(θ) is the reciprocal of",
+      "options": [
+        "sin(θ)",
+        "sec(θ)",
+        "tan(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Try this: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "12/13",
+        "13/12",
+        "5/13",
+        "13/5"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Try this: In a right triangle, sin(θ) equals",
+      "options": [
+        "opposite / adjacent",
+        "hypotenuse / opposite",
+        "opposite / hypotenuse",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 2,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "Try this: In a right triangle, cos(θ) equals",
+      "options": [
+        "hypotenuse / adjacent",
+        "adjacent / opposite",
+        "opposite / hypotenuse",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    }
+  ]
+}

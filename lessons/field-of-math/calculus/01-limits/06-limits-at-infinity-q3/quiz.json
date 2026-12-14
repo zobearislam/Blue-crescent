@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→0)(sin x/x) equals",
+      "options": [
+        "∞",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Practice: Limit of constant 7 as x→3 is",
+      "options": [
+        "0",
+        "3",
+        "7",
+        "21"
+      ],
+      "answer": 2,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Practice: lim(x→∞) 1/x equals",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Practice: lim(x→1)(x²+x) equals",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Practice: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "4",
+        "0",
+        "undefined",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Factor to x+2 → 4."
+    }
+  ]
+}

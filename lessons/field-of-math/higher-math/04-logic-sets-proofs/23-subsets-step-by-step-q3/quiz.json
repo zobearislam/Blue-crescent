@@ -1,0 +1,60 @@
+{
+  "title": "Subsets Step by step — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A set is a collection of",
+      "options": [
+        "numbers only",
+        "repeats only",
+        "graphs",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "Practice: A ∪ B contains elements in",
+      "options": [
+        "neither",
+        "A or B or both",
+        "both only",
+        "A only"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    },
+    {
+      "q": "Practice: A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "A or B",
+        "both A and B",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Practice: Empty set symbol",
+      "options": [
+        "∅",
+        "E",
+        "0",
+        "{0}"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    },
+    {
+      "q": "Practice: Subset A ⊆ B means",
+      "options": [
+        "every element of A is in B",
+        "A equals B only",
+        "no elements",
+        "A is bigger"
+      ],
+      "answer": 0,
+      "explain": "Subset."
+    }
+  ]
+}

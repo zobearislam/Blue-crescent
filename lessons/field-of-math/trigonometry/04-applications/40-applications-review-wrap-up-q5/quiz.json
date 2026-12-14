@@ -1,0 +1,60 @@
+{
+  "title": "Applications review Wrap-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab sin(C)",
+        "a+b+c",
+        "ab sin(C)",
+        "(1/2)ab cos(C)"
+      ],
+      "answer": 0,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Review: An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "from vertical",
+        "upward from horizontal",
+        "inside the triangle only"
+      ],
+      "answer": 2,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Review: An angle of depression is measured",
+      "options": [
+        "upward from horizontal",
+        "downward from horizontal",
+        "from vertical only",
+        "at the ground only"
+      ],
+      "answer": 1,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Review: Bearing 090° points",
+      "options": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "answer": 0,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Review: Bearing 180° points",
+      "options": [
+        "West",
+        "North",
+        "East",
+        "South"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    }
+  ]
+}

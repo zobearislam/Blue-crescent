@@ -1,0 +1,60 @@
+{
+  "title": "Law of Cosines Common mistakes — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: On the unit circle, x-coordinate is",
+      "options": [
+        "cos(θ)",
+        "θ",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Try this: On the unit circle, y-coordinate is",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "1",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Try this: A unit circle has radius",
+      "options": [
+        "0",
+        "π",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Try this: Convert 360° to radians",
+      "options": [
+        "4π",
+        "2π",
+        "π/2",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Try this: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "perimeter",
+        "hypotenuse",
+        "area only"
+      ],
+      "answer": 2,
+      "explain": "sin = opp/hyp."
+    }
+  ]
+}

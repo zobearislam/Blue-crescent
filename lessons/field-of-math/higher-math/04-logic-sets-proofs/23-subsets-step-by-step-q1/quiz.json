@@ -1,0 +1,60 @@
+{
+  "title": "Subsets Step by step — Quiz 1",
+  "questions": [
+    {
+      "q": "A tautology is",
+      "options": [
+        "unknown",
+        "sometimes true",
+        "always true",
+        "always false"
+      ],
+      "answer": 2,
+      "explain": "Always true."
+    },
+    {
+      "q": "An axiom is",
+      "options": [
+        "a counterexample",
+        "proven false",
+        "a theorem",
+        "accepted without proof"
+      ],
+      "answer": 3,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "equal to B",
+        "empty",
+        "disjoint from B",
+        "a subset of B"
+      ],
+      "answer": 3,
+      "explain": "All A in B."
+    },
+    {
+      "q": "P∧Q is true when",
+      "options": [
+        "Q is false",
+        "either is true",
+        "both P and Q are true",
+        "P is false"
+      ],
+      "answer": 2,
+      "explain": "AND."
+    },
+    {
+      "q": "P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "both true",
+        "both are false",
+        "one is true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Real-world — Quiz 1",
+  "questions": [
+    {
+      "q": "Scalar means a",
+      "options": [
+        "matrix",
+        "single number",
+        "direction only",
+        "vector"
+      ],
+      "answer": 1,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "A vector has",
+      "options": [
+        "only magnitude",
+        "magnitude and direction",
+        "neither",
+        "only direction"
+      ],
+      "answer": 1,
+      "explain": "Both."
+    },
+    {
+      "q": "Magnitude of (3,4) is",
+      "options": [
+        "12",
+        "5",
+        "7",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "(1,2)+(3,4) equals",
+      "options": [
+        "(2,2)",
+        "(4,8)",
+        "(3,8)",
+        "(4,6)"
+      ],
+      "answer": 3,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "2*(3,1) equals",
+      "options": [
+        "(6,1)",
+        "(6,2)",
+        "(3,2)",
+        "(5,3)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    }
+  ]
+}

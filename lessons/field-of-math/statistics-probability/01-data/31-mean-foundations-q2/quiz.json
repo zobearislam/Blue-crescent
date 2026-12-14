@@ -1,0 +1,60 @@
+{
+  "title": "Mean Foundations — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a definition",
+        "one value",
+        "a pie"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Quick check: Larger SD means data is",
+      "options": [
+        "all same",
+        "more spread out",
+        "smaller",
+        "more uniform"
+      ],
+      "answer": 1,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Quick check: IQR is",
+      "options": [
+        "mean-median",
+        "max-min",
+        "Q1+Q3",
+        "Q3-Q1"
+      ],
+      "answer": 3,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Quick check: A sample is",
+      "options": [
+        "a subset of a population",
+        "the whole population",
+        "an error",
+        "a graph"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Quick check: Population is",
+      "options": [
+        "a sample",
+        "the whole group of interest",
+        "a statistic",
+        "a chart"
+      ],
+      "answer": 1,
+      "explain": "Full group."
+    }
+  ]
+}

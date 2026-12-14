@@ -1,0 +1,60 @@
+{
+  "title": "Law of Cosines Daily drill — Quiz 1",
+  "questions": [
+    {
+      "q": "On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "A unit circle has radius",
+      "options": [
+        "2",
+        "0",
+        "π",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Convert 360° to radians",
+      "options": [
+        "π",
+        "4π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "sin(30°) is used to find opposite when you know",
+      "options": [
+        "hypotenuse",
+        "perimeter",
+        "area only",
+        "adjacent only"
+      ],
+      "answer": 0,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "cos(60°) equals",
+      "options": [
+        "0",
+        "1/2",
+        "√3/2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    }
+  ]
+}

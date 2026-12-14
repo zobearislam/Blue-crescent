@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Spotlight — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Outlier is",
+      "options": [
+        "the mode",
+        "far from the rest",
+        "the mean",
+        "the median"
+      ],
+      "answer": 1,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Practice: Median of 2,4,6,8 is",
+      "options": [
+        "4",
+        "20",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Practice: Histogram shows",
+      "options": [
+        "names only",
+        "a line equation",
+        "frequency by bins",
+        "a map"
+      ],
+      "answer": 2,
+      "explain": "Bins."
+    },
+    {
+      "q": "Practice: Box plot shows",
+      "options": [
+        "five-number summary",
+        "mode only",
+        "mean only",
+        "all names"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Practice: Standard deviation measures",
+      "options": [
+        "max",
+        "count",
+        "center only",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    }
+  ]
+}

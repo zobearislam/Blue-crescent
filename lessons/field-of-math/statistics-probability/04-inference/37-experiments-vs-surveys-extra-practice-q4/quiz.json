@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Extra practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Null hypothesis is",
+      "options": [
+        "a graph",
+        "the answer",
+        "always false",
+        "default claim to test"
+      ],
+      "answer": 3,
+      "explain": "H0."
+    },
+    {
+      "q": "Try this: Small p-value suggests",
+      "options": [
+        "no data",
+        "evidence against H0",
+        "H0 true",
+        "bias proof"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Try this: Correlation measures",
+      "options": [
+        "mean",
+        "count",
+        "linear relationship",
+        "causation"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Try this: Regression line is used to",
+      "options": [
+        "hide data",
+        "predict/model",
+        "prove causation alone",
+        "count bins"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Try this: Sampling bias means sample is",
+      "options": [
+        "too random",
+        "perfect",
+        "too large",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    }
+  ]
+}

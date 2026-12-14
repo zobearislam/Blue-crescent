@@ -1,0 +1,60 @@
+{
+  "title": "Double-angle basics Build fluency — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: tan(45°) equals",
+      "options": [
+        "1",
+        "undefined",
+        "0",
+        "√3"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin(0°) equals",
+      "options": [
+        "1",
+        "1/2",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "2",
+        "0",
+        "sin(θ)",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Quick check: 1+tan²(θ) equals",
+      "options": [
+        "cos²(θ)",
+        "1",
+        "csc²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: 1+cot²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "sin²(θ)",
+        "1",
+        "csc²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    }
+  ]
+}

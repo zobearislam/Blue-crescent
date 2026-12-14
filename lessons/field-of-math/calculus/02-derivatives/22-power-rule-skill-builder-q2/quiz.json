@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Skill builder — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^(n-1)",
+        "(n-1)x^n",
+        "x^n",
+        "n*x^n"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: d/dx(7) is",
+      "options": [
+        "0",
+        "1",
+        "7",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: d/dx(x) is",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Quick check: A horizontal tangent means derivative is",
+      "options": [
+        "0",
+        "1",
+        "infinite",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Quick check: Product rule: (fg)' is",
+      "options": [
+        "f'+g'",
+        "f'g + fg'",
+        "f'g'",
+        "fg"
+      ],
+      "answer": 1,
+      "explain": "Product rule."
+    }
+  ]
+}

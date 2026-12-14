@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro Real-world — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Geometric sequence has constant",
+      "options": [
+        "difference",
+        "slope",
+        "ratio",
+        "sum"
+      ],
+      "answer": 2,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Quick check: Next in 2,4,6,8,... is",
+      "options": [
+        "9",
+        "12",
+        "16",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "+2."
+    },
+    {
+      "q": "Quick check: Next in 3,6,12,24,... is",
+      "options": [
+        "30",
+        "48",
+        "27",
+        "36"
+      ],
+      "answer": 1,
+      "explain": "x2."
+    },
+    {
+      "q": "Quick check: A series is the",
+      "options": [
+        "product of terms",
+        "list of terms",
+        "difference of terms",
+        "sum of terms"
+      ],
+      "answer": 3,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Quick check: Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "10."
+    }
+  ]
+}

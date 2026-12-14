@@ -1,0 +1,60 @@
+{
+  "title": "Special angles Extra practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: The hypotenuse is the side",
+      "options": [
+        "shortest side",
+        "opposite the right angle",
+        "any side",
+        "adjacent to the right angle"
+      ],
+      "answer": 1,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Quick check: csc(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sec(θ)",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Quick check: sec(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "cot(θ)",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Quick check: cot(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Quick check: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/12",
+        "5/13",
+        "13/5",
+        "12/13"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal of 5/13."
+    }
+  ]
+}

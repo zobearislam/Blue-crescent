@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Mini lab — Quiz 1",
+  "questions": [
+    {
+      "q": "Histogram shows",
+      "options": [
+        "names only",
+        "a map",
+        "a line equation",
+        "frequency by bins"
+      ],
+      "answer": 3,
+      "explain": "Bins."
+    },
+    {
+      "q": "Box plot shows",
+      "options": [
+        "five-number summary",
+        "mean only",
+        "mode only",
+        "all names"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Standard deviation measures",
+      "options": [
+        "max",
+        "spread",
+        "count",
+        "center only"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "If all values equal, range is",
+      "options": [
+        "0",
+        "1",
+        "undefined",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "No spread."
+    },
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "outliers",
+        "none",
+        "alphabet",
+        "bin width"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    }
+  ]
+}

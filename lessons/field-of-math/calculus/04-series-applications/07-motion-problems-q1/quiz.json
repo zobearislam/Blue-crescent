@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems — Quiz 1",
+  "questions": [
+    {
+      "q": "Geometric sequence has constant",
+      "options": [
+        "sum",
+        "slope",
+        "difference",
+        "ratio"
+      ],
+      "answer": 3,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Next in 2,4,6,8,... is",
+      "options": [
+        "9",
+        "16",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "+2."
+    },
+    {
+      "q": "Next in 3,6,12,24,... is",
+      "options": [
+        "48",
+        "27",
+        "36",
+        "30"
+      ],
+      "answer": 0,
+      "explain": "x2."
+    },
+    {
+      "q": "A series is the",
+      "options": [
+        "sum of terms",
+        "product of terms",
+        "list of terms",
+        "difference of terms"
+      ],
+      "answer": 0,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Sum 1+2+3+4 is",
+      "options": [
+        "10",
+        "8",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explain": "10."
+    }
+  ]
+}

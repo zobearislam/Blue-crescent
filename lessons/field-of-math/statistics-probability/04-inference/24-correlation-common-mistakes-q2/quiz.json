@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Common mistakes — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Regression line is used to",
+      "options": [
+        "count bins",
+        "predict/model",
+        "hide data",
+        "prove causation alone"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Quick check: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "perfect",
+        "too random",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Quick check: Experiment uses control to help show",
+      "options": [
+        "causation",
+        "nothing",
+        "bias",
+        "correlation only"
+      ],
+      "answer": 0,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Quick check: Margin of error shows",
+      "options": [
+        "math error",
+        "mean",
+        "estimate uncertainty",
+        "range only"
+      ],
+      "answer": 2,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Quick check: Larger sample gives usually",
+      "options": [
+        "no effect",
+        "smaller margin of error",
+        "larger margin",
+        "more bias"
+      ],
+      "answer": 1,
+      "explain": "More precision."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Dot product Target practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "basis",
+        "zero vector",
+        "identity"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Try this: (-1,2)+(1,-2) equals",
+      "options": [
+        "(0,0)",
+        "(1,1)",
+        "(2,4)",
+        "(-2,4)"
+      ],
+      "answer": 0,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Try this: Scalar means a",
+      "options": [
+        "direction only",
+        "vector",
+        "matrix",
+        "single number"
+      ],
+      "answer": 3,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Try this: A vector has",
+      "options": [
+        "neither",
+        "only magnitude",
+        "only direction",
+        "magnitude and direction"
+      ],
+      "answer": 3,
+      "explain": "Both."
+    },
+    {
+      "q": "Try this: Magnitude of (3,4) is",
+      "options": [
+        "1",
+        "5",
+        "12",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "3-4-5."
+    }
+  ]
+}

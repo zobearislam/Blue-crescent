@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Integral of 2x dx is",
+      "options": [
+        "x² + C",
+        "x+C",
+        "2+C",
+        "2x²+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: Integral of 3 dx is",
+      "options": [
+        "3+C",
+        "3x + C",
+        "x+C",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Integral of x dx is",
+      "options": [
+        "x²/2 + C",
+        "1+C",
+        "2x+C",
+        "x²+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Integral of x² dx is",
+      "options": [
+        "x³+C",
+        "x³/3 + C",
+        "3x²+C",
+        "2x+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: ∫ cos x dx is",
+      "options": [
+        "tan x+C",
+        "cos x+C",
+        "-sin x+C",
+        "sin x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Deep dive — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "smaller margin of error",
+        "larger margin",
+        "no effect"
+      ],
+      "answer": 1,
+      "explain": "More precision."
+    },
+    {
+      "q": "Quick check: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "practical importance",
+        "a number",
+        "computed"
+      ],
+      "answer": 1,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Quick check: Control group is for",
+      "options": [
+        "nothing",
+        "error",
+        "comparison",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Quick check: Random sampling reduces",
+      "options": [
+        "bias",
+        "size",
+        "data",
+        "truth"
+      ],
+      "answer": 0,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Quick check: Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "variables",
+        "data",
+        "any relationship at all"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle Focus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Two coin flips outcomes count",
+      "options": [
+        "3",
+        "4",
+        "8",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Quick check: Permutation cares about",
+      "options": [
+        "color only",
+        "order",
+        "no order",
+        "shape only"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Combination cares about",
+      "options": [
+        "size only",
+        "order",
+        "selection not order",
+        "speed"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Quick check: Expected value is",
+      "options": [
+        "mode",
+        "long-run average",
+        "min",
+        "max"
+      ],
+      "answer": 1,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Quick check: Probability range",
+      "options": [
+        "-1 to 1",
+        "0 to 1",
+        "1 to 10",
+        "0 to 100 only"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    }
+  ]
+}

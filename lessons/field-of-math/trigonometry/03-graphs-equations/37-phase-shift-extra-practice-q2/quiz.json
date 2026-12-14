@@ -1,0 +1,60 @@
+{
+  "title": "Phase shift Extra practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "right by π/2",
+        "down by π/2",
+        "up by π/2",
+        "left by π/2"
+      ],
+      "answer": 0,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Quick check: sin(x)=2 has how many real solutions?",
+      "options": [
+        "Infinite",
+        "None",
+        "One",
+        "Two"
+      ],
+      "answer": 1,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Quick check: Convert 180° to radians",
+      "options": [
+        "π",
+        "π/2",
+        "360",
+        "2π"
+      ],
+      "answer": 0,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Quick check: Convert π/6 to degrees",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "answer": 0,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Quick check: Convert π/2 to degrees",
+      "options": [
+        "60°",
+        "180°",
+        "45°",
+        "90°"
+      ],
+      "answer": 3,
+      "explain": "π/2=90°."
+    }
+  ]
+}

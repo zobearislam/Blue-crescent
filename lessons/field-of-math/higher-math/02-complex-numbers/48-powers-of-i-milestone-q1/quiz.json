@@ -1,0 +1,60 @@
+{
+  "title": "Powers of i Milestone — Quiz 1",
+  "questions": [
+    {
+      "q": "i^4 equals",
+      "options": [
+        "-i",
+        "i",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "i^3 equals",
+      "options": [
+        "1",
+        "i",
+        "-i",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "(1+i)(1-i) equals",
+      "options": [
+        "2",
+        "1",
+        "2i",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Complex number form",
+      "options": [
+        "a/b",
+        "ix",
+        "ab",
+        "a+bi"
+      ],
+      "answer": 3,
+      "explain": "Standard."
+    },
+    {
+      "q": "On complex plane, real axis is",
+      "options": [
+        "vertical",
+        "diagonal",
+        "horizontal",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    }
+  ]
+}

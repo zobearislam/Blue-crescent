@@ -1,0 +1,60 @@
+{
+  "title": "De Morgan's laws Mini lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: {1,2} ∪ {2,3}",
+      "options": [
+        "{}",
+        "{2}",
+        "{1,3}",
+        "{1,2,3}"
+      ],
+      "answer": 3,
+      "explain": "Union."
+    },
+    {
+      "q": "Practice: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "∅",
+        "{1,2,3,4}",
+        "{2,3}",
+        "{1,4}"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Practice: A tautology is",
+      "options": [
+        "always true",
+        "sometimes true",
+        "unknown",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "Always true."
+    },
+    {
+      "q": "Practice: An axiom is",
+      "options": [
+        "proven false",
+        "a theorem",
+        "a counterexample",
+        "accepted without proof"
+      ],
+      "answer": 3,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Practice: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "disjoint from B",
+        "a subset of B",
+        "empty",
+        "equal to B"
+      ],
+      "answer": 1,
+      "explain": "All A in B."
+    }
+  ]
+}

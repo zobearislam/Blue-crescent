@@ -1,0 +1,60 @@
+{
+  "title": "Radians & degrees Challenge — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: The amplitude of y=3sin(x) is",
+      "options": [
+        "6",
+        "3",
+        "1",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Practice: The amplitude of y=−2cos(x) is",
+      "options": [
+        "4",
+        "2",
+        "−2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Practice: Range of sin(x) is",
+      "options": [
+        "[0,1]",
+        "(−∞,∞)",
+        "[−2,2]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Practice: Range of cos(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[0,1]",
+        "[−π,π]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "Practice: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0 only",
+        "π/2, 3π/2",
+        "0, π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Zeros at 0 and π."
+    }
+  ]
+}

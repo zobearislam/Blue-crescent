@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals Common mistakes — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: ∫ 1/x dx is",
+      "options": [
+        "-1/x²+C",
+        "ln|x| + C",
+        "x+C",
+        "e^x+C"
+      ],
+      "answer": 1,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Practice: +C represents",
+      "options": [
+        "constant of integration",
+        "curve name",
+        "complex number",
+        "coefficient"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Practice: A definite integral gives",
+      "options": [
+        "a function family",
+        "a slope",
+        "a matrix",
+        "a number"
+      ],
+      "answer": 3,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Practice: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    },
+    {
+      "q": "Practice: Fundamental Theorem connects",
+      "options": [
+        "addition and subtraction",
+        "derivatives and integrals",
+        "algebra and trig only",
+        "sets and logic"
+      ],
+      "answer": 1,
+      "explain": "Core theorem."
+    }
+  ]
+}

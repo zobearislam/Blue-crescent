@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Real-world — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: 95% within",
+      "options": [
+        "3 SD",
+        "2 SD",
+        "4 SD",
+        "1 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 99.7% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "2 SD",
+        "4 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: Binomial has",
+      "options": [
+        "one outcome only",
+        "no trials",
+        "infinite trials",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Practice: Random variable maps outcomes to",
+      "options": [
+        "numbers",
+        "graphs",
+        "letters only",
+        "colors"
+      ],
+      "answer": 0,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Practice: Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "expected value",
+        "zero",
+        "max"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    }
+  ]
+}

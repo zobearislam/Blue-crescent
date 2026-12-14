@@ -1,0 +1,60 @@
+{
+  "title": "Degree & terms Extension — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Degree of 4x³+2x−1 is",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Quick check: A polynomial root makes value",
+      "options": [
+        "1",
+        "∞",
+        "0",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Quick check: x²−1 factors as",
+      "options": [
+        "x(x-1)",
+        "(x−1)²",
+        "(x+1)²",
+        "(x−1)(x+1)"
+      ],
+      "answer": 3,
+      "explain": "Difference of squares."
+    },
+    {
+      "q": "Quick check: (x+2)(x+3) equals",
+      "options": [
+        "x²+5x+6",
+        "2x+5",
+        "x²+6",
+        "x²+6x+5"
+      ],
+      "answer": 0,
+      "explain": "FOIL."
+    },
+    {
+      "q": "Quick check: A binomial has",
+      "options": [
+        "2 terms",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Two."
+    }
+  ]
+}

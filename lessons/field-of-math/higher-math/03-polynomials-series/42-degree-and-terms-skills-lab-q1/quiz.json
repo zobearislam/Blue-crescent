@@ -1,0 +1,60 @@
+{
+  "title": "Degree & terms Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "Constant term of 3x²+5 is",
+      "options": [
+        "5",
+        "2",
+        "0",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "No x."
+    },
+    {
+      "q": "x³*x² equals",
+      "options": [
+        "x⁶",
+        "2x⁵",
+        "x^9",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "(x²)³ equals",
+      "options": [
+        "3x²",
+        "x⁵",
+        "x⁶",
+        "x^8"
+      ],
+      "answer": 2,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "A degree 3 polynomial has at most",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "3 roots"
+      ],
+      "answer": 3,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "If (x-2) is a factor, f(2) is",
+      "options": [
+        "-2",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Factor theorem."
+    }
+  ]
+}

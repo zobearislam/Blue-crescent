@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Mixed review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A ∪ B contains elements in",
+      "options": [
+        "both only",
+        "A only",
+        "A or B or both",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "Try this: A ∩ B contains elements in",
+      "options": [
+        "A or B",
+        "both A and B",
+        "A only",
+        "neither"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Try this: Empty set symbol",
+      "options": [
+        "∅",
+        "E",
+        "{0}",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    },
+    {
+      "q": "Try this: Subset A ⊆ B means",
+      "options": [
+        "no elements",
+        "A is bigger",
+        "every element of A is in B",
+        "A equals B only"
+      ],
+      "answer": 2,
+      "explain": "Subset."
+    },
+    {
+      "q": "Try this: Proof by contradiction assumes",
+      "options": [
+        "statement is false",
+        "statement is true",
+        "proof done",
+        "nothing"
+      ],
+      "answer": 0,
+      "explain": "Seek contradiction."
+    }
+  ]
+}

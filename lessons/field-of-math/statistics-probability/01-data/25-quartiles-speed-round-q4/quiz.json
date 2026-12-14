@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Speed round — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Population is",
+      "options": [
+        "a sample",
+        "the whole group of interest",
+        "a chart",
+        "a statistic"
+      ],
+      "answer": 1,
+      "explain": "Full group."
+    },
+    {
+      "q": "Try this: A bar chart is good for",
+      "options": [
+        "continuous only",
+        "categorical data",
+        "proofs",
+        "derivatives"
+      ],
+      "answer": 1,
+      "explain": "Categories."
+    },
+    {
+      "q": "Try this: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "10",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Same values."
+    },
+    {
+      "q": "Try this: Mean of 2,4,6 is",
+      "options": [
+        "4",
+        "12",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Average."
+    },
+    {
+      "q": "Try this: Median of 1,3,9 is",
+      "options": [
+        "3",
+        "9",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Middle."
+    }
+  ]
+}

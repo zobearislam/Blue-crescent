@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations Mini lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: (3i)(2i) equals",
+      "options": [
+        "6i",
+        "-6",
+        "-6i",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Review: Pure imaginary number example",
+      "options": [
+        "5",
+        "5+i? no 5i",
+        "5i",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "No real part."
+    },
+    {
+      "q": "Review: i is defined as",
+      "options": [
+        "0",
+        "√(-1)",
+        "1",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "Review: i² equals",
+      "options": [
+        "0",
+        "i",
+        "-1",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: (2+3i)+(1+4i)",
+      "options": [
+        "3+12i",
+        "2+7i",
+        "3+7i",
+        "4+6i"
+      ],
+      "answer": 2,
+      "explain": "Add parts."
+    }
+  ]
+}

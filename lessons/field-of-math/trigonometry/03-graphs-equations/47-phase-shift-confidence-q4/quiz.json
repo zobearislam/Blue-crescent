@@ -1,0 +1,60 @@
+{
+  "title": "Phase shift Confidence — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: arcsin(1) (principal) is",
+      "options": [
+        "π/2",
+        "0",
+        "π",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Try this: arccos(0) is",
+      "options": [
+        "0",
+        "π/2",
+        "π",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Try this: arctan(1) is",
+      "options": [
+        "π/2",
+        "π/4",
+        "π",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Try this: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=3",
+        "y=1",
+        "y=2",
+        "y=0"
+      ],
+      "answer": 2,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Try this: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "left by π/2",
+        "right by π/2",
+        "up by π/2",
+        "down by π/2"
+      ],
+      "answer": 1,
+      "explain": "Minus inside means right."
+    }
+  ]
+}

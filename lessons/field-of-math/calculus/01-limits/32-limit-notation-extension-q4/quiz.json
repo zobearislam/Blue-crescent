@@ -1,0 +1,60 @@
+{
+  "title": "Limit notation Extension — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A limit exists if left and right limits are",
+      "options": [
+        "zero",
+        "equal",
+        "different",
+        "infinite"
+      ],
+      "answer": 1,
+      "explain": "Must match."
+    },
+    {
+      "q": "Try this: Continuity at a requires limit equals",
+      "options": [
+        "1",
+        "f(a)",
+        "0",
+        "f'(a)"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Try this: lim(x→0) x² equals",
+      "options": [
+        "∞",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "0."
+    },
+    {
+      "q": "Try this: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "0",
+        "3",
+        "∞",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Try this: A hole means the function value may be",
+      "options": [
+        "always equal to limit",
+        "infinite",
+        "zero",
+        "undefined but limit may exist"
+      ],
+      "answer": 3,
+      "explain": "Hole is removable."
+    }
+  ]
+}

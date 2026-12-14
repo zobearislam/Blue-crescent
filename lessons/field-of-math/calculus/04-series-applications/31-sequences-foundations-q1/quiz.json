@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Foundations — Quiz 1",
+  "questions": [
+    {
+      "q": "Tangent line has same",
+      "options": [
+        "y-intercept always",
+        "area",
+        "slope as curve at point",
+        "length"
+      ],
+      "answer": 2,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Slope of y=x² at x=3 is",
+      "options": [
+        "6",
+        "3",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "2x=6."
+    },
+    {
+      "q": "If velocity is positive, position is",
+      "options": [
+        "negative",
+        "constant",
+        "decreasing",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Riemann sum approximates an",
+      "options": [
+        "factor",
+        "matrix",
+        "integral",
+        "derivative"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1",
+        "1.5",
+        "2",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "1/(1-0.5)=2."
+    }
+  ]
+}

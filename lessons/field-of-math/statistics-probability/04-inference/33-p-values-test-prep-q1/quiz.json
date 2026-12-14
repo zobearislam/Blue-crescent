@@ -1,0 +1,60 @@
+{
+  "title": "P-values Test prep — Quiz 1",
+  "questions": [
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "predict/model",
+        "hide data",
+        "count bins",
+        "prove causation alone"
+      ],
+      "answer": 0,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Sampling bias means sample is",
+      "options": [
+        "too large",
+        "too random",
+        "perfect",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Experiment uses control to help show",
+      "options": [
+        "correlation only",
+        "bias",
+        "causation",
+        "nothing"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Margin of error shows",
+      "options": [
+        "math error",
+        "range only",
+        "mean",
+        "estimate uncertainty"
+      ],
+      "answer": 3,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Larger sample gives usually",
+      "options": [
+        "more bias",
+        "larger margin",
+        "no effect",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    }
+  ]
+}

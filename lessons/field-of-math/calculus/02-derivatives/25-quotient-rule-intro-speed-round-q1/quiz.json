@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Speed round — Quiz 1",
+  "questions": [
+    {
+      "q": "Derivative means",
+      "options": [
+        "total area",
+        "instantaneous rate of change",
+        "average only",
+        "constant value"
+      ],
+      "answer": 1,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x",
+        "x²",
+        "x+3",
+        "2x+3"
+      ],
+      "answer": 3,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Power rule: d/dx x^n is",
+      "options": [
+        "x^n",
+        "n*x^(n-1)",
+        "(n-1)x^n",
+        "n*x^n"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "d/dx(7) is",
+      "options": [
+        "7",
+        "x",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "d/dx(x) is",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    }
+  ]
+}

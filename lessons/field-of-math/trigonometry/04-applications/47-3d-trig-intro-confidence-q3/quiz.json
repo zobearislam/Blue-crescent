@@ -1,0 +1,60 @@
+{
+  "title": "3D trig intro Confidence — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Bearing 090° points",
+      "options": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: Bearing 180° points",
+      "options": [
+        "North",
+        "West",
+        "East",
+        "South"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: On the unit circle, x-coordinate is",
+      "options": [
+        "sin(θ)",
+        "tan(θ)",
+        "cos(θ)",
+        "θ"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Practice: On the unit circle, y-coordinate is",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "1",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Practice: A unit circle has radius",
+      "options": [
+        "1",
+        "π",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Radius 1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Modeling waves Level up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: On the unit circle, y-coordinate is",
+      "options": [
+        "tan(θ)",
+        "1",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Review: A unit circle has radius",
+      "options": [
+        "π",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Review: Convert 360° to radians",
+      "options": [
+        "4π",
+        "π/2",
+        "π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Review: sin(30°) is used to find opposite when you know",
+      "options": [
+        "hypotenuse",
+        "perimeter",
+        "adjacent only",
+        "area only"
+      ],
+      "answer": 0,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Review: cos(60°) equals",
+      "options": [
+        "0",
+        "√3/2",
+        "1/2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Triangles in the wild Extension — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "inside the triangle only",
+        "from vertical",
+        "upward from horizontal"
+      ],
+      "answer": 3,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Try this: An angle of depression is measured",
+      "options": [
+        "downward from horizontal",
+        "from vertical only",
+        "at the ground only",
+        "upward from horizontal"
+      ],
+      "answer": 0,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Try this: Bearing 090° points",
+      "options": [
+        "South",
+        "West",
+        "North",
+        "East"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: Bearing 180° points",
+      "options": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "answer": 0,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: On the unit circle, x-coordinate is",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "θ"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    }
+  ]
+}

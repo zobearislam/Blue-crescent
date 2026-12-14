@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? Basics plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A 2x3 matrix has",
+      "options": [
+        "3 rows, 2 cols",
+        "2 rows, 3 columns",
+        "5 rows",
+        "6 rows"
+      ],
+      "answer": 1,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Practice: Identity matrix behaves like",
+      "options": [
+        "a vector",
+        "zero matrix",
+        "multiplicative 1",
+        "additive 0"
+      ],
+      "answer": 2,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Practice: Matrices must match in size for",
+      "options": [
+        "determinant of any",
+        "addition",
+        "any multiplication",
+        "none"
+      ],
+      "answer": 1,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Practice: det([[1,0],[0,1]]) is",
+      "options": [
+        "2",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: A unit vector has magnitude",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Unit length."
+    }
+  ]
+}

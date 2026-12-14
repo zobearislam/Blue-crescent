@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations Challenge plus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²",
+        "2abi",
+        "a²+b²",
+        "a²-b²i"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "Try this: |3+4i| equals",
+      "options": [
+        "7",
+        "1",
+        "5",
+        "25"
+      ],
+      "answer": 2,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Try this: Real part of 7-2i is",
+      "options": [
+        "5",
+        "-2",
+        "2",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Real component."
+    },
+    {
+      "q": "Try this: Imaginary part of 7-2i is",
+      "options": [
+        "-2",
+        "-7",
+        "7",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Try this: i^4 equals",
+      "options": [
+        "-i",
+        "-1",
+        "i",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Cycle of 4."
+    }
+  ]
+}

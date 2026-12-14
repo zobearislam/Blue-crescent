@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability Speed round — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: How many outcomes for one die roll?",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Try this: If P(A)=1, A is",
+      "options": [
+        "unlikely",
+        "impossible",
+        "certain",
+        "random"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: If P(A)=0, A is",
+      "options": [
+        "certain",
+        "even",
+        "likely",
+        "impossible"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Probability of a certain event",
+      "options": [
+        "0",
+        "2",
+        "0.5",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: Probability of impossible event",
+      "options": [
+        "1",
+        "0.5",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Impossible."
+    }
+  ]
+}

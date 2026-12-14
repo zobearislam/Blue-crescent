@@ -1,0 +1,60 @@
+{
+  "title": "Double-angle basics Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: tan(45°) equals",
+      "options": [
+        "1",
+        "undefined",
+        "√3",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin(0°) equals",
+      "options": [
+        "-1",
+        "1/2",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Quick check: 1+tan²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "1",
+        "cos²(θ)",
+        "csc²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: 1+cot²(θ) equals",
+      "options": [
+        "1",
+        "csc²(θ)",
+        "sin²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    }
+  ]
+}

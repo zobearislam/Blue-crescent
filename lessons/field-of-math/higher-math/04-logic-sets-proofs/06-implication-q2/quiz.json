@@ -1,0 +1,60 @@
+{
+  "title": "Implication — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "both are false",
+        "one is true",
+        "both true"
+      ],
+      "answer": 1,
+      "explain": "OR."
+    },
+    {
+      "q": "Quick check: Negation of 'all cats sleep' is",
+      "options": [
+        "no cats sleep",
+        "some cat does not sleep",
+        "some cats sleep",
+        "all cats wake"
+      ],
+      "answer": 1,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Quick check: A set is a collection of",
+      "options": [
+        "graphs",
+        "numbers only",
+        "repeats only",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "Quick check: A ∪ B contains elements in",
+      "options": [
+        "A or B or both",
+        "A only",
+        "neither",
+        "both only"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    },
+    {
+      "q": "Quick check: A ∩ B contains elements in",
+      "options": [
+        "neither",
+        "A or B",
+        "A only",
+        "both A and B"
+      ],
+      "answer": 3,
+      "explain": "Intersection."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Degree & terms Skills lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Expand (x+1)²",
+      "options": [
+        "2x+2",
+        "x²+x+1",
+        "x²+1",
+        "x²+2x+1"
+      ],
+      "answer": 3,
+      "explain": "Square."
+    },
+    {
+      "q": "Try this: A monomial has",
+      "options": [
+        "1 term",
+        "3 terms",
+        "0 terms",
+        "2 terms"
+      ],
+      "answer": 0,
+      "explain": "One."
+    },
+    {
+      "q": "Try this: If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "2 and -2",
+        "4 and -4",
+        "0 and 4"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Try this: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "-5",
+        "0",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    },
+    {
+      "q": "Try this: Degree of 4x³+2x−1 is",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Highest power."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity Focus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Vertical asymptote suggests limit is",
+      "options": [
+        "zero",
+        "one",
+        "infinite/non-existent",
+        "constant"
+      ],
+      "answer": 2,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Practice: lim(x→5)(2x) equals",
+      "options": [
+        "5",
+        "7",
+        "2",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "Practice: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "∞",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Practice: Squeeze theorem uses",
+      "options": [
+        "two bounding functions",
+        "derivatives",
+        "matrices",
+        "integrals"
+      ],
+      "answer": 0,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Practice: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "their sum",
+        "does not exist",
+        "a",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "No two-sided limit."
+    }
+  ]
+}

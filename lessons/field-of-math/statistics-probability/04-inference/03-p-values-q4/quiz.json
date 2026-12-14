@@ -1,0 +1,60 @@
+{
+  "title": "P-values — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Correlation measures",
+      "options": [
+        "count",
+        "causation",
+        "linear relationship",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Try this: Regression line is used to",
+      "options": [
+        "predict/model",
+        "hide data",
+        "count bins",
+        "prove causation alone"
+      ],
+      "answer": 0,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Try this: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "not representative",
+        "perfect",
+        "too random"
+      ],
+      "answer": 1,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Try this: Experiment uses control to help show",
+      "options": [
+        "causation",
+        "nothing",
+        "bias",
+        "correlation only"
+      ],
+      "answer": 0,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Try this: Margin of error shows",
+      "options": [
+        "mean",
+        "estimate uncertainty",
+        "range only",
+        "math error"
+      ],
+      "answer": 1,
+      "explain": "Wiggle room."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Puzzle set — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Small p-value suggests",
+      "options": [
+        "no data",
+        "bias proof",
+        "evidence against H0",
+        "H0 true"
+      ],
+      "answer": 2,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Practice: Correlation measures",
+      "options": [
+        "causation",
+        "linear relationship",
+        "count",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Practice: Regression line is used to",
+      "options": [
+        "hide data",
+        "count bins",
+        "prove causation alone",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Practice: Sampling bias means sample is",
+      "options": [
+        "too random",
+        "not representative",
+        "perfect",
+        "too large"
+      ],
+      "answer": 1,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Practice: Experiment uses control to help show",
+      "options": [
+        "causation",
+        "correlation only",
+        "bias",
+        "nothing"
+      ],
+      "answer": 0,
+      "explain": "Controlled."
+    }
+  ]
+}

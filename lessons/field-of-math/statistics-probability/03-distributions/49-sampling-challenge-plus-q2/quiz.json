@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Challenge plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Z-score formula uses",
+      "options": [
+        "x/2",
+        "mean*SD",
+        "x+mean",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Quick check: Normal distribution shape",
+      "options": [
+        "square",
+        "line",
+        "U-shape only",
+        "bell curve"
+      ],
+      "answer": 3,
+      "explain": "Bell."
+    },
+    {
+      "q": "Quick check: In normal distribution mean=median=",
+      "options": [
+        "mode",
+        "1 always",
+        "range",
+        "0 always"
+      ],
+      "answer": 0,
+      "explain": "Center."
+    },
+    {
+      "q": "Quick check: Z-score measures",
+      "options": [
+        "standard deviations from mean",
+        "raw score only",
+        "range",
+        "median"
+      ],
+      "answer": 0,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Quick check: z=0 means value is",
+      "options": [
+        "at the mean",
+        "missing",
+        "above",
+        "below"
+      ],
+      "answer": 0,
+      "explain": "At center."
+    }
+  ]
+}

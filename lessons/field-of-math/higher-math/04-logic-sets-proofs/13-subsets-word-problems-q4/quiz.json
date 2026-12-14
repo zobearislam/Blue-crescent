@@ -1,0 +1,60 @@
+{
+  "title": "Subsets Word problems — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,2,3,4}",
+        "{1,4}",
+        "∅",
+        "{2,3}"
+      ],
+      "answer": 3,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Try this: A tautology is",
+      "options": [
+        "always true",
+        "sometimes true",
+        "always false",
+        "unknown"
+      ],
+      "answer": 0,
+      "explain": "Always true."
+    },
+    {
+      "q": "Try this: An axiom is",
+      "options": [
+        "a theorem",
+        "a counterexample",
+        "accepted without proof",
+        "proven false"
+      ],
+      "answer": 2,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Try this: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "disjoint from B",
+        "a subset of B",
+        "empty",
+        "equal to B"
+      ],
+      "answer": 1,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Try this: P∧Q is true when",
+      "options": [
+        "Q is false",
+        "either is true",
+        "both P and Q are true",
+        "P is false"
+      ],
+      "answer": 2,
+      "explain": "AND."
+    }
+  ]
+}

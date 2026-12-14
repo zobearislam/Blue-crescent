@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Matrix multiplication is usually",
+      "options": [
+        "undefined",
+        "not commutative",
+        "impossible",
+        "commutative"
+      ],
+      "answer": 1,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Review: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "positive x-axis",
+        "y-axis",
+        "origin"
+      ],
+      "answer": 1,
+      "explain": "X component only."
+    },
+    {
+      "q": "Review: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "square",
+        "scalar",
+        "a vector"
+      ],
+      "answer": 1,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Review: det([[2,0],[0,3]]) is",
+      "options": [
+        "0",
+        "5",
+        "6",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Review: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "basis",
+        "zero vector",
+        "identity"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro — Quiz 1",
+  "questions": [
+    {
+      "q": "(1,2)+(3,4) equals",
+      "options": [
+        "(4,8)",
+        "(3,8)",
+        "(4,6)",
+        "(2,2)"
+      ],
+      "answer": 2,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "2*(3,1) equals",
+      "options": [
+        "(6,2)",
+        "(6,1)",
+        "(3,2)",
+        "(5,3)"
+      ],
+      "answer": 0,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Dot product (1,2)·(3,4) is",
+      "options": [
+        "11",
+        "7",
+        "10",
+        "14"
+      ],
+      "answer": 0,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Perpendicular vectors have dot product",
+      "options": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "A 2x3 matrix has",
+      "options": [
+        "5 rows",
+        "2 rows, 3 columns",
+        "3 rows, 2 cols",
+        "6 rows"
+      ],
+      "answer": 1,
+      "explain": "Rows x cols."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "2",
+        "1.5",
+        "1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Quick check: Common difference of 5,8,11,14 is",
+      "options": [
+        "4",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "+3."
+    },
+    {
+      "q": "Quick check: Common ratio of 2,6,18,54 is",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "x3."
+    },
+    {
+      "q": "Quick check: A divergent series",
+      "options": [
+        "equals zero",
+        "always negative",
+        "does not settle to a finite sum",
+        "is finite always"
+      ],
+      "answer": 2,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Quick check: Second derivative can indicate",
+      "options": [
+        "concavity",
+        "median",
+        "mode",
+        "color"
+      ],
+      "answer": 0,
+      "explain": "Curvature."
+    }
+  ]
+}

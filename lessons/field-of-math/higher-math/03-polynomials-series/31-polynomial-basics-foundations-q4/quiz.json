@@ -1,0 +1,60 @@
+{
+  "title": "Polynomial basics Foundations — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "1",
+        "0",
+        "5",
+        "-5"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    },
+    {
+      "q": "Try this: Degree of 4x³+2x−1 is",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Try this: A polynomial root makes value",
+      "options": [
+        "x",
+        "1",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    },
+    {
+      "q": "Try this: x²−1 factors as",
+      "options": [
+        "(x−1)²",
+        "(x−1)(x+1)",
+        "(x+1)²",
+        "x(x-1)"
+      ],
+      "answer": 1,
+      "explain": "Difference of squares."
+    },
+    {
+      "q": "Try this: (x+2)(x+3) equals",
+      "options": [
+        "2x+5",
+        "x²+6x+5",
+        "x²+5x+6",
+        "x²+6"
+      ],
+      "answer": 2,
+      "explain": "FOIL."
+    }
+  ]
+}

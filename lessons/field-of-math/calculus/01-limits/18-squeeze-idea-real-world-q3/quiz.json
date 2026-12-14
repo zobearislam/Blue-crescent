@@ -1,0 +1,60 @@
+{
+  "title": "Squeeze idea Real-world — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "0",
+        "4",
+        "undefined",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Practice: A limit exists if left and right limits are",
+      "options": [
+        "equal",
+        "infinite",
+        "zero",
+        "different"
+      ],
+      "answer": 0,
+      "explain": "Must match."
+    },
+    {
+      "q": "Practice: Continuity at a requires limit equals",
+      "options": [
+        "0",
+        "1",
+        "f(a)",
+        "f'(a)"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    },
+    {
+      "q": "Practice: lim(x→0) x² equals",
+      "options": [
+        "1",
+        "∞",
+        "-1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "0."
+    },
+    {
+      "q": "Practice: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Approaches 3."
+    }
+  ]
+}

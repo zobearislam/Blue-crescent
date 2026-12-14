@@ -1,0 +1,60 @@
+{
+  "title": "Negative angles Spotlight — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: cos(−θ) equals",
+      "options": [
+        "cos(θ)",
+        "−sin(θ)",
+        "−cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cosine is even."
+    },
+    {
+      "q": "Practice: tan(θ) equals",
+      "options": [
+        "cos(θ)/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "1/sin(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Quotient identity."
+    },
+    {
+      "q": "Practice: sin(2θ) equals",
+      "options": [
+        "2sin(θ)",
+        "sin²(θ)−cos²(θ)",
+        "2sin(θ)cos(θ)",
+        "2cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Practice: cos(2θ) equals",
+      "options": [
+        "2sin(θ)cos(θ)",
+        "cos²(θ)−sin²(θ)",
+        "2cos(θ)",
+        "1+sin²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Practice: sin(90°−θ) equals",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "−cos(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cofunction."
+    }
+  ]
+}

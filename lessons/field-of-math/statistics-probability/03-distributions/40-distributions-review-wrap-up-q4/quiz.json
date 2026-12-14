@@ -1,0 +1,60 @@
+{
+  "title": "Distributions review Wrap-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Z-score measures",
+      "options": [
+        "standard deviations from mean",
+        "raw score only",
+        "median",
+        "range"
+      ],
+      "answer": 0,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Try this: z=0 means value is",
+      "options": [
+        "at the mean",
+        "below",
+        "above",
+        "missing"
+      ],
+      "answer": 0,
+      "explain": "At center."
+    },
+    {
+      "q": "Try this: 68% within",
+      "options": [
+        "2 SD",
+        "1 SD",
+        "0 SD",
+        "3 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: 95% within",
+      "options": [
+        "2 SD",
+        "3 SD",
+        "1 SD",
+        "4 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: 99.7% within",
+      "options": [
+        "1 SD",
+        "3 SD",
+        "2 SD",
+        "4 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    }
+  ]
+}

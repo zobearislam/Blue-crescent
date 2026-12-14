@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic series Extra practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If f(x)=x²-4, roots are",
+      "options": [
+        "0 and 4",
+        "2 and -2",
+        "4 and -4",
+        "2 only"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Practice: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "1",
+        "0",
+        "5",
+        "-5"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    },
+    {
+      "q": "Practice: Degree of 4x³+2x−1 is",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Practice: A polynomial root makes value",
+      "options": [
+        "1",
+        "x",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Practice: x²−1 factors as",
+      "options": [
+        "(x−1)²",
+        "(x+1)²",
+        "x(x-1)",
+        "(x−1)(x+1)"
+      ],
+      "answer": 3,
+      "explain": "Difference of squares."
+    }
+  ]
+}

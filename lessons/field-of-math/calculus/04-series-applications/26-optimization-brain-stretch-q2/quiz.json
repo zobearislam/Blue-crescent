@@ -1,0 +1,60 @@
+{
+  "title": "Optimization Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Second derivative can indicate",
+      "options": [
+        "median",
+        "concavity",
+        "color",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Quick check: Critical points occur where f'(x) is",
+      "options": [
+        "always positive",
+        "never zero",
+        "0 or undefined",
+        "1 only"
+      ],
+      "answer": 2,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Quick check: A sequence is an",
+      "options": [
+        "unordered set",
+        "ordered list of numbers",
+        "single number",
+        "equation only"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Arithmetic sequence has constant",
+      "options": [
+        "sum",
+        "ratio",
+        "difference",
+        "product"
+      ],
+      "answer": 2,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Quick check: Geometric sequence has constant",
+      "options": [
+        "sum",
+        "difference",
+        "slope",
+        "ratio"
+      ],
+      "answer": 3,
+      "explain": "Multiply by same factor."
+    }
+  ]
+}

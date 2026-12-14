@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Puzzle set — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Standard deviation measures",
+      "options": [
+        "center only",
+        "count",
+        "max",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Review: If all values equal, range is",
+      "options": [
+        "0",
+        "mean",
+        "1",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "No spread."
+    },
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "bin width",
+        "outliers",
+        "none",
+        "alphabet"
+      ],
+      "answer": 1,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "100th",
+        "25th percentile",
+        "50th",
+        "75th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Review: Q2 is the",
+      "options": [
+        "min",
+        "mean",
+        "mode",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    }
+  ]
+}

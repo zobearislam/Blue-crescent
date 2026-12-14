@@ -1,0 +1,60 @@
+{
+  "title": "Probability review Wrap-up — Quiz 1",
+  "questions": [
+    {
+      "q": "P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "never",
+        "always even if biased",
+        "outcomes equally likely"
+      ],
+      "answer": 3,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "With replacement keeps",
+      "options": [
+        "pool the same",
+        "no pool",
+        "pool larger",
+        "pool smaller"
+      ],
+      "answer": 0,
+      "explain": "Item returned."
+    },
+    {
+      "q": "A fair die expected value",
+      "options": [
+        "3",
+        "3.5",
+        "6",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Complement of heads on a coin",
+      "options": [
+        "edge",
+        "tails",
+        "heads",
+        "none"
+      ],
+      "answer": 1,
+      "explain": "Not heads."
+    },
+    {
+      "q": "How many outcomes for one die roll?",
+      "options": [
+        "6",
+        "1",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Six faces."
+    }
+  ]
+}

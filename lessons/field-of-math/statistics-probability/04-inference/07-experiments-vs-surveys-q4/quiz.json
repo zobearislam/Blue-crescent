@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Random sampling reduces",
+      "options": [
+        "bias",
+        "size",
+        "truth",
+        "data"
+      ],
+      "answer": 0,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Try this: Correlation 0 means no",
+      "options": [
+        "data",
+        "variables",
+        "linear relationship",
+        "any relationship at all"
+      ],
+      "answer": 2,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Try this: p=0.03 with alpha 0.05 means",
+      "options": [
+        "no test",
+        "fail to reject",
+        "prove H0",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Try this: Type I error is",
+      "options": [
+        "keeping false H0",
+        "rejecting a true H0",
+        "bias",
+        "typo"
+      ],
+      "answer": 1,
+      "explain": "False positive."
+    },
+    {
+      "q": "Try this: Type II error is",
+      "options": [
+        "failing to reject a false H0",
+        "a bias fix",
+        "rejecting true H0",
+        "a typo"
+      ],
+      "answer": 0,
+      "explain": "False negative."
+    }
+  ]
+}

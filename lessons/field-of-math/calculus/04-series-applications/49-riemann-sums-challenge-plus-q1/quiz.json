@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums Challenge plus — Quiz 1",
+  "questions": [
+    {
+      "q": "Common ratio of 2,6,18,54 is",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "x3."
+    },
+    {
+      "q": "A divergent series",
+      "options": [
+        "equals zero",
+        "is finite always",
+        "does not settle to a finite sum",
+        "always negative"
+      ],
+      "answer": 2,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Second derivative can indicate",
+      "options": [
+        "concavity",
+        "median",
+        "color",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Critical points occur where f'(x) is",
+      "options": [
+        "always positive",
+        "never zero",
+        "0 or undefined",
+        "1 only"
+      ],
+      "answer": 2,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "A sequence is an",
+      "options": [
+        "ordered list of numbers",
+        "equation only",
+        "single number",
+        "unordered set"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    }
+  ]
+}

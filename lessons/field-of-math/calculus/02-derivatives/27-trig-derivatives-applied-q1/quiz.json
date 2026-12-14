@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives Applied — Quiz 1",
+  "questions": [
+    {
+      "q": "Derivative of constant c is",
+      "options": [
+        "x",
+        "c",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Derivative of 5x is",
+      "options": [
+        "5x",
+        "x",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "d/dx(sin x) is",
+      "options": [
+        "sin x",
+        "-sin x",
+        "-cos x",
+        "cos x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "d/dx(cos x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "d/dx(e^x) is",
+      "options": [
+        "e",
+        "xe^x",
+        "1",
+        "e^x"
+      ],
+      "answer": 3,
+      "explain": "Exponential."
+    }
+  ]
+}

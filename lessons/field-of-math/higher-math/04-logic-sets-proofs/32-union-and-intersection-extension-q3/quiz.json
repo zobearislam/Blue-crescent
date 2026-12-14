@@ -1,0 +1,60 @@
+{
+  "title": "Union & intersection Extension — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Empty set symbol",
+      "options": [
+        "∅",
+        "E",
+        "{0}",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    },
+    {
+      "q": "Practice: Subset A ⊆ B means",
+      "options": [
+        "A equals B only",
+        "every element of A is in B",
+        "no elements",
+        "A is bigger"
+      ],
+      "answer": 1,
+      "explain": "Subset."
+    },
+    {
+      "q": "Practice: Proof by contradiction assumes",
+      "options": [
+        "statement is true",
+        "nothing",
+        "proof done",
+        "statement is false"
+      ],
+      "answer": 3,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Practice: A counterexample can",
+      "options": [
+        "define it",
+        "ignore it",
+        "prove it",
+        "disprove a universal claim"
+      ],
+      "answer": 3,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Practice: Contrapositive of P→Q is",
+      "options": [
+        "P∧Q",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "Q→P"
+      ],
+      "answer": 2,
+      "explain": "Equivalent."
+    }
+  ]
+}

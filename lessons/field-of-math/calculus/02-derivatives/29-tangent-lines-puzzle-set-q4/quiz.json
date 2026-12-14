@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Puzzle set — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(cos x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(e^x) is",
+      "options": [
+        "e^x",
+        "xe^x",
+        "1",
+        "e"
+      ],
+      "answer": 0,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Try this: d/dx(ln x) is",
+      "options": [
+        "e^x",
+        "1/x",
+        "x",
+        "ln x"
+      ],
+      "answer": 1,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Try this: Derivative means",
+      "options": [
+        "constant value",
+        "instantaneous rate of change",
+        "average only",
+        "total area"
+      ],
+      "answer": 1,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Try this: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "x+3",
+        "2x+3",
+        "x²",
+        "2x"
+      ],
+      "answer": 1,
+      "explain": "Term by term."
+    }
+  ]
+}

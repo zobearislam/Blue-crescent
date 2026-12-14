@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Real-world — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "colors",
+        "letters only",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Try this: Law of large numbers: averages approach",
+      "options": [
+        "zero",
+        "max",
+        "expected value",
+        "min"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Try this: Central limit: sample means become",
+      "options": [
+        "uniform only",
+        "approximately normal",
+        "binary",
+        "skewed more"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Try this: Variance is",
+      "options": [
+        "mean",
+        "mode",
+        "average squared deviation",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Try this: Total probability in distribution",
+      "options": [
+        "100",
+        "1",
+        "0",
+        "n"
+      ],
+      "answer": 1,
+      "explain": "Sums to 1."
+    }
+  ]
+}

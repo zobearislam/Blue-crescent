@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Higher SD means",
+      "options": [
+        "more spread",
+        "no data",
+        "same spread",
+        "less spread"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Review: Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "continuous",
+        "none",
+        "any number only"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "0",
+        "1",
+        "0.5",
+        "greater than 1"
+      ],
+      "answer": 3,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "0.5",
+        "0",
+        "negative",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Review: A distribution can be",
+      "options": [
+        "never graphed",
+        "only uniform",
+        "skewed",
+        "only normal"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    }
+  ]
+}

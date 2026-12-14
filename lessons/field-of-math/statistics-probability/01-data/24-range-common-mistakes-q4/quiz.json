@@ -1,0 +1,60 @@
+{
+  "title": "Range Common mistakes — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Mean is sensitive to",
+      "options": [
+        "bin width",
+        "alphabet",
+        "none",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Try this: Q1 is the",
+      "options": [
+        "25th percentile",
+        "50th",
+        "100th",
+        "75th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Try this: Q2 is the",
+      "options": [
+        "mode",
+        "median",
+        "mean",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Try this: Scatter plot shows",
+      "options": [
+        "one value",
+        "a pie",
+        "relationship between two variables",
+        "a definition"
+      ],
+      "answer": 2,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Try this: Larger SD means data is",
+      "options": [
+        "smaller",
+        "all same",
+        "more uniform",
+        "more spread out"
+      ],
+      "answer": 3,
+      "explain": "Wider spread."
+    }
+  ]
+}

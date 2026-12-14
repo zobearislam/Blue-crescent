@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability Speed round — Quiz 1",
+  "questions": [
+    {
+      "q": "Two coin flips outcomes count",
+      "options": [
+        "3",
+        "2",
+        "8",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Permutation cares about",
+      "options": [
+        "shape only",
+        "no order",
+        "color only",
+        "order"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Combination cares about",
+      "options": [
+        "order",
+        "speed",
+        "selection not order",
+        "size only"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Expected value is",
+      "options": [
+        "max",
+        "min",
+        "long-run average",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Probability range",
+      "options": [
+        "0 to 100 only",
+        "0 to 1",
+        "-1 to 1",
+        "1 to 10"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    }
+  ]
+}

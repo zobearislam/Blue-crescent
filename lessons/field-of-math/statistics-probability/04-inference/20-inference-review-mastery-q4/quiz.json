@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Mastery — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Small p-value suggests",
+      "options": [
+        "H0 true",
+        "evidence against H0",
+        "bias proof",
+        "no data"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Try this: Correlation measures",
+      "options": [
+        "count",
+        "mean",
+        "linear relationship",
+        "causation"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Try this: Regression line is used to",
+      "options": [
+        "count bins",
+        "predict/model",
+        "hide data",
+        "prove causation alone"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Try this: Sampling bias means sample is",
+      "options": [
+        "not representative",
+        "too large",
+        "too random",
+        "perfect"
+      ],
+      "answer": 0,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Try this: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "causation",
+        "correlation only",
+        "nothing"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Challenge plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "-5",
+        "1",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "x=0."
+    },
+    {
+      "q": "Quick check: Degree of 4x³+2x−1 is",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Quick check: A polynomial root makes value",
+      "options": [
+        "1",
+        "x",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    },
+    {
+      "q": "Quick check: x²−1 factors as",
+      "options": [
+        "x(x-1)",
+        "(x+1)²",
+        "(x−1)²",
+        "(x−1)(x+1)"
+      ],
+      "answer": 3,
+      "explain": "Difference of squares."
+    },
+    {
+      "q": "Quick check: (x+2)(x+3) equals",
+      "options": [
+        "x²+6",
+        "2x+5",
+        "x²+6x+5",
+        "x²+5x+6"
+      ],
+      "answer": 3,
+      "explain": "FOIL."
+    }
+  ]
+}

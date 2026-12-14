@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Extension — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Correlation measures",
+      "options": [
+        "mean",
+        "causation",
+        "linear relationship",
+        "count"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Practice: Regression line is used to",
+      "options": [
+        "count bins",
+        "prove causation alone",
+        "hide data",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Practice: Sampling bias means sample is",
+      "options": [
+        "not representative",
+        "perfect",
+        "too large",
+        "too random"
+      ],
+      "answer": 0,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Practice: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "causation",
+        "correlation only",
+        "nothing"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Practice: Margin of error shows",
+      "options": [
+        "math error",
+        "range only",
+        "estimate uncertainty",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Wiggle room."
+    }
+  ]
+}

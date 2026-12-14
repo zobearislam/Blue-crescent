@@ -1,0 +1,60 @@
+{
+  "title": "Mode Test prep — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Scatter plot shows",
+      "options": [
+        "a pie",
+        "one value",
+        "a definition",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Try this: Larger SD means data is",
+      "options": [
+        "all same",
+        "smaller",
+        "more spread out",
+        "more uniform"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Try this: IQR is",
+      "options": [
+        "Q3-Q1",
+        "mean-median",
+        "Q1+Q3",
+        "max-min"
+      ],
+      "answer": 0,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Try this: A sample is",
+      "options": [
+        "a graph",
+        "an error",
+        "a subset of a population",
+        "the whole population"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Try this: Population is",
+      "options": [
+        "a statistic",
+        "a chart",
+        "the whole group of interest",
+        "a sample"
+      ],
+      "answer": 2,
+      "explain": "Full group."
+    }
+  ]
+}

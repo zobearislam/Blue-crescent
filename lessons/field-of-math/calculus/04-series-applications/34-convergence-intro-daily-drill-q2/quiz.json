@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Daily drill — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "2",
+        "1.5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Quick check: Common difference of 5,8,11,14 is",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "+3."
+    },
+    {
+      "q": "Quick check: Common ratio of 2,6,18,54 is",
+      "options": [
+        "4",
+        "6",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "x3."
+    },
+    {
+      "q": "Quick check: A divergent series",
+      "options": [
+        "does not settle to a finite sum",
+        "equals zero",
+        "always negative",
+        "is finite always"
+      ],
+      "answer": 0,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Quick check: Second derivative can indicate",
+      "options": [
+        "mode",
+        "median",
+        "color",
+        "concavity"
+      ],
+      "answer": 3,
+      "explain": "Curvature."
+    }
+  ]
+}

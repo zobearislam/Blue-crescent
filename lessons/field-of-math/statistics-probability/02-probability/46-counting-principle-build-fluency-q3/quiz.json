@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle Build fluency — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Probability of impossible event",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Practice: Fair coin P(heads)",
+      "options": [
+        "1/4",
+        "1/2",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Half."
+    },
+    {
+      "q": "Practice: Fair die P(3)",
+      "options": [
+        "3/6",
+        "1/2",
+        "1/6",
+        "1/3"
+      ],
+      "answer": 2,
+      "explain": "One of six."
+    },
+    {
+      "q": "Practice: Independent P(A and B)",
+      "options": [
+        "P(A)-P(B)",
+        "P(A)*P(B)",
+        "P(A)",
+        "P(A)+P(B)"
+      ],
+      "answer": 1,
+      "explain": "Multiply."
+    },
+    {
+      "q": "Practice: Mutually exclusive P(A or B)",
+      "options": [
+        "P(A)*P(B)",
+        "0",
+        "P(A)-P(B)",
+        "P(A)+P(B)"
+      ],
+      "answer": 3,
+      "explain": "Add."
+    }
+  ]
+}

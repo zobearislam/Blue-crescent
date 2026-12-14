@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle Deep dive — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Expected value is",
+      "options": [
+        "mode",
+        "min",
+        "long-run average",
+        "max"
+      ],
+      "answer": 2,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Practice: Probability range",
+      "options": [
+        "0 to 100 only",
+        "0 to 1",
+        "-1 to 1",
+        "1 to 10"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Practice: P(event)=favorable/total when",
+      "options": [
+        "never",
+        "always even if biased",
+        "only coins",
+        "outcomes equally likely"
+      ],
+      "answer": 3,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Practice: With replacement keeps",
+      "options": [
+        "pool larger",
+        "pool the same",
+        "pool smaller",
+        "no pool"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Practice: A fair die expected value",
+      "options": [
+        "4",
+        "3.5",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Average 1-6."
+    }
+  ]
+}

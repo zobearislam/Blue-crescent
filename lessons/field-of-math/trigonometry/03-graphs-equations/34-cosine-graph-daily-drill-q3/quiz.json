@@ -1,0 +1,60 @@
+{
+  "title": "Cosine graph Daily drill — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Convert 180° to radians",
+      "options": [
+        "π",
+        "π/2",
+        "360",
+        "2π"
+      ],
+      "answer": 0,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Practice: Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Practice: Convert π/2 to degrees",
+      "options": [
+        "45°",
+        "60°",
+        "180°",
+        "90°"
+      ],
+      "answer": 3,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Practice: The period of sin(x) is",
+      "options": [
+        "2π",
+        "π",
+        "4π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Practice: The period of cos(x) is",
+      "options": [
+        "π/2",
+        "2π",
+        "4π",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Cosine repeats every 2π."
+    }
+  ]
+}

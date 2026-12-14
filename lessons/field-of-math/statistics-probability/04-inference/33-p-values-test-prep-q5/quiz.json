@@ -1,0 +1,60 @@
+{
+  "title": "P-values Test prep — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A survey collects",
+      "options": [
+        "proofs",
+        "only lab measurements",
+        "no data",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Review: Blind study reduces",
+      "options": [
+        "placebo/observer bias",
+        "truth",
+        "sample size",
+        "math"
+      ],
+      "answer": 0,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Review: Double-blind means",
+      "options": [
+        "two means",
+        "participants and researchers unaware",
+        "two samples",
+        "two tests"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Review: A confounding variable",
+      "options": [
+        "affects both variables",
+        "is the answer",
+        "is controlled always",
+        "is irrelevant"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Review: Confidence interval estimates a",
+      "options": [
+        "graph",
+        "name",
+        "population parameter",
+        "single sample point only"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    }
+  ]
+}

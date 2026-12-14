@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Target practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Larger sample gives usually",
+      "options": [
+        "larger margin",
+        "no effect",
+        "smaller margin of error",
+        "more bias"
+      ],
+      "answer": 2,
+      "explain": "More precision."
+    },
+    {
+      "q": "Statistical significance isn't always",
+      "options": [
+        "computed",
+        "reported",
+        "practical importance",
+        "a number"
+      ],
+      "answer": 2,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Control group is for",
+      "options": [
+        "bias",
+        "nothing",
+        "error",
+        "comparison"
+      ],
+      "answer": 3,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Random sampling reduces",
+      "options": [
+        "size",
+        "bias",
+        "data",
+        "truth"
+      ],
+      "answer": 1,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Correlation 0 means no",
+      "options": [
+        "variables",
+        "data",
+        "any relationship at all",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Could be nonlinear."
+    }
+  ]
+}

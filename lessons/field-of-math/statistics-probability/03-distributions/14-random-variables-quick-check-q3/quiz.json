@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Quick check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "negative",
+        "1",
+        "0.5",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Practice: A distribution can be",
+      "options": [
+        "only normal",
+        "never graphed",
+        "skewed",
+        "only uniform"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Practice: Z-score formula uses",
+      "options": [
+        "mean*SD",
+        "x/2",
+        "(x-mean)/SD",
+        "x+mean"
+      ],
+      "answer": 2,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Practice: Normal distribution shape",
+      "options": [
+        "line",
+        "bell curve",
+        "U-shape only",
+        "square"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    },
+    {
+      "q": "Practice: In normal distribution mean=median=",
+      "options": [
+        "1 always",
+        "range",
+        "mode",
+        "0 always"
+      ],
+      "answer": 2,
+      "explain": "Center."
+    }
+  ]
+}

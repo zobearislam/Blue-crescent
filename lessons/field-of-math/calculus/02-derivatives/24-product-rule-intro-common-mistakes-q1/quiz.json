@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro Common mistakes — Quiz 1",
+  "questions": [
+    {
+      "q": "Derivative of x³ is",
+      "options": [
+        "3x",
+        "3x²",
+        "6x",
+        "x²"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of constant c is",
+      "options": [
+        "c",
+        "x",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Derivative of 5x is",
+      "options": [
+        "5",
+        "5x",
+        "x",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "d/dx(cos x) is",
+      "options": [
+        "-sin x",
+        "sin x",
+        "cos x",
+        "-cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    }
+  ]
+}

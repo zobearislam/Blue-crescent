@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Real-world — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "too random",
+        "perfect",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Practice: Experiment uses control to help show",
+      "options": [
+        "correlation only",
+        "nothing",
+        "causation",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Practice: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "math error",
+        "range only",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Practice: Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "larger margin",
+        "no effect",
+        "more bias"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    },
+    {
+      "q": "Practice: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "computed",
+        "a number",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    }
+  ]
+}

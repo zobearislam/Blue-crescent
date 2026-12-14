@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Milestone — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: ∫_0^1 x dx equals",
+      "options": [
+        "1/2",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Try this: Indefinite integral returns",
+      "options": [
+        "only a number",
+        "only C",
+        "a graph only",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Try this: Integral of 2x dx is",
+      "options": [
+        "2+C",
+        "x² + C",
+        "x+C",
+        "2x²+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: Integral of 3 dx is",
+      "options": [
+        "3x + C",
+        "3+C",
+        "x+C",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Try this: Integral of x dx is",
+      "options": [
+        "2x+C",
+        "1+C",
+        "x²+C",
+        "x²/2 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    }
+  ]
+}

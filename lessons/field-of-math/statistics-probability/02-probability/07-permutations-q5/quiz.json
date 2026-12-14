@@ -1,0 +1,60 @@
+{
+  "title": "Permutations — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: With replacement keeps",
+      "options": [
+        "pool larger",
+        "no pool",
+        "pool the same",
+        "pool smaller"
+      ],
+      "answer": 2,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "3.5",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Review: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "tails",
+        "edge",
+        "none"
+      ],
+      "answer": 1,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Review: How many outcomes for one die roll?",
+      "options": [
+        "3",
+        "1",
+        "12",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Review: If P(A)=1, A is",
+      "options": [
+        "certain",
+        "random",
+        "impossible",
+        "unlikely"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives Applied — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Derivative means",
+      "options": [
+        "average only",
+        "instantaneous rate of change",
+        "total area",
+        "constant value"
+      ],
+      "answer": 1,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Practice: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x",
+        "2x+3",
+        "x²",
+        "x+3"
+      ],
+      "answer": 1,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Practice: Power rule: d/dx x^n is",
+      "options": [
+        "(n-1)x^n",
+        "x^n",
+        "n*x^(n-1)",
+        "n*x^n"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: d/dx(7) is",
+      "options": [
+        "1",
+        "x",
+        "7",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: d/dx(x) is",
+      "options": [
+        "x",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    }
+  ]
+}

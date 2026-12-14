@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Binomial has",
+      "options": [
+        "no trials",
+        "fixed number of trials",
+        "infinite trials",
+        "one outcome only"
+      ],
+      "answer": 1,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Try this: Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "colors",
+        "numbers",
+        "letters only"
+      ],
+      "answer": 2,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Try this: Law of large numbers: averages approach",
+      "options": [
+        "zero",
+        "max",
+        "min",
+        "expected value"
+      ],
+      "answer": 3,
+      "explain": "Converge."
+    },
+    {
+      "q": "Try this: Central limit: sample means become",
+      "options": [
+        "uniform only",
+        "binary",
+        "skewed more",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Try this: Variance is",
+      "options": [
+        "mean",
+        "median",
+        "average squared deviation",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "Spread measure."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Checkpoint — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Type II error is",
+      "options": [
+        "failing to reject a false H0",
+        "a bias fix",
+        "rejecting true H0",
+        "a typo"
+      ],
+      "answer": 0,
+      "explain": "False negative."
+    },
+    {
+      "q": "Try this: A survey collects",
+      "options": [
+        "self-reported data",
+        "only lab measurements",
+        "no data",
+        "proofs"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    },
+    {
+      "q": "Try this: Blind study reduces",
+      "options": [
+        "placebo/observer bias",
+        "sample size",
+        "math",
+        "truth"
+      ],
+      "answer": 0,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Try this: Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two samples",
+        "two tests",
+        "two means"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Try this: A confounding variable",
+      "options": [
+        "is irrelevant",
+        "is controlled always",
+        "is the answer",
+        "affects both variables"
+      ],
+      "answer": 3,
+      "explain": "Confuses cause."
+    }
+  ]
+}

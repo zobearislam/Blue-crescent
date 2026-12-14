@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines — Quiz 1",
+  "questions": [
+    {
+      "q": "d/dx(4x³) is",
+      "options": [
+        "7x²",
+        "12x²",
+        "4x²",
+        "12x³"
+      ],
+      "answer": 1,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "d/dx(√x) is",
+      "options": [
+        "1/(2√x)",
+        "1/x",
+        "2√x",
+        "√x"
+      ],
+      "answer": 0,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "time only",
+        "distance only",
+        "position only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "d/dx(x^5) is",
+      "options": [
+        "x^4",
+        "4x^5",
+        "5x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of x² is",
+      "options": [
+        "x²",
+        "2",
+        "x",
+        "2x"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    }
+  ]
+}

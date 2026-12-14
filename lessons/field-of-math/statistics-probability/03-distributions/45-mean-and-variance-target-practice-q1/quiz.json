@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Target practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "numbers",
+        "graphs",
+        "letters only"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "max",
+        "expected value",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Central limit: sample means become",
+      "options": [
+        "binary",
+        "skewed more",
+        "uniform only",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Variance is",
+      "options": [
+        "mode",
+        "median",
+        "mean",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Total probability in distribution",
+      "options": [
+        "n",
+        "100",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    }
+  ]
+}

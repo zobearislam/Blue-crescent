@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Common mistakes — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "matrix",
+        "derivative",
+        "integral"
+      ],
+      "answer": 3,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Review: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "∞",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Review: Common difference of 5,8,11,14 is",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "+3."
+    },
+    {
+      "q": "Review: Common ratio of 2,6,18,54 is",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "x3."
+    },
+    {
+      "q": "Review: A divergent series",
+      "options": [
+        "is finite always",
+        "equals zero",
+        "does not settle to a finite sum",
+        "always negative"
+      ],
+      "answer": 2,
+      "explain": "No finite sum."
+    }
+  ]
+}

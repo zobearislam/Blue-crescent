@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Deep dive — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "zero vector",
+        "identity",
+        "basis"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    },
+    {
+      "q": "Review: (-1,2)+(1,-2) equals",
+      "options": [
+        "(2,4)",
+        "(0,0)",
+        "(1,1)",
+        "(-2,4)"
+      ],
+      "answer": 1,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Review: Scalar means a",
+      "options": [
+        "single number",
+        "direction only",
+        "vector",
+        "matrix"
+      ],
+      "answer": 0,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Review: A vector has",
+      "options": [
+        "neither",
+        "only direction",
+        "only magnitude",
+        "magnitude and direction"
+      ],
+      "answer": 3,
+      "explain": "Both."
+    },
+    {
+      "q": "Review: Magnitude of (3,4) is",
+      "options": [
+        "12",
+        "5",
+        "7",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "3-4-5."
+    }
+  ]
+}

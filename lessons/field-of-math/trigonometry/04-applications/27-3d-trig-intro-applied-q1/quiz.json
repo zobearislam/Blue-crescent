@@ -1,0 +1,60 @@
+{
+  "title": "3D trig intro Applied — Quiz 1",
+  "questions": [
+    {
+      "q": "A triangle with sides 5,12,13 is",
+      "options": [
+        "obtuse",
+        "impossible",
+        "acute",
+        "right-angled"
+      ],
+      "answer": 3,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Law of Sines is",
+      "options": [
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "sin²+cos²=1",
+        "a²=b²+c²",
+        "A=bh/2"
+      ],
+      "answer": 0,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Law of Cosines: c² equals",
+      "options": [
+        "a²+b²−2ab cos(C)",
+        "a²+b²",
+        "a²+b²+2ab cos(C)",
+        "2ab sin(C)"
+      ],
+      "answer": 0,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "ab sin(C)",
+        "(1/2)ab sin(C)",
+        "a+b+c",
+        "(1/2)ab cos(C)"
+      ],
+      "answer": 1,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "inside the triangle only",
+        "upward from horizontal",
+        "from vertical"
+      ],
+      "answer": 2,
+      "explain": "Looking up."
+    }
+  ]
+}

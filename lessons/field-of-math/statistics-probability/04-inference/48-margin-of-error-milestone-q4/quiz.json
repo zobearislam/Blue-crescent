@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Milestone — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Double-blind means",
+      "options": [
+        "two tests",
+        "participants and researchers unaware",
+        "two samples",
+        "two means"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Try this: A confounding variable",
+      "options": [
+        "is the answer",
+        "is controlled always",
+        "is irrelevant",
+        "affects both variables"
+      ],
+      "answer": 3,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Try this: Confidence interval estimates a",
+      "options": [
+        "graph",
+        "name",
+        "population parameter",
+        "single sample point only"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Try this: Null hypothesis is",
+      "options": [
+        "the answer",
+        "default claim to test",
+        "a graph",
+        "always false"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Try this: Small p-value suggests",
+      "options": [
+        "no data",
+        "H0 true",
+        "bias proof",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

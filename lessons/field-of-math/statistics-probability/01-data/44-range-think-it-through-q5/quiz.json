@@ -1,0 +1,60 @@
+{
+  "title": "Range Think it through — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Scatter plot shows",
+      "options": [
+        "a definition",
+        "relationship between two variables",
+        "one value",
+        "a pie"
+      ],
+      "answer": 1,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Review: Larger SD means data is",
+      "options": [
+        "more spread out",
+        "smaller",
+        "all same",
+        "more uniform"
+      ],
+      "answer": 0,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Review: IQR is",
+      "options": [
+        "mean-median",
+        "max-min",
+        "Q1+Q3",
+        "Q3-Q1"
+      ],
+      "answer": 3,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Review: A sample is",
+      "options": [
+        "a subset of a population",
+        "an error",
+        "a graph",
+        "the whole population"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Review: Population is",
+      "options": [
+        "a chart",
+        "a sample",
+        "the whole group of interest",
+        "a statistic"
+      ],
+      "answer": 2,
+      "explain": "Full group."
+    }
+  ]
+}

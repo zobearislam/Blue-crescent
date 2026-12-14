@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: lim(x→0) 5 equals",
+      "options": [
+        "1",
+        "5",
+        "∞",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: lim(x→2)(x+3) equals",
+      "options": [
+        "6",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Quick check: lim(x→0)(sin x/x) equals",
+      "options": [
+        "∞",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Quick check: Limit of constant 7 as x→3 is",
+      "options": [
+        "21",
+        "7",
+        "0",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Quick check: lim(x→∞) 1/x equals",
+      "options": [
+        "∞",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Goes to 0."
+    }
+  ]
+}

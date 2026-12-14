@@ -1,0 +1,60 @@
+{
+  "title": "Imaginary unit i Basics plus — Quiz 1",
+  "questions": [
+    {
+      "q": "i is defined as",
+      "options": [
+        "0",
+        "1",
+        "√(-1)",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "i² equals",
+      "options": [
+        "1",
+        "-1",
+        "i",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "(2+3i)+(1+4i)",
+      "options": [
+        "4+6i",
+        "3+7i",
+        "3+12i",
+        "2+7i"
+      ],
+      "answer": 1,
+      "explain": "Add parts."
+    },
+    {
+      "q": "(5+2i)-(3+i)",
+      "options": [
+        "2-i",
+        "8+3i",
+        "2+3i",
+        "2+i"
+      ],
+      "answer": 3,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Conjugate of 3+4i is",
+      "options": [
+        "4+3i",
+        "-3+4i",
+        "-3-4i",
+        "3-4i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary sign."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Brain stretch — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Median of 1,3,9 is",
+      "options": [
+        "4",
+        "9",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Middle."
+    },
+    {
+      "q": "Practice: Mode is the",
+      "options": [
+        "middle",
+        "range",
+        "most frequent value",
+        "average"
+      ],
+      "answer": 2,
+      "explain": "Most common."
+    },
+    {
+      "q": "Practice: Range of 2,5,10 is",
+      "options": [
+        "3",
+        "5",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Practice: Outlier is",
+      "options": [
+        "the mean",
+        "the median",
+        "the mode",
+        "far from the rest"
+      ],
+      "answer": 3,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Practice: Median of 2,4,6,8 is",
+      "options": [
+        "4",
+        "20",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Middle two averaged."
+    }
+  ]
+}

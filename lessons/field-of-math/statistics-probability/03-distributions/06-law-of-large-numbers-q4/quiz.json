@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: 68% within",
+      "options": [
+        "1 SD",
+        "3 SD",
+        "2 SD",
+        "0 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: 95% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "2 SD",
+        "4 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: 99.7% within",
+      "options": [
+        "2 SD",
+        "4 SD",
+        "1 SD",
+        "3 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: Binomial has",
+      "options": [
+        "no trials",
+        "fixed number of trials",
+        "infinite trials",
+        "one outcome only"
+      ],
+      "answer": 1,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Try this: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "graphs",
+        "letters only",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    }
+  ]
+}

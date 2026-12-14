@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Spotlight — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Median of 1,3,9 is",
+      "options": [
+        "9",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Middle."
+    },
+    {
+      "q": "Quick check: Mode is the",
+      "options": [
+        "most frequent value",
+        "middle",
+        "range",
+        "average"
+      ],
+      "answer": 0,
+      "explain": "Most common."
+    },
+    {
+      "q": "Quick check: Range of 2,5,10 is",
+      "options": [
+        "3",
+        "10",
+        "8",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Quick check: Outlier is",
+      "options": [
+        "far from the rest",
+        "the mode",
+        "the median",
+        "the mean"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Quick check: Median of 2,4,6,8 is",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "20"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    }
+  ]
+}

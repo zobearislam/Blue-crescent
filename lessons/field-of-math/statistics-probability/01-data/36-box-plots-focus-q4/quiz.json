@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Focus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Larger SD means data is",
+      "options": [
+        "more uniform",
+        "more spread out",
+        "smaller",
+        "all same"
+      ],
+      "answer": 1,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Try this: IQR is",
+      "options": [
+        "max-min",
+        "Q3-Q1",
+        "mean-median",
+        "Q1+Q3"
+      ],
+      "answer": 1,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Try this: A sample is",
+      "options": [
+        "a subset of a population",
+        "the whole population",
+        "an error",
+        "a graph"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Try this: Population is",
+      "options": [
+        "a statistic",
+        "a sample",
+        "a chart",
+        "the whole group of interest"
+      ],
+      "answer": 3,
+      "explain": "Full group."
+    },
+    {
+      "q": "Try this: A bar chart is good for",
+      "options": [
+        "derivatives",
+        "continuous only",
+        "categorical data",
+        "proofs"
+      ],
+      "answer": 2,
+      "explain": "Categories."
+    }
+  ]
+}

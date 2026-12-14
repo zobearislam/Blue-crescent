@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition — Quiz 1",
+  "questions": [
+    {
+      "q": "det([[1,0],[0,1]]) is",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "A unit vector has magnitude",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Zero vector magnitude is",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "No length."
+    },
+    {
+      "q": "Transpose swaps",
+      "options": [
+        "signs",
+        "values randomly",
+        "rows and columns",
+        "determinant only"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Matrix multiplication is usually",
+      "options": [
+        "commutative",
+        "not commutative",
+        "undefined",
+        "impossible"
+      ],
+      "answer": 1,
+      "explain": "AB != BA."
+    }
+  ]
+}

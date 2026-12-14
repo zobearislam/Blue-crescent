@@ -1,0 +1,60 @@
+{
+  "title": "Substitution intro — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ 1/x dx is",
+      "options": [
+        "x+C",
+        "-1/x²+C",
+        "ln|x| + C",
+        "e^x+C"
+      ],
+      "answer": 2,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Review: +C represents",
+      "options": [
+        "curve name",
+        "constant of integration",
+        "complex number",
+        "coefficient"
+      ],
+      "answer": 1,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Review: A definite integral gives",
+      "options": [
+        "a function family",
+        "a matrix",
+        "a number",
+        "a slope"
+      ],
+      "answer": 2,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Review: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    },
+    {
+      "q": "Review: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "algebra and trig only",
+        "addition and subtraction",
+        "sets and logic"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    }
+  ]
+}

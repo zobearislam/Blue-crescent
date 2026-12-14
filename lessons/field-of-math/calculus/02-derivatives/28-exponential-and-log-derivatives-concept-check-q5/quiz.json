@@ -1,0 +1,60 @@
+{
+  "title": "Exponential & log derivatives Concept check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Derivative of x³ is",
+      "options": [
+        "3x²",
+        "3x",
+        "6x",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of constant c is",
+      "options": [
+        "0",
+        "c",
+        "1",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Derivative of 5x is",
+      "options": [
+        "0",
+        "x",
+        "5x",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Review: d/dx(sin x) is",
+      "options": [
+        "-sin x",
+        "cos x",
+        "sin x",
+        "-cos x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Review: d/dx(cos x) is",
+      "options": [
+        "-sin x",
+        "cos x",
+        "-cos x",
+        "sin x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    }
+  ]
+}

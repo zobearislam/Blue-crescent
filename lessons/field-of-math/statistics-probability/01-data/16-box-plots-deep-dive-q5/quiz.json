@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Deep dive — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Population is",
+      "options": [
+        "a chart",
+        "a sample",
+        "a statistic",
+        "the whole group of interest"
+      ],
+      "answer": 3,
+      "explain": "Full group."
+    },
+    {
+      "q": "Review: A bar chart is good for",
+      "options": [
+        "derivatives",
+        "proofs",
+        "continuous only",
+        "categorical data"
+      ],
+      "answer": 3,
+      "explain": "Categories."
+    },
+    {
+      "q": "Review: Mean of 10,10,10 is",
+      "options": [
+        "1",
+        "30",
+        "0",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Same values."
+    },
+    {
+      "q": "Review: Mean of 2,4,6 is",
+      "options": [
+        "6",
+        "12",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Average."
+    },
+    {
+      "q": "Review: Median of 1,3,9 is",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "Middle."
+    }
+  ]
+}

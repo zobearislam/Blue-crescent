@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Dot product (1,2)·(3,4) is",
+      "options": [
+        "11",
+        "7",
+        "10",
+        "14"
+      ],
+      "answer": 0,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Quick check: Perpendicular vectors have dot product",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Quick check: A 2x3 matrix has",
+      "options": [
+        "3 rows, 2 cols",
+        "6 rows",
+        "5 rows",
+        "2 rows, 3 columns"
+      ],
+      "answer": 3,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Quick check: Identity matrix behaves like",
+      "options": [
+        "zero matrix",
+        "multiplicative 1",
+        "additive 0",
+        "a vector"
+      ],
+      "answer": 1,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Quick check: Matrices must match in size for",
+      "options": [
+        "none",
+        "any multiplication",
+        "determinant of any",
+        "addition"
+      ],
+      "answer": 3,
+      "explain": "Same dimensions."
+    }
+  ]
+}

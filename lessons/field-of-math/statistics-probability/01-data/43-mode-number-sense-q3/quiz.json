@@ -1,0 +1,60 @@
+{
+  "title": "Mode Number sense — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Mean of 2,4,6 is",
+      "options": [
+        "3",
+        "4",
+        "12",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Average."
+    },
+    {
+      "q": "Practice: Median of 1,3,9 is",
+      "options": [
+        "3",
+        "4",
+        "9",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Middle."
+    },
+    {
+      "q": "Practice: Mode is the",
+      "options": [
+        "most frequent value",
+        "middle",
+        "range",
+        "average"
+      ],
+      "answer": 0,
+      "explain": "Most common."
+    },
+    {
+      "q": "Practice: Range of 2,5,10 is",
+      "options": [
+        "10",
+        "3",
+        "5",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Practice: Outlier is",
+      "options": [
+        "the mode",
+        "the mean",
+        "the median",
+        "far from the rest"
+      ],
+      "answer": 3,
+      "explain": "Unusual value."
+    }
+  ]
+}

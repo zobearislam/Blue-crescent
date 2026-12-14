@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Level up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (1,2)+(3,4) equals",
+      "options": [
+        "(2,2)",
+        "(3,8)",
+        "(4,8)",
+        "(4,6)"
+      ],
+      "answer": 3,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Quick check: 2*(3,1) equals",
+      "options": [
+        "(6,1)",
+        "(6,2)",
+        "(5,3)",
+        "(3,2)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Quick check: Dot product (1,2)·(3,4) is",
+      "options": [
+        "14",
+        "11",
+        "10",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Quick check: Perpendicular vectors have dot product",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Quick check: A 2x3 matrix has",
+      "options": [
+        "3 rows, 2 cols",
+        "2 rows, 3 columns",
+        "5 rows",
+        "6 rows"
+      ],
+      "answer": 1,
+      "explain": "Rows x cols."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Target practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Type I error is",
+      "options": [
+        "typo",
+        "bias",
+        "keeping false H0",
+        "rejecting a true H0"
+      ],
+      "answer": 3,
+      "explain": "False positive."
+    },
+    {
+      "q": "Practice: Type II error is",
+      "options": [
+        "rejecting true H0",
+        "failing to reject a false H0",
+        "a typo",
+        "a bias fix"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Practice: A survey collects",
+      "options": [
+        "only lab measurements",
+        "no data",
+        "proofs",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Practice: Blind study reduces",
+      "options": [
+        "placebo/observer bias",
+        "math",
+        "truth",
+        "sample size"
+      ],
+      "answer": 0,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Practice: Double-blind means",
+      "options": [
+        "two tests",
+        "participants and researchers unaware",
+        "two samples",
+        "two means"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    }
+  ]
+}

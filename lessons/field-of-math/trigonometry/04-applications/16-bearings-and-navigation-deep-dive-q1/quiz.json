@@ -1,0 +1,60 @@
+{
+  "title": "Bearings & navigation Deep dive — Quiz 1",
+  "questions": [
+    {
+      "q": "Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "ab sin(C)",
+        "a+b+c",
+        "(1/2)ab sin(C)",
+        "(1/2)ab cos(C)"
+      ],
+      "answer": 2,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "An angle of elevation is measured",
+      "options": [
+        "upward from horizontal",
+        "from vertical",
+        "inside the triangle only",
+        "downward from horizontal"
+      ],
+      "answer": 0,
+      "explain": "Looking up."
+    },
+    {
+      "q": "An angle of depression is measured",
+      "options": [
+        "from vertical only",
+        "downward from horizontal",
+        "upward from horizontal",
+        "at the ground only"
+      ],
+      "answer": 1,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Bearing 090° points",
+      "options": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Bearing 180° points",
+      "options": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Expected value Mini lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Try this: Complement of heads on a coin",
+      "options": [
+        "none",
+        "heads",
+        "tails",
+        "edge"
+      ],
+      "answer": 2,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Try this: How many outcomes for one die roll?",
+      "options": [
+        "6",
+        "1",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Try this: If P(A)=1, A is",
+      "options": [
+        "certain",
+        "unlikely",
+        "impossible",
+        "random"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: If P(A)=0, A is",
+      "options": [
+        "impossible",
+        "likely",
+        "certain",
+        "even"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Inverse trig Level up — Quiz 1",
+  "questions": [
+    {
+      "q": "Convert π/2 to degrees",
+      "options": [
+        "45°",
+        "60°",
+        "180°",
+        "90°"
+      ],
+      "answer": 3,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "The period of sin(x) is",
+      "options": [
+        "4π",
+        "π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "The period of cos(x) is",
+      "options": [
+        "2π",
+        "π",
+        "4π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "The period of tan(x) is",
+      "options": [
+        "π/2",
+        "2π",
+        "π",
+        "3π"
+      ],
+      "answer": 2,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "The amplitude of y=3sin(x) is",
+      "options": [
+        "3",
+        "1",
+        "π",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Amplitude is |3|."
+    }
+  ]
+}

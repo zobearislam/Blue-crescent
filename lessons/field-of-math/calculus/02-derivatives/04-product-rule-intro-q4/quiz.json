@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^(n-1)",
+        "x^n",
+        "(n-1)x^n",
+        "n*x^n"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: d/dx(7) is",
+      "options": [
+        "1",
+        "x",
+        "0",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: d/dx(x) is",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Try this: A horizontal tangent means derivative is",
+      "options": [
+        "undefined",
+        "1",
+        "0",
+        "infinite"
+      ],
+      "answer": 2,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Try this: Product rule: (fg)' is",
+      "options": [
+        "fg",
+        "f'+g'",
+        "f'g'",
+        "f'g + fg'"
+      ],
+      "answer": 3,
+      "explain": "Product rule."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro Quick check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Derivative of x² is",
+      "options": [
+        "x",
+        "x²",
+        "2x",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x³ is",
+      "options": [
+        "6x",
+        "3x",
+        "x²",
+        "3x²"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of constant c is",
+      "options": [
+        "1",
+        "x",
+        "c",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Try this: Derivative of 5x is",
+      "options": [
+        "x",
+        "5x",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Try this: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "-sin x",
+        "sin x",
+        "-cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    }
+  ]
+}

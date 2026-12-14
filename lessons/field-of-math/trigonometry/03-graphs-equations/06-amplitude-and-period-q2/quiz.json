@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Convert π/6 to degrees",
+      "options": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Quick check: Convert π/2 to degrees",
+      "options": [
+        "180°",
+        "60°",
+        "45°",
+        "90°"
+      ],
+      "answer": 3,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Quick check: The period of sin(x) is",
+      "options": [
+        "4π",
+        "2π",
+        "π/2",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of cos(x) is",
+      "options": [
+        "4π",
+        "2π",
+        "π",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of tan(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "π",
+        "3π"
+      ],
+      "answer": 2,
+      "explain": "Tangent repeats every π."
+    }
+  ]
+}

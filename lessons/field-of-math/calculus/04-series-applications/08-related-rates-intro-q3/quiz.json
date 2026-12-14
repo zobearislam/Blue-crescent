@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Common difference of 5,8,11,14 is",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "+3."
+    },
+    {
+      "q": "Practice: Common ratio of 2,6,18,54 is",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "x3."
+    },
+    {
+      "q": "Practice: A divergent series",
+      "options": [
+        "equals zero",
+        "does not settle to a finite sum",
+        "always negative",
+        "is finite always"
+      ],
+      "answer": 1,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Practice: Second derivative can indicate",
+      "options": [
+        "median",
+        "color",
+        "concavity",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Practice: Critical points occur where f'(x) is",
+      "options": [
+        "0 or undefined",
+        "always positive",
+        "1 only",
+        "never zero"
+      ],
+      "answer": 0,
+      "explain": "Candidates for extrema."
+    }
+  ]
+}

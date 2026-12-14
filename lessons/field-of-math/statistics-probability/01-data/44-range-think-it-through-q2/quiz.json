@@ -1,0 +1,60 @@
+{
+  "title": "Range Think it through — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Outlier is",
+      "options": [
+        "the mode",
+        "the mean",
+        "far from the rest",
+        "the median"
+      ],
+      "answer": 2,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Quick check: Median of 2,4,6,8 is",
+      "options": [
+        "6",
+        "5",
+        "20",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Quick check: Histogram shows",
+      "options": [
+        "a line equation",
+        "frequency by bins",
+        "names only",
+        "a map"
+      ],
+      "answer": 1,
+      "explain": "Bins."
+    },
+    {
+      "q": "Quick check: Box plot shows",
+      "options": [
+        "all names",
+        "mean only",
+        "mode only",
+        "five-number summary"
+      ],
+      "answer": 3,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Quick check: Standard deviation measures",
+      "options": [
+        "count",
+        "center only",
+        "max",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    }
+  ]
+}

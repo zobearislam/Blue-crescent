@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If P(A)=1, A is",
+      "options": [
+        "certain",
+        "impossible",
+        "unlikely",
+        "random"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "Quick check: If P(A)=0, A is",
+      "options": [
+        "certain",
+        "impossible",
+        "likely",
+        "even"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Quick check: Probability of a certain event",
+      "options": [
+        "0.5",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "Quick check: Probability of impossible event",
+      "options": [
+        "-1",
+        "0.5",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Quick check: Fair coin P(heads)",
+      "options": [
+        "1",
+        "1/2",
+        "0",
+        "1/4"
+      ],
+      "answer": 1,
+      "explain": "Half."
+    }
+  ]
+}

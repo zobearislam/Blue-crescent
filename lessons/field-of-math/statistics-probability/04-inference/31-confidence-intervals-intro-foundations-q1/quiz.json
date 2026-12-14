@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro Foundations — Quiz 1",
+  "questions": [
+    {
+      "q": "Control group is for",
+      "options": [
+        "bias",
+        "comparison",
+        "nothing",
+        "error"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Random sampling reduces",
+      "options": [
+        "truth",
+        "bias",
+        "size",
+        "data"
+      ],
+      "answer": 1,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "data",
+        "any relationship at all",
+        "variables"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "p=0.03 with alpha 0.05 means",
+      "options": [
+        "prove H0",
+        "reject H0",
+        "fail to reject",
+        "no test"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Type I error is",
+      "options": [
+        "rejecting a true H0",
+        "bias",
+        "typo",
+        "keeping false H0"
+      ],
+      "answer": 0,
+      "explain": "False positive."
+    }
+  ]
+}

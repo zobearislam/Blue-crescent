@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles — Quiz 1",
+  "questions": [
+    {
+      "q": "Standard deviation measures",
+      "options": [
+        "spread",
+        "max",
+        "center only",
+        "count"
+      ],
+      "answer": 0,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "If all values equal, range is",
+      "options": [
+        "mean",
+        "1",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "No spread."
+    },
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "outliers",
+        "alphabet",
+        "bin width",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Q1 is the",
+      "options": [
+        "25th percentile",
+        "75th",
+        "50th",
+        "100th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Q2 is the",
+      "options": [
+        "mode",
+        "median",
+        "mean",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "50th percentile."
+    }
+  ]
+}

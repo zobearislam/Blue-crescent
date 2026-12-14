@@ -1,0 +1,60 @@
+{
+  "title": "Median Challenge — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If all values equal, range is",
+      "options": [
+        "1",
+        "0",
+        "mean",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    },
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "outliers",
+        "bin width",
+        "none"
+      ],
+      "answer": 1,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "50th",
+        "75th",
+        "25th percentile",
+        "100th"
+      ],
+      "answer": 2,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Review: Q2 is the",
+      "options": [
+        "mode",
+        "median",
+        "mean",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Review: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a definition",
+        "one value",
+        "a pie"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    }
+  ]
+}

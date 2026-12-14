@@ -1,0 +1,60 @@
+{
+  "title": "Pythagorean identity Practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: sin(0°) equals",
+      "options": [
+        "1/2",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Try this: 1+tan²(θ) equals",
+      "options": [
+        "csc²(θ)",
+        "cos²(θ)",
+        "1",
+        "sec²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: 1+cot²(θ) equals",
+      "options": [
+        "sin²(θ)",
+        "1",
+        "sec²(θ)",
+        "csc²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: sin(−θ) equals",
+      "options": [
+        "cos(θ)",
+        "−cos(θ)",
+        "sin(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Sine is odd."
+    }
+  ]
+}

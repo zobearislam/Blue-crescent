@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Deep dive — Quiz 1",
+  "questions": [
+    {
+      "q": "Perpendicular vectors have dot product",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "A 2x3 matrix has",
+      "options": [
+        "6 rows",
+        "2 rows, 3 columns",
+        "5 rows",
+        "3 rows, 2 cols"
+      ],
+      "answer": 1,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Identity matrix behaves like",
+      "options": [
+        "multiplicative 1",
+        "a vector",
+        "zero matrix",
+        "additive 0"
+      ],
+      "answer": 0,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Matrices must match in size for",
+      "options": [
+        "none",
+        "determinant of any",
+        "addition",
+        "any multiplication"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "det([[1,0],[0,1]]) is",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits Word problems — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Continuity at a requires limit equals",
+      "options": [
+        "1",
+        "0",
+        "f'(a)",
+        "f(a)"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: lim(x→0) x² equals",
+      "options": [
+        "∞",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "0."
+    },
+    {
+      "q": "Quick check: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Quick check: A hole means the function value may be",
+      "options": [
+        "undefined but limit may exist",
+        "always equal to limit",
+        "zero",
+        "infinite"
+      ],
+      "answer": 0,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Quick check: Vertical asymptote suggests limit is",
+      "options": [
+        "constant",
+        "infinite/non-existent",
+        "one",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Blows up."
+    }
+  ]
+}

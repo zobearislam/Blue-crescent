@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle Build fluency — Quiz 1",
+  "questions": [
+    {
+      "q": "A fair die expected value",
+      "options": [
+        "3",
+        "3.5",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Complement of heads on a coin",
+      "options": [
+        "edge",
+        "heads",
+        "tails",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Not heads."
+    },
+    {
+      "q": "How many outcomes for one die roll?",
+      "options": [
+        "6",
+        "1",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Six faces."
+    },
+    {
+      "q": "If P(A)=1, A is",
+      "options": [
+        "random",
+        "unlikely",
+        "certain",
+        "impossible"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "If P(A)=0, A is",
+      "options": [
+        "likely",
+        "impossible",
+        "certain",
+        "even"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Target practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Derivative of x² is",
+      "options": [
+        "2",
+        "2x",
+        "x",
+        "x²"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x³ is",
+      "options": [
+        "3x",
+        "x²",
+        "3x²",
+        "6x"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of constant c is",
+      "options": [
+        "x",
+        "0",
+        "1",
+        "c"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Derivative of 5x is",
+      "options": [
+        "5x",
+        "x",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Review: d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "-sin x",
+        "cos x",
+        "sin x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    }
+  ]
+}

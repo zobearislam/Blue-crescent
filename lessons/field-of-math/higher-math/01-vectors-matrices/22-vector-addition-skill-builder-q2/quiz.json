@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition Skill builder — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A unit vector has magnitude",
+      "options": [
+        "1",
+        "2",
+        "-1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Quick check: Zero vector magnitude is",
+      "options": [
+        "-1",
+        "undefined",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "No length."
+    },
+    {
+      "q": "Quick check: Transpose swaps",
+      "options": [
+        "signs",
+        "values randomly",
+        "determinant only",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Quick check: Matrix multiplication is usually",
+      "options": [
+        "not commutative",
+        "undefined",
+        "commutative",
+        "impossible"
+      ],
+      "answer": 0,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Quick check: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "y-axis",
+        "positive x-axis",
+        "origin"
+      ],
+      "answer": 2,
+      "explain": "X component only."
+    }
+  ]
+}

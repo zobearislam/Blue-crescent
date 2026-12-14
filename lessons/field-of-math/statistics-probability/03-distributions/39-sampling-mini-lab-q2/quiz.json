@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Mini lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "expected value",
+        "max",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    },
+    {
+      "q": "Quick check: Central limit: sample means become",
+      "options": [
+        "uniform only",
+        "binary",
+        "skewed more",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Quick check: Variance is",
+      "options": [
+        "mean",
+        "average squared deviation",
+        "median",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Quick check: Total probability in distribution",
+      "options": [
+        "n",
+        "1",
+        "100",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "3.5",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "3.5."
+    }
+  ]
+}

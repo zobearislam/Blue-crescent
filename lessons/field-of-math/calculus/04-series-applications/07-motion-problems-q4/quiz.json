@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Slope of y=x² at x=3 is",
+      "options": [
+        "6",
+        "12",
+        "3",
+        "9"
+      ],
+      "answer": 0,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Try this: If velocity is positive, position is",
+      "options": [
+        "constant",
+        "negative",
+        "decreasing",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Try this: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "derivative",
+        "matrix",
+        "integral"
+      ],
+      "answer": 3,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Try this: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "2",
+        "1",
+        "1.5"
+      ],
+      "answer": 1,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Try this: Common difference of 5,8,11,14 is",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "+3."
+    }
+  ]
+}

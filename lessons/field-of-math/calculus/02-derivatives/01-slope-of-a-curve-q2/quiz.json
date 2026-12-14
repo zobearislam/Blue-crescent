@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Derivative of 5x is",
+      "options": [
+        "x",
+        "5x",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Quick check: d/dx(sin x) is",
+      "options": [
+        "-sin x",
+        "cos x",
+        "-cos x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(cos x) is",
+      "options": [
+        "-cos x",
+        "-sin x",
+        "cos x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(e^x) is",
+      "options": [
+        "e",
+        "xe^x",
+        "e^x",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Quick check: d/dx(ln x) is",
+      "options": [
+        "ln x",
+        "x",
+        "1/x",
+        "e^x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    }
+  ]
+}

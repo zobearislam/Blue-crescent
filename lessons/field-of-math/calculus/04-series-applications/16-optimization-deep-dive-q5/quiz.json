@@ -1,0 +1,60 @@
+{
+  "title": "Optimization Deep dive — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A divergent series",
+      "options": [
+        "always negative",
+        "equals zero",
+        "is finite always",
+        "does not settle to a finite sum"
+      ],
+      "answer": 3,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Review: Second derivative can indicate",
+      "options": [
+        "concavity",
+        "color",
+        "median",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Review: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "0 or undefined",
+        "always positive",
+        "never zero"
+      ],
+      "answer": 1,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Review: A sequence is an",
+      "options": [
+        "ordered list of numbers",
+        "single number",
+        "equation only",
+        "unordered set"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Review: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "product",
+        "sum",
+        "difference"
+      ],
+      "answer": 3,
+      "explain": "Add same amount."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Accumulation Checkpoint — Quiz 1",
+  "questions": [
+    {
+      "q": "∫ e^x dx is",
+      "options": [
+        "xe^x+C",
+        "e^x",
+        "e^x + C",
+        "ln x+C"
+      ],
+      "answer": 2,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "∫ 1/x dx is",
+      "options": [
+        "e^x+C",
+        "-1/x²+C",
+        "x+C",
+        "ln|x| + C"
+      ],
+      "answer": 3,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "+C represents",
+      "options": [
+        "curve name",
+        "complex number",
+        "coefficient",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "A definite integral gives",
+      "options": [
+        "a slope",
+        "a matrix",
+        "a function family",
+        "a number"
+      ],
+      "answer": 3,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "2*3."
+    }
+  ]
+}

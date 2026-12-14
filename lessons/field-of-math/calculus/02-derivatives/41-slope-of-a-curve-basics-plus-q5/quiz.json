@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Basics plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(x) is",
+      "options": [
+        "x",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Review: A horizontal tangent means derivative is",
+      "options": [
+        "undefined",
+        "0",
+        "1",
+        "infinite"
+      ],
+      "answer": 1,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Review: Product rule: (fg)' is",
+      "options": [
+        "fg",
+        "f'g + fg'",
+        "f'g'",
+        "f'+g'"
+      ],
+      "answer": 1,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Review: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(x)g'(x)",
+        "f'+g'",
+        "f'(g(x))*g'(x)",
+        "f(g(x))"
+      ],
+      "answer": 2,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Review: d/dx(4x³) is",
+      "options": [
+        "7x²",
+        "12x³",
+        "4x²",
+        "12x²"
+      ],
+      "answer": 3,
+      "explain": "4*3x²."
+    }
+  ]
+}

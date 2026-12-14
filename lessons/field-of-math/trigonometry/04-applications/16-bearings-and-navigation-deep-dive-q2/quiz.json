@@ -1,0 +1,60 @@
+{
+  "title": "Bearings & navigation Deep dive — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Bearing 090° points",
+      "options": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Quick check: Bearing 180° points",
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Quick check: On the unit circle, x-coordinate is",
+      "options": [
+        "sin(θ)",
+        "tan(θ)",
+        "cos(θ)",
+        "θ"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Quick check: On the unit circle, y-coordinate is",
+      "options": [
+        "1",
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Quick check: A unit circle has radius",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    }
+  ]
+}

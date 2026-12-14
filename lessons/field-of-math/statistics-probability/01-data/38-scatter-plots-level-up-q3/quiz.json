@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Level up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Median of 2,4,6,8 is",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "20"
+      ],
+      "answer": 2,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Practice: Histogram shows",
+      "options": [
+        "a line equation",
+        "a map",
+        "frequency by bins",
+        "names only"
+      ],
+      "answer": 2,
+      "explain": "Bins."
+    },
+    {
+      "q": "Practice: Box plot shows",
+      "options": [
+        "mode only",
+        "five-number summary",
+        "all names",
+        "mean only"
+      ],
+      "answer": 1,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Practice: Standard deviation measures",
+      "options": [
+        "center only",
+        "count",
+        "spread",
+        "max"
+      ],
+      "answer": 2,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Practice: If all values equal, range is",
+      "options": [
+        "1",
+        "mean",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "No spread."
+    }
+  ]
+}

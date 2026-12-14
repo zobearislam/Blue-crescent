@@ -1,0 +1,60 @@
+{
+  "title": "Mean Warm-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Histogram shows",
+      "options": [
+        "frequency by bins",
+        "names only",
+        "a line equation",
+        "a map"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    },
+    {
+      "q": "Practice: Box plot shows",
+      "options": [
+        "mean only",
+        "mode only",
+        "all names",
+        "five-number summary"
+      ],
+      "answer": 3,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Practice: Standard deviation measures",
+      "options": [
+        "max",
+        "spread",
+        "center only",
+        "count"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Practice: If all values equal, range is",
+      "options": [
+        "1",
+        "mean",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "No spread."
+    },
+    {
+      "q": "Practice: Mean is sensitive to",
+      "options": [
+        "bin width",
+        "alphabet",
+        "none",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    }
+  ]
+}

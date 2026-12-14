@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review Final review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(e^x) is",
+      "options": [
+        "e",
+        "e^x",
+        "xe^x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Quick check: d/dx(ln x) is",
+      "options": [
+        "ln x",
+        "x",
+        "e^x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Quick check: Derivative means",
+      "options": [
+        "average only",
+        "total area",
+        "instantaneous rate of change",
+        "constant value"
+      ],
+      "answer": 2,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Quick check: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "x+3",
+        "x²",
+        "2x"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Quick check: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^n",
+        "n*x^(n-1)",
+        "(n-1)x^n",
+        "x^n"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

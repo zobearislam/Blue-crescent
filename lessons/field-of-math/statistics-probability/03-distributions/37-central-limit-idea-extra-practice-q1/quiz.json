@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Extra practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Total probability in distribution",
+      "options": [
+        "100",
+        "1",
+        "0",
+        "n"
+      ],
+      "answer": 1,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "A fair die expected value",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "3.5."
+    },
+    {
+      "q": "Higher SD means",
+      "options": [
+        "more spread",
+        "less spread",
+        "same spread",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "success/failure",
+        "any number only",
+        "none"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "1",
+        "0.5",
+        "0",
+        "greater than 1"
+      ],
+      "answer": 3,
+      "explain": "Max 1."
+    }
+  ]
+}

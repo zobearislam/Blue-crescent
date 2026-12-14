@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Focus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Q1 is the",
+      "options": [
+        "100th",
+        "25th percentile",
+        "50th",
+        "75th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Practice: Q2 is the",
+      "options": [
+        "mean",
+        "min",
+        "mode",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Practice: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "one value",
+        "a pie",
+        "a definition"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Practice: Larger SD means data is",
+      "options": [
+        "all same",
+        "more spread out",
+        "smaller",
+        "more uniform"
+      ],
+      "answer": 1,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Practice: IQR is",
+      "options": [
+        "max-min",
+        "mean-median",
+        "Q3-Q1",
+        "Q1+Q3"
+      ],
+      "answer": 2,
+      "explain": "Interquartile range."
+    }
+  ]
+}

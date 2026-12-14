@@ -1,0 +1,60 @@
+{
+  "title": "Sets & elements Foundations — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "some cats sleep",
+        "no cats sleep",
+        "all cats wake"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Try this: A set is a collection of",
+      "options": [
+        "distinct objects",
+        "repeats only",
+        "numbers only",
+        "graphs"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    },
+    {
+      "q": "Try this: A ∪ B contains elements in",
+      "options": [
+        "both only",
+        "neither",
+        "A only",
+        "A or B or both"
+      ],
+      "answer": 3,
+      "explain": "Union."
+    },
+    {
+      "q": "Try this: A ∩ B contains elements in",
+      "options": [
+        "neither",
+        "both A and B",
+        "A or B",
+        "A only"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Try this: Empty set symbol",
+      "options": [
+        "0",
+        "{0}",
+        "E",
+        "∅"
+      ],
+      "answer": 3,
+      "explain": "Empty."
+    }
+  ]
+}

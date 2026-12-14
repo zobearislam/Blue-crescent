@@ -1,0 +1,60 @@
+{
+  "title": "Trig equations Puzzle set — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2 only",
+        "0, π",
+        "0 only",
+        "π/2, 3π/2"
+      ],
+      "answer": 3,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Review: Max value of sin(x) is",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Review: Min value of cos(x) is",
+      "options": [
+        "−2",
+        "0",
+        "−1",
+        "−π"
+      ],
+      "answer": 2,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Review: arcsin(1) (principal) is",
+      "options": [
+        "π/2",
+        "π",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Review: arccos(0) is",
+      "options": [
+        "π/2",
+        "0",
+        "1",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "cos(π/2)=0."
+    }
+  ]
+}

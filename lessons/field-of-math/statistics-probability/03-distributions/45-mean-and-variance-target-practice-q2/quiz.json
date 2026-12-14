@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Target practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Variance is",
+      "options": [
+        "average squared deviation",
+        "median",
+        "mean",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Quick check: Total probability in distribution",
+      "options": [
+        "1",
+        "100",
+        "n",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "3.5",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "3.5."
+    },
+    {
+      "q": "Quick check: Higher SD means",
+      "options": [
+        "no data",
+        "same spread",
+        "more spread",
+        "less spread"
+      ],
+      "answer": 2,
+      "explain": "Wider."
+    },
+    {
+      "q": "Quick check: Binomial outcome each trial is",
+      "options": [
+        "none",
+        "success/failure",
+        "any number only",
+        "continuous"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Puzzle set — Quiz 1",
+  "questions": [
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "greater than 1",
+        "0.5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "negative",
+        "0",
+        "1",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    },
+    {
+      "q": "A distribution can be",
+      "options": [
+        "skewed",
+        "never graphed",
+        "only uniform",
+        "only normal"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Z-score formula uses",
+      "options": [
+        "x/2",
+        "(x-mean)/SD",
+        "mean*SD",
+        "x+mean"
+      ],
+      "answer": 1,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Normal distribution shape",
+      "options": [
+        "square",
+        "U-shape only",
+        "line",
+        "bell curve"
+      ],
+      "answer": 3,
+      "explain": "Bell."
+    }
+  ]
+}

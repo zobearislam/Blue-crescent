@@ -1,0 +1,60 @@
+{
+  "title": "Unit circle Foundations — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: sin(x)=2 has how many real solutions?",
+      "options": [
+        "One",
+        "Two",
+        "None",
+        "Infinite"
+      ],
+      "answer": 2,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Practice: Convert 180° to radians",
+      "options": [
+        "π/2",
+        "360",
+        "2π",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Practice: Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "30°",
+        "90°",
+        "45°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Practice: Convert π/2 to degrees",
+      "options": [
+        "45°",
+        "90°",
+        "60°",
+        "180°"
+      ],
+      "answer": 1,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Practice: The period of sin(x) is",
+      "options": [
+        "2π",
+        "4π",
+        "π/2",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "Sine repeats every 2π."
+    }
+  ]
+}

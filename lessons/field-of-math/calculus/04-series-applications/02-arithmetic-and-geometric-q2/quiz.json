@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Tangent line has same",
+      "options": [
+        "length",
+        "y-intercept always",
+        "slope as curve at point",
+        "area"
+      ],
+      "answer": 2,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Quick check: Slope of y=x² at x=3 is",
+      "options": [
+        "9",
+        "6",
+        "12",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Quick check: If velocity is positive, position is",
+      "options": [
+        "constant",
+        "increasing",
+        "negative",
+        "decreasing"
+      ],
+      "answer": 1,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Quick check: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "derivative",
+        "integral",
+        "matrix"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Quick check: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "1",
+        "∞",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1/(1-0.5)=2."
+    }
+  ]
+}

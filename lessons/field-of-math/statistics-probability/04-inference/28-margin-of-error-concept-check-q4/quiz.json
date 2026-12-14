@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Concept check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two means",
+        "two tests",
+        "two samples"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Try this: A confounding variable",
+      "options": [
+        "is controlled always",
+        "is the answer",
+        "is irrelevant",
+        "affects both variables"
+      ],
+      "answer": 3,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Try this: Confidence interval estimates a",
+      "options": [
+        "graph",
+        "population parameter",
+        "name",
+        "single sample point only"
+      ],
+      "answer": 1,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Try this: Null hypothesis is",
+      "options": [
+        "a graph",
+        "default claim to test",
+        "always false",
+        "the answer"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Try this: Small p-value suggests",
+      "options": [
+        "bias proof",
+        "no data",
+        "H0 true",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Mini lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "square",
+        "a vector",
+        "scalar"
+      ],
+      "answer": 1,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Try this: det([[2,0],[0,3]]) is",
+      "options": [
+        "6",
+        "0",
+        "1",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Try this: Vector (0,0) is the",
+      "options": [
+        "zero vector",
+        "basis",
+        "identity",
+        "unit vector"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    },
+    {
+      "q": "Try this: (-1,2)+(1,-2) equals",
+      "options": [
+        "(1,1)",
+        "(-2,4)",
+        "(0,0)",
+        "(2,4)"
+      ],
+      "answer": 2,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Try this: Scalar means a",
+      "options": [
+        "single number",
+        "matrix",
+        "vector",
+        "direction only"
+      ],
+      "answer": 0,
+      "explain": "Scale factor."
+    }
+  ]
+}

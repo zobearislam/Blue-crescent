@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Challenge plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A confounding variable",
+      "options": [
+        "is controlled always",
+        "affects both variables",
+        "is the answer",
+        "is irrelevant"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Quick check: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "single sample point only",
+        "graph",
+        "name"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Quick check: Null hypothesis is",
+      "options": [
+        "the answer",
+        "default claim to test",
+        "a graph",
+        "always false"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Quick check: Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "no data",
+        "H0 true",
+        "bias proof"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Quick check: Correlation measures",
+      "options": [
+        "count",
+        "causation",
+        "mean",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    }
+  ]
+}

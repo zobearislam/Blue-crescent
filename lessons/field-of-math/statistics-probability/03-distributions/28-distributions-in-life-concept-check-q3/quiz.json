@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Concept check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "any number only",
+        "success/failure",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "0.5",
+        "0",
+        "greater than 1",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "1",
+        "0",
+        "negative",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Practice: A distribution can be",
+      "options": [
+        "never graphed",
+        "only normal",
+        "skewed",
+        "only uniform"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Practice: Z-score formula uses",
+      "options": [
+        "mean*SD",
+        "x/2",
+        "(x-mean)/SD",
+        "x+mean"
+      ],
+      "answer": 2,
+      "explain": "Standardize."
+    }
+  ]
+}

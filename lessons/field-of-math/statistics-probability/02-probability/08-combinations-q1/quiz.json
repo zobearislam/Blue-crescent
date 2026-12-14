@@ -1,0 +1,60 @@
+{
+  "title": "Combinations — Quiz 1",
+  "questions": [
+    {
+      "q": "Permutation cares about",
+      "options": [
+        "shape only",
+        "color only",
+        "order",
+        "no order"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Combination cares about",
+      "options": [
+        "size only",
+        "selection not order",
+        "speed",
+        "order"
+      ],
+      "answer": 1,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Expected value is",
+      "options": [
+        "max",
+        "mode",
+        "long-run average",
+        "min"
+      ],
+      "answer": 2,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Probability range",
+      "options": [
+        "0 to 100 only",
+        "0 to 1",
+        "-1 to 1",
+        "1 to 10"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "P(event)=favorable/total when",
+      "options": [
+        "outcomes equally likely",
+        "never",
+        "always even if biased",
+        "only coins"
+      ],
+      "answer": 0,
+      "explain": "Classical probability."
+    }
+  ]
+}

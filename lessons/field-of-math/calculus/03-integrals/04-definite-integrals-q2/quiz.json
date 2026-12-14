@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫ cos x dx is",
+      "options": [
+        "cos x+C",
+        "tan x+C",
+        "sin x + C",
+        "-sin x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ sin x dx is",
+      "options": [
+        "-sin x+C",
+        "sin x+C",
+        "-cos x + C",
+        "cos x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ e^x dx is",
+      "options": [
+        "e^x + C",
+        "e^x",
+        "xe^x+C",
+        "ln x+C"
+      ],
+      "answer": 0,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ 1/x dx is",
+      "options": [
+        "-1/x²+C",
+        "e^x+C",
+        "x+C",
+        "ln|x| + C"
+      ],
+      "answer": 3,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Quick check: +C represents",
+      "options": [
+        "coefficient",
+        "curve name",
+        "complex number",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    }
+  ]
+}

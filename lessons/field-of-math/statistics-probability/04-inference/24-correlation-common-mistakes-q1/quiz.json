@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Common mistakes — Quiz 1",
+  "questions": [
+    {
+      "q": "Null hypothesis is",
+      "options": [
+        "always false",
+        "a graph",
+        "default claim to test",
+        "the answer"
+      ],
+      "answer": 2,
+      "explain": "H0."
+    },
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "bias proof",
+        "evidence against H0",
+        "H0 true",
+        "no data"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Correlation measures",
+      "options": [
+        "count",
+        "causation",
+        "linear relationship",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "hide data",
+        "prove causation alone",
+        "predict/model",
+        "count bins"
+      ],
+      "answer": 2,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Sampling bias means sample is",
+      "options": [
+        "perfect",
+        "too large",
+        "too random",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    }
+  ]
+}

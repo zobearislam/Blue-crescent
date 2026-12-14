@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle Build fluency — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If P(A)=1, A is",
+      "options": [
+        "impossible",
+        "random",
+        "unlikely",
+        "certain"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Quick check: If P(A)=0, A is",
+      "options": [
+        "likely",
+        "impossible",
+        "certain",
+        "even"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Quick check: Probability of a certain event",
+      "options": [
+        "2",
+        "0.5",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Quick check: Probability of impossible event",
+      "options": [
+        "0",
+        "-1",
+        "0.5",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Quick check: Fair coin P(heads)",
+      "options": [
+        "1",
+        "1/2",
+        "1/4",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Half."
+    }
+  ]
+}

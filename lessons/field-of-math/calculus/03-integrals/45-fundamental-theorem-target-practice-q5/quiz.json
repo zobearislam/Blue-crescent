@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Target practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Integral of 2x dx is",
+      "options": [
+        "2+C",
+        "x+C",
+        "x² + C",
+        "2x²+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: Integral of 3 dx is",
+      "options": [
+        "0",
+        "3+C",
+        "3x + C",
+        "x+C"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Integral of x dx is",
+      "options": [
+        "x²+C",
+        "2x+C",
+        "x²/2 + C",
+        "1+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Integral of x² dx is",
+      "options": [
+        "x³+C",
+        "2x+C",
+        "3x²+C",
+        "x³/3 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: ∫ cos x dx is",
+      "options": [
+        "-sin x+C",
+        "cos x+C",
+        "tan x+C",
+        "sin x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    }
+  ]
+}

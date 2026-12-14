@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Confidence — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Random sampling reduces",
+      "options": [
+        "truth",
+        "data",
+        "bias",
+        "size"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Try this: Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "variables",
+        "any relationship at all",
+        "data"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Try this: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "reject H0",
+        "no test",
+        "prove H0"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Try this: Type I error is",
+      "options": [
+        "typo",
+        "keeping false H0",
+        "rejecting a true H0",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Try this: Type II error is",
+      "options": [
+        "a typo",
+        "failing to reject a false H0",
+        "a bias fix",
+        "rejecting true H0"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    }
+  ]
+}

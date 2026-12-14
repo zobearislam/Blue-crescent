@@ -1,0 +1,60 @@
+{
+  "title": "Histograms — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Standard deviation measures",
+      "options": [
+        "max",
+        "center only",
+        "spread",
+        "count"
+      ],
+      "answer": 2,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Practice: If all values equal, range is",
+      "options": [
+        "1",
+        "undefined",
+        "0",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "No spread."
+    },
+    {
+      "q": "Practice: Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "none",
+        "bin width",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Practice: Q1 is the",
+      "options": [
+        "75th",
+        "50th",
+        "100th",
+        "25th percentile"
+      ],
+      "answer": 3,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Practice: Q2 is the",
+      "options": [
+        "mean",
+        "mode",
+        "min",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    }
+  ]
+}

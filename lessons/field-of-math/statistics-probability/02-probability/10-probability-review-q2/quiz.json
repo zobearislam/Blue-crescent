@@ -1,0 +1,60 @@
+{
+  "title": "Probability review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Sample space is",
+      "options": [
+        "favorable only",
+        "impossible only",
+        "all possible outcomes",
+        "one outcome"
+      ],
+      "answer": 2,
+      "explain": "Everything possible."
+    },
+    {
+      "q": "Quick check: P(not A) when P(A)=0.3",
+      "options": [
+        "0.3",
+        "0.7",
+        "0",
+        "1.3"
+      ],
+      "answer": 1,
+      "explain": "Complement."
+    },
+    {
+      "q": "Quick check: Two coin flips outcomes count",
+      "options": [
+        "8",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Quick check: Permutation cares about",
+      "options": [
+        "color only",
+        "order",
+        "shape only",
+        "no order"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Combination cares about",
+      "options": [
+        "order",
+        "selection not order",
+        "size only",
+        "speed"
+      ],
+      "answer": 1,
+      "explain": "Order doesn't matter."
+    }
+  ]
+}

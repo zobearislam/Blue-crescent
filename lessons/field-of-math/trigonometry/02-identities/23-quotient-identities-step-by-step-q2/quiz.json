@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities Step by step — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "1",
+        "sin²(θ)",
+        "cos²(θ)",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "Quick check: tan(45°) equals",
+      "options": [
+        "undefined",
+        "√3",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin(0°) equals",
+      "options": [
+        "-1",
+        "1/2",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Quick check: 1+tan²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "cos²(θ)",
+        "1",
+        "csc²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    }
+  ]
+}

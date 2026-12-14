@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals Common mistakes — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    },
+    {
+      "q": "Try this: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "sets and logic",
+        "algebra and trig only",
+        "addition and subtraction"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Try this: If F'(x)=f(x), F is an",
+      "options": [
+        "limit",
+        "antiderivative",
+        "derivative",
+        "asymptote"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Try this: ∫ 0 dx is",
+      "options": [
+        "0",
+        "C",
+        "1",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: ∫ 5x^4 dx is",
+      "options": [
+        "5x^5+C",
+        "x^4+C",
+        "20x^3+C",
+        "x^5 + C"
+      ],
+      "answer": 3,
+      "explain": "Reverse power rule."
+    }
+  ]
+}

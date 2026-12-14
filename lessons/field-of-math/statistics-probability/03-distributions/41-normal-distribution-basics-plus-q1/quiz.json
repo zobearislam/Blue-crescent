@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Basics plus — Quiz 1",
+  "questions": [
+    {
+      "q": "Normal distribution shape",
+      "options": [
+        "bell curve",
+        "U-shape only",
+        "line",
+        "square"
+      ],
+      "answer": 0,
+      "explain": "Bell."
+    },
+    {
+      "q": "In normal distribution mean=median=",
+      "options": [
+        "mode",
+        "0 always",
+        "1 always",
+        "range"
+      ],
+      "answer": 0,
+      "explain": "Center."
+    },
+    {
+      "q": "Z-score measures",
+      "options": [
+        "range",
+        "median",
+        "standard deviations from mean",
+        "raw score only"
+      ],
+      "answer": 2,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "z=0 means value is",
+      "options": [
+        "at the mean",
+        "above",
+        "below",
+        "missing"
+      ],
+      "answer": 0,
+      "explain": "At center."
+    },
+    {
+      "q": "68% within",
+      "options": [
+        "0 SD",
+        "2 SD",
+        "3 SD",
+        "1 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    }
+  ]
+}

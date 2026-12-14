@@ -1,0 +1,60 @@
+{
+  "title": "Special angles Mixed review — Quiz 1",
+  "questions": [
+    {
+      "q": "If opposite=3 and hypotenuse=5, sin(θ) is",
+      "options": [
+        "4/5",
+        "5/3",
+        "3/5",
+        "3/4"
+      ],
+      "answer": 2,
+      "explain": "sin = opposite/hypotenuse."
+    },
+    {
+      "q": "If adjacent=4 and hypotenuse=5, cos(θ) is",
+      "options": [
+        "3/5",
+        "4/3",
+        "4/5",
+        "5/4"
+      ],
+      "answer": 2,
+      "explain": "cos = adjacent/hypotenuse."
+    },
+    {
+      "q": "If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "5/4",
+        "4/3",
+        "3/5",
+        "3/4"
+      ],
+      "answer": 3,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "The hypotenuse is the side",
+      "options": [
+        "shortest side",
+        "opposite the right angle",
+        "any side",
+        "adjacent to the right angle"
+      ],
+      "answer": 1,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "csc(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "sec(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "csc=1/sin."
+    }
+  ]
+}

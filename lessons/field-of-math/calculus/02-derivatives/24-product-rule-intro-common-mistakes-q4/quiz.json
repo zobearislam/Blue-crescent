@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro Common mistakes — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^(n-1)",
+        "x^n",
+        "n*x^n",
+        "(n-1)x^n"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: d/dx(7) is",
+      "options": [
+        "x",
+        "7",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: d/dx(x) is",
+      "options": [
+        "x",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Try this: A horizontal tangent means derivative is",
+      "options": [
+        "undefined",
+        "0",
+        "1",
+        "infinite"
+      ],
+      "answer": 1,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Try this: Product rule: (fg)' is",
+      "options": [
+        "fg",
+        "f'+g'",
+        "f'g + fg'",
+        "f'g'"
+      ],
+      "answer": 2,
+      "explain": "Product rule."
+    }
+  ]
+}

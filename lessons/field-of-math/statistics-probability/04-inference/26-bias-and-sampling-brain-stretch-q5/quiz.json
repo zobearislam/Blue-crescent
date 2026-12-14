@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Brain stretch — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Margin of error shows",
+      "options": [
+        "mean",
+        "range only",
+        "math error",
+        "estimate uncertainty"
+      ],
+      "answer": 3,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Review: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "smaller margin of error",
+        "larger margin",
+        "no effect"
+      ],
+      "answer": 1,
+      "explain": "More precision."
+    },
+    {
+      "q": "Review: Statistical significance isn't always",
+      "options": [
+        "practical importance",
+        "reported",
+        "computed",
+        "a number"
+      ],
+      "answer": 0,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Review: Control group is for",
+      "options": [
+        "nothing",
+        "comparison",
+        "error",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Review: Random sampling reduces",
+      "options": [
+        "bias",
+        "data",
+        "size",
+        "truth"
+      ],
+      "answer": 0,
+      "explain": "Fairer."
+    }
+  ]
+}

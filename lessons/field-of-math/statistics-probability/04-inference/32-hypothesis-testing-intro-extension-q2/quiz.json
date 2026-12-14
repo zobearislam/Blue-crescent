@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Extension — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Confidence interval estimates a",
+      "options": [
+        "name",
+        "population parameter",
+        "single sample point only",
+        "graph"
+      ],
+      "answer": 1,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Quick check: Null hypothesis is",
+      "options": [
+        "a graph",
+        "default claim to test",
+        "always false",
+        "the answer"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Quick check: Small p-value suggests",
+      "options": [
+        "H0 true",
+        "bias proof",
+        "no data",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Quick check: Correlation measures",
+      "options": [
+        "count",
+        "linear relationship",
+        "mean",
+        "causation"
+      ],
+      "answer": 1,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Quick check: Regression line is used to",
+      "options": [
+        "count bins",
+        "hide data",
+        "prove causation alone",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    }
+  ]
+}

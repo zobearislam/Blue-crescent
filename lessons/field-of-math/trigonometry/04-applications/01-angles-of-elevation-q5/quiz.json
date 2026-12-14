@@ -1,0 +1,60 @@
+{
+  "title": "Angles of elevation — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A unit circle has radius",
+      "options": [
+        "2",
+        "1",
+        "π",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Review: Convert 360° to radians",
+      "options": [
+        "4π",
+        "2π",
+        "π",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Review: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "perimeter",
+        "area only",
+        "hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Review: cos(60°) equals",
+      "options": [
+        "√3/2",
+        "1/2",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Review: If shadow length = height, angle of elevation is",
+      "options": [
+        "30°",
+        "45°",
+        "90°",
+        "60°"
+      ],
+      "answer": 1,
+      "explain": "tan=1 => 45°."
+    }
+  ]
+}

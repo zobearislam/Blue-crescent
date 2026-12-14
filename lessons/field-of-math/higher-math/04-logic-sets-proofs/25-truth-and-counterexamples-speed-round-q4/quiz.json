@@ -1,0 +1,60 @@
+{
+  "title": "Truth & counterexamples Speed round — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: P∧Q is true when",
+      "options": [
+        "either is true",
+        "both P and Q are true",
+        "P is false",
+        "Q is false"
+      ],
+      "answer": 1,
+      "explain": "AND."
+    },
+    {
+      "q": "Try this: P∨Q (inclusive) is false when",
+      "options": [
+        "both are false",
+        "both true",
+        "P true",
+        "one is true"
+      ],
+      "answer": 0,
+      "explain": "OR."
+    },
+    {
+      "q": "Try this: Negation of 'all cats sleep' is",
+      "options": [
+        "no cats sleep",
+        "some cats sleep",
+        "all cats wake",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Try this: A set is a collection of",
+      "options": [
+        "numbers only",
+        "distinct objects",
+        "graphs",
+        "repeats only"
+      ],
+      "answer": 1,
+      "explain": "Elements."
+    },
+    {
+      "q": "Try this: A ∪ B contains elements in",
+      "options": [
+        "A or B or both",
+        "both only",
+        "neither",
+        "A only"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    }
+  ]
+}

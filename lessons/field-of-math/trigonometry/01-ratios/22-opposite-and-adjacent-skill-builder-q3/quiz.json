@@ -1,0 +1,60 @@
+{
+  "title": "Opposite & adjacent Skill builder — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If adjacent=4 and hypotenuse=5, cos(θ) is",
+      "options": [
+        "5/4",
+        "4/3",
+        "3/5",
+        "4/5"
+      ],
+      "answer": 3,
+      "explain": "cos = adjacent/hypotenuse."
+    },
+    {
+      "q": "Practice: If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "3/5",
+        "5/4",
+        "4/3",
+        "3/4"
+      ],
+      "answer": 3,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "Practice: The hypotenuse is the side",
+      "options": [
+        "adjacent to the right angle",
+        "shortest side",
+        "any side",
+        "opposite the right angle"
+      ],
+      "answer": 3,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Practice: csc(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sec(θ)",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Practice: sec(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "cot(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "sec=1/cos."
+    }
+  ]
+}

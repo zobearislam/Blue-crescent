@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro Concept check — Quiz 1",
+  "questions": [
+    {
+      "q": "Optimization finds",
+      "options": [
+        "random values",
+        "only slopes",
+        "max/min values",
+        "only areas"
+      ],
+      "answer": 2,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Tangent line has same",
+      "options": [
+        "length",
+        "area",
+        "slope as curve at point",
+        "y-intercept always"
+      ],
+      "answer": 2,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Slope of y=x² at x=3 is",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "2x=6."
+    },
+    {
+      "q": "If velocity is positive, position is",
+      "options": [
+        "decreasing",
+        "constant",
+        "increasing",
+        "negative"
+      ],
+      "answer": 2,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Riemann sum approximates an",
+      "options": [
+        "factor",
+        "integral",
+        "matrix",
+        "derivative"
+      ],
+      "answer": 1,
+      "explain": "Area approximation."
+    }
+  ]
+}

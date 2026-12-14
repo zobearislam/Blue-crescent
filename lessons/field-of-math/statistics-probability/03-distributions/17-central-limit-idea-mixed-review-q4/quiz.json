@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Mixed review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: In normal distribution mean=median=",
+      "options": [
+        "1 always",
+        "0 always",
+        "range",
+        "mode"
+      ],
+      "answer": 3,
+      "explain": "Center."
+    },
+    {
+      "q": "Try this: Z-score measures",
+      "options": [
+        "raw score only",
+        "range",
+        "standard deviations from mean",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Try this: z=0 means value is",
+      "options": [
+        "above",
+        "at the mean",
+        "missing",
+        "below"
+      ],
+      "answer": 1,
+      "explain": "At center."
+    },
+    {
+      "q": "Try this: 68% within",
+      "options": [
+        "2 SD",
+        "3 SD",
+        "0 SD",
+        "1 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: 95% within",
+      "options": [
+        "1 SD",
+        "3 SD",
+        "4 SD",
+        "2 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    }
+  ]
+}

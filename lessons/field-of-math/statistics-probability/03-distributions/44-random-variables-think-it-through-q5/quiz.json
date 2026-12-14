@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Think it through — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "3.5."
+    },
+    {
+      "q": "Review: Higher SD means",
+      "options": [
+        "more spread",
+        "less spread",
+        "no data",
+        "same spread"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Review: Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "none",
+        "any number only",
+        "success/failure"
+      ],
+      "answer": 3,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "0.5",
+        "1",
+        "greater than 1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Min 0."
+    }
+  ]
+}

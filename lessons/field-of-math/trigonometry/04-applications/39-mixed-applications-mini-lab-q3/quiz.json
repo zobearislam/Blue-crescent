@@ -1,0 +1,60 @@
+{
+  "title": "Mixed applications Mini lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A unit circle has radius",
+      "options": [
+        "0",
+        "π",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Practice: Convert 360° to radians",
+      "options": [
+        "4π",
+        "π/2",
+        "2π",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Practice: sin(30°) is used to find opposite when you know",
+      "options": [
+        "hypotenuse",
+        "adjacent only",
+        "area only",
+        "perimeter"
+      ],
+      "answer": 0,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Practice: cos(60°) equals",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: If shadow length = height, angle of elevation is",
+      "options": [
+        "60°",
+        "90°",
+        "30°",
+        "45°"
+      ],
+      "answer": 3,
+      "explain": "tan=1 => 45°."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Complex form a+bi Extension — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: |3+4i| equals",
+      "options": [
+        "7",
+        "25",
+        "1",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Try this: Real part of 7-2i is",
+      "options": [
+        "5",
+        "-2",
+        "7",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Real component."
+    },
+    {
+      "q": "Try this: Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "-7",
+        "7",
+        "-2"
+      ],
+      "answer": 3,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Try this: i^4 equals",
+      "options": [
+        "-1",
+        "-i",
+        "i",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Try this: i^3 equals",
+      "options": [
+        "1",
+        "i",
+        "-i",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "i^2*i."
+    }
+  ]
+}

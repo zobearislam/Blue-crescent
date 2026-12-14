@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Limit of constant 7 as x→3 is",
+      "options": [
+        "0",
+        "21",
+        "3",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Practice: lim(x→∞) 1/x equals",
+      "options": [
+        "0",
+        "∞",
+        "-1",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Practice: lim(x→1)(x²+x) equals",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Practice: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "2",
+        "undefined",
+        "4",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Practice: A limit exists if left and right limits are",
+      "options": [
+        "equal",
+        "zero",
+        "different",
+        "infinite"
+      ],
+      "answer": 0,
+      "explain": "Must match."
+    }
+  ]
+}

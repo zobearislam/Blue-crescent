@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro Focus — Quiz 1",
+  "questions": [
+    {
+      "q": "A trinomial has",
+      "options": [
+        "3 terms",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Three."
+    },
+    {
+      "q": "Leading coefficient of 5x⁴−x is",
+      "options": [
+        "-1",
+        "4",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Constant term of 3x²+5 is",
+      "options": [
+        "0",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "No x."
+    },
+    {
+      "q": "x³*x² equals",
+      "options": [
+        "x⁶",
+        "2x⁵",
+        "x^9",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "(x²)³ equals",
+      "options": [
+        "x^8",
+        "x⁵",
+        "3x²",
+        "x⁶"
+      ],
+      "answer": 3,
+      "explain": "Multiply exponents."
+    }
+  ]
+}

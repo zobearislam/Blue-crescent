@@ -1,0 +1,60 @@
+{
+  "title": "Constant & sum rules Number sense — Quiz 1",
+  "questions": [
+    {
+      "q": "Product rule: (fg)' is",
+      "options": [
+        "f'g + fg'",
+        "f'g'",
+        "f'+g'",
+        "fg"
+      ],
+      "answer": 0,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(x)g'(x)",
+        "f'(g(x))*g'(x)",
+        "f'+g'",
+        "f(g(x))"
+      ],
+      "answer": 1,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "d/dx(4x³) is",
+      "options": [
+        "4x²",
+        "7x²",
+        "12x³",
+        "12x²"
+      ],
+      "answer": 3,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "d/dx(√x) is",
+      "options": [
+        "√x",
+        "1/(2√x)",
+        "2√x",
+        "1/x"
+      ],
+      "answer": 1,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "distance only",
+        "time only",
+        "position only",
+        "velocity"
+      ],
+      "answer": 3,
+      "explain": "Second derivative of position."
+    }
+  ]
+}

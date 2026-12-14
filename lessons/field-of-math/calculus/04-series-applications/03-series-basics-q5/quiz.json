@@ -1,0 +1,60 @@
+{
+  "title": "Series basics — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "10",
+        "8",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "10."
+    },
+    {
+      "q": "Review: Geometric series converges when |r|",
+      "options": [
+        "< 1",
+        "= 1",
+        "= 2",
+        "> 1"
+      ],
+      "answer": 0,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Review: Derivative gives velocity when position depends on",
+      "options": [
+        "time",
+        "mass",
+        "color",
+        "volume"
+      ],
+      "answer": 0,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Review: Optimization finds",
+      "options": [
+        "only slopes",
+        "random values",
+        "max/min values",
+        "only areas"
+      ],
+      "answer": 2,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Review: Tangent line has same",
+      "options": [
+        "slope as curve at point",
+        "length",
+        "y-intercept always",
+        "area"
+      ],
+      "answer": 0,
+      "explain": "Touches with same slope."
+    }
+  ]
+}

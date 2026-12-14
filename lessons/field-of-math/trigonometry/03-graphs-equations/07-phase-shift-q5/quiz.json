@@ -1,0 +1,60 @@
+{
+  "title": "Phase shift — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=1",
+        "y=3",
+        "y=0",
+        "y=2"
+      ],
+      "answer": 3,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Review: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "left by π/2",
+        "up by π/2",
+        "down by π/2",
+        "right by π/2"
+      ],
+      "answer": 3,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Review: sin(x)=2 has how many real solutions?",
+      "options": [
+        "None",
+        "One",
+        "Infinite",
+        "Two"
+      ],
+      "answer": 0,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Review: Convert 180° to radians",
+      "options": [
+        "π/2",
+        "360",
+        "2π",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Review: Convert π/6 to degrees",
+      "options": [
+        "45°",
+        "60°",
+        "30°",
+        "90°"
+      ],
+      "answer": 2,
+      "explain": "π/6=30°."
+    }
+  ]
+}

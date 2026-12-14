@@ -1,0 +1,60 @@
+{
+  "title": "Applications review Mastery — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A triangle with sides 5,12,13 is",
+      "options": [
+        "right-angled",
+        "impossible",
+        "obtuse",
+        "acute"
+      ],
+      "answer": 0,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Try this: Law of Sines is",
+      "options": [
+        "a²=b²+c²",
+        "A=bh/2",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "sin²+cos²=1"
+      ],
+      "answer": 2,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Try this: Law of Cosines: c² equals",
+      "options": [
+        "2ab sin(C)",
+        "a²+b²+2ab cos(C)",
+        "a²+b²−2ab cos(C)",
+        "a²+b²"
+      ],
+      "answer": 2,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Try this: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "a+b+c",
+        "(1/2)ab cos(C)",
+        "(1/2)ab sin(C)",
+        "ab sin(C)"
+      ],
+      "answer": 2,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Try this: An angle of elevation is measured",
+      "options": [
+        "inside the triangle only",
+        "upward from horizontal",
+        "downward from horizontal",
+        "from vertical"
+      ],
+      "answer": 1,
+      "explain": "Looking up."
+    }
+  ]
+}

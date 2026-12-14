@@ -1,0 +1,60 @@
+{
+  "title": "Range Think it through — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Box plot shows",
+      "options": [
+        "mode only",
+        "all names",
+        "five-number summary",
+        "mean only"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Practice: Standard deviation measures",
+      "options": [
+        "max",
+        "count",
+        "center only",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Practice: If all values equal, range is",
+      "options": [
+        "mean",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    },
+    {
+      "q": "Practice: Mean is sensitive to",
+      "options": [
+        "outliers",
+        "alphabet",
+        "bin width",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Practice: Q1 is the",
+      "options": [
+        "100th",
+        "75th",
+        "25th percentile",
+        "50th"
+      ],
+      "answer": 2,
+      "explain": "First quartile."
+    }
+  ]
+}

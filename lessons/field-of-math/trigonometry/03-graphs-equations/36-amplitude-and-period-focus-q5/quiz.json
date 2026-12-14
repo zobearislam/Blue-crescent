@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Focus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Convert 180° to radians",
+      "options": [
+        "π",
+        "π/2",
+        "360",
+        "2π"
+      ],
+      "answer": 0,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Review: Convert π/6 to degrees",
+      "options": [
+        "30°",
+        "45°",
+        "90°",
+        "60°"
+      ],
+      "answer": 0,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Review: Convert π/2 to degrees",
+      "options": [
+        "60°",
+        "90°",
+        "180°",
+        "45°"
+      ],
+      "answer": 1,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Review: The period of sin(x) is",
+      "options": [
+        "4π",
+        "π/2",
+        "π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of cos(x) is",
+      "options": [
+        "4π",
+        "π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Cosine repeats every 2π."
+    }
+  ]
+}

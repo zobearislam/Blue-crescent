@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Milestone — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A bar chart is good for",
+      "options": [
+        "proofs",
+        "categorical data",
+        "continuous only",
+        "derivatives"
+      ],
+      "answer": 1,
+      "explain": "Categories."
+    },
+    {
+      "q": "Try this: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "1",
+        "0",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Same values."
+    },
+    {
+      "q": "Try this: Mean of 2,4,6 is",
+      "options": [
+        "3",
+        "12",
+        "6",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Average."
+    },
+    {
+      "q": "Try this: Median of 1,3,9 is",
+      "options": [
+        "9",
+        "4",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Middle."
+    },
+    {
+      "q": "Try this: Mode is the",
+      "options": [
+        "most frequent value",
+        "average",
+        "range",
+        "middle"
+      ],
+      "answer": 0,
+      "explain": "Most common."
+    }
+  ]
+}

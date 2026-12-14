@@ -1,0 +1,60 @@
+{
+  "title": "Proof by contradiction Milestone — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: P∨Q (inclusive) is false when",
+      "options": [
+        "one is true",
+        "P true",
+        "both are false",
+        "both true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Try this: Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "some cats sleep",
+        "no cats sleep",
+        "all cats wake"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Try this: A set is a collection of",
+      "options": [
+        "graphs",
+        "numbers only",
+        "repeats only",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "Try this: A ∪ B contains elements in",
+      "options": [
+        "A or B or both",
+        "A only",
+        "both only",
+        "neither"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    },
+    {
+      "q": "Try this: A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "neither",
+        "A or B",
+        "both A and B"
+      ],
+      "answer": 3,
+      "explain": "Intersection."
+    }
+  ]
+}

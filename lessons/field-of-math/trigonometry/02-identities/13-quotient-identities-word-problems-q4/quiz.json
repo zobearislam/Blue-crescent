@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities Word problems — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: csc(θ) equals",
+      "options": [
+        "sin(θ)",
+        "1/sin(θ)",
+        "1/cos(θ)",
+        "cos(θ)/sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Try this: Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "tan²(θ)",
+        "sec(θ)",
+        "1+tan²(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "First two sum to 1."
+    },
+    {
+      "q": "Try this: Which equals sec²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "cos²(θ)",
+        "cot²(θ)",
+        "tan²(θ)"
+      ],
+      "answer": 3,
+      "explain": "From 1+tan²=sec²."
+    },
+    {
+      "q": "Try this: Which equals csc²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "tan²(θ)",
+        "sec²(θ)",
+        "cot²(θ)"
+      ],
+      "answer": 3,
+      "explain": "From 1+cot²=csc²."
+    },
+    {
+      "q": "Try this: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "0",
+        "1",
+        "cos²(θ)",
+        "sin²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Difference of squares = 1-sin²."
+    }
+  ]
+}

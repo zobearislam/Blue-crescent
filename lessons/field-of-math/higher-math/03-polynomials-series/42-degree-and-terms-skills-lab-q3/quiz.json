@@ -1,0 +1,60 @@
+{
+  "title": "Degree & terms Skills lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "∞",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Practice: Arithmetic series sum formula uses",
+      "options": [
+        "a1-an",
+        "a*r^n",
+        "n!",
+        "n(a1+an)/2"
+      ],
+      "answer": 3,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Practice: Factor x²+5x+6",
+      "options": [
+        "(x+1)(x+6)",
+        "(x+5)(x+1)",
+        "(x+2)(x+3)",
+        "(x-2)(x-3)"
+      ],
+      "answer": 2,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Practice: Expand (x+1)²",
+      "options": [
+        "x²+2x+1",
+        "x²+x+1",
+        "x²+1",
+        "2x+2"
+      ],
+      "answer": 0,
+      "explain": "Square."
+    },
+    {
+      "q": "Practice: A monomial has",
+      "options": [
+        "3 terms",
+        "2 terms",
+        "1 term",
+        "0 terms"
+      ],
+      "answer": 2,
+      "explain": "One."
+    }
+  ]
+}

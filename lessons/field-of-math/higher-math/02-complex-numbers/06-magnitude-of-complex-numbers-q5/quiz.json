@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude of complex numbers — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Real part of 7-2i is",
+      "options": [
+        "5",
+        "7",
+        "-2",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    },
+    {
+      "q": "Review: Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "7",
+        "-7",
+        "-2"
+      ],
+      "answer": 3,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Review: i^4 equals",
+      "options": [
+        "1",
+        "-i",
+        "-1",
+        "i"
+      ],
+      "answer": 0,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Review: i^3 equals",
+      "options": [
+        "1",
+        "-1",
+        "-i",
+        "i"
+      ],
+      "answer": 2,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Review: (1+i)(1-i) equals",
+      "options": [
+        "2",
+        "2i",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "1 - (-1)=2."
+    }
+  ]
+}

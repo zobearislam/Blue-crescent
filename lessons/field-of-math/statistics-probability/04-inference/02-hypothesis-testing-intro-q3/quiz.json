@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "fail to reject",
+        "no test",
+        "prove H0"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Practice: Type I error is",
+      "options": [
+        "keeping false H0",
+        "typo",
+        "rejecting a true H0",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Practice: Type II error is",
+      "options": [
+        "rejecting true H0",
+        "failing to reject a false H0",
+        "a typo",
+        "a bias fix"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Practice: A survey collects",
+      "options": [
+        "only lab measurements",
+        "proofs",
+        "no data",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Practice: Blind study reduces",
+      "options": [
+        "sample size",
+        "math",
+        "truth",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    }
+  ]
+}

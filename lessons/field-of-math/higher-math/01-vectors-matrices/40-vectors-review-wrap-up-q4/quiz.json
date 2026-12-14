@@ -1,0 +1,60 @@
+{
+  "title": "Vectors review Wrap-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (1,2)+(3,4) equals",
+      "options": [
+        "(4,8)",
+        "(2,2)",
+        "(3,8)",
+        "(4,6)"
+      ],
+      "answer": 3,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Try this: 2*(3,1) equals",
+      "options": [
+        "(5,3)",
+        "(3,2)",
+        "(6,2)",
+        "(6,1)"
+      ],
+      "answer": 2,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Try this: Dot product (1,2)·(3,4) is",
+      "options": [
+        "14",
+        "7",
+        "10",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Try this: Perpendicular vectors have dot product",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Try this: A 2x3 matrix has",
+      "options": [
+        "3 rows, 2 cols",
+        "6 rows",
+        "5 rows",
+        "2 rows, 3 columns"
+      ],
+      "answer": 3,
+      "explain": "Rows x cols."
+    }
+  ]
+}

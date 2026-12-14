@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Think it through — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Binomial has",
+      "options": [
+        "fixed number of trials",
+        "one outcome only",
+        "no trials",
+        "infinite trials"
+      ],
+      "answer": 0,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Practice: Random variable maps outcomes to",
+      "options": [
+        "numbers",
+        "letters only",
+        "colors",
+        "graphs"
+      ],
+      "answer": 0,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Practice: Law of large numbers: averages approach",
+      "options": [
+        "expected value",
+        "min",
+        "max",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "Converge."
+    },
+    {
+      "q": "Practice: Central limit: sample means become",
+      "options": [
+        "binary",
+        "approximately normal",
+        "skewed more",
+        "uniform only"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Practice: Variance is",
+      "options": [
+        "average squared deviation",
+        "mean",
+        "median",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Spread measure."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: x²−1 factors as",
+      "options": [
+        "(x−1)²",
+        "(x+1)²",
+        "(x−1)(x+1)",
+        "x(x-1)"
+      ],
+      "answer": 2,
+      "explain": "Difference of squares."
+    },
+    {
+      "q": "Practice: (x+2)(x+3) equals",
+      "options": [
+        "2x+5",
+        "x²+5x+6",
+        "x²+6x+5",
+        "x²+6"
+      ],
+      "answer": 1,
+      "explain": "FOIL."
+    },
+    {
+      "q": "Practice: A binomial has",
+      "options": [
+        "2 terms",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Two."
+    },
+    {
+      "q": "Practice: A trinomial has",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3 terms"
+      ],
+      "answer": 3,
+      "explain": "Three."
+    },
+    {
+      "q": "Practice: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "4",
+        "-1",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Coeff of highest degree."
+    }
+  ]
+}

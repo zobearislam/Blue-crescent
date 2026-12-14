@@ -1,0 +1,60 @@
+{
+  "title": "Area under curves Practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "6",
+        "2",
+        "5",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "2*3."
+    },
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "addition and subtraction",
+        "derivatives and integrals",
+        "sets and logic"
+      ],
+      "answer": 2,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "If F'(x)=f(x), F is an",
+      "options": [
+        "antiderivative",
+        "asymptote",
+        "derivative",
+        "limit"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "∫ 0 dx is",
+      "options": [
+        "x",
+        "1",
+        "C",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "∫ 5x^4 dx is",
+      "options": [
+        "20x^3+C",
+        "5x^5+C",
+        "x^4+C",
+        "x^5 + C"
+      ],
+      "answer": 3,
+      "explain": "Reverse power rule."
+    }
+  ]
+}

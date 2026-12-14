@@ -1,0 +1,60 @@
+{
+  "title": "Median Extension — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Range of 2,5,10 is",
+      "options": [
+        "5",
+        "10",
+        "8",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Practice: Outlier is",
+      "options": [
+        "the mean",
+        "far from the rest",
+        "the mode",
+        "the median"
+      ],
+      "answer": 1,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Practice: Median of 2,4,6,8 is",
+      "options": [
+        "5",
+        "20",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Practice: Histogram shows",
+      "options": [
+        "frequency by bins",
+        "names only",
+        "a line equation",
+        "a map"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    },
+    {
+      "q": "Practice: Box plot shows",
+      "options": [
+        "mode only",
+        "all names",
+        "mean only",
+        "five-number summary"
+      ],
+      "answer": 3,
+      "explain": "Min,Q1,median,Q3,max."
+    }
+  ]
+}

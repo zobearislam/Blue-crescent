@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Mixed review — Quiz 1",
+  "questions": [
+    {
+      "q": "Correlation 0 means no",
+      "options": [
+        "any relationship at all",
+        "linear relationship",
+        "variables",
+        "data"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "p=0.03 with alpha 0.05 means",
+      "options": [
+        "no test",
+        "fail to reject",
+        "reject H0",
+        "prove H0"
+      ],
+      "answer": 2,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Type I error is",
+      "options": [
+        "bias",
+        "typo",
+        "rejecting a true H0",
+        "keeping false H0"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Type II error is",
+      "options": [
+        "rejecting true H0",
+        "a bias fix",
+        "failing to reject a false H0",
+        "a typo"
+      ],
+      "answer": 2,
+      "explain": "False negative."
+    },
+    {
+      "q": "A survey collects",
+      "options": [
+        "proofs",
+        "no data",
+        "self-reported data",
+        "only lab measurements"
+      ],
+      "answer": 2,
+      "explain": "Responses."
+    }
+  ]
+}

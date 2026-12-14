@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities Word problems — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: cos(2θ) equals",
+      "options": [
+        "cos²(θ)−sin²(θ)",
+        "2cos(θ)",
+        "1+sin²(θ)",
+        "2sin(θ)cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Quick check: sin(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "tan(θ)",
+        "−cos(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Quick check: cos(90°−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "cot(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Quick check: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "3/4",
+        "4/5",
+        "1/5",
+        "5/3"
+      ],
+      "answer": 1,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Quick check: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "13/12",
+        "12/13",
+        "5/12",
+        "1/13"
+      ],
+      "answer": 1,
+      "explain": "sin²=144/169."
+    }
+  ]
+}

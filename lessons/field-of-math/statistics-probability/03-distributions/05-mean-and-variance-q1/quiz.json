@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance — Quiz 1",
+  "questions": [
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "numbers",
+        "letters only",
+        "colors"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "zero",
+        "expected value",
+        "max"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Central limit: sample means become",
+      "options": [
+        "binary",
+        "approximately normal",
+        "skewed more",
+        "uniform only"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Variance is",
+      "options": [
+        "mode",
+        "mean",
+        "average squared deviation",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Total probability in distribution",
+      "options": [
+        "n",
+        "100",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    }
+  ]
+}

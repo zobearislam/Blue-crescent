@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Target practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Standard deviation measures",
+      "options": [
+        "max",
+        "count",
+        "spread",
+        "center only"
+      ],
+      "answer": 2,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "If all values equal, range is",
+      "options": [
+        "mean",
+        "undefined",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No spread."
+    },
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "outliers",
+        "none",
+        "bin width"
+      ],
+      "answer": 1,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Q1 is the",
+      "options": [
+        "25th percentile",
+        "50th",
+        "75th",
+        "100th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Q2 is the",
+      "options": [
+        "min",
+        "mode",
+        "mean",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    }
+  ]
+}

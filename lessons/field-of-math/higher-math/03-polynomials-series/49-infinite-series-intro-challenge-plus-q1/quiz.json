@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Challenge plus — Quiz 1",
+  "questions": [
+    {
+      "q": "Expand (x+1)²",
+      "options": [
+        "x²+x+1",
+        "x²+1",
+        "2x+2",
+        "x²+2x+1"
+      ],
+      "answer": 3,
+      "explain": "Square."
+    },
+    {
+      "q": "A monomial has",
+      "options": [
+        "1 term",
+        "3 terms",
+        "0 terms",
+        "2 terms"
+      ],
+      "answer": 0,
+      "explain": "One."
+    },
+    {
+      "q": "If f(x)=x²-4, roots are",
+      "options": [
+        "2 and -2",
+        "0 and 4",
+        "4 and -4",
+        "2 only"
+      ],
+      "answer": 0,
+      "explain": "x²=4."
+    },
+    {
+      "q": "The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "5",
+        "-5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "x=0."
+    },
+    {
+      "q": "Degree of 4x³+2x−1 is",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Highest power."
+    }
+  ]
+}

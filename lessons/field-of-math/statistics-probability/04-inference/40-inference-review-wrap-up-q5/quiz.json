@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Wrap-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Sampling bias means sample is",
+      "options": [
+        "not representative",
+        "too large",
+        "perfect",
+        "too random"
+      ],
+      "answer": 0,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Review: Experiment uses control to help show",
+      "options": [
+        "nothing",
+        "causation",
+        "correlation only",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Review: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "mean",
+        "math error",
+        "range only"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Review: Larger sample gives usually",
+      "options": [
+        "no effect",
+        "larger margin",
+        "smaller margin of error",
+        "more bias"
+      ],
+      "answer": 2,
+      "explain": "More precision."
+    },
+    {
+      "q": "Review: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "computed",
+        "a number",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    }
+  ]
+}

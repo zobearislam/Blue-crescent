@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Target practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "1",
+        "negative",
+        "0.5",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Try this: A distribution can be",
+      "options": [
+        "only normal",
+        "skewed",
+        "only uniform",
+        "never graphed"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Try this: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "(x-mean)/SD",
+        "x/2",
+        "mean*SD"
+      ],
+      "answer": 1,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Try this: Normal distribution shape",
+      "options": [
+        "line",
+        "square",
+        "bell curve",
+        "U-shape only"
+      ],
+      "answer": 2,
+      "explain": "Bell."
+    },
+    {
+      "q": "Try this: In normal distribution mean=median=",
+      "options": [
+        "0 always",
+        "1 always",
+        "range",
+        "mode"
+      ],
+      "answer": 3,
+      "explain": "Center."
+    }
+  ]
+}

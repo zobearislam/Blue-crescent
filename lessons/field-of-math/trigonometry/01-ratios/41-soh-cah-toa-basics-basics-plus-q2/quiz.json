@@ -1,0 +1,60 @@
+{
+  "title": "SOH-CAH-TOA basics Basics plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: sin(30°) equals",
+      "options": [
+        "1/2",
+        "1",
+        "√2/2",
+        "√3/2"
+      ],
+      "answer": 0,
+      "explain": "sin(30°)=1/2."
+    },
+    {
+      "q": "Quick check: cos(60°) equals",
+      "options": [
+        "0",
+        "1/2",
+        "√2/2",
+        "√3/2"
+      ],
+      "answer": 1,
+      "explain": "cos(60°)=1/2."
+    },
+    {
+      "q": "Quick check: tan(45°) equals",
+      "options": [
+        "1",
+        "√3",
+        "1/2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "tan(45°)=1."
+    },
+    {
+      "q": "Quick check: sin(90°) equals",
+      "options": [
+        "1",
+        "√2/2",
+        "0",
+        "1/2"
+      ],
+      "answer": 0,
+      "explain": "sin(90°)=1."
+    },
+    {
+      "q": "Quick check: cos(0°) equals",
+      "options": [
+        "-1",
+        "1",
+        "1/2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "cos(0°)=1."
+    }
+  ]
+}

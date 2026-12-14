@@ -1,0 +1,60 @@
+{
+  "title": "Graphs review Final review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Max value of sin(x) is",
+      "options": [
+        "0",
+        "π",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Practice: Min value of cos(x) is",
+      "options": [
+        "−π",
+        "−1",
+        "−2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Practice: arcsin(1) (principal) is",
+      "options": [
+        "π",
+        "π/2",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Practice: arccos(0) is",
+      "options": [
+        "0",
+        "π/2",
+        "π",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Practice: arctan(1) is",
+      "options": [
+        "π/4",
+        "π",
+        "π/2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "tan(π/4)=1."
+    }
+  ]
+}

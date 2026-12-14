@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Concept check — Quiz 1",
+  "questions": [
+    {
+      "q": "A definite integral gives",
+      "options": [
+        "a number",
+        "a slope",
+        "a matrix",
+        "a function family"
+      ],
+      "answer": 0,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "6",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "2*3."
+    },
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "derivatives and integrals",
+        "sets and logic",
+        "addition and subtraction"
+      ],
+      "answer": 1,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "If F'(x)=f(x), F is an",
+      "options": [
+        "antiderivative",
+        "limit",
+        "derivative",
+        "asymptote"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "∫ 0 dx is",
+      "options": [
+        "0",
+        "1",
+        "C",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    }
+  ]
+}

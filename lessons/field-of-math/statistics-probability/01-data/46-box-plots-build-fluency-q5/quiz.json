@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Build fluency — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Box plot shows",
+      "options": [
+        "all names",
+        "mode only",
+        "five-number summary",
+        "mean only"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Review: Standard deviation measures",
+      "options": [
+        "max",
+        "spread",
+        "count",
+        "center only"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Review: If all values equal, range is",
+      "options": [
+        "mean",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    },
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "bin width",
+        "alphabet",
+        "none",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "75th",
+        "100th",
+        "50th",
+        "25th percentile"
+      ],
+      "answer": 3,
+      "explain": "First quartile."
+    }
+  ]
+}

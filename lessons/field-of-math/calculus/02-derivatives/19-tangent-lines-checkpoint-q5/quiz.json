@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "time only",
+        "position only",
+        "distance only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Review: d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "4x^5",
+        "x^4",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x² is",
+      "options": [
+        "2x",
+        "x",
+        "x²",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x³ is",
+      "options": [
+        "x²",
+        "3x²",
+        "3x",
+        "6x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of constant c is",
+      "options": [
+        "c",
+        "1",
+        "0",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    }
+  ]
+}

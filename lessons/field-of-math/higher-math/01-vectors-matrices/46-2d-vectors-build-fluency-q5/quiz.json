@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Build fluency — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Identity matrix behaves like",
+      "options": [
+        "additive 0",
+        "zero matrix",
+        "a vector",
+        "multiplicative 1"
+      ],
+      "answer": 3,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Review: Matrices must match in size for",
+      "options": [
+        "any multiplication",
+        "determinant of any",
+        "none",
+        "addition"
+      ],
+      "answer": 3,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Review: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: A unit vector has magnitude",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Review: Zero vector magnitude is",
+      "options": [
+        "-1",
+        "undefined",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No length."
+    }
+  ]
+}

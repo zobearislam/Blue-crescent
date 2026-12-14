@@ -1,0 +1,60 @@
+{
+  "title": "P-values Step by step — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "nothing",
+        "causation",
+        "correlation only"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Review: Margin of error shows",
+      "options": [
+        "mean",
+        "range only",
+        "estimate uncertainty",
+        "math error"
+      ],
+      "answer": 2,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Review: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "no effect",
+        "smaller margin of error",
+        "larger margin"
+      ],
+      "answer": 2,
+      "explain": "More precision."
+    },
+    {
+      "q": "Review: Statistical significance isn't always",
+      "options": [
+        "a number",
+        "computed",
+        "reported",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Review: Control group is for",
+      "options": [
+        "error",
+        "nothing",
+        "bias",
+        "comparison"
+      ],
+      "answer": 3,
+      "explain": "Baseline."
+    }
+  ]
+}

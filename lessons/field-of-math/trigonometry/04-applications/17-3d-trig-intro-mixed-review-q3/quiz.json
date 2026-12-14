@@ -1,0 +1,60 @@
+{
+  "title": "3D trig intro Mixed review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A 30-60-90 triangle has sides in ratio",
+      "options": [
+        "1 : 1 : √2",
+        "1 : √3 : 2",
+        "1 : 2 : 2",
+        "3 : 4 : 5"
+      ],
+      "answer": 1,
+      "explain": "Special triangle."
+    },
+    {
+      "q": "Practice: To solve SAS triangle, first use",
+      "options": [
+        "Pythagorean theorem only",
+        "Law of Sines",
+        "Law of Cosines",
+        "Area formula"
+      ],
+      "answer": 2,
+      "explain": "SAS needs cosine rule."
+    },
+    {
+      "q": "Practice: A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "10√3 m",
+        "5√3 m",
+        "5 m",
+        "10 m"
+      ],
+      "answer": 1,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "Practice: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "48",
+        "14",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Practice: A triangle with sides 5,12,13 is",
+      "options": [
+        "impossible",
+        "right-angled",
+        "obtuse",
+        "acute"
+      ],
+      "answer": 1,
+      "explain": "5²+12²=13²."
+    }
+  ]
+}

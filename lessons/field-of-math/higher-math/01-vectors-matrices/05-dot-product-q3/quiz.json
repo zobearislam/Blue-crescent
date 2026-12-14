@@ -1,0 +1,60 @@
+{
+  "title": "Dot product — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "origin",
+        "positive x-axis",
+        "y-axis"
+      ],
+      "answer": 2,
+      "explain": "X component only."
+    },
+    {
+      "q": "Practice: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "scalar",
+        "square",
+        "a vector"
+      ],
+      "answer": 2,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Practice: det([[2,0],[0,3]]) is",
+      "options": [
+        "5",
+        "1",
+        "0",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Practice: Vector (0,0) is the",
+      "options": [
+        "identity",
+        "unit vector",
+        "zero vector",
+        "basis"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Practice: (-1,2)+(1,-2) equals",
+      "options": [
+        "(2,4)",
+        "(1,1)",
+        "(-2,4)",
+        "(0,0)"
+      ],
+      "answer": 3,
+      "explain": "Opposites cancel."
+    }
+  ]
+}

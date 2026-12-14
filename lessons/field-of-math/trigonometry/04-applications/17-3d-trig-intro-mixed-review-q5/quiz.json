@@ -1,0 +1,60 @@
+{
+  "title": "3D trig intro Mixed review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Law of Cosines: c² equals",
+      "options": [
+        "a²+b²+2ab cos(C)",
+        "a²+b²−2ab cos(C)",
+        "a²+b²",
+        "2ab sin(C)"
+      ],
+      "answer": 1,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Review: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "a+b+c",
+        "ab sin(C)",
+        "(1/2)ab sin(C)",
+        "(1/2)ab cos(C)"
+      ],
+      "answer": 2,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Review: An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "upward from horizontal",
+        "from vertical",
+        "inside the triangle only"
+      ],
+      "answer": 1,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Review: An angle of depression is measured",
+      "options": [
+        "downward from horizontal",
+        "from vertical only",
+        "at the ground only",
+        "upward from horizontal"
+      ],
+      "answer": 0,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Review: Bearing 090° points",
+      "options": [
+        "West",
+        "East",
+        "South",
+        "North"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    }
+  ]
+}

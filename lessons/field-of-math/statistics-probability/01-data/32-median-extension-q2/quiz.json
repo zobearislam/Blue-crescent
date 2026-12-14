@@ -1,0 +1,60 @@
+{
+  "title": "Median Extension — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Mean of 2,4,6 is",
+      "options": [
+        "12",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Average."
+    },
+    {
+      "q": "Quick check: Median of 1,3,9 is",
+      "options": [
+        "4",
+        "3",
+        "9",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Middle."
+    },
+    {
+      "q": "Quick check: Mode is the",
+      "options": [
+        "average",
+        "most frequent value",
+        "range",
+        "middle"
+      ],
+      "answer": 1,
+      "explain": "Most common."
+    },
+    {
+      "q": "Quick check: Range of 2,5,10 is",
+      "options": [
+        "3",
+        "10",
+        "8",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Quick check: Outlier is",
+      "options": [
+        "far from the rest",
+        "the median",
+        "the mode",
+        "the mean"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    }
+  ]
+}

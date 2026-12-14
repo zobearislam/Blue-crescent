@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Deep dive — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (5,0) points along",
+      "options": [
+        "positive x-axis",
+        "y-axis",
+        "origin",
+        "negative x-axis"
+      ],
+      "answer": 0,
+      "explain": "X component only."
+    },
+    {
+      "q": "Try this: A 3x3 matrix is",
+      "options": [
+        "a vector",
+        "square",
+        "scalar",
+        "rectangular only"
+      ],
+      "answer": 1,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Try this: det([[2,0],[0,3]]) is",
+      "options": [
+        "0",
+        "6",
+        "5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Try this: Vector (0,0) is the",
+      "options": [
+        "identity",
+        "unit vector",
+        "zero vector",
+        "basis"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Try this: (-1,2)+(1,-2) equals",
+      "options": [
+        "(2,4)",
+        "(-2,4)",
+        "(0,0)",
+        "(1,1)"
+      ],
+      "answer": 2,
+      "explain": "Opposites cancel."
+    }
+  ]
+}

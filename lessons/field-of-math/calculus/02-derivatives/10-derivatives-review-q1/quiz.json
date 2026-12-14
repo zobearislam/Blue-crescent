@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review — Quiz 1",
+  "questions": [
+    {
+      "q": "Derivative of 5x is",
+      "options": [
+        "0",
+        "5",
+        "x",
+        "5x"
+      ],
+      "answer": 1,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "sin x",
+        "cos x",
+        "-sin x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "-cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "d/dx(e^x) is",
+      "options": [
+        "xe^x",
+        "e^x",
+        "e",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "d/dx(ln x) is",
+      "options": [
+        "e^x",
+        "ln x",
+        "x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    }
+  ]
+}

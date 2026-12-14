@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Extra practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Subset A ⊆ B means",
+      "options": [
+        "no elements",
+        "A is bigger",
+        "A equals B only",
+        "every element of A is in B"
+      ],
+      "answer": 3,
+      "explain": "Subset."
+    },
+    {
+      "q": "Review: Proof by contradiction assumes",
+      "options": [
+        "proof done",
+        "nothing",
+        "statement is true",
+        "statement is false"
+      ],
+      "answer": 3,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Review: A counterexample can",
+      "options": [
+        "prove it",
+        "disprove a universal claim",
+        "define it",
+        "ignore it"
+      ],
+      "answer": 1,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Review: Contrapositive of P→Q is",
+      "options": [
+        "P∧Q",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "Q→P"
+      ],
+      "answer": 2,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Review: Converse of P→Q is",
+      "options": [
+        "¬P→¬Q",
+        "Q→P",
+        "P→Q",
+        "¬Q→¬P"
+      ],
+      "answer": 1,
+      "explain": "Swap."
+    }
+  ]
+}

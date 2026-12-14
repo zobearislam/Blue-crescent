@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Level up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Sampling bias means sample is",
+      "options": [
+        "perfect",
+        "too large",
+        "not representative",
+        "too random"
+      ],
+      "answer": 2,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Practice: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "nothing",
+        "causation",
+        "correlation only"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Practice: Margin of error shows",
+      "options": [
+        "range only",
+        "math error",
+        "mean",
+        "estimate uncertainty"
+      ],
+      "answer": 3,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Practice: Larger sample gives usually",
+      "options": [
+        "no effect",
+        "larger margin",
+        "smaller margin of error",
+        "more bias"
+      ],
+      "answer": 2,
+      "explain": "More precision."
+    },
+    {
+      "q": "Practice: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "practical importance",
+        "a number",
+        "computed"
+      ],
+      "answer": 1,
+      "explain": "Effect size matters."
+    }
+  ]
+}

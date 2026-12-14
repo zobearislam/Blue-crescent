@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics Test prep — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "4",
+        "3.5",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "3.5."
+    },
+    {
+      "q": "Try this: Higher SD means",
+      "options": [
+        "more spread",
+        "less spread",
+        "same spread",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Try this: Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "success/failure",
+        "none",
+        "any number only"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "0",
+        "greater than 1",
+        "0.5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "0.5",
+        "1",
+        "0",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Min 0."
+    }
+  ]
+}

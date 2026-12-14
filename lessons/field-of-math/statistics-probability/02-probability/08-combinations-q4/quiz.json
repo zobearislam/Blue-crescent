@@ -1,0 +1,60 @@
+{
+  "title": "Combinations — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If P(A)=1, A is",
+      "options": [
+        "random",
+        "impossible",
+        "certain",
+        "unlikely"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: If P(A)=0, A is",
+      "options": [
+        "certain",
+        "even",
+        "impossible",
+        "likely"
+      ],
+      "answer": 2,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Probability of a certain event",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: Probability of impossible event",
+      "options": [
+        "0.5",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Fair coin P(heads)",
+      "options": [
+        "1/2",
+        "1",
+        "1/4",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Half."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A divergent series",
+      "options": [
+        "does not settle to a finite sum",
+        "always negative",
+        "is finite always",
+        "equals zero"
+      ],
+      "answer": 0,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Try this: Second derivative can indicate",
+      "options": [
+        "concavity",
+        "mode",
+        "color",
+        "median"
+      ],
+      "answer": 0,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Try this: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "0 or undefined",
+        "always positive",
+        "never zero"
+      ],
+      "answer": 1,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Try this: A sequence is an",
+      "options": [
+        "ordered list of numbers",
+        "equation only",
+        "single number",
+        "unordered set"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Try this: Arithmetic sequence has constant",
+      "options": [
+        "difference",
+        "product",
+        "ratio",
+        "sum"
+      ],
+      "answer": 0,
+      "explain": "Add same amount."
+    }
+  ]
+}

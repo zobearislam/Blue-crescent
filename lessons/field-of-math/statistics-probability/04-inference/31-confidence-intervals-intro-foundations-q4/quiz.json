@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro Foundations — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A confounding variable",
+      "options": [
+        "is controlled always",
+        "affects both variables",
+        "is the answer",
+        "is irrelevant"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Try this: Confidence interval estimates a",
+      "options": [
+        "name",
+        "single sample point only",
+        "population parameter",
+        "graph"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Try this: Null hypothesis is",
+      "options": [
+        "the answer",
+        "default claim to test",
+        "always false",
+        "a graph"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Try this: Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "H0 true",
+        "no data",
+        "bias proof"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Try this: Correlation measures",
+      "options": [
+        "count",
+        "causation",
+        "linear relationship",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    }
+  ]
+}

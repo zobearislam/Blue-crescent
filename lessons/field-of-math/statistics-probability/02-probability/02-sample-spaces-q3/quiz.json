@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: P(event)=favorable/total when",
+      "options": [
+        "never",
+        "outcomes equally likely",
+        "only coins",
+        "always even if biased"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Practice: With replacement keeps",
+      "options": [
+        "pool the same",
+        "pool smaller",
+        "no pool",
+        "pool larger"
+      ],
+      "answer": 0,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Practice: A fair die expected value",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Practice: Complement of heads on a coin",
+      "options": [
+        "tails",
+        "none",
+        "edge",
+        "heads"
+      ],
+      "answer": 0,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Practice: How many outcomes for one die roll?",
+      "options": [
+        "1",
+        "12",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Six faces."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Dot product Core skills — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Dot product (1,2)·(3,4) is",
+      "options": [
+        "7",
+        "10",
+        "14",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Practice: Perpendicular vectors have dot product",
+      "options": [
+        "0",
+        "-1",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Practice: A 2x3 matrix has",
+      "options": [
+        "6 rows",
+        "5 rows",
+        "2 rows, 3 columns",
+        "3 rows, 2 cols"
+      ],
+      "answer": 2,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Practice: Identity matrix behaves like",
+      "options": [
+        "a vector",
+        "additive 0",
+        "zero matrix",
+        "multiplicative 1"
+      ],
+      "answer": 3,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Practice: Matrices must match in size for",
+      "options": [
+        "addition",
+        "determinant of any",
+        "any multiplication",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Same dimensions."
+    }
+  ]
+}

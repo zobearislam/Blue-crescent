@@ -1,0 +1,60 @@
+{
+  "title": "Area under curves — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: ∫ e^x dx is",
+      "options": [
+        "ln x+C",
+        "e^x + C",
+        "e^x",
+        "xe^x+C"
+      ],
+      "answer": 1,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Practice: ∫ 1/x dx is",
+      "options": [
+        "-1/x²+C",
+        "x+C",
+        "ln|x| + C",
+        "e^x+C"
+      ],
+      "answer": 2,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Practice: +C represents",
+      "options": [
+        "constant of integration",
+        "complex number",
+        "curve name",
+        "coefficient"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Practice: A definite integral gives",
+      "options": [
+        "a number",
+        "a matrix",
+        "a slope",
+        "a function family"
+      ],
+      "answer": 0,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Practice: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Build fluency — Quiz 1",
+  "questions": [
+    {
+      "q": "Type II error is",
+      "options": [
+        "a typo",
+        "failing to reject a false H0",
+        "rejecting true H0",
+        "a bias fix"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "A survey collects",
+      "options": [
+        "proofs",
+        "self-reported data",
+        "no data",
+        "only lab measurements"
+      ],
+      "answer": 1,
+      "explain": "Responses."
+    },
+    {
+      "q": "Blind study reduces",
+      "options": [
+        "math",
+        "truth",
+        "sample size",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two samples",
+        "two tests",
+        "two means"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "A confounding variable",
+      "options": [
+        "is the answer",
+        "is irrelevant",
+        "affects both variables",
+        "is controlled always"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    }
+  ]
+}

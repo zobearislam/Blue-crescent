@@ -1,0 +1,60 @@
+{
+  "title": "Histograms Extra practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Q2 is the",
+      "options": [
+        "mode",
+        "min",
+        "mean",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a pie",
+        "one value",
+        "a definition"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Larger SD means data is",
+      "options": [
+        "more uniform",
+        "smaller",
+        "all same",
+        "more spread out"
+      ],
+      "answer": 3,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "IQR is",
+      "options": [
+        "Q1+Q3",
+        "Q3-Q1",
+        "max-min",
+        "mean-median"
+      ],
+      "answer": 1,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "A sample is",
+      "options": [
+        "a subset of a population",
+        "the whole population",
+        "a graph",
+        "an error"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    }
+  ]
+}

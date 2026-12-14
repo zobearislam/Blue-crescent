@@ -1,0 +1,60 @@
+{
+  "title": "Factoring Step by step — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (x+2)(x+3) equals",
+      "options": [
+        "2x+5",
+        "x²+5x+6",
+        "x²+6x+5",
+        "x²+6"
+      ],
+      "answer": 1,
+      "explain": "FOIL."
+    },
+    {
+      "q": "Try this: A binomial has",
+      "options": [
+        "2 terms",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Two."
+    },
+    {
+      "q": "Try this: A trinomial has",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3 terms"
+      ],
+      "answer": 3,
+      "explain": "Three."
+    },
+    {
+      "q": "Try this: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "4",
+        "0",
+        "5",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Try this: Constant term of 3x²+5 is",
+      "options": [
+        "2",
+        "5",
+        "0",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "No x."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws Challenge plus — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→−1)(x+1) equals",
+      "options": [
+        "1",
+        "2",
+        "-1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "lim(x→4) √x equals",
+      "options": [
+        "1",
+        "4",
+        "16",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    },
+    {
+      "q": "A continuous function has no",
+      "options": [
+        "values",
+        "breaks/jumps/holes in its domain context",
+        "graphs",
+        "derivatives ever"
+      ],
+      "answer": 1,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "lim(x→0) 5 equals",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "lim(x→2)(x+3) equals",
+      "options": [
+        "5",
+        "2",
+        "6",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Substitute: 5."
+    }
+  ]
+}

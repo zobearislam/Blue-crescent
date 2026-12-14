@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Quick check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Blind study reduces",
+      "options": [
+        "sample size",
+        "math",
+        "placebo/observer bias",
+        "truth"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Practice: Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two means",
+        "two tests",
+        "two samples"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Practice: A confounding variable",
+      "options": [
+        "affects both variables",
+        "is irrelevant",
+        "is the answer",
+        "is controlled always"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Practice: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "name",
+        "single sample point only",
+        "graph"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Practice: Null hypothesis is",
+      "options": [
+        "always false",
+        "default claim to test",
+        "a graph",
+        "the answer"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Confidence — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Proof by contradiction assumes",
+      "options": [
+        "statement is false",
+        "proof done",
+        "nothing",
+        "statement is true"
+      ],
+      "answer": 0,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Quick check: A counterexample can",
+      "options": [
+        "define it",
+        "disprove a universal claim",
+        "ignore it",
+        "prove it"
+      ],
+      "answer": 1,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Quick check: Contrapositive of P→Q is",
+      "options": [
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "Q→P",
+        "P∧Q"
+      ],
+      "answer": 1,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Quick check: Converse of P→Q is",
+      "options": [
+        "P→Q",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "Q→P"
+      ],
+      "answer": 3,
+      "explain": "Swap."
+    },
+    {
+      "q": "Quick check: A theorem is",
+      "options": [
+        "a counterexample",
+        "an axiom only",
+        "a guess",
+        "a proven statement"
+      ],
+      "answer": 3,
+      "explain": "Proved."
+    }
+  ]
+}

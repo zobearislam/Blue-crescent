@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Brain stretch — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Outlier is",
+      "options": [
+        "the mean",
+        "the median",
+        "the mode",
+        "far from the rest"
+      ],
+      "answer": 3,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Try this: Median of 2,4,6,8 is",
+      "options": [
+        "20",
+        "6",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Try this: Histogram shows",
+      "options": [
+        "a line equation",
+        "names only",
+        "a map",
+        "frequency by bins"
+      ],
+      "answer": 3,
+      "explain": "Bins."
+    },
+    {
+      "q": "Try this: Box plot shows",
+      "options": [
+        "mode only",
+        "all names",
+        "five-number summary",
+        "mean only"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Try this: Standard deviation measures",
+      "options": [
+        "spread",
+        "count",
+        "max",
+        "center only"
+      ],
+      "answer": 0,
+      "explain": "Spread around mean."
+    }
+  ]
+}

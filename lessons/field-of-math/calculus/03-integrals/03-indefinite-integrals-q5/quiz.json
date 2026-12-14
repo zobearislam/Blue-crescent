@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ e^x dx is",
+      "options": [
+        "xe^x+C",
+        "e^x",
+        "e^x + C",
+        "ln x+C"
+      ],
+      "answer": 2,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Review: ∫ 1/x dx is",
+      "options": [
+        "e^x+C",
+        "ln|x| + C",
+        "x+C",
+        "-1/x²+C"
+      ],
+      "answer": 1,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Review: +C represents",
+      "options": [
+        "coefficient",
+        "curve name",
+        "constant of integration",
+        "complex number"
+      ],
+      "answer": 2,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Review: A definite integral gives",
+      "options": [
+        "a number",
+        "a function family",
+        "a slope",
+        "a matrix"
+      ],
+      "answer": 0,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Review: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    }
+  ]
+}

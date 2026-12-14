@@ -1,0 +1,60 @@
+{
+  "title": "Limits review Review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→5)(2x) equals",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "Try this: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "∞"
+      ],
+      "answer": 1,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Try this: Squeeze theorem uses",
+      "options": [
+        "matrices",
+        "derivatives",
+        "integrals",
+        "two bounding functions"
+      ],
+      "answer": 3,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Try this: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "their sum",
+        "does not exist",
+        "zero",
+        "a"
+      ],
+      "answer": 1,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Try this: lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "-1+1=0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Radians & degrees Challenge — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Max value of sin(x) is",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Review: Min value of cos(x) is",
+      "options": [
+        "0",
+        "−2",
+        "−π",
+        "−1"
+      ],
+      "answer": 3,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Review: arcsin(1) (principal) is",
+      "options": [
+        "0",
+        "π/2",
+        "1",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Review: arccos(0) is",
+      "options": [
+        "π/2",
+        "π",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Review: arctan(1) is",
+      "options": [
+        "π",
+        "π/2",
+        "π/4",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "tan(π/4)=1."
+    }
+  ]
+}

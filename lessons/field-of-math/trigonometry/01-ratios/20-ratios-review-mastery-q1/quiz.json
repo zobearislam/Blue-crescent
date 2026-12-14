@@ -1,0 +1,60 @@
+{
+  "title": "Ratios review Mastery — Quiz 1",
+  "questions": [
+    {
+      "q": "If adjacent=4 and hypotenuse=5, cos(θ) is",
+      "options": [
+        "5/4",
+        "4/5",
+        "4/3",
+        "3/5"
+      ],
+      "answer": 1,
+      "explain": "cos = adjacent/hypotenuse."
+    },
+    {
+      "q": "If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "3/4",
+        "5/4",
+        "4/3",
+        "3/5"
+      ],
+      "answer": 0,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "The hypotenuse is the side",
+      "options": [
+        "any side",
+        "adjacent to the right angle",
+        "shortest side",
+        "opposite the right angle"
+      ],
+      "answer": 3,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "csc(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "sec(θ)"
+      ],
+      "answer": 2,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "sec(θ) is the reciprocal of",
+      "options": [
+        "cot(θ)",
+        "sin(θ)",
+        "tan(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "sec=1/cos."
+    }
+  ]
+}

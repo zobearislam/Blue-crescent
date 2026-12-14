@@ -1,0 +1,60 @@
+{
+  "title": "Negative angles Speed round — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "1",
+        "tan²(θ)",
+        "1+tan²(θ)",
+        "sec(θ)"
+      ],
+      "answer": 2,
+      "explain": "First two sum to 1."
+    },
+    {
+      "q": "Practice: Which equals sec²(θ)−1?",
+      "options": [
+        "cot²(θ)",
+        "cos²(θ)",
+        "sin²(θ)",
+        "tan²(θ)"
+      ],
+      "answer": 3,
+      "explain": "From 1+tan²=sec²."
+    },
+    {
+      "q": "Practice: Which equals csc²(θ)−1?",
+      "options": [
+        "sec²(θ)",
+        "tan²(θ)",
+        "sin²(θ)",
+        "cot²(θ)"
+      ],
+      "answer": 3,
+      "explain": "From 1+cot²=csc²."
+    },
+    {
+      "q": "Practice: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "1",
+        "cos²(θ)",
+        "0",
+        "sin²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "Practice: tan(45°) equals",
+      "options": [
+        "√3",
+        "1",
+        "undefined",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    }
+  ]
+}

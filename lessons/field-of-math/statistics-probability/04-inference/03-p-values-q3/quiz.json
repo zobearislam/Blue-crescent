@@ -1,0 +1,60 @@
+{
+  "title": "P-values — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "single sample point only",
+        "name",
+        "graph"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Practice: Null hypothesis is",
+      "options": [
+        "the answer",
+        "default claim to test",
+        "always false",
+        "a graph"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Practice: Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "H0 true",
+        "bias proof",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Practice: Correlation measures",
+      "options": [
+        "linear relationship",
+        "mean",
+        "causation",
+        "count"
+      ],
+      "answer": 0,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Practice: Regression line is used to",
+      "options": [
+        "hide data",
+        "predict/model",
+        "prove causation alone",
+        "count bins"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    }
+  ]
+}

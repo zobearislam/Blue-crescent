@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication Word problems — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Matrix multiplication is usually",
+      "options": [
+        "commutative",
+        "not commutative",
+        "impossible",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Try this: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "y-axis",
+        "origin",
+        "positive x-axis"
+      ],
+      "answer": 3,
+      "explain": "X component only."
+    },
+    {
+      "q": "Try this: A 3x3 matrix is",
+      "options": [
+        "a vector",
+        "scalar",
+        "rectangular only",
+        "square"
+      ],
+      "answer": 3,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Try this: det([[2,0],[0,3]]) is",
+      "options": [
+        "5",
+        "1",
+        "0",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Try this: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "identity",
+        "basis",
+        "zero vector"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Common mistakes — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "2",
+        "3.5",
+        "4",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "3.5."
+    },
+    {
+      "q": "Review: Higher SD means",
+      "options": [
+        "more spread",
+        "same spread",
+        "no data",
+        "less spread"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Review: Binomial outcome each trial is",
+      "options": [
+        "any number only",
+        "continuous",
+        "success/failure",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "1",
+        "0.5",
+        "0",
+        "greater than 1"
+      ],
+      "answer": 3,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "negative",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "causation",
+        "nothing",
+        "correlation only"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Practice: Margin of error shows",
+      "options": [
+        "mean",
+        "estimate uncertainty",
+        "range only",
+        "math error"
+      ],
+      "answer": 1,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Practice: Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "no effect",
+        "more bias",
+        "larger margin"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    },
+    {
+      "q": "Practice: Statistical significance isn't always",
+      "options": [
+        "practical importance",
+        "computed",
+        "a number",
+        "reported"
+      ],
+      "answer": 0,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Practice: Control group is for",
+      "options": [
+        "bias",
+        "comparison",
+        "error",
+        "nothing"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    }
+  ]
+}

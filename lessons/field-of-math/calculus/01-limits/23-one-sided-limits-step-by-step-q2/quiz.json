@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits Step by step — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: lim(x→4) √x equals",
+      "options": [
+        "1",
+        "4",
+        "16",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Quick check: A continuous function has no",
+      "options": [
+        "breaks/jumps/holes in its domain context",
+        "values",
+        "derivatives ever",
+        "graphs"
+      ],
+      "answer": 0,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Quick check: lim(x→0) 5 equals",
+      "options": [
+        "1",
+        "5",
+        "∞",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: lim(x→2)(x+3) equals",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Quick check: lim(x→0)(sin x/x) equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Fundamental trig limit."
+    }
+  ]
+}

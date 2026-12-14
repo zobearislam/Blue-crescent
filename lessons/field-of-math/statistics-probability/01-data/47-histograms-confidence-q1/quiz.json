@@ -1,0 +1,60 @@
+{
+  "title": "Histograms Confidence — Quiz 1",
+  "questions": [
+    {
+      "q": "Mode is the",
+      "options": [
+        "most frequent value",
+        "average",
+        "range",
+        "middle"
+      ],
+      "answer": 0,
+      "explain": "Most common."
+    },
+    {
+      "q": "Range of 2,5,10 is",
+      "options": [
+        "3",
+        "5",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Outlier is",
+      "options": [
+        "the median",
+        "the mode",
+        "the mean",
+        "far from the rest"
+      ],
+      "answer": 3,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Median of 2,4,6,8 is",
+      "options": [
+        "6",
+        "5",
+        "20",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Histogram shows",
+      "options": [
+        "a map",
+        "frequency by bins",
+        "a line equation",
+        "names only"
+      ],
+      "answer": 1,
+      "explain": "Bins."
+    }
+  ]
+}

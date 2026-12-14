@@ -1,0 +1,60 @@
+{
+  "title": "Cofunction identities Quick check — Quiz 1",
+  "questions": [
+    {
+      "q": "If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "13/12",
+        "5/12",
+        "12/13",
+        "1/13"
+      ],
+      "answer": 2,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "sec(θ) equals",
+      "options": [
+        "cos(θ)",
+        "sin(θ)/cos(θ)",
+        "1/sin(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "csc(θ) equals",
+      "options": [
+        "cos(θ)/sin(θ)",
+        "sin(θ)",
+        "1/cos(θ)",
+        "1/sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "tan²(θ)",
+        "1",
+        "1+tan²(θ)",
+        "sec(θ)"
+      ],
+      "answer": 2,
+      "explain": "First two sum to 1."
+    },
+    {
+      "q": "Which equals sec²(θ)−1?",
+      "options": [
+        "cot²(θ)",
+        "sin²(θ)",
+        "cos²(θ)",
+        "tan²(θ)"
+      ],
+      "answer": 3,
+      "explain": "From 1+tan²=sec²."
+    }
+  ]
+}

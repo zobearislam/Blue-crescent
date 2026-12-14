@@ -1,0 +1,60 @@
+{
+  "title": "Data review Final review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: IQR is",
+      "options": [
+        "mean-median",
+        "Q3-Q1",
+        "Q1+Q3",
+        "max-min"
+      ],
+      "answer": 1,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Review: A sample is",
+      "options": [
+        "a subset of a population",
+        "an error",
+        "a graph",
+        "the whole population"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Review: Population is",
+      "options": [
+        "the whole group of interest",
+        "a statistic",
+        "a sample",
+        "a chart"
+      ],
+      "answer": 0,
+      "explain": "Full group."
+    },
+    {
+      "q": "Review: A bar chart is good for",
+      "options": [
+        "proofs",
+        "derivatives",
+        "categorical data",
+        "continuous only"
+      ],
+      "answer": 2,
+      "explain": "Categories."
+    },
+    {
+      "q": "Review: Mean of 10,10,10 is",
+      "options": [
+        "10",
+        "0",
+        "30",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Same values."
+    }
+  ]
+}

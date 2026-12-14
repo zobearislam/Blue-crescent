@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws Mini lab — Quiz 1",
+  "questions": [
+    {
+      "q": "A limit exists if left and right limits are",
+      "options": [
+        "different",
+        "equal",
+        "infinite",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Must match."
+    },
+    {
+      "q": "Continuity at a requires limit equals",
+      "options": [
+        "f'(a)",
+        "f(a)",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "lim(x→0) x² equals",
+      "options": [
+        "1",
+        "-1",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "0."
+    },
+    {
+      "q": "lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "∞",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "A hole means the function value may be",
+      "options": [
+        "infinite",
+        "zero",
+        "undefined but limit may exist",
+        "always equal to limit"
+      ],
+      "answer": 2,
+      "explain": "Hole is removable."
+    }
+  ]
+}

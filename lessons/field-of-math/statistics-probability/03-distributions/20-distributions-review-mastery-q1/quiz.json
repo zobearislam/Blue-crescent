@@ -1,0 +1,60 @@
+{
+  "title": "Distributions review Mastery — Quiz 1",
+  "questions": [
+    {
+      "q": "A fair die expected value",
+      "options": [
+        "3",
+        "4",
+        "3.5",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    },
+    {
+      "q": "Higher SD means",
+      "options": [
+        "no data",
+        "same spread",
+        "less spread",
+        "more spread"
+      ],
+      "answer": 3,
+      "explain": "Wider."
+    },
+    {
+      "q": "Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "continuous",
+        "any number only",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "greater than 1",
+        "1",
+        "0",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "negative",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    }
+  ]
+}

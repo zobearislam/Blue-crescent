@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws Checkpoint — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→5)(2x) equals",
+      "options": [
+        "2",
+        "7",
+        "5",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "Practice: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "1",
+        "2",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Practice: Squeeze theorem uses",
+      "options": [
+        "derivatives",
+        "two bounding functions",
+        "matrices",
+        "integrals"
+      ],
+      "answer": 1,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Practice: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "a",
+        "their sum",
+        "zero",
+        "does not exist"
+      ],
+      "answer": 3,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Practice: lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "-1+1=0."
+    }
+  ]
+}

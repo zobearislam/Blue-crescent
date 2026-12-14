@@ -1,0 +1,60 @@
+{
+  "title": "Unit circle Warm-up — Quiz 1",
+  "questions": [
+    {
+      "q": "The period of sin(x) is",
+      "options": [
+        "π",
+        "4π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "The period of cos(x) is",
+      "options": [
+        "π/2",
+        "2π",
+        "π",
+        "4π"
+      ],
+      "answer": 1,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "The period of tan(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "3π",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "The amplitude of y=3sin(x) is",
+      "options": [
+        "π",
+        "6",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "The amplitude of y=−2cos(x) is",
+      "options": [
+        "−2",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |−2|."
+    }
+  ]
+}

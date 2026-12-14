@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review Wrap-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Derivative of constant c is",
+      "options": [
+        "1",
+        "0",
+        "x",
+        "c"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Try this: Derivative of 5x is",
+      "options": [
+        "5x",
+        "x",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Try this: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "-sin x",
+        "sin x",
+        "-cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "-sin x",
+        "-cos x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(e^x) is",
+      "options": [
+        "xe^x",
+        "1",
+        "e",
+        "e^x"
+      ],
+      "answer": 3,
+      "explain": "Exponential."
+    }
+  ]
+}

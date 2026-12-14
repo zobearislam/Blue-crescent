@@ -1,0 +1,60 @@
+{
+  "title": "Expected value Mini lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Permutation cares about",
+      "options": [
+        "no order",
+        "order",
+        "color only",
+        "shape only"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Combination cares about",
+      "options": [
+        "order",
+        "selection not order",
+        "speed",
+        "size only"
+      ],
+      "answer": 1,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Quick check: Expected value is",
+      "options": [
+        "max",
+        "long-run average",
+        "min",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Quick check: Probability range",
+      "options": [
+        "-1 to 1",
+        "1 to 10",
+        "0 to 1",
+        "0 to 100 only"
+      ],
+      "answer": 2,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Quick check: P(event)=favorable/total when",
+      "options": [
+        "outcomes equally likely",
+        "only coins",
+        "always even if biased",
+        "never"
+      ],
+      "answer": 0,
+      "explain": "Classical probability."
+    }
+  ]
+}

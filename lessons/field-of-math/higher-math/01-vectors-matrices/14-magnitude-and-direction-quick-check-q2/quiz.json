@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "origin",
+        "y-axis",
+        "positive x-axis"
+      ],
+      "answer": 3,
+      "explain": "X component only."
+    },
+    {
+      "q": "Quick check: A 3x3 matrix is",
+      "options": [
+        "square",
+        "scalar",
+        "rectangular only",
+        "a vector"
+      ],
+      "answer": 0,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Quick check: det([[2,0],[0,3]]) is",
+      "options": [
+        "6",
+        "1",
+        "0",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Quick check: Vector (0,0) is the",
+      "options": [
+        "identity",
+        "zero vector",
+        "basis",
+        "unit vector"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    },
+    {
+      "q": "Quick check: (-1,2)+(1,-2) equals",
+      "options": [
+        "(-2,4)",
+        "(2,4)",
+        "(1,1)",
+        "(0,0)"
+      ],
+      "answer": 3,
+      "explain": "Opposites cancel."
+    }
+  ]
+}

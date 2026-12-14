@@ -1,0 +1,60 @@
+{
+  "title": "Right triangle solving Concept check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If opposite=3 and hypotenuse=5, sin(θ) is",
+      "options": [
+        "5/3",
+        "4/5",
+        "3/4",
+        "3/5"
+      ],
+      "answer": 3,
+      "explain": "sin = opposite/hypotenuse."
+    },
+    {
+      "q": "Quick check: If adjacent=4 and hypotenuse=5, cos(θ) is",
+      "options": [
+        "5/4",
+        "4/3",
+        "3/5",
+        "4/5"
+      ],
+      "answer": 3,
+      "explain": "cos = adjacent/hypotenuse."
+    },
+    {
+      "q": "Quick check: If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "3/4",
+        "5/4",
+        "3/5",
+        "4/3"
+      ],
+      "answer": 0,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "Quick check: The hypotenuse is the side",
+      "options": [
+        "adjacent to the right angle",
+        "opposite the right angle",
+        "any side",
+        "shortest side"
+      ],
+      "answer": 1,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Quick check: csc(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "csc=1/sin."
+    }
+  ]
+}

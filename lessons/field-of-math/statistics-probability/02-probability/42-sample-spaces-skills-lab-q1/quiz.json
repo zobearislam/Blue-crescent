@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "P(not A) when P(A)=0.3",
+      "options": [
+        "0.3",
+        "1.3",
+        "0",
+        "0.7"
+      ],
+      "answer": 3,
+      "explain": "Complement."
+    },
+    {
+      "q": "Two coin flips outcomes count",
+      "options": [
+        "8",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Permutation cares about",
+      "options": [
+        "order",
+        "shape only",
+        "color only",
+        "no order"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Combination cares about",
+      "options": [
+        "speed",
+        "selection not order",
+        "size only",
+        "order"
+      ],
+      "answer": 1,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Expected value is",
+      "options": [
+        "min",
+        "max",
+        "long-run average",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "Weighted average."
+    }
+  ]
+}

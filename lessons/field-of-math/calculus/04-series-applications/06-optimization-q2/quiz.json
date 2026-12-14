@@ -1,0 +1,60 @@
+{
+  "title": "Optimization — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Second derivative can indicate",
+      "options": [
+        "mode",
+        "median",
+        "concavity",
+        "color"
+      ],
+      "answer": 2,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Quick check: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "0 or undefined",
+        "always positive",
+        "never zero"
+      ],
+      "answer": 1,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Quick check: A sequence is an",
+      "options": [
+        "single number",
+        "equation only",
+        "ordered list of numbers",
+        "unordered set"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Arithmetic sequence has constant",
+      "options": [
+        "difference",
+        "sum",
+        "ratio",
+        "product"
+      ],
+      "answer": 0,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Quick check: Geometric sequence has constant",
+      "options": [
+        "sum",
+        "slope",
+        "difference",
+        "ratio"
+      ],
+      "answer": 3,
+      "explain": "Multiply by same factor."
+    }
+  ]
+}

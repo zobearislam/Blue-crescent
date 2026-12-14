@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Focus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "1",
+        "0.5",
+        "0",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Review: A distribution can be",
+      "options": [
+        "only uniform",
+        "skewed",
+        "never graphed",
+        "only normal"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Review: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "x/2",
+        "(x-mean)/SD",
+        "mean*SD"
+      ],
+      "answer": 2,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Review: Normal distribution shape",
+      "options": [
+        "square",
+        "U-shape only",
+        "line",
+        "bell curve"
+      ],
+      "answer": 3,
+      "explain": "Bell."
+    },
+    {
+      "q": "Review: In normal distribution mean=median=",
+      "options": [
+        "0 always",
+        "1 always",
+        "mode",
+        "range"
+      ],
+      "answer": 2,
+      "explain": "Center."
+    }
+  ]
+}

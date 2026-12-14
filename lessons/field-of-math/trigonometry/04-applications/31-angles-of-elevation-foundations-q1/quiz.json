@@ -1,0 +1,60 @@
+{
+  "title": "Angles of elevation Foundations — Quiz 1",
+  "questions": [
+    {
+      "q": "On the unit circle, x-coordinate is",
+      "options": [
+        "sin(θ)",
+        "θ",
+        "tan(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "On the unit circle, y-coordinate is",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "tan(θ)",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "A unit circle has radius",
+      "options": [
+        "2",
+        "0",
+        "π",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Convert 360° to radians",
+      "options": [
+        "2π",
+        "π",
+        "π/2",
+        "4π"
+      ],
+      "answer": 0,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "sin(30°) is used to find opposite when you know",
+      "options": [
+        "area only",
+        "perimeter",
+        "adjacent only",
+        "hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "sin = opp/hyp."
+    }
+  ]
+}

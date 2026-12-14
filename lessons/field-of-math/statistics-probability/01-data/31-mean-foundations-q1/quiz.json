@@ -1,0 +1,60 @@
+{
+  "title": "Mean Foundations — Quiz 1",
+  "questions": [
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "bin width",
+        "none",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Q1 is the",
+      "options": [
+        "25th percentile",
+        "50th",
+        "75th",
+        "100th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Q2 is the",
+      "options": [
+        "mean",
+        "median",
+        "min",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Scatter plot shows",
+      "options": [
+        "one value",
+        "relationship between two variables",
+        "a pie",
+        "a definition"
+      ],
+      "answer": 1,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Larger SD means data is",
+      "options": [
+        "all same",
+        "more uniform",
+        "smaller",
+        "more spread out"
+      ],
+      "answer": 3,
+      "explain": "Wider spread."
+    }
+  ]
+}

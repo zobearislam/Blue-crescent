@@ -1,0 +1,60 @@
+{
+  "title": "Limits review Mastery — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "4",
+        "0",
+        "2",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Review: A limit exists if left and right limits are",
+      "options": [
+        "equal",
+        "zero",
+        "different",
+        "infinite"
+      ],
+      "answer": 0,
+      "explain": "Must match."
+    },
+    {
+      "q": "Review: Continuity at a requires limit equals",
+      "options": [
+        "1",
+        "f(a)",
+        "f'(a)",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: lim(x→0) x² equals",
+      "options": [
+        "∞",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "0."
+    },
+    {
+      "q": "Review: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "0",
+        "3",
+        "∞",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Approaches 3."
+    }
+  ]
+}

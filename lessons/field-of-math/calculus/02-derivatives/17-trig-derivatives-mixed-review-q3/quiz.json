@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives Mixed review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "position only",
+        "velocity",
+        "distance only",
+        "time only"
+      ],
+      "answer": 1,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Practice: d/dx(x^5) is",
+      "options": [
+        "x^4",
+        "5x^4",
+        "4x^5",
+        "5x^5"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of x² is",
+      "options": [
+        "x²",
+        "2x",
+        "2",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of x³ is",
+      "options": [
+        "x²",
+        "6x",
+        "3x²",
+        "3x"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of constant c is",
+      "options": [
+        "1",
+        "c",
+        "x",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    }
+  ]
+}

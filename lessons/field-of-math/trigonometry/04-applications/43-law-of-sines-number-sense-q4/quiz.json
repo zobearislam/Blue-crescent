@@ -1,0 +1,60 @@
+{
+  "title": "Law of Sines Number sense — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Law of Sines is",
+      "options": [
+        "sin²+cos²=1",
+        "a²=b²+c²",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "A=bh/2"
+      ],
+      "answer": 2,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Try this: Law of Cosines: c² equals",
+      "options": [
+        "a²+b²",
+        "a²+b²−2ab cos(C)",
+        "2ab sin(C)",
+        "a²+b²+2ab cos(C)"
+      ],
+      "answer": 1,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Try this: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "a+b+c",
+        "(1/2)ab sin(C)",
+        "(1/2)ab cos(C)",
+        "ab sin(C)"
+      ],
+      "answer": 1,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Try this: An angle of elevation is measured",
+      "options": [
+        "from vertical",
+        "upward from horizontal",
+        "downward from horizontal",
+        "inside the triangle only"
+      ],
+      "answer": 1,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Try this: An angle of depression is measured",
+      "options": [
+        "downward from horizontal",
+        "upward from horizontal",
+        "at the ground only",
+        "from vertical only"
+      ],
+      "answer": 0,
+      "explain": "Looking down."
+    }
+  ]
+}

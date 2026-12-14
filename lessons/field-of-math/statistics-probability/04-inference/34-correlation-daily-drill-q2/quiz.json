@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Daily drill — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Type I error is",
+      "options": [
+        "keeping false H0",
+        "bias",
+        "typo",
+        "rejecting a true H0"
+      ],
+      "answer": 3,
+      "explain": "False positive."
+    },
+    {
+      "q": "Quick check: Type II error is",
+      "options": [
+        "a typo",
+        "failing to reject a false H0",
+        "rejecting true H0",
+        "a bias fix"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Quick check: A survey collects",
+      "options": [
+        "no data",
+        "proofs",
+        "only lab measurements",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Quick check: Blind study reduces",
+      "options": [
+        "sample size",
+        "placebo/observer bias",
+        "truth",
+        "math"
+      ],
+      "answer": 1,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Quick check: Double-blind means",
+      "options": [
+        "two samples",
+        "two tests",
+        "participants and researchers unaware",
+        "two means"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    }
+  ]
+}

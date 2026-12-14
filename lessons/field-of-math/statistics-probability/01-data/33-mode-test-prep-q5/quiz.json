@@ -1,0 +1,60 @@
+{
+  "title": "Mode Test prep — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A sample is",
+      "options": [
+        "the whole population",
+        "an error",
+        "a subset of a population",
+        "a graph"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Review: Population is",
+      "options": [
+        "a statistic",
+        "the whole group of interest",
+        "a chart",
+        "a sample"
+      ],
+      "answer": 1,
+      "explain": "Full group."
+    },
+    {
+      "q": "Review: A bar chart is good for",
+      "options": [
+        "derivatives",
+        "proofs",
+        "continuous only",
+        "categorical data"
+      ],
+      "answer": 3,
+      "explain": "Categories."
+    },
+    {
+      "q": "Review: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "1",
+        "10",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Same values."
+    },
+    {
+      "q": "Review: Mean of 2,4,6 is",
+      "options": [
+        "4",
+        "6",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Average."
+    }
+  ]
+}

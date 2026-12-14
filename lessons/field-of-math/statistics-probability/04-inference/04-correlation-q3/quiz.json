@@ -1,0 +1,60 @@
+{
+  "title": "Correlation — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "range only",
+        "math error",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Practice: Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "no effect",
+        "larger margin",
+        "more bias"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    },
+    {
+      "q": "Practice: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "practical importance",
+        "computed",
+        "a number"
+      ],
+      "answer": 1,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Practice: Control group is for",
+      "options": [
+        "error",
+        "comparison",
+        "nothing",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Practice: Random sampling reduces",
+      "options": [
+        "data",
+        "size",
+        "bias",
+        "truth"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Null hypothesis is",
+      "options": [
+        "the answer",
+        "always false",
+        "a graph",
+        "default claim to test"
+      ],
+      "answer": 3,
+      "explain": "H0."
+    },
+    {
+      "q": "Practice: Small p-value suggests",
+      "options": [
+        "H0 true",
+        "evidence against H0",
+        "bias proof",
+        "no data"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Practice: Correlation measures",
+      "options": [
+        "mean",
+        "count",
+        "causation",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Practice: Regression line is used to",
+      "options": [
+        "count bins",
+        "predict/model",
+        "hide data",
+        "prove causation alone"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Practice: Sampling bias means sample is",
+      "options": [
+        "not representative",
+        "too large",
+        "too random",
+        "perfect"
+      ],
+      "answer": 0,
+      "explain": "Skewed sample."
+    }
+  ]
+}

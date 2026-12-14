@@ -1,0 +1,60 @@
+{
+  "title": "P-values Word problems — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Control group is for",
+      "options": [
+        "nothing",
+        "comparison",
+        "bias",
+        "error"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Practice: Random sampling reduces",
+      "options": [
+        "size",
+        "truth",
+        "bias",
+        "data"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Practice: Correlation 0 means no",
+      "options": [
+        "data",
+        "any relationship at all",
+        "linear relationship",
+        "variables"
+      ],
+      "answer": 2,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Practice: p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "no test",
+        "prove H0",
+        "fail to reject"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Practice: Type I error is",
+      "options": [
+        "typo",
+        "bias",
+        "rejecting a true H0",
+        "keeping false H0"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    }
+  ]
+}

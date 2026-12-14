@@ -1,0 +1,60 @@
+{
+  "title": "3D trig intro — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "perimeter",
+        "hypotenuse",
+        "area only"
+      ],
+      "answer": 2,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Review: cos(60°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Review: If shadow length = height, angle of elevation is",
+      "options": [
+        "30°",
+        "45°",
+        "90°",
+        "60°"
+      ],
+      "answer": 1,
+      "explain": "tan=1 => 45°."
+    },
+    {
+      "q": "Review: A 45-45-90 triangle has legs in ratio",
+      "options": [
+        "3 : 4 : 5",
+        "1 : 1 : √2",
+        "1 : 2 : 3",
+        "1 : √3 : 2"
+      ],
+      "answer": 1,
+      "explain": "Isosceles right triangle."
+    },
+    {
+      "q": "Review: A 30-60-90 triangle has sides in ratio",
+      "options": [
+        "1 : √3 : 2",
+        "1 : 1 : √2",
+        "3 : 4 : 5",
+        "1 : 2 : 2"
+      ],
+      "answer": 0,
+      "explain": "Special triangle."
+    }
+  ]
+}

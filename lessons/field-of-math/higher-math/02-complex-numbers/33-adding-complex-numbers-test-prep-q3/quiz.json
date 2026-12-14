@@ -1,0 +1,60 @@
+{
+  "title": "Adding complex numbers Test prep — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: i^3 equals",
+      "options": [
+        "i",
+        "-1",
+        "1",
+        "-i"
+      ],
+      "answer": 3,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Practice: (1+i)(1-i) equals",
+      "options": [
+        "1",
+        "2i",
+        "0",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Practice: Complex number form",
+      "options": [
+        "ix",
+        "a+bi",
+        "ab",
+        "a/b"
+      ],
+      "answer": 1,
+      "explain": "Standard."
+    },
+    {
+      "q": "Practice: On complex plane, real axis is",
+      "options": [
+        "vertical",
+        "none",
+        "horizontal",
+        "diagonal"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Practice: (2i)^2 equals",
+      "options": [
+        "-4",
+        "-2",
+        "4i",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "4*i^2=-4."
+    }
+  ]
+}

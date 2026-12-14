@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Speed round — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Variance is",
+      "options": [
+        "average squared deviation",
+        "mode",
+        "median",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Quick check: Total probability in distribution",
+      "options": [
+        "n",
+        "100",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "3.5."
+    },
+    {
+      "q": "Quick check: Higher SD means",
+      "options": [
+        "no data",
+        "same spread",
+        "more spread",
+        "less spread"
+      ],
+      "answer": 2,
+      "explain": "Wider."
+    },
+    {
+      "q": "Quick check: Binomial outcome each trial is",
+      "options": [
+        "none",
+        "any number only",
+        "success/failure",
+        "continuous"
+      ],
+      "answer": 2,
+      "explain": "Two outcomes."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "What is probability? Warm-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Probability range",
+      "options": [
+        "1 to 10",
+        "0 to 100 only",
+        "-1 to 1",
+        "0 to 1"
+      ],
+      "answer": 3,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Review: P(event)=favorable/total when",
+      "options": [
+        "never",
+        "outcomes equally likely",
+        "only coins",
+        "always even if biased"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Review: With replacement keeps",
+      "options": [
+        "pool the same",
+        "no pool",
+        "pool larger",
+        "pool smaller"
+      ],
+      "answer": 0,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "3.5",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Review: Complement of heads on a coin",
+      "options": [
+        "edge",
+        "none",
+        "tails",
+        "heads"
+      ],
+      "answer": 2,
+      "explain": "Not heads."
+    }
+  ]
+}

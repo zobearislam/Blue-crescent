@@ -1,0 +1,60 @@
+{
+  "title": "SOH-CAH-TOA basics Foundations — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: In a right triangle, tan(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "hypotenuse / adjacent",
+        "opposite / adjacent",
+        "adjacent / opposite"
+      ],
+      "answer": 2,
+      "explain": "TOA: tangent is opposite over adjacent."
+    },
+    {
+      "q": "Review: sin(30°) equals",
+      "options": [
+        "1",
+        "1/2",
+        "√2/2",
+        "√3/2"
+      ],
+      "answer": 1,
+      "explain": "sin(30°)=1/2."
+    },
+    {
+      "q": "Review: cos(60°) equals",
+      "options": [
+        "0",
+        "√2/2",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 2,
+      "explain": "cos(60°)=1/2."
+    },
+    {
+      "q": "Review: tan(45°) equals",
+      "options": [
+        "1/2",
+        "0",
+        "√3",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "tan(45°)=1."
+    },
+    {
+      "q": "Review: sin(90°) equals",
+      "options": [
+        "1",
+        "0",
+        "√2/2",
+        "1/2"
+      ],
+      "answer": 0,
+      "explain": "sin(90°)=1."
+    }
+  ]
+}

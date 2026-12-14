@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces Skills lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Combination cares about",
+      "options": [
+        "speed",
+        "size only",
+        "order",
+        "selection not order"
+      ],
+      "answer": 3,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Quick check: Expected value is",
+      "options": [
+        "long-run average",
+        "mode",
+        "max",
+        "min"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Quick check: Probability range",
+      "options": [
+        "0 to 100 only",
+        "-1 to 1",
+        "1 to 10",
+        "0 to 1"
+      ],
+      "answer": 3,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Quick check: P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "always even if biased",
+        "outcomes equally likely",
+        "never"
+      ],
+      "answer": 2,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Quick check: With replacement keeps",
+      "options": [
+        "pool the same",
+        "pool larger",
+        "no pool",
+        "pool smaller"
+      ],
+      "answer": 0,
+      "explain": "Item returned."
+    }
+  ]
+}

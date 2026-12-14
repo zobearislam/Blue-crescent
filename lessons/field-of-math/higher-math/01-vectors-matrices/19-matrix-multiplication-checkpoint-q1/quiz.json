@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Checkpoint — Quiz 1",
+  "questions": [
+    {
+      "q": "A 2x3 matrix has",
+      "options": [
+        "5 rows",
+        "2 rows, 3 columns",
+        "3 rows, 2 cols",
+        "6 rows"
+      ],
+      "answer": 1,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Identity matrix behaves like",
+      "options": [
+        "a vector",
+        "additive 0",
+        "zero matrix",
+        "multiplicative 1"
+      ],
+      "answer": 3,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Matrices must match in size for",
+      "options": [
+        "addition",
+        "none",
+        "determinant of any",
+        "any multiplication"
+      ],
+      "answer": 0,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "A unit vector has magnitude",
+      "options": [
+        "0",
+        "-1",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    }
+  ]
+}

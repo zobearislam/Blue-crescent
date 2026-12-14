@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Focus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Derivative means",
+      "options": [
+        "average only",
+        "constant value",
+        "instantaneous rate of change",
+        "total area"
+      ],
+      "answer": 2,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Quick check: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "x+3",
+        "2x",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Quick check: Power rule: d/dx x^n is",
+      "options": [
+        "x^n",
+        "(n-1)x^n",
+        "n*x^(n-1)",
+        "n*x^n"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: d/dx(7) is",
+      "options": [
+        "x",
+        "1",
+        "0",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: d/dx(x) is",
+      "options": [
+        "2",
+        "1",
+        "x",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    }
+  ]
+}

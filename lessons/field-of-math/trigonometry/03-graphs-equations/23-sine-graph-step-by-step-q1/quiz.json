@@ -1,0 +1,60 @@
+{
+  "title": "Sine graph Step by step — Quiz 1",
+  "questions": [
+    {
+      "q": "The midline of y=sin(x)+2 is",
+      "options": [
+        "y=2",
+        "y=3",
+        "y=0",
+        "y=1"
+      ],
+      "answer": 0,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "y=sin(x−π/2) shifts the graph",
+      "options": [
+        "right by π/2",
+        "up by π/2",
+        "down by π/2",
+        "left by π/2"
+      ],
+      "answer": 0,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "sin(x)=2 has how many real solutions?",
+      "options": [
+        "Two",
+        "None",
+        "Infinite",
+        "One"
+      ],
+      "answer": 1,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Convert 180° to radians",
+      "options": [
+        "2π",
+        "π",
+        "π/2",
+        "360"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Convert π/6 to degrees",
+      "options": [
+        "30°",
+        "90°",
+        "60°",
+        "45°"
+      ],
+      "answer": 0,
+      "explain": "π/6=30°."
+    }
+  ]
+}

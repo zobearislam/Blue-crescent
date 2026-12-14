@@ -1,0 +1,60 @@
+{
+  "title": "Dot product Speed round — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A vector has",
+      "options": [
+        "only direction",
+        "magnitude and direction",
+        "neither",
+        "only magnitude"
+      ],
+      "answer": 1,
+      "explain": "Both."
+    },
+    {
+      "q": "Review: Magnitude of (3,4) is",
+      "options": [
+        "1",
+        "5",
+        "12",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Review: (1,2)+(3,4) equals",
+      "options": [
+        "(4,8)",
+        "(4,6)",
+        "(3,8)",
+        "(2,2)"
+      ],
+      "answer": 1,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Review: 2*(3,1) equals",
+      "options": [
+        "(6,2)",
+        "(5,3)",
+        "(6,1)",
+        "(3,2)"
+      ],
+      "answer": 0,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Review: Dot product (1,2)·(3,4) is",
+      "options": [
+        "11",
+        "7",
+        "14",
+        "10"
+      ],
+      "answer": 0,
+      "explain": "3+8=11."
+    }
+  ]
+}

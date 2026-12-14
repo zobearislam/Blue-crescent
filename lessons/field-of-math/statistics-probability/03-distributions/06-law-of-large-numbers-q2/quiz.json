@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A distribution can be",
+      "options": [
+        "only uniform",
+        "only normal",
+        "skewed",
+        "never graphed"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Quick check: Z-score formula uses",
+      "options": [
+        "mean*SD",
+        "x/2",
+        "x+mean",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Quick check: Normal distribution shape",
+      "options": [
+        "square",
+        "bell curve",
+        "line",
+        "U-shape only"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    },
+    {
+      "q": "Quick check: In normal distribution mean=median=",
+      "options": [
+        "range",
+        "1 always",
+        "mode",
+        "0 always"
+      ],
+      "answer": 2,
+      "explain": "Center."
+    },
+    {
+      "q": "Quick check: Z-score measures",
+      "options": [
+        "standard deviations from mean",
+        "range",
+        "raw score only",
+        "median"
+      ],
+      "answer": 0,
+      "explain": "Standardized distance."
+    }
+  ]
+}

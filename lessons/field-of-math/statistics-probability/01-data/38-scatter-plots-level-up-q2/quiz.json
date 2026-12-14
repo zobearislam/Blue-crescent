@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Level up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Mode is the",
+      "options": [
+        "average",
+        "range",
+        "most frequent value",
+        "middle"
+      ],
+      "answer": 2,
+      "explain": "Most common."
+    },
+    {
+      "q": "Quick check: Range of 2,5,10 is",
+      "options": [
+        "8",
+        "3",
+        "5",
+        "10"
+      ],
+      "answer": 0,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Quick check: Outlier is",
+      "options": [
+        "far from the rest",
+        "the mode",
+        "the median",
+        "the mean"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Quick check: Median of 2,4,6,8 is",
+      "options": [
+        "20",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Quick check: Histogram shows",
+      "options": [
+        "names only",
+        "a map",
+        "a line equation",
+        "frequency by bins"
+      ],
+      "answer": 3,
+      "explain": "Bins."
+    }
+  ]
+}

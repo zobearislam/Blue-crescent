@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "range only",
+        "mean",
+        "math error"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Review: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "larger margin",
+        "no effect",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    },
+    {
+      "q": "Review: Statistical significance isn't always",
+      "options": [
+        "computed",
+        "reported",
+        "a number",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Review: Control group is for",
+      "options": [
+        "nothing",
+        "comparison",
+        "bias",
+        "error"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Review: Random sampling reduces",
+      "options": [
+        "data",
+        "size",
+        "truth",
+        "bias"
+      ],
+      "answer": 3,
+      "explain": "Fairer."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Complex form a+bi Challenge — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: i^4 equals",
+      "options": [
+        "1",
+        "i",
+        "-i",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Review: i^3 equals",
+      "options": [
+        "-i",
+        "1",
+        "-1",
+        "i"
+      ],
+      "answer": 0,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Review: (1+i)(1-i) equals",
+      "options": [
+        "2",
+        "1",
+        "2i",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Review: Complex number form",
+      "options": [
+        "a+bi",
+        "a/b",
+        "ab",
+        "ix"
+      ],
+      "answer": 0,
+      "explain": "Standard."
+    },
+    {
+      "q": "Review: On complex plane, real axis is",
+      "options": [
+        "vertical",
+        "horizontal",
+        "none",
+        "diagonal"
+      ],
+      "answer": 1,
+      "explain": "Real horizontal."
+    }
+  ]
+}

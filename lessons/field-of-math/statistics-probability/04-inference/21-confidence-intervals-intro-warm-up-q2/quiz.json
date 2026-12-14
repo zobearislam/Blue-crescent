@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro Warm-up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Correlation measures",
+      "options": [
+        "count",
+        "causation",
+        "mean",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Quick check: Regression line is used to",
+      "options": [
+        "hide data",
+        "predict/model",
+        "prove causation alone",
+        "count bins"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Quick check: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "too random",
+        "not representative",
+        "perfect"
+      ],
+      "answer": 2,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Quick check: Experiment uses control to help show",
+      "options": [
+        "correlation only",
+        "bias",
+        "causation",
+        "nothing"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Quick check: Margin of error shows",
+      "options": [
+        "math error",
+        "estimate uncertainty",
+        "mean",
+        "range only"
+      ],
+      "answer": 1,
+      "explain": "Wiggle room."
+    }
+  ]
+}

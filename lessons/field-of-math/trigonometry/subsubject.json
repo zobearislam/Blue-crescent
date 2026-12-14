@@ -1,0 +1,27 @@
+{
+  "name": "Trigonometry",
+  "icon": "📐",
+  "blurb": "Ratios, identities, graphs and real-world trig. 4 chapters, 200 lessons, 1000 quizzes.",
+  "chapters": [
+    {
+      "id": "01-ratios",
+      "name": "Ratios & Right Triangles",
+      "level": "Beginner"
+    },
+    {
+      "id": "02-identities",
+      "name": "Identities",
+      "level": "Intermediate"
+    },
+    {
+      "id": "03-graphs-equations",
+      "name": "Graphs & Equations",
+      "level": "Intermediate"
+    },
+    {
+      "id": "04-applications",
+      "name": "Applications",
+      "level": "Advanced"
+    }
+  ]
+}

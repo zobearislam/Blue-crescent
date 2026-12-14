@@ -1,0 +1,60 @@
+{
+  "title": "What is probability? Practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Combination cares about",
+      "options": [
+        "selection not order",
+        "order",
+        "size only",
+        "speed"
+      ],
+      "answer": 0,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Expected value is",
+      "options": [
+        "mode",
+        "long-run average",
+        "max",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Probability range",
+      "options": [
+        "0 to 100 only",
+        "0 to 1",
+        "-1 to 1",
+        "1 to 10"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "P(event)=favorable/total when",
+      "options": [
+        "never",
+        "always even if biased",
+        "outcomes equally likely",
+        "only coins"
+      ],
+      "answer": 2,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "With replacement keeps",
+      "options": [
+        "pool smaller",
+        "pool larger",
+        "no pool",
+        "pool the same"
+      ],
+      "answer": 3,
+      "explain": "Item returned."
+    }
+  ]
+}

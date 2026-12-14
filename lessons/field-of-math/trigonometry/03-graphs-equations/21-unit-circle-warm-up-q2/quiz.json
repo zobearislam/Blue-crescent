@@ -1,0 +1,60 @@
+{
+  "title": "Unit circle Warm-up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: The amplitude of y=3sin(x) is",
+      "options": [
+        "π",
+        "3",
+        "1",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Quick check: The amplitude of y=−2cos(x) is",
+      "options": [
+        "4",
+        "−2",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Quick check: Range of sin(x) is",
+      "options": [
+        "[−1, 1]",
+        "[−2,2]",
+        "[0,1]",
+        "(−∞,∞)"
+      ],
+      "answer": 0,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Quick check: Range of cos(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−1, 1]",
+        "[−π,π]",
+        "[0,1]"
+      ],
+      "answer": 1,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "Quick check: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0, π",
+        "0 only",
+        "π/2",
+        "π/2, 3π/2"
+      ],
+      "answer": 0,
+      "explain": "Zeros at 0 and π."
+    }
+  ]
+}

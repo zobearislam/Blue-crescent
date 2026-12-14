@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals Think it through — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: ∫ 1/x dx is",
+      "options": [
+        "ln|x| + C",
+        "x+C",
+        "-1/x²+C",
+        "e^x+C"
+      ],
+      "answer": 0,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Practice: +C represents",
+      "options": [
+        "constant of integration",
+        "complex number",
+        "coefficient",
+        "curve name"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Practice: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a number",
+        "a slope",
+        "a function family"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Practice: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "2",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "2*3."
+    },
+    {
+      "q": "Practice: Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "derivatives and integrals",
+        "addition and subtraction",
+        "sets and logic"
+      ],
+      "answer": 1,
+      "explain": "Core theorem."
+    }
+  ]
+}

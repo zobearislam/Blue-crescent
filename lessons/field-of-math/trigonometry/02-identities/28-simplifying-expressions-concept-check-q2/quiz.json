@@ -1,0 +1,60 @@
+{
+  "title": "Simplifying expressions Concept check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: sec(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Quick check: csc(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "sin(θ)",
+        "cos(θ)/sin(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Quick check: Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "tan²(θ)",
+        "1+tan²(θ)",
+        "1",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "First two sum to 1."
+    },
+    {
+      "q": "Quick check: Which equals sec²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "tan²(θ)",
+        "cos²(θ)",
+        "cot²(θ)"
+      ],
+      "answer": 1,
+      "explain": "From 1+tan²=sec²."
+    },
+    {
+      "q": "Quick check: Which equals csc²(θ)−1?",
+      "options": [
+        "sec²(θ)",
+        "cot²(θ)",
+        "sin²(θ)",
+        "tan²(θ)"
+      ],
+      "answer": 1,
+      "explain": "From 1+cot²=csc²."
+    }
+  ]
+}

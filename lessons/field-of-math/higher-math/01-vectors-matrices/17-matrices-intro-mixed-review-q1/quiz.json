@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro Mixed review — Quiz 1",
+  "questions": [
+    {
+      "q": "Transpose swaps",
+      "options": [
+        "rows and columns",
+        "signs",
+        "values randomly",
+        "determinant only"
+      ],
+      "answer": 0,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Matrix multiplication is usually",
+      "options": [
+        "undefined",
+        "commutative",
+        "impossible",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "(5,0) points along",
+      "options": [
+        "positive x-axis",
+        "origin",
+        "negative x-axis",
+        "y-axis"
+      ],
+      "answer": 0,
+      "explain": "X component only."
+    },
+    {
+      "q": "A 3x3 matrix is",
+      "options": [
+        "a vector",
+        "rectangular only",
+        "scalar",
+        "square"
+      ],
+      "answer": 3,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "det([[2,0],[0,3]]) is",
+      "options": [
+        "6",
+        "0",
+        "5",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "2*3-0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Constant & sum rules Step by step — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(e^x) is",
+      "options": [
+        "1",
+        "xe^x",
+        "e^x",
+        "e"
+      ],
+      "answer": 2,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Review: d/dx(ln x) is",
+      "options": [
+        "e^x",
+        "x",
+        "1/x",
+        "ln x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Review: Derivative means",
+      "options": [
+        "total area",
+        "instantaneous rate of change",
+        "constant value",
+        "average only"
+      ],
+      "answer": 1,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Review: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "x+3",
+        "2x+3",
+        "2x",
+        "x²"
+      ],
+      "answer": 1,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Review: Power rule: d/dx x^n is",
+      "options": [
+        "x^n",
+        "(n-1)x^n",
+        "n*x^(n-1)",
+        "n*x^n"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

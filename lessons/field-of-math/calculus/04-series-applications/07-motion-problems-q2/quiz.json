@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A series is the",
+      "options": [
+        "sum of terms",
+        "list of terms",
+        "difference of terms",
+        "product of terms"
+      ],
+      "answer": 0,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Quick check: Sum 1+2+3+4 is",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "10."
+    },
+    {
+      "q": "Quick check: Geometric series converges when |r|",
+      "options": [
+        "> 1",
+        "= 2",
+        "= 1",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Quick check: Derivative gives velocity when position depends on",
+      "options": [
+        "color",
+        "mass",
+        "volume",
+        "time"
+      ],
+      "answer": 3,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Quick check: Optimization finds",
+      "options": [
+        "only slopes",
+        "random values",
+        "only areas",
+        "max/min values"
+      ],
+      "answer": 3,
+      "explain": "Use derivative=0."
+    }
+  ]
+}

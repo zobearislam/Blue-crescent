@@ -1,0 +1,60 @@
+{
+  "title": "De Morgan's laws Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: P∨Q (inclusive) is false when",
+      "options": [
+        "one is true",
+        "P true",
+        "both are false",
+        "both true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Review: Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "some cats sleep",
+        "all cats wake",
+        "no cats sleep"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Review: A set is a collection of",
+      "options": [
+        "distinct objects",
+        "repeats only",
+        "graphs",
+        "numbers only"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    },
+    {
+      "q": "Review: A ∪ B contains elements in",
+      "options": [
+        "A only",
+        "neither",
+        "both only",
+        "A or B or both"
+      ],
+      "answer": 3,
+      "explain": "Union."
+    },
+    {
+      "q": "Review: A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "neither",
+        "both A and B",
+        "A or B"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    }
+  ]
+}

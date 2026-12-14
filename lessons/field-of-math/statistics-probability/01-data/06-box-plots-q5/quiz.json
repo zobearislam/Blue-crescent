@@ -1,0 +1,60 @@
+{
+  "title": "Box plots — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Box plot shows",
+      "options": [
+        "mode only",
+        "mean only",
+        "five-number summary",
+        "all names"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Review: Standard deviation measures",
+      "options": [
+        "center only",
+        "count",
+        "max",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Review: If all values equal, range is",
+      "options": [
+        "0",
+        "undefined",
+        "1",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "No spread."
+    },
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "bin width",
+        "none",
+        "outliers",
+        "alphabet"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "25th percentile",
+        "100th",
+        "50th",
+        "75th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    }
+  ]
+}

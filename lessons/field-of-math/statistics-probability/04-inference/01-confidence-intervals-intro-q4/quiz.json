@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "a number",
+        "computed",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Try this: Control group is for",
+      "options": [
+        "comparison",
+        "bias",
+        "nothing",
+        "error"
+      ],
+      "answer": 0,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Try this: Random sampling reduces",
+      "options": [
+        "data",
+        "truth",
+        "bias",
+        "size"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Try this: Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "data",
+        "variables",
+        "any relationship at all"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Try this: p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "no test",
+        "prove H0",
+        "fail to reject"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    }
+  ]
+}

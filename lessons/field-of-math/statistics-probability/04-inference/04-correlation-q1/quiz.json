@@ -1,0 +1,60 @@
+{
+  "title": "Correlation — Quiz 1",
+  "questions": [
+    {
+      "q": "Null hypothesis is",
+      "options": [
+        "always false",
+        "a graph",
+        "the answer",
+        "default claim to test"
+      ],
+      "answer": 3,
+      "explain": "H0."
+    },
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "no data",
+        "H0 true",
+        "bias proof"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Correlation measures",
+      "options": [
+        "causation",
+        "linear relationship",
+        "count",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "hide data",
+        "predict/model",
+        "prove causation alone",
+        "count bins"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Sampling bias means sample is",
+      "options": [
+        "perfect",
+        "too large",
+        "too random",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    }
+  ]
+}

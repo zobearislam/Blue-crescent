@@ -1,0 +1,60 @@
+{
+  "title": "Median Skills lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "one value",
+        "a definition",
+        "a pie"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Practice: Larger SD means data is",
+      "options": [
+        "more uniform",
+        "all same",
+        "smaller",
+        "more spread out"
+      ],
+      "answer": 3,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Practice: IQR is",
+      "options": [
+        "Q3-Q1",
+        "max-min",
+        "Q1+Q3",
+        "mean-median"
+      ],
+      "answer": 0,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Practice: A sample is",
+      "options": [
+        "an error",
+        "a subset of a population",
+        "the whole population",
+        "a graph"
+      ],
+      "answer": 1,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Practice: Population is",
+      "options": [
+        "a sample",
+        "a statistic",
+        "a chart",
+        "the whole group of interest"
+      ],
+      "answer": 3,
+      "explain": "Full group."
+    }
+  ]
+}

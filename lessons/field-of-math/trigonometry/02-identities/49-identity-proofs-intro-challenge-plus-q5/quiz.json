@@ -1,0 +1,60 @@
+{
+  "title": "Identity proofs intro Challenge plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: sin(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "−cos(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Review: cos(90°−θ) equals",
+      "options": [
+        "cot(θ)",
+        "−sin(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Review: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "1/5",
+        "3/4",
+        "4/5",
+        "5/3"
+      ],
+      "answer": 2,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Review: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "13/12",
+        "12/13",
+        "1/13",
+        "5/12"
+      ],
+      "answer": 1,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "Review: sec(θ) equals",
+      "options": [
+        "cos(θ)",
+        "1/cos(θ)",
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Reciprocal."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers Think it through — Quiz 1",
+  "questions": [
+    {
+      "q": "i² equals",
+      "options": [
+        "0",
+        "-1",
+        "i",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "(2+3i)+(1+4i)",
+      "options": [
+        "3+7i",
+        "4+6i",
+        "3+12i",
+        "2+7i"
+      ],
+      "answer": 0,
+      "explain": "Add parts."
+    },
+    {
+      "q": "(5+2i)-(3+i)",
+      "options": [
+        "2+3i",
+        "2-i",
+        "2+i",
+        "8+3i"
+      ],
+      "answer": 2,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Conjugate of 3+4i is",
+      "options": [
+        "-3-4i",
+        "-3+4i",
+        "4+3i",
+        "3-4i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "(a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²",
+        "a²+b²",
+        "2abi",
+        "a²-b²i"
+      ],
+      "answer": 1,
+      "explain": "Real result."
+    }
+  ]
+}

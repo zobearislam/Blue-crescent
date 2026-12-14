@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Milestone — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A 3x3 matrix is",
+      "options": [
+        "scalar",
+        "square",
+        "a vector",
+        "rectangular only"
+      ],
+      "answer": 1,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Practice: det([[2,0],[0,3]]) is",
+      "options": [
+        "0",
+        "5",
+        "6",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Practice: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "basis",
+        "identity",
+        "zero vector"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    },
+    {
+      "q": "Practice: (-1,2)+(1,-2) equals",
+      "options": [
+        "(1,1)",
+        "(2,4)",
+        "(-2,4)",
+        "(0,0)"
+      ],
+      "answer": 3,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Practice: Scalar means a",
+      "options": [
+        "direction only",
+        "matrix",
+        "vector",
+        "single number"
+      ],
+      "answer": 3,
+      "explain": "Scale factor."
+    }
+  ]
+}

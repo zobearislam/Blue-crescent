@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: +C represents",
+      "options": [
+        "curve name",
+        "constant of integration",
+        "coefficient",
+        "complex number"
+      ],
+      "answer": 1,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Practice: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a number",
+        "a slope",
+        "a function family"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Practice: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    },
+    {
+      "q": "Practice: Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "addition and subtraction",
+        "derivatives and integrals",
+        "sets and logic"
+      ],
+      "answer": 2,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Practice: If F'(x)=f(x), F is an",
+      "options": [
+        "derivative",
+        "limit",
+        "asymptote",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    }
+  ]
+}

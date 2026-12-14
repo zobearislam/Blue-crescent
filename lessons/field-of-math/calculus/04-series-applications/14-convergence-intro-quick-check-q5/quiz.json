@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Quick check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Next in 2,4,6,8,... is",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "explain": "+2."
+    },
+    {
+      "q": "Review: Next in 3,6,12,24,... is",
+      "options": [
+        "30",
+        "27",
+        "36",
+        "48"
+      ],
+      "answer": 3,
+      "explain": "x2."
+    },
+    {
+      "q": "Review: A series is the",
+      "options": [
+        "list of terms",
+        "product of terms",
+        "sum of terms",
+        "difference of terms"
+      ],
+      "answer": 2,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Review: Sum 1+2+3+4 is",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 2,
+      "explain": "10."
+    },
+    {
+      "q": "Review: Geometric series converges when |r|",
+      "options": [
+        "= 1",
+        "= 2",
+        "< 1",
+        "> 1"
+      ],
+      "answer": 2,
+      "explain": "Shrinks enough."
+    }
+  ]
+}

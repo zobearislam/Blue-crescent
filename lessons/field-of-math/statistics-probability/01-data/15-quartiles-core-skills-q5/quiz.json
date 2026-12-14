@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Core skills — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "none",
+        "alphabet",
+        "outliers",
+        "bin width"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "75th",
+        "25th percentile",
+        "100th",
+        "50th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Review: Q2 is the",
+      "options": [
+        "min",
+        "mean",
+        "median",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Review: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a pie",
+        "a definition",
+        "one value"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Review: Larger SD means data is",
+      "options": [
+        "more spread out",
+        "smaller",
+        "more uniform",
+        "all same"
+      ],
+      "answer": 0,
+      "explain": "Wider spread."
+    }
+  ]
+}

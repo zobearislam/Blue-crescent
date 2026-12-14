@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Daily drill — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: P∧Q is true when",
+      "options": [
+        "P is false",
+        "either is true",
+        "both P and Q are true",
+        "Q is false"
+      ],
+      "answer": 2,
+      "explain": "AND."
+    },
+    {
+      "q": "Practice: P∨Q (inclusive) is false when",
+      "options": [
+        "both true",
+        "one is true",
+        "both are false",
+        "P true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Practice: Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "all cats wake",
+        "no cats sleep",
+        "some cats sleep"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Practice: A set is a collection of",
+      "options": [
+        "distinct objects",
+        "repeats only",
+        "numbers only",
+        "graphs"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    },
+    {
+      "q": "Practice: A ∪ B contains elements in",
+      "options": [
+        "both only",
+        "A only",
+        "neither",
+        "A or B or both"
+      ],
+      "answer": 3,
+      "explain": "Union."
+    }
+  ]
+}

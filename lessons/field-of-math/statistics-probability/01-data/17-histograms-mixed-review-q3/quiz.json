@@ -1,0 +1,60 @@
+{
+  "title": "Histograms Mixed review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A bar chart is good for",
+      "options": [
+        "continuous only",
+        "derivatives",
+        "proofs",
+        "categorical data"
+      ],
+      "answer": 3,
+      "explain": "Categories."
+    },
+    {
+      "q": "Practice: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "0",
+        "1",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Same values."
+    },
+    {
+      "q": "Practice: Mean of 2,4,6 is",
+      "options": [
+        "12",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Average."
+    },
+    {
+      "q": "Practice: Median of 1,3,9 is",
+      "options": [
+        "3",
+        "9",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Middle."
+    },
+    {
+      "q": "Practice: Mode is the",
+      "options": [
+        "middle",
+        "average",
+        "most frequent value",
+        "range"
+      ],
+      "answer": 2,
+      "explain": "Most common."
+    }
+  ]
+}

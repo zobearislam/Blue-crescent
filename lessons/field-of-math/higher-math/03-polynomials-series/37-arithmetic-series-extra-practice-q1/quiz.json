@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic series Extra practice — Quiz 1",
+  "questions": [
+    {
+      "q": "0! equals",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Convention."
+    },
+    {
+      "q": "Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "1",
+        "2",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Arithmetic series sum formula uses",
+      "options": [
+        "n!",
+        "n(a1+an)/2",
+        "a*r^n",
+        "a1-an"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Factor x²+5x+6",
+      "options": [
+        "(x+1)(x+6)",
+        "(x+5)(x+1)",
+        "(x-2)(x-3)",
+        "(x+2)(x+3)"
+      ],
+      "answer": 3,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Expand (x+1)²",
+      "options": [
+        "x²+2x+1",
+        "x²+1",
+        "2x+2",
+        "x²+x+1"
+      ],
+      "answer": 0,
+      "explain": "Square."
+    }
+  ]
+}

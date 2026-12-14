@@ -1,0 +1,60 @@
+{
+  "title": "Factoring Step by step — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "0",
+        "5",
+        "-1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Review: Constant term of 3x²+5 is",
+      "options": [
+        "0",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "No x."
+    },
+    {
+      "q": "Review: x³*x² equals",
+      "options": [
+        "x⁶",
+        "x^9",
+        "2x⁵",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Review: (x²)³ equals",
+      "options": [
+        "x^8",
+        "x⁵",
+        "3x²",
+        "x⁶"
+      ],
+      "answer": 3,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Review: A degree 3 polynomial has at most",
+      "options": [
+        "4",
+        "3 roots",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Fundamental theorem."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro Extra practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A 3x3 matrix is",
+      "options": [
+        "square",
+        "rectangular only",
+        "scalar",
+        "a vector"
+      ],
+      "answer": 0,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Quick check: det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "6",
+        "0",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Quick check: Vector (0,0) is the",
+      "options": [
+        "zero vector",
+        "basis",
+        "identity",
+        "unit vector"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    },
+    {
+      "q": "Quick check: (-1,2)+(1,-2) equals",
+      "options": [
+        "(-2,4)",
+        "(2,4)",
+        "(1,1)",
+        "(0,0)"
+      ],
+      "answer": 3,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Quick check: Scalar means a",
+      "options": [
+        "direction only",
+        "vector",
+        "matrix",
+        "single number"
+      ],
+      "answer": 3,
+      "explain": "Scale factor."
+    }
+  ]
+}

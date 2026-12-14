@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers — Quiz 1",
+  "questions": [
+    {
+      "q": "Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "success/failure",
+        "none",
+        "any number only"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "greater than 1",
+        "0",
+        "1",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "0",
+        "0.5",
+        "negative",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "A distribution can be",
+      "options": [
+        "never graphed",
+        "only normal",
+        "skewed",
+        "only uniform"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Z-score formula uses",
+      "options": [
+        "x+mean",
+        "x/2",
+        "(x-mean)/SD",
+        "mean*SD"
+      ],
+      "answer": 2,
+      "explain": "Standardize."
+    }
+  ]
+}

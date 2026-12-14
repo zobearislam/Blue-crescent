@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric Extension — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Optimization finds",
+      "options": [
+        "only areas",
+        "only slopes",
+        "random values",
+        "max/min values"
+      ],
+      "answer": 3,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Review: Tangent line has same",
+      "options": [
+        "slope as curve at point",
+        "area",
+        "y-intercept always",
+        "length"
+      ],
+      "answer": 0,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Review: Slope of y=x² at x=3 is",
+      "options": [
+        "3",
+        "12",
+        "6",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Review: If velocity is positive, position is",
+      "options": [
+        "constant",
+        "decreasing",
+        "negative",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Review: Riemann sum approximates an",
+      "options": [
+        "derivative",
+        "factor",
+        "integral",
+        "matrix"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    }
+  ]
+}

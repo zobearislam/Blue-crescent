@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro Mixed review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "a vector",
+        "square",
+        "scalar"
+      ],
+      "answer": 2,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Quick check: det([[2,0],[0,3]]) is",
+      "options": [
+        "6",
+        "0",
+        "5",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Quick check: Vector (0,0) is the",
+      "options": [
+        "identity",
+        "unit vector",
+        "zero vector",
+        "basis"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Quick check: (-1,2)+(1,-2) equals",
+      "options": [
+        "(0,0)",
+        "(-2,4)",
+        "(2,4)",
+        "(1,1)"
+      ],
+      "answer": 0,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Quick check: Scalar means a",
+      "options": [
+        "matrix",
+        "vector",
+        "single number",
+        "direction only"
+      ],
+      "answer": 2,
+      "explain": "Scale factor."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Data review Review — Quiz 1",
+  "questions": [
+    {
+      "q": "Range of 2,5,10 is",
+      "options": [
+        "3",
+        "8",
+        "10",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Outlier is",
+      "options": [
+        "the mode",
+        "the mean",
+        "far from the rest",
+        "the median"
+      ],
+      "answer": 2,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Median of 2,4,6,8 is",
+      "options": [
+        "5",
+        "20",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Histogram shows",
+      "options": [
+        "frequency by bins",
+        "names only",
+        "a line equation",
+        "a map"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    },
+    {
+      "q": "Box plot shows",
+      "options": [
+        "mean only",
+        "mode only",
+        "five-number summary",
+        "all names"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    }
+  ]
+}

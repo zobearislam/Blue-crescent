@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Challenge — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Statistical significance isn't always",
+      "options": [
+        "practical importance",
+        "reported",
+        "computed",
+        "a number"
+      ],
+      "answer": 0,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Review: Control group is for",
+      "options": [
+        "comparison",
+        "error",
+        "bias",
+        "nothing"
+      ],
+      "answer": 0,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Review: Random sampling reduces",
+      "options": [
+        "size",
+        "data",
+        "bias",
+        "truth"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Review: Correlation 0 means no",
+      "options": [
+        "data",
+        "linear relationship",
+        "any relationship at all",
+        "variables"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Review: p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "prove H0",
+        "fail to reject",
+        "no test"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    }
+  ]
+}

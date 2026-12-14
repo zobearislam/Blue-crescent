@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "math error",
+        "mean",
+        "range only"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Try this: Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "more bias",
+        "no effect",
+        "larger margin"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    },
+    {
+      "q": "Try this: Statistical significance isn't always",
+      "options": [
+        "practical importance",
+        "reported",
+        "a number",
+        "computed"
+      ],
+      "answer": 0,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Try this: Control group is for",
+      "options": [
+        "comparison",
+        "nothing",
+        "error",
+        "bias"
+      ],
+      "answer": 0,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Try this: Random sampling reduces",
+      "options": [
+        "data",
+        "size",
+        "bias",
+        "truth"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    }
+  ]
+}

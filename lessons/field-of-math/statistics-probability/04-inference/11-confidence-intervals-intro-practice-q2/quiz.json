@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "prove H0",
+        "no test",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Quick check: Type I error is",
+      "options": [
+        "typo",
+        "rejecting a true H0",
+        "bias",
+        "keeping false H0"
+      ],
+      "answer": 1,
+      "explain": "False positive."
+    },
+    {
+      "q": "Quick check: Type II error is",
+      "options": [
+        "failing to reject a false H0",
+        "a bias fix",
+        "a typo",
+        "rejecting true H0"
+      ],
+      "answer": 0,
+      "explain": "False negative."
+    },
+    {
+      "q": "Quick check: A survey collects",
+      "options": [
+        "self-reported data",
+        "only lab measurements",
+        "proofs",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    },
+    {
+      "q": "Quick check: Blind study reduces",
+      "options": [
+        "math",
+        "placebo/observer bias",
+        "sample size",
+        "truth"
+      ],
+      "answer": 1,
+      "explain": "Participants unaware."
+    }
+  ]
+}

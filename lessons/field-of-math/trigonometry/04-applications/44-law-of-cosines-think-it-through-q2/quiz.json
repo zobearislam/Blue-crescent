@@ -1,0 +1,60 @@
+{
+  "title": "Law of Cosines Think it through — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Law of Cosines: c² equals",
+      "options": [
+        "2ab sin(C)",
+        "a²+b²",
+        "a²+b²−2ab cos(C)",
+        "a²+b²+2ab cos(C)"
+      ],
+      "answer": 2,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Quick check: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab sin(C)",
+        "ab sin(C)",
+        "(1/2)ab cos(C)",
+        "a+b+c"
+      ],
+      "answer": 0,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Quick check: An angle of elevation is measured",
+      "options": [
+        "upward from horizontal",
+        "downward from horizontal",
+        "inside the triangle only",
+        "from vertical"
+      ],
+      "answer": 0,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Quick check: An angle of depression is measured",
+      "options": [
+        "upward from horizontal",
+        "from vertical only",
+        "downward from horizontal",
+        "at the ground only"
+      ],
+      "answer": 2,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Quick check: Bearing 090° points",
+      "options": [
+        "East",
+        "West",
+        "South",
+        "North"
+      ],
+      "answer": 0,
+      "explain": "Clockwise from North."
+    }
+  ]
+}

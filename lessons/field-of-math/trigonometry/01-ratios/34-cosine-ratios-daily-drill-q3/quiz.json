@@ -1,0 +1,60 @@
+{
+  "title": "Cosine ratios Daily drill — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: sec(θ) is the reciprocal of",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "cot(θ)",
+        "tan(θ)"
+      ],
+      "answer": 1,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Practice: cot(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "tan(θ)",
+        "sec(θ)"
+      ],
+      "answer": 2,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Practice: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/12",
+        "13/5",
+        "12/13",
+        "5/13"
+      ],
+      "answer": 1,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Practice: In a right triangle, sin(θ) equals",
+      "options": [
+        "opposite / adjacent",
+        "hypotenuse / opposite",
+        "opposite / hypotenuse",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 2,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "Practice: In a right triangle, cos(θ) equals",
+      "options": [
+        "adjacent / hypotenuse",
+        "adjacent / opposite",
+        "opposite / hypotenuse",
+        "hypotenuse / adjacent"
+      ],
+      "answer": 0,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Negative angles Spotlight — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: 1+tan²(θ) equals",
+      "options": [
+        "csc²(θ)",
+        "1",
+        "cos²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: 1+cot²(θ) equals",
+      "options": [
+        "1",
+        "sec²(θ)",
+        "csc²(θ)",
+        "sin²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: sin(−θ) equals",
+      "options": [
+        "cos(θ)",
+        "−cos(θ)",
+        "sin(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "Quick check: cos(−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cosine is even."
+    },
+    {
+      "q": "Quick check: tan(θ) equals",
+      "options": [
+        "cos(θ)/sin(θ)",
+        "1/cos(θ)",
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Quotient identity."
+    }
+  ]
+}

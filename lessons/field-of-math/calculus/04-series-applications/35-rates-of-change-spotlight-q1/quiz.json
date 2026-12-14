@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "Second derivative can indicate",
+      "options": [
+        "median",
+        "color",
+        "concavity",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "always positive",
+        "0 or undefined",
+        "never zero"
+      ],
+      "answer": 2,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "A sequence is an",
+      "options": [
+        "single number",
+        "unordered set",
+        "equation only",
+        "ordered list of numbers"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "difference",
+        "sum",
+        "product"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Geometric sequence has constant",
+      "options": [
+        "slope",
+        "ratio",
+        "difference",
+        "sum"
+      ],
+      "answer": 1,
+      "explain": "Multiply by same factor."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Proof by contradiction Milestone — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: An axiom is",
+      "options": [
+        "accepted without proof",
+        "proven false",
+        "a counterexample",
+        "a theorem"
+      ],
+      "answer": 0,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Practice: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "a subset of B",
+        "disjoint from B",
+        "empty",
+        "equal to B"
+      ],
+      "answer": 0,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Practice: P∧Q is true when",
+      "options": [
+        "P is false",
+        "Q is false",
+        "both P and Q are true",
+        "either is true"
+      ],
+      "answer": 2,
+      "explain": "AND."
+    },
+    {
+      "q": "Practice: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "one is true",
+        "both are false",
+        "both true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Practice: Negation of 'all cats sleep' is",
+      "options": [
+        "some cats sleep",
+        "all cats wake",
+        "no cats sleep",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    }
+  ]
+}

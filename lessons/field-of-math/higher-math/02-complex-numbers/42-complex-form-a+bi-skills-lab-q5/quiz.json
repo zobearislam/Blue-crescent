@@ -1,0 +1,60 @@
+{
+  "title": "Complex form a+bi Skills lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Pure imaginary number example",
+      "options": [
+        "5+i? no 5i",
+        "5",
+        "5i",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "No real part."
+    },
+    {
+      "q": "Review: i is defined as",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "√(-1)"
+      ],
+      "answer": 3,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "Review: i² equals",
+      "options": [
+        "1",
+        "0",
+        "i",
+        "-1"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: (2+3i)+(1+4i)",
+      "options": [
+        "3+12i",
+        "2+7i",
+        "3+7i",
+        "4+6i"
+      ],
+      "answer": 2,
+      "explain": "Add parts."
+    },
+    {
+      "q": "Review: (5+2i)-(3+i)",
+      "options": [
+        "2-i",
+        "2+3i",
+        "8+3i",
+        "2+i"
+      ],
+      "answer": 3,
+      "explain": "Subtract."
+    }
+  ]
+}

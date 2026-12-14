@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Checkpoint — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "zero",
+        "max",
+        "expected value"
+      ],
+      "answer": 3,
+      "explain": "Converge."
+    },
+    {
+      "q": "Quick check: Central limit: sample means become",
+      "options": [
+        "binary",
+        "approximately normal",
+        "uniform only",
+        "skewed more"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Quick check: Variance is",
+      "options": [
+        "average squared deviation",
+        "median",
+        "mean",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Quick check: Total probability in distribution",
+      "options": [
+        "n",
+        "1",
+        "100",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "3.5",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "3.5."
+    }
+  ]
+}

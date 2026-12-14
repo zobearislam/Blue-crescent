@@ -1,0 +1,60 @@
+{
+  "title": "Sets & elements Practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A ∩ B contains elements in",
+      "options": [
+        "both A and B",
+        "A only",
+        "neither",
+        "A or B"
+      ],
+      "answer": 0,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Review: Empty set symbol",
+      "options": [
+        "E",
+        "{0}",
+        "∅",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Empty."
+    },
+    {
+      "q": "Review: Subset A ⊆ B means",
+      "options": [
+        "A equals B only",
+        "no elements",
+        "A is bigger",
+        "every element of A is in B"
+      ],
+      "answer": 3,
+      "explain": "Subset."
+    },
+    {
+      "q": "Review: Proof by contradiction assumes",
+      "options": [
+        "statement is false",
+        "proof done",
+        "statement is true",
+        "nothing"
+      ],
+      "answer": 0,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Review: A counterexample can",
+      "options": [
+        "disprove a universal claim",
+        "define it",
+        "ignore it",
+        "prove it"
+      ],
+      "answer": 0,
+      "explain": "One example breaks it."
+    }
+  ]
+}

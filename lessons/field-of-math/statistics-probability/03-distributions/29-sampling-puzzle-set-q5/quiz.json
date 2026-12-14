@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Puzzle set — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Random variable maps outcomes to",
+      "options": [
+        "numbers",
+        "colors",
+        "graphs",
+        "letters only"
+      ],
+      "answer": 0,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Review: Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "expected value",
+        "zero",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    },
+    {
+      "q": "Review: Central limit: sample means become",
+      "options": [
+        "skewed more",
+        "approximately normal",
+        "uniform only",
+        "binary"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Review: Variance is",
+      "options": [
+        "mean",
+        "mode",
+        "median",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Review: Total probability in distribution",
+      "options": [
+        "1",
+        "0",
+        "n",
+        "100"
+      ],
+      "answer": 0,
+      "explain": "Sums to 1."
+    }
+  ]
+}

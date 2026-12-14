@@ -1,0 +1,60 @@
+{
+  "title": "Proof by contradiction Level up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: |{1,2,3}| equals",
+      "options": [
+        "0",
+        "3",
+        "6",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Cardinality."
+    },
+    {
+      "q": "Review: {1,2} ∪ {2,3}",
+      "options": [
+        "{2}",
+        "{}",
+        "{1,3}",
+        "{1,2,3}"
+      ],
+      "answer": 3,
+      "explain": "Union."
+    },
+    {
+      "q": "Review: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,4}",
+        "{1,2,3,4}",
+        "{2,3}",
+        "∅"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Review: A tautology is",
+      "options": [
+        "always true",
+        "unknown",
+        "sometimes true",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "Always true."
+    },
+    {
+      "q": "Review: An axiom is",
+      "options": [
+        "accepted without proof",
+        "a theorem",
+        "proven false",
+        "a counterexample"
+      ],
+      "answer": 0,
+      "explain": "Starting assumption."
+    }
+  ]
+}

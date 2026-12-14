@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro Extra practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Dot product (1,2)·(3,4) is",
+      "options": [
+        "11",
+        "10",
+        "14",
+        "7"
+      ],
+      "answer": 0,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Review: Perpendicular vectors have dot product",
+      "options": [
+        "2",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Review: A 2x3 matrix has",
+      "options": [
+        "2 rows, 3 columns",
+        "6 rows",
+        "3 rows, 2 cols",
+        "5 rows"
+      ],
+      "answer": 0,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Review: Identity matrix behaves like",
+      "options": [
+        "additive 0",
+        "multiplicative 1",
+        "a vector",
+        "zero matrix"
+      ],
+      "answer": 1,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Review: Matrices must match in size for",
+      "options": [
+        "addition",
+        "none",
+        "determinant of any",
+        "any multiplication"
+      ],
+      "answer": 0,
+      "explain": "Same dimensions."
+    }
+  ]
+}

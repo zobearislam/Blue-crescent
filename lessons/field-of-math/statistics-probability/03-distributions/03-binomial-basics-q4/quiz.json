@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: z=0 means value is",
+      "options": [
+        "above",
+        "below",
+        "at the mean",
+        "missing"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    },
+    {
+      "q": "Try this: 68% within",
+      "options": [
+        "3 SD",
+        "2 SD",
+        "1 SD",
+        "0 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: 95% within",
+      "options": [
+        "4 SD",
+        "2 SD",
+        "3 SD",
+        "1 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: 99.7% within",
+      "options": [
+        "1 SD",
+        "2 SD",
+        "4 SD",
+        "3 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: Binomial has",
+      "options": [
+        "one outcome only",
+        "infinite trials",
+        "no trials",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    }
+  ]
+}

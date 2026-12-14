@@ -1,0 +1,60 @@
+{
+  "title": "Expected value Puzzle set — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Two coin flips outcomes count",
+      "options": [
+        "4",
+        "3",
+        "8",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Review: Permutation cares about",
+      "options": [
+        "order",
+        "color only",
+        "no order",
+        "shape only"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Review: Combination cares about",
+      "options": [
+        "order",
+        "selection not order",
+        "speed",
+        "size only"
+      ],
+      "answer": 1,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Review: Expected value is",
+      "options": [
+        "long-run average",
+        "min",
+        "mode",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Review: Probability range",
+      "options": [
+        "0 to 100 only",
+        "0 to 1",
+        "-1 to 1",
+        "1 to 10"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    }
+  ]
+}

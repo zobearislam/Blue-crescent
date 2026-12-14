@@ -1,0 +1,60 @@
+{
+  "title": "Cosine graph Common mistakes — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: arctan(1) is",
+      "options": [
+        "π/4",
+        "π",
+        "π/2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Review: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=1",
+        "y=2",
+        "y=0",
+        "y=3"
+      ],
+      "answer": 1,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Review: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "left by π/2",
+        "right by π/2",
+        "down by π/2",
+        "up by π/2"
+      ],
+      "answer": 1,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Review: sin(x)=2 has how many real solutions?",
+      "options": [
+        "One",
+        "Infinite",
+        "None",
+        "Two"
+      ],
+      "answer": 2,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Review: Convert 180° to radians",
+      "options": [
+        "2π",
+        "360",
+        "π/2",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "180°=π."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Factoring Number sense — Quiz 1",
+  "questions": [
+    {
+      "q": "Arithmetic series sum formula uses",
+      "options": [
+        "n!",
+        "n(a1+an)/2",
+        "a*r^n",
+        "a1-an"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Factor x²+5x+6",
+      "options": [
+        "(x-2)(x-3)",
+        "(x+1)(x+6)",
+        "(x+2)(x+3)",
+        "(x+5)(x+1)"
+      ],
+      "answer": 2,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Expand (x+1)²",
+      "options": [
+        "x²+2x+1",
+        "x²+x+1",
+        "2x+2",
+        "x²+1"
+      ],
+      "answer": 0,
+      "explain": "Square."
+    },
+    {
+      "q": "A monomial has",
+      "options": [
+        "0 terms",
+        "3 terms",
+        "1 term",
+        "2 terms"
+      ],
+      "answer": 2,
+      "explain": "One."
+    },
+    {
+      "q": "If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "2 and -2",
+        "4 and -4",
+        "0 and 4"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    }
+  ]
+}

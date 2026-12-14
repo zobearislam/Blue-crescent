@@ -1,0 +1,60 @@
+{
+  "title": "Independent events — Quiz 1",
+  "questions": [
+    {
+      "q": "With replacement keeps",
+      "options": [
+        "pool smaller",
+        "pool larger",
+        "pool the same",
+        "no pool"
+      ],
+      "answer": 2,
+      "explain": "Item returned."
+    },
+    {
+      "q": "A fair die expected value",
+      "options": [
+        "3.5",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Complement of heads on a coin",
+      "options": [
+        "none",
+        "heads",
+        "tails",
+        "edge"
+      ],
+      "answer": 2,
+      "explain": "Not heads."
+    },
+    {
+      "q": "How many outcomes for one die roll?",
+      "options": [
+        "3",
+        "6",
+        "1",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "Six faces."
+    },
+    {
+      "q": "If P(A)=1, A is",
+      "options": [
+        "impossible",
+        "random",
+        "unlikely",
+        "certain"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    }
+  ]
+}

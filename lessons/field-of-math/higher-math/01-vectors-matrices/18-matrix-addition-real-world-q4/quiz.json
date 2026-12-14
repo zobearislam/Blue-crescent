@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Real-world — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Matrices must match in size for",
+      "options": [
+        "determinant of any",
+        "none",
+        "addition",
+        "any multiplication"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Try this: det([[1,0],[0,1]]) is",
+      "options": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: A unit vector has magnitude",
+      "options": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Try this: Zero vector magnitude is",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "No length."
+    },
+    {
+      "q": "Try this: Transpose swaps",
+      "options": [
+        "determinant only",
+        "values randomly",
+        "rows and columns",
+        "signs"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    }
+  ]
+}

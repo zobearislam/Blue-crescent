@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Level up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Perpendicular vectors have dot product",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Practice: A 2x3 matrix has",
+      "options": [
+        "6 rows",
+        "3 rows, 2 cols",
+        "2 rows, 3 columns",
+        "5 rows"
+      ],
+      "answer": 2,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Practice: Identity matrix behaves like",
+      "options": [
+        "zero matrix",
+        "additive 0",
+        "multiplicative 1",
+        "a vector"
+      ],
+      "answer": 2,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Practice: Matrices must match in size for",
+      "options": [
+        "none",
+        "addition",
+        "determinant of any",
+        "any multiplication"
+      ],
+      "answer": 1,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Practice: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    }
+  ]
+}

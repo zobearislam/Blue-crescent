@@ -1,0 +1,60 @@
+{
+  "title": "Limits by substitution Quick check — Quiz 1",
+  "questions": [
+    {
+      "q": "Vertical asymptote suggests limit is",
+      "options": [
+        "constant",
+        "infinite/non-existent",
+        "zero",
+        "one"
+      ],
+      "answer": 1,
+      "explain": "Blows up."
+    },
+    {
+      "q": "lim(x→5)(2x) equals",
+      "options": [
+        "2",
+        "7",
+        "5",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "2",
+        "∞",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Squeeze theorem uses",
+      "options": [
+        "two bounding functions",
+        "integrals",
+        "matrices",
+        "derivatives"
+      ],
+      "answer": 0,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "zero",
+        "their sum",
+        "a",
+        "does not exist"
+      ],
+      "answer": 3,
+      "explain": "No two-sided limit."
+    }
+  ]
+}

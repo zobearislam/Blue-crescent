@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity Deep dive — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "undefined",
+        "4",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "A limit exists if left and right limits are",
+      "options": [
+        "equal",
+        "different",
+        "infinite",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "Must match."
+    },
+    {
+      "q": "Continuity at a requires limit equals",
+      "options": [
+        "0",
+        "1",
+        "f(a)",
+        "f'(a)"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    },
+    {
+      "q": "lim(x→0) x² equals",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "0."
+    },
+    {
+      "q": "lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Approaches 3."
+    }
+  ]
+}

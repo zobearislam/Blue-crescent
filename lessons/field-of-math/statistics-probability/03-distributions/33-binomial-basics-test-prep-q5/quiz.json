@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics Test prep — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "1",
+        "0",
+        "greater than 1",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "negative",
+        "1",
+        "0",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Review: A distribution can be",
+      "options": [
+        "never graphed",
+        "only normal",
+        "skewed",
+        "only uniform"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Review: Z-score formula uses",
+      "options": [
+        "x/2",
+        "(x-mean)/SD",
+        "mean*SD",
+        "x+mean"
+      ],
+      "answer": 1,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Review: Normal distribution shape",
+      "options": [
+        "U-shape only",
+        "bell curve",
+        "line",
+        "square"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A tautology is",
+      "options": [
+        "sometimes true",
+        "unknown",
+        "always true",
+        "always false"
+      ],
+      "answer": 2,
+      "explain": "Always true."
+    },
+    {
+      "q": "Quick check: An axiom is",
+      "options": [
+        "a theorem",
+        "a counterexample",
+        "accepted without proof",
+        "proven false"
+      ],
+      "answer": 2,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Quick check: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "a subset of B",
+        "equal to B",
+        "disjoint from B",
+        "empty"
+      ],
+      "answer": 0,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Quick check: P∧Q is true when",
+      "options": [
+        "Q is false",
+        "P is false",
+        "either is true",
+        "both P and Q are true"
+      ],
+      "answer": 3,
+      "explain": "AND."
+    },
+    {
+      "q": "Quick check: P∨Q (inclusive) is false when",
+      "options": [
+        "both are false",
+        "P true",
+        "both true",
+        "one is true"
+      ],
+      "answer": 0,
+      "explain": "OR."
+    }
+  ]
+}

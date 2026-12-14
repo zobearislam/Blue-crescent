@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Build fluency — Quiz 1",
+  "questions": [
+    {
+      "q": "Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(g(x))*g'(x)",
+        "f'(x)g'(x)",
+        "f'+g'",
+        "f(g(x))"
+      ],
+      "answer": 0,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "d/dx(4x³) is",
+      "options": [
+        "12x²",
+        "12x³",
+        "4x²",
+        "7x²"
+      ],
+      "answer": 0,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "d/dx(√x) is",
+      "options": [
+        "√x",
+        "1/x",
+        "1/(2√x)",
+        "2√x"
+      ],
+      "answer": 2,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "position only",
+        "distance only",
+        "time only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "d/dx(x^5) is",
+      "options": [
+        "5x^4",
+        "5x^5",
+        "x^4",
+        "4x^5"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    }
+  ]
+}

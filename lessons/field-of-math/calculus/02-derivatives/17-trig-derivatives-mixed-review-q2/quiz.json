@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives Mixed review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(g(x))*g'(x)",
+        "f'+g'",
+        "f(g(x))",
+        "f'(x)g'(x)"
+      ],
+      "answer": 0,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Quick check: d/dx(4x³) is",
+      "options": [
+        "12x²",
+        "7x²",
+        "4x²",
+        "12x³"
+      ],
+      "answer": 0,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Quick check: d/dx(√x) is",
+      "options": [
+        "1/x",
+        "1/(2√x)",
+        "2√x",
+        "√x"
+      ],
+      "answer": 1,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Quick check: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "distance only",
+        "time only",
+        "position only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Quick check: d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "5x^4",
+        "x^4",
+        "4x^5"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

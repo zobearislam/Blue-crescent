@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Real-world — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Variance is",
+      "options": [
+        "mode",
+        "average squared deviation",
+        "mean",
+        "median"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Review: Total probability in distribution",
+      "options": [
+        "100",
+        "0",
+        "n",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "3.5."
+    },
+    {
+      "q": "Review: Higher SD means",
+      "options": [
+        "more spread",
+        "less spread",
+        "no data",
+        "same spread"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Review: Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "continuous",
+        "none",
+        "any number only"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    }
+  ]
+}

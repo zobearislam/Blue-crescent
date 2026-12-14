@@ -1,0 +1,60 @@
+{
+  "title": "What is a limit? Basics plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: lim(x→∞) 1/x equals",
+      "options": [
+        "-1",
+        "∞",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Quick check: lim(x→1)(x²+x) equals",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Quick check: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "undefined",
+        "2",
+        "0",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Quick check: A limit exists if left and right limits are",
+      "options": [
+        "infinite",
+        "zero",
+        "different",
+        "equal"
+      ],
+      "answer": 3,
+      "explain": "Must match."
+    },
+    {
+      "q": "Quick check: Continuity at a requires limit equals",
+      "options": [
+        "0",
+        "f'(a)",
+        "f(a)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Tangent graph Speed round — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Convert 180° to radians",
+      "options": [
+        "π/2",
+        "2π",
+        "360",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Try this: Convert π/6 to degrees",
+      "options": [
+        "90°",
+        "60°",
+        "45°",
+        "30°"
+      ],
+      "answer": 3,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Try this: Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "180°",
+        "60°",
+        "45°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Try this: The period of sin(x) is",
+      "options": [
+        "π",
+        "4π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Try this: The period of cos(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "π",
+        "4π"
+      ],
+      "answer": 0,
+      "explain": "Cosine repeats every 2π."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change Spotlight — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Next in 3,6,12,24,... is",
+      "options": [
+        "27",
+        "36",
+        "48",
+        "30"
+      ],
+      "answer": 2,
+      "explain": "x2."
+    },
+    {
+      "q": "Practice: A series is the",
+      "options": [
+        "list of terms",
+        "sum of terms",
+        "product of terms",
+        "difference of terms"
+      ],
+      "answer": 1,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Practice: Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "8",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "Practice: Geometric series converges when |r|",
+      "options": [
+        "< 1",
+        "> 1",
+        "= 1",
+        "= 2"
+      ],
+      "answer": 0,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Practice: Derivative gives velocity when position depends on",
+      "options": [
+        "time",
+        "volume",
+        "color",
+        "mass"
+      ],
+      "answer": 0,
+      "explain": "Rate of change."
+    }
+  ]
+}

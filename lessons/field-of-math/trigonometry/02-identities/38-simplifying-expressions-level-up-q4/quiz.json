@@ -1,0 +1,60 @@
+{
+  "title": "Simplifying expressions Level up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: sin(90°−θ) equals",
+      "options": [
+        "−cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Try this: cos(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "−sin(θ)",
+        "cos(θ)",
+        "cot(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Try this: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "1/5",
+        "5/3",
+        "3/4",
+        "4/5"
+      ],
+      "answer": 3,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Try this: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "12/13",
+        "13/12",
+        "5/12",
+        "1/13"
+      ],
+      "answer": 0,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "Try this: sec(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "cos(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    }
+  ]
+}

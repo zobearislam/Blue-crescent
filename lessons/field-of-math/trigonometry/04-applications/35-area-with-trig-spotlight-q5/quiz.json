@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Spotlight — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: On the unit circle, x-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "θ"
+      ],
+      "answer": 0,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Review: On the unit circle, y-coordinate is",
+      "options": [
+        "1",
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Review: A unit circle has radius",
+      "options": [
+        "π",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Review: Convert 360° to radians",
+      "options": [
+        "2π",
+        "4π",
+        "π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Review: sin(30°) is used to find opposite when you know",
+      "options": [
+        "area only",
+        "adjacent only",
+        "hypotenuse",
+        "perimeter"
+      ],
+      "answer": 2,
+      "explain": "sin = opp/hyp."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Dependent events Daily drill — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: How many outcomes for one die roll?",
+      "options": [
+        "3",
+        "1",
+        "12",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Practice: If P(A)=1, A is",
+      "options": [
+        "random",
+        "certain",
+        "unlikely",
+        "impossible"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Practice: If P(A)=0, A is",
+      "options": [
+        "likely",
+        "impossible",
+        "even",
+        "certain"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Practice: Probability of a certain event",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Practice: Probability of impossible event",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Impossible."
+    }
+  ]
+}

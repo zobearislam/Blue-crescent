@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Brain stretch — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Regression line is used to",
+      "options": [
+        "predict/model",
+        "prove causation alone",
+        "count bins",
+        "hide data"
+      ],
+      "answer": 0,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Try this: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "too random",
+        "perfect",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Try this: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "causation",
+        "nothing",
+        "correlation only"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Try this: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "math error",
+        "range only",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Try this: Larger sample gives usually",
+      "options": [
+        "no effect",
+        "larger margin",
+        "smaller margin of error",
+        "more bias"
+      ],
+      "answer": 2,
+      "explain": "More precision."
+    }
+  ]
+}

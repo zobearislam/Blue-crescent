@@ -1,0 +1,60 @@
+{
+  "title": "Permutations Mixed review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If P(A)=1, A is",
+      "options": [
+        "unlikely",
+        "certain",
+        "impossible",
+        "random"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Practice: If P(A)=0, A is",
+      "options": [
+        "certain",
+        "impossible",
+        "likely",
+        "even"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Practice: Probability of a certain event",
+      "options": [
+        "0.5",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Practice: Probability of impossible event",
+      "options": [
+        "0.5",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Practice: Fair coin P(heads)",
+      "options": [
+        "1",
+        "0",
+        "1/4",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "Half."
+    }
+  ]
+}

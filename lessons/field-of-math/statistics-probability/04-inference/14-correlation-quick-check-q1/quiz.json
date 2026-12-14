@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Quick check — Quiz 1",
+  "questions": [
+    {
+      "q": "Random sampling reduces",
+      "options": [
+        "truth",
+        "size",
+        "bias",
+        "data"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "any relationship at all",
+        "variables",
+        "data"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "fail to reject",
+        "prove H0",
+        "no test"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Type I error is",
+      "options": [
+        "typo",
+        "rejecting a true H0",
+        "bias",
+        "keeping false H0"
+      ],
+      "answer": 1,
+      "explain": "False positive."
+    },
+    {
+      "q": "Type II error is",
+      "options": [
+        "rejecting true H0",
+        "a bias fix",
+        "a typo",
+        "failing to reject a false H0"
+      ],
+      "answer": 3,
+      "explain": "False negative."
+    }
+  ]
+}

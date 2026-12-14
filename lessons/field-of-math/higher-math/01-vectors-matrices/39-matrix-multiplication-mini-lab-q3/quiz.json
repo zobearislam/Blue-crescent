@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Mini lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Transpose swaps",
+      "options": [
+        "determinant only",
+        "rows and columns",
+        "values randomly",
+        "signs"
+      ],
+      "answer": 1,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Practice: Matrix multiplication is usually",
+      "options": [
+        "not commutative",
+        "impossible",
+        "undefined",
+        "commutative"
+      ],
+      "answer": 0,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Practice: (5,0) points along",
+      "options": [
+        "positive x-axis",
+        "origin",
+        "negative x-axis",
+        "y-axis"
+      ],
+      "answer": 0,
+      "explain": "X component only."
+    },
+    {
+      "q": "Practice: A 3x3 matrix is",
+      "options": [
+        "square",
+        "rectangular only",
+        "a vector",
+        "scalar"
+      ],
+      "answer": 0,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Practice: det([[2,0],[0,3]]) is",
+      "options": [
+        "0",
+        "1",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "2*3-0."
+    }
+  ]
+}

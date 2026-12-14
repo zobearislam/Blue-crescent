@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Mini lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "time only",
+        "distance only",
+        "position only",
+        "velocity"
+      ],
+      "answer": 3,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Review: d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "5x^4",
+        "4x^5",
+        "x^4"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x² is",
+      "options": [
+        "2x",
+        "x²",
+        "2",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x³ is",
+      "options": [
+        "3x",
+        "3x²",
+        "6x",
+        "x²"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of constant c is",
+      "options": [
+        "c",
+        "x",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    }
+  ]
+}

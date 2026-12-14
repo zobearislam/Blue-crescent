@@ -1,0 +1,60 @@
+{
+  "title": "Modeling waves Level up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab cos(C)",
+        "a+b+c",
+        "ab sin(C)",
+        "(1/2)ab sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Practice: An angle of elevation is measured",
+      "options": [
+        "from vertical",
+        "downward from horizontal",
+        "inside the triangle only",
+        "upward from horizontal"
+      ],
+      "answer": 3,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Practice: An angle of depression is measured",
+      "options": [
+        "from vertical only",
+        "at the ground only",
+        "downward from horizontal",
+        "upward from horizontal"
+      ],
+      "answer": 2,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Practice: Bearing 090° points",
+      "options": [
+        "South",
+        "East",
+        "North",
+        "West"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: Bearing 180° points",
+      "options": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    }
+  ]
+}

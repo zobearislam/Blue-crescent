@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces — Quiz 1",
+  "questions": [
+    {
+      "q": "P(not A) when P(A)=0.3",
+      "options": [
+        "0",
+        "1.3",
+        "0.3",
+        "0.7"
+      ],
+      "answer": 3,
+      "explain": "Complement."
+    },
+    {
+      "q": "Two coin flips outcomes count",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "8"
+      ],
+      "answer": 0,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Permutation cares about",
+      "options": [
+        "no order",
+        "order",
+        "shape only",
+        "color only"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Combination cares about",
+      "options": [
+        "selection not order",
+        "order",
+        "size only",
+        "speed"
+      ],
+      "answer": 0,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Expected value is",
+      "options": [
+        "long-run average",
+        "min",
+        "max",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    }
+  ]
+}

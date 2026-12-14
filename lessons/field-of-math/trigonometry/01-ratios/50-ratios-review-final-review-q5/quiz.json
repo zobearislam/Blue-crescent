@@ -1,0 +1,60 @@
+{
+  "title": "Ratios review Final review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: The hypotenuse is the side",
+      "options": [
+        "any side",
+        "shortest side",
+        "adjacent to the right angle",
+        "opposite the right angle"
+      ],
+      "answer": 3,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Review: csc(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "sec(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Review: sec(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "cot(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Review: cot(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Review: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/5",
+        "13/12",
+        "5/13",
+        "12/13"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal of 5/13."
+    }
+  ]
+}

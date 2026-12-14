@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: On the unit circle, y-coordinate is",
+      "options": [
+        "1",
+        "sin(θ)",
+        "tan(θ)",
+        "cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Quick check: A unit circle has radius",
+      "options": [
+        "2",
+        "0",
+        "π",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Quick check: Convert 360° to radians",
+      "options": [
+        "2π",
+        "4π",
+        "π/2",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Quick check: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "hypotenuse",
+        "perimeter",
+        "area only"
+      ],
+      "answer": 1,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Quick check: cos(60°) equals",
+      "options": [
+        "0",
+        "1",
+        "√3/2",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "Standard value."
+    }
+  ]
+}

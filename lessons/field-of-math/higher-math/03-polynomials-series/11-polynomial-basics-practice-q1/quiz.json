@@ -1,0 +1,60 @@
+{
+  "title": "Polynomial basics Practice — Quiz 1",
+  "questions": [
+    {
+      "q": "A degree 3 polynomial has at most",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "3 roots"
+      ],
+      "answer": 3,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "If (x-2) is a factor, f(2) is",
+      "options": [
+        "0",
+        "-2",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "0! equals",
+      "options": [
+        "undefined",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Convention."
+    },
+    {
+      "q": "Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "1",
+        "2",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Arithmetic series sum formula uses",
+      "options": [
+        "a1-an",
+        "n(a1+an)/2",
+        "a*r^n",
+        "n!"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    }
+  ]
+}

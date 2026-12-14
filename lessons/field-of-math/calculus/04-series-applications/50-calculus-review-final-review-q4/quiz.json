@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review Final review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If velocity is positive, position is",
+      "options": [
+        "decreasing",
+        "increasing",
+        "constant",
+        "negative"
+      ],
+      "answer": 1,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Try this: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "integral",
+        "matrix",
+        "derivative"
+      ],
+      "answer": 1,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Try this: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "∞",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Try this: Common difference of 5,8,11,14 is",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "+3."
+    },
+    {
+      "q": "Try this: Common ratio of 2,6,18,54 is",
+      "options": [
+        "4",
+        "6",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "x3."
+    }
+  ]
+}

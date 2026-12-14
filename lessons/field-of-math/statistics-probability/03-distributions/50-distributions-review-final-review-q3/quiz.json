@@ -1,0 +1,60 @@
+{
+  "title": "Distributions review Final review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "expected value",
+        "zero",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    },
+    {
+      "q": "Practice: Central limit: sample means become",
+      "options": [
+        "skewed more",
+        "binary",
+        "uniform only",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Practice: Variance is",
+      "options": [
+        "mean",
+        "median",
+        "mode",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Practice: Total probability in distribution",
+      "options": [
+        "100",
+        "n",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Practice: A fair die expected value",
+      "options": [
+        "3.5",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "3.5."
+    }
+  ]
+}

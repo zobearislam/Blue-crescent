@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling — Quiz 1",
+  "questions": [
+    {
+      "q": "Type II error is",
+      "options": [
+        "failing to reject a false H0",
+        "a typo",
+        "a bias fix",
+        "rejecting true H0"
+      ],
+      "answer": 0,
+      "explain": "False negative."
+    },
+    {
+      "q": "A survey collects",
+      "options": [
+        "only lab measurements",
+        "no data",
+        "proofs",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Blind study reduces",
+      "options": [
+        "truth",
+        "sample size",
+        "placebo/observer bias",
+        "math"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two tests",
+        "two samples",
+        "two means"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "A confounding variable",
+      "options": [
+        "is irrelevant",
+        "is the answer",
+        "is controlled always",
+        "affects both variables"
+      ],
+      "answer": 3,
+      "explain": "Confuses cause."
+    }
+  ]
+}

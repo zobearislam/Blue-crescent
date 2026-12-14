@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Brain stretch — Quiz 1",
+  "questions": [
+    {
+      "q": "y=sin(x−π/2) shifts the graph",
+      "options": [
+        "down by π/2",
+        "up by π/2",
+        "right by π/2",
+        "left by π/2"
+      ],
+      "answer": 2,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "sin(x)=2 has how many real solutions?",
+      "options": [
+        "Infinite",
+        "One",
+        "None",
+        "Two"
+      ],
+      "answer": 2,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Convert 180° to radians",
+      "options": [
+        "360",
+        "π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Convert π/6 to degrees",
+      "options": [
+        "45°",
+        "60°",
+        "30°",
+        "90°"
+      ],
+      "answer": 2,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "45°",
+        "180°",
+        "60°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    }
+  ]
+}

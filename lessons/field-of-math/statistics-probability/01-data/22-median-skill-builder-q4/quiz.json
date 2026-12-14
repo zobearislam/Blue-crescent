@@ -1,0 +1,60 @@
+{
+  "title": "Median Skill builder — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A sample is",
+      "options": [
+        "an error",
+        "a graph",
+        "a subset of a population",
+        "the whole population"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Try this: Population is",
+      "options": [
+        "a sample",
+        "the whole group of interest",
+        "a statistic",
+        "a chart"
+      ],
+      "answer": 1,
+      "explain": "Full group."
+    },
+    {
+      "q": "Try this: A bar chart is good for",
+      "options": [
+        "categorical data",
+        "derivatives",
+        "proofs",
+        "continuous only"
+      ],
+      "answer": 0,
+      "explain": "Categories."
+    },
+    {
+      "q": "Try this: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "0",
+        "10",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Same values."
+    },
+    {
+      "q": "Try this: Mean of 2,4,6 is",
+      "options": [
+        "12",
+        "3",
+        "6",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Average."
+    }
+  ]
+}

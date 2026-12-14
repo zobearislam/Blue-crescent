@@ -1,0 +1,60 @@
+{
+  "title": "P-values Test prep — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Margin of error shows",
+      "options": [
+        "range only",
+        "estimate uncertainty",
+        "mean",
+        "math error"
+      ],
+      "answer": 1,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Quick check: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "smaller margin of error",
+        "no effect",
+        "larger margin"
+      ],
+      "answer": 1,
+      "explain": "More precision."
+    },
+    {
+      "q": "Quick check: Statistical significance isn't always",
+      "options": [
+        "computed",
+        "practical importance",
+        "a number",
+        "reported"
+      ],
+      "answer": 1,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Quick check: Control group is for",
+      "options": [
+        "comparison",
+        "nothing",
+        "bias",
+        "error"
+      ],
+      "answer": 0,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Quick check: Random sampling reduces",
+      "options": [
+        "truth",
+        "size",
+        "data",
+        "bias"
+      ],
+      "answer": 3,
+      "explain": "Fairer."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Logic review Wrap-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Proof by contradiction assumes",
+      "options": [
+        "statement is true",
+        "nothing",
+        "proof done",
+        "statement is false"
+      ],
+      "answer": 3,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Review: A counterexample can",
+      "options": [
+        "ignore it",
+        "prove it",
+        "define it",
+        "disprove a universal claim"
+      ],
+      "answer": 3,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Review: Contrapositive of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "Q→P",
+        "P∧Q"
+      ],
+      "answer": 0,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Review: Converse of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "Q→P",
+        "P→Q",
+        "¬P→¬Q"
+      ],
+      "answer": 1,
+      "explain": "Swap."
+    },
+    {
+      "q": "Review: A theorem is",
+      "options": [
+        "a proven statement",
+        "a counterexample",
+        "an axiom only",
+        "a guess"
+      ],
+      "answer": 0,
+      "explain": "Proved."
+    }
+  ]
+}

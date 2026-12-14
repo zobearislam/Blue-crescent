@@ -1,0 +1,60 @@
+{
+  "title": "Constant & sum rules Step by step — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(√x) is",
+      "options": [
+        "2√x",
+        "1/x",
+        "1/(2√x)",
+        "√x"
+      ],
+      "answer": 2,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Quick check: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "position only",
+        "distance only",
+        "time only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Quick check: d/dx(x^5) is",
+      "options": [
+        "x^4",
+        "5x^5",
+        "4x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x² is",
+      "options": [
+        "2",
+        "2x",
+        "x²",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x³ is",
+      "options": [
+        "x²",
+        "3x",
+        "3x²",
+        "6x"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Daily drill — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "0.5",
+        "1",
+        "negative",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Practice: A distribution can be",
+      "options": [
+        "skewed",
+        "only normal",
+        "only uniform",
+        "never graphed"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Practice: Z-score formula uses",
+      "options": [
+        "(x-mean)/SD",
+        "x/2",
+        "mean*SD",
+        "x+mean"
+      ],
+      "answer": 0,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Practice: Normal distribution shape",
+      "options": [
+        "U-shape only",
+        "line",
+        "bell curve",
+        "square"
+      ],
+      "answer": 2,
+      "explain": "Bell."
+    },
+    {
+      "q": "Practice: In normal distribution mean=median=",
+      "options": [
+        "mode",
+        "range",
+        "0 always",
+        "1 always"
+      ],
+      "answer": 0,
+      "explain": "Center."
+    }
+  ]
+}

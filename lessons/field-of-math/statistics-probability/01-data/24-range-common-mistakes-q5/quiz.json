@@ -1,0 +1,60 @@
+{
+  "title": "Range Common mistakes — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a pie",
+        "one value",
+        "a definition"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Review: Larger SD means data is",
+      "options": [
+        "more spread out",
+        "more uniform",
+        "all same",
+        "smaller"
+      ],
+      "answer": 0,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Review: IQR is",
+      "options": [
+        "Q3-Q1",
+        "max-min",
+        "Q1+Q3",
+        "mean-median"
+      ],
+      "answer": 0,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Review: A sample is",
+      "options": [
+        "a subset of a population",
+        "the whole population",
+        "a graph",
+        "an error"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Review: Population is",
+      "options": [
+        "the whole group of interest",
+        "a sample",
+        "a statistic",
+        "a chart"
+      ],
+      "answer": 0,
+      "explain": "Full group."
+    }
+  ]
+}

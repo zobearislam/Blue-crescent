@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Challenge plus — Quiz 1",
+  "questions": [
+    {
+      "q": "det([[2,0],[0,3]]) is",
+      "options": [
+        "5",
+        "0",
+        "1",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Vector (0,0) is the",
+      "options": [
+        "zero vector",
+        "identity",
+        "unit vector",
+        "basis"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    },
+    {
+      "q": "(-1,2)+(1,-2) equals",
+      "options": [
+        "(1,1)",
+        "(2,4)",
+        "(0,0)",
+        "(-2,4)"
+      ],
+      "answer": 2,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Scalar means a",
+      "options": [
+        "vector",
+        "direction only",
+        "single number",
+        "matrix"
+      ],
+      "answer": 2,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "A vector has",
+      "options": [
+        "magnitude and direction",
+        "only direction",
+        "only magnitude",
+        "neither"
+      ],
+      "answer": 0,
+      "explain": "Both."
+    }
+  ]
+}

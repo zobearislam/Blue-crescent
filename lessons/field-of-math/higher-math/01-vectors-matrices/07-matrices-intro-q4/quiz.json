@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Zero vector magnitude is",
+      "options": [
+        "-1",
+        "undefined",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "No length."
+    },
+    {
+      "q": "Try this: Transpose swaps",
+      "options": [
+        "determinant only",
+        "signs",
+        "rows and columns",
+        "values randomly"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Try this: Matrix multiplication is usually",
+      "options": [
+        "undefined",
+        "commutative",
+        "impossible",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Try this: (5,0) points along",
+      "options": [
+        "origin",
+        "negative x-axis",
+        "positive x-axis",
+        "y-axis"
+      ],
+      "answer": 2,
+      "explain": "X component only."
+    },
+    {
+      "q": "Try this: A 3x3 matrix is",
+      "options": [
+        "a vector",
+        "square",
+        "rectangular only",
+        "scalar"
+      ],
+      "answer": 1,
+      "explain": "Same rows/cols."
+    }
+  ]
+}

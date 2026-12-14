@@ -1,0 +1,60 @@
+{
+  "title": "Independent events — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: How many outcomes for one die roll?",
+      "options": [
+        "12",
+        "6",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Quick check: If P(A)=1, A is",
+      "options": [
+        "certain",
+        "unlikely",
+        "impossible",
+        "random"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "Quick check: If P(A)=0, A is",
+      "options": [
+        "even",
+        "likely",
+        "certain",
+        "impossible"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Quick check: Probability of a certain event",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "Quick check: Probability of impossible event",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    }
+  ]
+}

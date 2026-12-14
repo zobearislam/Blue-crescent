@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Foundations — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "0.5",
+        "1",
+        "0",
+        "greater than 1"
+      ],
+      "answer": 3,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "1",
+        "negative",
+        "0",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Practice: A distribution can be",
+      "options": [
+        "never graphed",
+        "skewed",
+        "only uniform",
+        "only normal"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Practice: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "mean*SD",
+        "x/2",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Practice: Normal distribution shape",
+      "options": [
+        "U-shape only",
+        "square",
+        "bell curve",
+        "line"
+      ],
+      "answer": 2,
+      "explain": "Bell."
+    }
+  ]
+}

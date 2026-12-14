@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Type II error is",
+      "options": [
+        "rejecting true H0",
+        "a typo",
+        "failing to reject a false H0",
+        "a bias fix"
+      ],
+      "answer": 2,
+      "explain": "False negative."
+    },
+    {
+      "q": "Practice: A survey collects",
+      "options": [
+        "proofs",
+        "self-reported data",
+        "only lab measurements",
+        "no data"
+      ],
+      "answer": 1,
+      "explain": "Responses."
+    },
+    {
+      "q": "Practice: Blind study reduces",
+      "options": [
+        "truth",
+        "sample size",
+        "math",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Practice: Double-blind means",
+      "options": [
+        "two means",
+        "two tests",
+        "two samples",
+        "participants and researchers unaware"
+      ],
+      "answer": 3,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Practice: A confounding variable",
+      "options": [
+        "is irrelevant",
+        "is the answer",
+        "affects both variables",
+        "is controlled always"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    }
+  ]
+}

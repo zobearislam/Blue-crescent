@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals Extra practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Integral of 3 dx is",
+      "options": [
+        "0",
+        "3x + C",
+        "3+C",
+        "x+C"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Try this: Integral of x dx is",
+      "options": [
+        "2x+C",
+        "x²/2 + C",
+        "x²+C",
+        "1+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Integral of x² dx is",
+      "options": [
+        "3x²+C",
+        "x³+C",
+        "x³/3 + C",
+        "2x+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: ∫ cos x dx is",
+      "options": [
+        "-sin x+C",
+        "cos x+C",
+        "sin x + C",
+        "tan x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: ∫ sin x dx is",
+      "options": [
+        "-cos x + C",
+        "sin x+C",
+        "-sin x+C",
+        "cos x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    }
+  ]
+}

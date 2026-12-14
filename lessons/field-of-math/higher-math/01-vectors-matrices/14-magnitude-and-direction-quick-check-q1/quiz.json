@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction Quick check — Quiz 1",
+  "questions": [
+    {
+      "q": "Zero vector magnitude is",
+      "options": [
+        "1",
+        "undefined",
+        "-1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No length."
+    },
+    {
+      "q": "Transpose swaps",
+      "options": [
+        "signs",
+        "determinant only",
+        "rows and columns",
+        "values randomly"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Matrix multiplication is usually",
+      "options": [
+        "not commutative",
+        "undefined",
+        "impossible",
+        "commutative"
+      ],
+      "answer": 0,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "(5,0) points along",
+      "options": [
+        "y-axis",
+        "origin",
+        "positive x-axis",
+        "negative x-axis"
+      ],
+      "answer": 2,
+      "explain": "X component only."
+    },
+    {
+      "q": "A 3x3 matrix is",
+      "options": [
+        "a vector",
+        "rectangular only",
+        "square",
+        "scalar"
+      ],
+      "answer": 2,
+      "explain": "Same rows/cols."
+    }
+  ]
+}

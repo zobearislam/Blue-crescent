@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability Speed round — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Expected value is",
+      "options": [
+        "max",
+        "mode",
+        "min",
+        "long-run average"
+      ],
+      "answer": 3,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Quick check: Probability range",
+      "options": [
+        "1 to 10",
+        "0 to 100 only",
+        "-1 to 1",
+        "0 to 1"
+      ],
+      "answer": 3,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Quick check: P(event)=favorable/total when",
+      "options": [
+        "outcomes equally likely",
+        "always even if biased",
+        "only coins",
+        "never"
+      ],
+      "answer": 0,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Quick check: With replacement keeps",
+      "options": [
+        "pool larger",
+        "pool smaller",
+        "pool the same",
+        "no pool"
+      ],
+      "answer": 2,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "3.5",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Average 1-6."
+    }
+  ]
+}

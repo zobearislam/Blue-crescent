@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(e^x) is",
+      "options": [
+        "xe^x",
+        "1",
+        "e",
+        "e^x"
+      ],
+      "answer": 3,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Practice: d/dx(ln x) is",
+      "options": [
+        "ln x",
+        "x",
+        "e^x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Practice: Derivative means",
+      "options": [
+        "average only",
+        "constant value",
+        "total area",
+        "instantaneous rate of change"
+      ],
+      "answer": 3,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Practice: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "2x",
+        "x+3",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Practice: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^(n-1)",
+        "x^n",
+        "n*x^n",
+        "(n-1)x^n"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    }
+  ]
+}

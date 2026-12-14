@@ -1,0 +1,60 @@
+{
+  "title": "Cosine ratios Common mistakes — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If adjacent=4 and hypotenuse=5, cos(θ) is",
+      "options": [
+        "4/3",
+        "3/5",
+        "5/4",
+        "4/5"
+      ],
+      "answer": 3,
+      "explain": "cos = adjacent/hypotenuse."
+    },
+    {
+      "q": "Review: If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "3/4",
+        "5/4",
+        "3/5",
+        "4/3"
+      ],
+      "answer": 0,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "Review: The hypotenuse is the side",
+      "options": [
+        "shortest side",
+        "opposite the right angle",
+        "any side",
+        "adjacent to the right angle"
+      ],
+      "answer": 1,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Review: csc(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "sec(θ)"
+      ],
+      "answer": 2,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Review: sec(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "cot(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "sec=1/cos."
+    }
+  ]
+}

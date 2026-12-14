@@ -1,0 +1,60 @@
+{
+  "title": "Bearings & navigation — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Law of Cosines: c² equals",
+      "options": [
+        "a²+b²−2ab cos(C)",
+        "a²+b²+2ab cos(C)",
+        "2ab sin(C)",
+        "a²+b²"
+      ],
+      "answer": 0,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Try this: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "ab sin(C)",
+        "a+b+c",
+        "(1/2)ab sin(C)",
+        "(1/2)ab cos(C)"
+      ],
+      "answer": 2,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Try this: An angle of elevation is measured",
+      "options": [
+        "upward from horizontal",
+        "downward from horizontal",
+        "from vertical",
+        "inside the triangle only"
+      ],
+      "answer": 0,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Try this: An angle of depression is measured",
+      "options": [
+        "at the ground only",
+        "upward from horizontal",
+        "from vertical only",
+        "downward from horizontal"
+      ],
+      "answer": 3,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Try this: Bearing 090° points",
+      "options": [
+        "West",
+        "North",
+        "South",
+        "East"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    }
+  ]
+}

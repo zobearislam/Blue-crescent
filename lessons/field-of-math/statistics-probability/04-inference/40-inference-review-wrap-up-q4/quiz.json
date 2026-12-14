@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Wrap-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "no data",
+        "H0 true",
+        "bias proof"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Try this: Correlation measures",
+      "options": [
+        "mean",
+        "count",
+        "linear relationship",
+        "causation"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Try this: Regression line is used to",
+      "options": [
+        "count bins",
+        "hide data",
+        "predict/model",
+        "prove causation alone"
+      ],
+      "answer": 2,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Try this: Sampling bias means sample is",
+      "options": [
+        "not representative",
+        "perfect",
+        "too large",
+        "too random"
+      ],
+      "answer": 0,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Try this: Experiment uses control to help show",
+      "options": [
+        "correlation only",
+        "causation",
+        "nothing",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    }
+  ]
+}

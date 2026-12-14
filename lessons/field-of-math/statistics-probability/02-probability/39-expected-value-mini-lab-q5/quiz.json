@@ -1,0 +1,60 @@
+{
+  "title": "Expected value Mini lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If P(A)=1, A is",
+      "options": [
+        "random",
+        "impossible",
+        "unlikely",
+        "certain"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Review: If P(A)=0, A is",
+      "options": [
+        "certain",
+        "impossible",
+        "likely",
+        "even"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Review: Probability of a certain event",
+      "options": [
+        "0.5",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Review: Probability of impossible event",
+      "options": [
+        "0.5",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Review: Fair coin P(heads)",
+      "options": [
+        "1/4",
+        "1",
+        "1/2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Half."
+    }
+  ]
+}

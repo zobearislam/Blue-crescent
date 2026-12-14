@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Matrix multiplication is usually",
+      "options": [
+        "impossible",
+        "undefined",
+        "not commutative",
+        "commutative"
+      ],
+      "answer": 2,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Practice: (5,0) points along",
+      "options": [
+        "origin",
+        "y-axis",
+        "negative x-axis",
+        "positive x-axis"
+      ],
+      "answer": 3,
+      "explain": "X component only."
+    },
+    {
+      "q": "Practice: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "a vector",
+        "scalar",
+        "square"
+      ],
+      "answer": 3,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Practice: det([[2,0],[0,3]]) is",
+      "options": [
+        "0",
+        "6",
+        "5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Practice: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "basis",
+        "zero vector",
+        "identity"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    }
+  ]
+}

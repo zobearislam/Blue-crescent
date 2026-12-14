@@ -1,0 +1,60 @@
+{
+  "title": "Probability review Final review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Probability range",
+      "options": [
+        "0 to 100 only",
+        "1 to 10",
+        "0 to 1",
+        "-1 to 1"
+      ],
+      "answer": 2,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Try this: P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "never",
+        "outcomes equally likely",
+        "always even if biased"
+      ],
+      "answer": 2,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Try this: With replacement keeps",
+      "options": [
+        "pool smaller",
+        "pool the same",
+        "pool larger",
+        "no pool"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Try this: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "edge",
+        "none",
+        "tails"
+      ],
+      "answer": 3,
+      "explain": "Not heads."
+    }
+  ]
+}

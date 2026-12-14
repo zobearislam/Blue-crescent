@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Milestone — Quiz 1",
+  "questions": [
+    {
+      "q": "Statistical significance isn't always",
+      "options": [
+        "practical importance",
+        "reported",
+        "a number",
+        "computed"
+      ],
+      "answer": 0,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Control group is for",
+      "options": [
+        "error",
+        "nothing",
+        "comparison",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Random sampling reduces",
+      "options": [
+        "data",
+        "truth",
+        "bias",
+        "size"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "any relationship at all",
+        "data",
+        "variables"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "p=0.03 with alpha 0.05 means",
+      "options": [
+        "prove H0",
+        "fail to reject",
+        "no test",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    }
+  ]
+}

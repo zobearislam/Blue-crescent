@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Foundations — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(x^5) is",
+      "options": [
+        "x^4",
+        "4x^5",
+        "5x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x² is",
+      "options": [
+        "x",
+        "2",
+        "2x",
+        "x²"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x³ is",
+      "options": [
+        "3x",
+        "3x²",
+        "x²",
+        "6x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of constant c is",
+      "options": [
+        "c",
+        "0",
+        "1",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Try this: Derivative of 5x is",
+      "options": [
+        "x",
+        "5x",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Linear rule."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Opposite & adjacent Extension — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: sin(30°) equals",
+      "options": [
+        "√2/2",
+        "1/2",
+        "√3/2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "sin(30°)=1/2."
+    },
+    {
+      "q": "Practice: cos(60°) equals",
+      "options": [
+        "√2/2",
+        "√3/2",
+        "1/2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "cos(60°)=1/2."
+    },
+    {
+      "q": "Practice: tan(45°) equals",
+      "options": [
+        "0",
+        "√3",
+        "1/2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "tan(45°)=1."
+    },
+    {
+      "q": "Practice: sin(90°) equals",
+      "options": [
+        "1/2",
+        "√2/2",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "sin(90°)=1."
+    },
+    {
+      "q": "Practice: cos(0°) equals",
+      "options": [
+        "-1",
+        "1",
+        "1/2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "cos(0°)=1."
+    }
+  ]
+}

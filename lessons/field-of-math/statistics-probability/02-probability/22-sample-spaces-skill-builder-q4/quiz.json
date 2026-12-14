@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces Skill builder — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "none",
+        "edge",
+        "tails"
+      ],
+      "answer": 3,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Try this: How many outcomes for one die roll?",
+      "options": [
+        "6",
+        "1",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Try this: If P(A)=1, A is",
+      "options": [
+        "random",
+        "unlikely",
+        "impossible",
+        "certain"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: If P(A)=0, A is",
+      "options": [
+        "impossible",
+        "certain",
+        "likely",
+        "even"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Probability of a certain event",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    }
+  ]
+}

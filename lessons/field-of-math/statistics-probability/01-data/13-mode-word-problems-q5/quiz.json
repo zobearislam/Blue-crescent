@@ -1,0 +1,60 @@
+{
+  "title": "Mode Word problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A sample is",
+      "options": [
+        "an error",
+        "a subset of a population",
+        "a graph",
+        "the whole population"
+      ],
+      "answer": 1,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Review: Population is",
+      "options": [
+        "the whole group of interest",
+        "a chart",
+        "a sample",
+        "a statistic"
+      ],
+      "answer": 0,
+      "explain": "Full group."
+    },
+    {
+      "q": "Review: A bar chart is good for",
+      "options": [
+        "derivatives",
+        "continuous only",
+        "proofs",
+        "categorical data"
+      ],
+      "answer": 3,
+      "explain": "Categories."
+    },
+    {
+      "q": "Review: Mean of 10,10,10 is",
+      "options": [
+        "10",
+        "30",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Same values."
+    },
+    {
+      "q": "Review: Mean of 2,4,6 is",
+      "options": [
+        "12",
+        "3",
+        "6",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Average."
+    }
+  ]
+}

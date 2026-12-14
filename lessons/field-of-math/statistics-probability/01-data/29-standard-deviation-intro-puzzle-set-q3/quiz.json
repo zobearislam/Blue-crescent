@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Puzzle set — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Mode is the",
+      "options": [
+        "range",
+        "average",
+        "middle",
+        "most frequent value"
+      ],
+      "answer": 3,
+      "explain": "Most common."
+    },
+    {
+      "q": "Practice: Range of 2,5,10 is",
+      "options": [
+        "8",
+        "5",
+        "10",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Practice: Outlier is",
+      "options": [
+        "far from the rest",
+        "the median",
+        "the mode",
+        "the mean"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Practice: Median of 2,4,6,8 is",
+      "options": [
+        "6",
+        "4",
+        "20",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Practice: Histogram shows",
+      "options": [
+        "a map",
+        "a line equation",
+        "frequency by bins",
+        "names only"
+      ],
+      "answer": 2,
+      "explain": "Bins."
+    }
+  ]
+}

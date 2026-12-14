@@ -1,0 +1,60 @@
+{
+  "title": "Series basics Step by step — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A divergent series",
+      "options": [
+        "is finite always",
+        "always negative",
+        "equals zero",
+        "does not settle to a finite sum"
+      ],
+      "answer": 3,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Quick check: Second derivative can indicate",
+      "options": [
+        "mode",
+        "concavity",
+        "median",
+        "color"
+      ],
+      "answer": 1,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Quick check: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "never zero",
+        "0 or undefined",
+        "always positive"
+      ],
+      "answer": 2,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Quick check: A sequence is an",
+      "options": [
+        "unordered set",
+        "single number",
+        "ordered list of numbers",
+        "equation only"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Arithmetic sequence has constant",
+      "options": [
+        "sum",
+        "ratio",
+        "product",
+        "difference"
+      ],
+      "answer": 3,
+      "explain": "Add same amount."
+    }
+  ]
+}

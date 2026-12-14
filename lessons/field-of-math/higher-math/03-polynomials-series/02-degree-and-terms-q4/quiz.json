@@ -1,0 +1,60 @@
+{
+  "title": "Degree & terms — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Expand (x+1)²",
+      "options": [
+        "x²+x+1",
+        "x²+1",
+        "x²+2x+1",
+        "2x+2"
+      ],
+      "answer": 2,
+      "explain": "Square."
+    },
+    {
+      "q": "Try this: A monomial has",
+      "options": [
+        "0 terms",
+        "2 terms",
+        "1 term",
+        "3 terms"
+      ],
+      "answer": 2,
+      "explain": "One."
+    },
+    {
+      "q": "Try this: If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "4 and -4",
+        "0 and 4",
+        "2 and -2"
+      ],
+      "answer": 3,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Try this: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "5",
+        "0",
+        "1",
+        "-5"
+      ],
+      "answer": 0,
+      "explain": "x=0."
+    },
+    {
+      "q": "Try this: Degree of 4x³+2x−1 is",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Highest power."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Challenge plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: (1,2)+(3,4) equals",
+      "options": [
+        "(2,2)",
+        "(4,6)",
+        "(3,8)",
+        "(4,8)"
+      ],
+      "answer": 1,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Practice: 2*(3,1) equals",
+      "options": [
+        "(3,2)",
+        "(6,1)",
+        "(5,3)",
+        "(6,2)"
+      ],
+      "answer": 3,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Practice: Dot product (1,2)·(3,4) is",
+      "options": [
+        "11",
+        "10",
+        "14",
+        "7"
+      ],
+      "answer": 0,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Practice: Perpendicular vectors have dot product",
+      "options": [
+        "1",
+        "2",
+        "-1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Practice: A 2x3 matrix has",
+      "options": [
+        "3 rows, 2 cols",
+        "6 rows",
+        "2 rows, 3 columns",
+        "5 rows"
+      ],
+      "answer": 2,
+      "explain": "Rows x cols."
+    }
+  ]
+}

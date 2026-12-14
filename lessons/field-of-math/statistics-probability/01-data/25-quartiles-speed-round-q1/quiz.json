@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Speed round — Quiz 1",
+  "questions": [
+    {
+      "q": "Standard deviation measures",
+      "options": [
+        "max",
+        "spread",
+        "count",
+        "center only"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "If all values equal, range is",
+      "options": [
+        "undefined",
+        "mean",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "No spread."
+    },
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "outliers",
+        "none",
+        "alphabet",
+        "bin width"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Q1 is the",
+      "options": [
+        "100th",
+        "25th percentile",
+        "50th",
+        "75th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Q2 is the",
+      "options": [
+        "mean",
+        "mode",
+        "min",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    }
+  ]
+}

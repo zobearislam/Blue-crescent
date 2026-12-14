@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro Level up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Slope of y=x² at x=3 is",
+      "options": [
+        "6",
+        "3",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Review: If velocity is positive, position is",
+      "options": [
+        "decreasing",
+        "negative",
+        "increasing",
+        "constant"
+      ],
+      "answer": 2,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Review: Riemann sum approximates an",
+      "options": [
+        "integral",
+        "matrix",
+        "factor",
+        "derivative"
+      ],
+      "answer": 0,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Review: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "1.5",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Review: Common difference of 5,8,11,14 is",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "+3."
+    }
+  ]
+}

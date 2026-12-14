@@ -1,0 +1,60 @@
+{
+  "title": "Subsets — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: P∧Q is true when",
+      "options": [
+        "Q is false",
+        "both P and Q are true",
+        "either is true",
+        "P is false"
+      ],
+      "answer": 1,
+      "explain": "AND."
+    },
+    {
+      "q": "Quick check: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "one is true",
+        "both are false",
+        "both true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Quick check: Negation of 'all cats sleep' is",
+      "options": [
+        "some cats sleep",
+        "all cats wake",
+        "some cat does not sleep",
+        "no cats sleep"
+      ],
+      "answer": 2,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Quick check: A set is a collection of",
+      "options": [
+        "numbers only",
+        "repeats only",
+        "graphs",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "Quick check: A ∪ B contains elements in",
+      "options": [
+        "neither",
+        "both only",
+        "A or B or both",
+        "A only"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    }
+  ]
+}

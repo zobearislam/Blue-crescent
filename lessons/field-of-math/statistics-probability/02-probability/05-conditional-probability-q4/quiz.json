@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: How many outcomes for one die roll?",
+      "options": [
+        "12",
+        "1",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Try this: If P(A)=1, A is",
+      "options": [
+        "random",
+        "impossible",
+        "unlikely",
+        "certain"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: If P(A)=0, A is",
+      "options": [
+        "likely",
+        "impossible",
+        "certain",
+        "even"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Probability of a certain event",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: Probability of impossible event",
+      "options": [
+        "-1",
+        "1",
+        "0.5",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    }
+  ]
+}

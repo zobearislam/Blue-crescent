@@ -1,0 +1,60 @@
+{
+  "title": "Identity proofs intro Puzzle set — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: sin(0°) equals",
+      "options": [
+        "1/2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "0",
+        "1",
+        "sin(θ)",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Quick check: 1+tan²(θ) equals",
+      "options": [
+        "csc²(θ)",
+        "sec²(θ)",
+        "cos²(θ)",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: 1+cot²(θ) equals",
+      "options": [
+        "csc²(θ)",
+        "sec²(θ)",
+        "sin²(θ)",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: sin(−θ) equals",
+      "options": [
+        "cos(θ)",
+        "−sin(θ)",
+        "−cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Sine is odd."
+    }
+  ]
+}

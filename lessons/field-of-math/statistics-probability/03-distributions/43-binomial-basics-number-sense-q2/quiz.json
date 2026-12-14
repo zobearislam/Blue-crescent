@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics Number sense — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "1",
+        "0",
+        "0.5",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Quick check: A distribution can be",
+      "options": [
+        "only uniform",
+        "only normal",
+        "skewed",
+        "never graphed"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Quick check: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "x/2",
+        "mean*SD",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Quick check: Normal distribution shape",
+      "options": [
+        "line",
+        "bell curve",
+        "square",
+        "U-shape only"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    },
+    {
+      "q": "Quick check: In normal distribution mean=median=",
+      "options": [
+        "0 always",
+        "range",
+        "1 always",
+        "mode"
+      ],
+      "answer": 3,
+      "explain": "Center."
+    }
+  ]
+}

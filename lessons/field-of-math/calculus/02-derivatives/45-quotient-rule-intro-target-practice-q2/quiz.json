@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Target practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(7) is",
+      "options": [
+        "x",
+        "0",
+        "7",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: d/dx(x) is",
+      "options": [
+        "1",
+        "2",
+        "x",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Quick check: A horizontal tangent means derivative is",
+      "options": [
+        "0",
+        "infinite",
+        "undefined",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Quick check: Product rule: (fg)' is",
+      "options": [
+        "f'g + fg'",
+        "fg",
+        "f'g'",
+        "f'+g'"
+      ],
+      "answer": 0,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Quick check: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(g(x))*g'(x)",
+        "f'+g'",
+        "f'(x)g'(x)",
+        "f(g(x))"
+      ],
+      "answer": 0,
+      "explain": "Chain rule."
+    }
+  ]
+}

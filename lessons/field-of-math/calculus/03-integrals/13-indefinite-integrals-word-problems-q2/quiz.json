@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Word problems — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫ 1/x dx is",
+      "options": [
+        "ln|x| + C",
+        "e^x+C",
+        "-1/x²+C",
+        "x+C"
+      ],
+      "answer": 0,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Quick check: +C represents",
+      "options": [
+        "constant of integration",
+        "curve name",
+        "complex number",
+        "coefficient"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Quick check: A definite integral gives",
+      "options": [
+        "a function family",
+        "a number",
+        "a matrix",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Quick check: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    },
+    {
+      "q": "Quick check: Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "addition and subtraction",
+        "sets and logic",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? Basics plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Transpose swaps",
+      "options": [
+        "signs",
+        "values randomly",
+        "determinant only",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Review: Matrix multiplication is usually",
+      "options": [
+        "impossible",
+        "not commutative",
+        "commutative",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Review: (5,0) points along",
+      "options": [
+        "y-axis",
+        "negative x-axis",
+        "origin",
+        "positive x-axis"
+      ],
+      "answer": 3,
+      "explain": "X component only."
+    },
+    {
+      "q": "Review: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "a vector",
+        "square",
+        "scalar"
+      ],
+      "answer": 2,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Review: det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "5",
+        "0",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3-0."
+    }
+  ]
+}

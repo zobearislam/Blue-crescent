@@ -1,0 +1,60 @@
+{
+  "title": "De Morgan's laws Puzzle set — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Negation of 'all cats sleep' is",
+      "options": [
+        "all cats wake",
+        "no cats sleep",
+        "some cats sleep",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Quick check: A set is a collection of",
+      "options": [
+        "graphs",
+        "numbers only",
+        "distinct objects",
+        "repeats only"
+      ],
+      "answer": 2,
+      "explain": "Elements."
+    },
+    {
+      "q": "Quick check: A ∪ B contains elements in",
+      "options": [
+        "A or B or both",
+        "neither",
+        "A only",
+        "both only"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    },
+    {
+      "q": "Quick check: A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "A or B",
+        "both A and B",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Quick check: Empty set symbol",
+      "options": [
+        "∅",
+        "E",
+        "0",
+        "{0}"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    }
+  ]
+}

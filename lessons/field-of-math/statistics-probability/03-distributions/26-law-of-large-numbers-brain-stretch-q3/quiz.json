@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Brain stretch — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: In normal distribution mean=median=",
+      "options": [
+        "0 always",
+        "mode",
+        "range",
+        "1 always"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Practice: Z-score measures",
+      "options": [
+        "raw score only",
+        "range",
+        "standard deviations from mean",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Practice: z=0 means value is",
+      "options": [
+        "above",
+        "below",
+        "at the mean",
+        "missing"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    },
+    {
+      "q": "Practice: 68% within",
+      "options": [
+        "0 SD",
+        "1 SD",
+        "2 SD",
+        "3 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 95% within",
+      "options": [
+        "4 SD",
+        "3 SD",
+        "1 SD",
+        "2 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    }
+  ]
+}

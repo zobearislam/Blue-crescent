@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication Step by step — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: 2*(3,1) equals",
+      "options": [
+        "(6,1)",
+        "(6,2)",
+        "(5,3)",
+        "(3,2)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Try this: Dot product (1,2)·(3,4) is",
+      "options": [
+        "7",
+        "10",
+        "14",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Try this: Perpendicular vectors have dot product",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Try this: A 2x3 matrix has",
+      "options": [
+        "3 rows, 2 cols",
+        "5 rows",
+        "2 rows, 3 columns",
+        "6 rows"
+      ],
+      "answer": 2,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Try this: Identity matrix behaves like",
+      "options": [
+        "zero matrix",
+        "additive 0",
+        "a vector",
+        "multiplicative 1"
+      ],
+      "answer": 3,
+      "explain": "AI=IA=A."
+    }
+  ]
+}

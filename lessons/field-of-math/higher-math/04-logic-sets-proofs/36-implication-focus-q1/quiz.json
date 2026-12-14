@@ -1,0 +1,60 @@
+{
+  "title": "Implication Focus — Quiz 1",
+  "questions": [
+    {
+      "q": "Proof by contradiction assumes",
+      "options": [
+        "nothing",
+        "statement is false",
+        "proof done",
+        "statement is true"
+      ],
+      "answer": 1,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "A counterexample can",
+      "options": [
+        "disprove a universal claim",
+        "ignore it",
+        "define it",
+        "prove it"
+      ],
+      "answer": 0,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Contrapositive of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "Q→P",
+        "¬P→¬Q",
+        "P∧Q"
+      ],
+      "answer": 0,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Converse of P→Q is",
+      "options": [
+        "P→Q",
+        "¬P→¬Q",
+        "Q→P",
+        "¬Q→¬P"
+      ],
+      "answer": 2,
+      "explain": "Swap."
+    },
+    {
+      "q": "A theorem is",
+      "options": [
+        "a proven statement",
+        "a guess",
+        "a counterexample",
+        "an axiom only"
+      ],
+      "answer": 0,
+      "explain": "Proved."
+    }
+  ]
+}

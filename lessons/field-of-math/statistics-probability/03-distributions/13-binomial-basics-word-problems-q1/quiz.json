@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics Word problems — Quiz 1",
+  "questions": [
+    {
+      "q": "68% within",
+      "options": [
+        "3 SD",
+        "2 SD",
+        "0 SD",
+        "1 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "95% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "4 SD",
+        "2 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "99.7% within",
+      "options": [
+        "4 SD",
+        "3 SD",
+        "2 SD",
+        "1 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Binomial has",
+      "options": [
+        "one outcome only",
+        "infinite trials",
+        "no trials",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "letters only",
+        "graphs",
+        "colors",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    }
+  ]
+}

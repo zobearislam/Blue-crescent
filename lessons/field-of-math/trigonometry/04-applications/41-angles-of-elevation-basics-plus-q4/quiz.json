@@ -1,0 +1,60 @@
+{
+  "title": "Angles of elevation Basics plus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Bearing 180° points",
+      "options": [
+        "South",
+        "West",
+        "North",
+        "East"
+      ],
+      "answer": 0,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: On the unit circle, x-coordinate is",
+      "options": [
+        "sin(θ)",
+        "θ",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Try this: On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "1",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Try this: A unit circle has radius",
+      "options": [
+        "π",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Try this: Convert 360° to radians",
+      "options": [
+        "π/2",
+        "2π",
+        "π",
+        "4π"
+      ],
+      "answer": 1,
+      "explain": "Full circle = 2π."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A trinomial has",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3 terms"
+      ],
+      "answer": 3,
+      "explain": "Three."
+    },
+    {
+      "q": "Try this: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "0",
+        "-1",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Try this: Constant term of 3x²+5 is",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "No x."
+    },
+    {
+      "q": "Try this: x³*x² equals",
+      "options": [
+        "2x⁵",
+        "x^9",
+        "x⁶",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Try this: (x²)³ equals",
+      "options": [
+        "3x²",
+        "x⁶",
+        "x^8",
+        "x⁵"
+      ],
+      "answer": 1,
+      "explain": "Multiply exponents."
+    }
+  ]
+}

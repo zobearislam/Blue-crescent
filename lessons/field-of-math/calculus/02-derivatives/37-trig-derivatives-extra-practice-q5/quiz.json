@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives Extra practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(sin x) is",
+      "options": [
+        "sin x",
+        "-cos x",
+        "cos x",
+        "-sin x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Review: d/dx(cos x) is",
+      "options": [
+        "-cos x",
+        "-sin x",
+        "sin x",
+        "cos x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Review: d/dx(e^x) is",
+      "options": [
+        "1",
+        "e^x",
+        "xe^x",
+        "e"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Review: d/dx(ln x) is",
+      "options": [
+        "ln x",
+        "x",
+        "1/x",
+        "e^x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Review: Derivative means",
+      "options": [
+        "total area",
+        "constant value",
+        "average only",
+        "instantaneous rate of change"
+      ],
+      "answer": 3,
+      "explain": "Slope of tangent."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Statistics & Probability",
+  "icon": "🎲",
+  "blurb": "Data, chance, distributions and inference. 4 chapters, 200 lessons, 1000 quizzes.",
+  "chapters": [
+    {
+      "id": "01-data",
+      "name": "Data & Descriptive Stats",
+      "level": "Beginner"
+    },
+    {
+      "id": "02-probability",
+      "name": "Probability",
+      "level": "Intermediate"
+    },
+    {
+      "id": "03-distributions",
+      "name": "Distributions",
+      "level": "Intermediate"
+    },
+    {
+      "id": "04-inference",
+      "name": "Inference & Decisions",
+      "level": "Advanced"
+    }
+  ]
+}

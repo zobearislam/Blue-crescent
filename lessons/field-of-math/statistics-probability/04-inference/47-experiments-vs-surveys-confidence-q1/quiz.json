@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Confidence — Quiz 1",
+  "questions": [
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "bias proof",
+        "no data",
+        "H0 true",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Correlation measures",
+      "options": [
+        "linear relationship",
+        "mean",
+        "causation",
+        "count"
+      ],
+      "answer": 0,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "hide data",
+        "count bins",
+        "prove causation alone",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Sampling bias means sample is",
+      "options": [
+        "too large",
+        "not representative",
+        "perfect",
+        "too random"
+      ],
+      "answer": 1,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Experiment uses control to help show",
+      "options": [
+        "bias",
+        "causation",
+        "nothing",
+        "correlation only"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    }
+  ]
+}

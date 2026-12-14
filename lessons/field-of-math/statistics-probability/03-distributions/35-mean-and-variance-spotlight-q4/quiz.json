@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Spotlight — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Binomial has",
+      "options": [
+        "infinite trials",
+        "no trials",
+        "fixed number of trials",
+        "one outcome only"
+      ],
+      "answer": 2,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Try this: Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "numbers",
+        "letters only",
+        "colors"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Try this: Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "min",
+        "expected value",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Try this: Central limit: sample means become",
+      "options": [
+        "uniform only",
+        "approximately normal",
+        "skewed more",
+        "binary"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Try this: Variance is",
+      "options": [
+        "median",
+        "mode",
+        "average squared deviation",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Spread measure."
+    }
+  ]
+}

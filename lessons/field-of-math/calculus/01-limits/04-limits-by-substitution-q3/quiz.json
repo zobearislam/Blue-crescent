@@ -1,0 +1,60 @@
+{
+  "title": "Limits by substitution — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Continuity at a requires limit equals",
+      "options": [
+        "f'(a)",
+        "1",
+        "0",
+        "f(a)"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Practice: lim(x→0) x² equals",
+      "options": [
+        "1",
+        "-1",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "0."
+    },
+    {
+      "q": "Practice: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "3",
+        "∞",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Practice: A hole means the function value may be",
+      "options": [
+        "zero",
+        "undefined but limit may exist",
+        "always equal to limit",
+        "infinite"
+      ],
+      "answer": 1,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Practice: Vertical asymptote suggests limit is",
+      "options": [
+        "one",
+        "constant",
+        "zero",
+        "infinite/non-existent"
+      ],
+      "answer": 3,
+      "explain": "Blows up."
+    }
+  ]
+}

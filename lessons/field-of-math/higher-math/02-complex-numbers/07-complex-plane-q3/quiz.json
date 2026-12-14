@@ -1,0 +1,60 @@
+{
+  "title": "Complex plane — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Imaginary part of 7-2i is",
+      "options": [
+        "-2",
+        "2",
+        "-7",
+        "7"
+      ],
+      "answer": 0,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Practice: i^4 equals",
+      "options": [
+        "-i",
+        "-1",
+        "i",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Practice: i^3 equals",
+      "options": [
+        "1",
+        "-i",
+        "-1",
+        "i"
+      ],
+      "answer": 1,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Practice: (1+i)(1-i) equals",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "2i"
+      ],
+      "answer": 2,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Practice: Complex number form",
+      "options": [
+        "ix",
+        "ab",
+        "a+bi",
+        "a/b"
+      ],
+      "answer": 2,
+      "explain": "Standard."
+    }
+  ]
+}

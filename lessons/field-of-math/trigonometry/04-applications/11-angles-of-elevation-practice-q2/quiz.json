@@ -1,0 +1,60 @@
+{
+  "title": "Angles of elevation Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Convert 360° to radians",
+      "options": [
+        "π",
+        "π/2",
+        "2π",
+        "4π"
+      ],
+      "answer": 2,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Quick check: sin(30°) is used to find opposite when you know",
+      "options": [
+        "perimeter",
+        "adjacent only",
+        "hypotenuse",
+        "area only"
+      ],
+      "answer": 2,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Quick check: cos(60°) equals",
+      "options": [
+        "1/2",
+        "1",
+        "√3/2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: If shadow length = height, angle of elevation is",
+      "options": [
+        "30°",
+        "60°",
+        "90°",
+        "45°"
+      ],
+      "answer": 3,
+      "explain": "tan=1 => 45°."
+    },
+    {
+      "q": "Quick check: A 45-45-90 triangle has legs in ratio",
+      "options": [
+        "1 : 1 : √2",
+        "1 : 2 : 3",
+        "3 : 4 : 5",
+        "1 : √3 : 2"
+      ],
+      "answer": 0,
+      "explain": "Isosceles right triangle."
+    }
+  ]
+}

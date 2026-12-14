@@ -1,0 +1,60 @@
+{
+  "title": "Dependent events Common mistakes — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: P(event)=favorable/total when",
+      "options": [
+        "never",
+        "only coins",
+        "outcomes equally likely",
+        "always even if biased"
+      ],
+      "answer": 2,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Review: With replacement keeps",
+      "options": [
+        "no pool",
+        "pool larger",
+        "pool the same",
+        "pool smaller"
+      ],
+      "answer": 2,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "4",
+        "3.5",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Review: Complement of heads on a coin",
+      "options": [
+        "tails",
+        "none",
+        "heads",
+        "edge"
+      ],
+      "answer": 0,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Review: How many outcomes for one die roll?",
+      "options": [
+        "12",
+        "6",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Six faces."
+    }
+  ]
+}

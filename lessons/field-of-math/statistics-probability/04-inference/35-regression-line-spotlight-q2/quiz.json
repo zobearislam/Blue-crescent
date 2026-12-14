@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Spotlight — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Null hypothesis is",
+      "options": [
+        "a graph",
+        "default claim to test",
+        "the answer",
+        "always false"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Quick check: Small p-value suggests",
+      "options": [
+        "H0 true",
+        "evidence against H0",
+        "no data",
+        "bias proof"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Quick check: Correlation measures",
+      "options": [
+        "count",
+        "causation",
+        "linear relationship",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Quick check: Regression line is used to",
+      "options": [
+        "hide data",
+        "predict/model",
+        "prove causation alone",
+        "count bins"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Quick check: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "too random",
+        "perfect",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    }
+  ]
+}

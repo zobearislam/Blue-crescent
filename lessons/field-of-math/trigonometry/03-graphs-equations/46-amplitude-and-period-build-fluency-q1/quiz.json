@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Build fluency — Quiz 1",
+  "questions": [
+    {
+      "q": "y=sin(x−π/2) shifts the graph",
+      "options": [
+        "left by π/2",
+        "right by π/2",
+        "up by π/2",
+        "down by π/2"
+      ],
+      "answer": 1,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "sin(x)=2 has how many real solutions?",
+      "options": [
+        "One",
+        "None",
+        "Infinite",
+        "Two"
+      ],
+      "answer": 1,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Convert 180° to radians",
+      "options": [
+        "360",
+        "π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Convert π/6 to degrees",
+      "options": [
+        "90°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "answer": 2,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Convert π/2 to degrees",
+      "options": [
+        "60°",
+        "180°",
+        "45°",
+        "90°"
+      ],
+      "answer": 3,
+      "explain": "π/2=90°."
+    }
+  ]
+}

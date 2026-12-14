@@ -1,0 +1,60 @@
+{
+  "title": "Correlation — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Control group is for",
+      "options": [
+        "bias",
+        "error",
+        "nothing",
+        "comparison"
+      ],
+      "answer": 3,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Try this: Random sampling reduces",
+      "options": [
+        "bias",
+        "truth",
+        "size",
+        "data"
+      ],
+      "answer": 0,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Try this: Correlation 0 means no",
+      "options": [
+        "data",
+        "variables",
+        "linear relationship",
+        "any relationship at all"
+      ],
+      "answer": 2,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Try this: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "no test",
+        "prove H0",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Try this: Type I error is",
+      "options": [
+        "typo",
+        "keeping false H0",
+        "rejecting a true H0",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    }
+  ]
+}

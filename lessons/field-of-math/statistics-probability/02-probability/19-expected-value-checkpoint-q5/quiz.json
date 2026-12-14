@@ -1,0 +1,60 @@
+{
+  "title": "Expected value Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If P(A)=1, A is",
+      "options": [
+        "certain",
+        "unlikely",
+        "impossible",
+        "random"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "Review: If P(A)=0, A is",
+      "options": [
+        "even",
+        "impossible",
+        "likely",
+        "certain"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Review: Probability of a certain event",
+      "options": [
+        "1",
+        "0.5",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "Review: Probability of impossible event",
+      "options": [
+        "0",
+        "1",
+        "0.5",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Review: Fair coin P(heads)",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "1/4"
+      ],
+      "answer": 2,
+      "explain": "Half."
+    }
+  ]
+}

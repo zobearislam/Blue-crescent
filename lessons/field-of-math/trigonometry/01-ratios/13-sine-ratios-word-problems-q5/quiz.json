@@ -1,0 +1,60 @@
+{
+  "title": "Sine ratios Word problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: csc(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Review: sec(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "cot(θ)",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Review: cot(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sec(θ)",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 3,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Review: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/5",
+        "5/13",
+        "12/13",
+        "13/12"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Review: In a right triangle, sin(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "opposite / adjacent",
+        "hypotenuse / opposite",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 0,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    }
+  ]
+}

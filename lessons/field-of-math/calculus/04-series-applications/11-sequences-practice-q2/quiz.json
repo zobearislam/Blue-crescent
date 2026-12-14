@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Riemann sum approximates an",
+      "options": [
+        "integral",
+        "matrix",
+        "factor",
+        "derivative"
+      ],
+      "answer": 0,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Quick check: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1",
+        "1.5",
+        "∞",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Quick check: Common difference of 5,8,11,14 is",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "+3."
+    },
+    {
+      "q": "Quick check: Common ratio of 2,6,18,54 is",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "x3."
+    },
+    {
+      "q": "Quick check: A divergent series",
+      "options": [
+        "always negative",
+        "does not settle to a finite sum",
+        "equals zero",
+        "is finite always"
+      ],
+      "answer": 1,
+      "explain": "No finite sum."
+    }
+  ]
+}

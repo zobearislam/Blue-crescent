@@ -1,0 +1,60 @@
+{
+  "title": "Phase shift Confidence — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Range of sin(x) is",
+      "options": [
+        "[−2,2]",
+        "(−∞,∞)",
+        "[0,1]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Quick check: Range of cos(x) is",
+      "options": [
+        "[−π,π]",
+        "[0,1]",
+        "[−1, 1]",
+        "(−∞,∞)"
+      ],
+      "answer": 2,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "Quick check: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0 only",
+        "π/2",
+        "0, π",
+        "π/2, 3π/2"
+      ],
+      "answer": 2,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "Quick check: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2 only",
+        "0, π",
+        "0 only",
+        "π/2, 3π/2"
+      ],
+      "answer": 3,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Quick check: Max value of sin(x) is",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Peak is 1."
+    }
+  ]
+}

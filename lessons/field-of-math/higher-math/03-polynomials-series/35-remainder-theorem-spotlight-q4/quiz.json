@@ -1,0 +1,60 @@
+{
+  "title": "Remainder theorem Spotlight — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Constant term of 3x²+5 is",
+      "options": [
+        "0",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "No x."
+    },
+    {
+      "q": "Try this: x³*x² equals",
+      "options": [
+        "x^9",
+        "2x⁵",
+        "x⁶",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Try this: (x²)³ equals",
+      "options": [
+        "x⁶",
+        "x⁵",
+        "x^8",
+        "3x²"
+      ],
+      "answer": 0,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Try this: A degree 3 polynomial has at most",
+      "options": [
+        "3 roots",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Try this: If (x-2) is a factor, f(2) is",
+      "options": [
+        "0",
+        "-2",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Factor theorem."
+    }
+  ]
+}

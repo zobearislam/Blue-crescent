@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Target practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: On the unit circle, y-coordinate is",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "1",
+        "cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Quick check: A unit circle has radius",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Quick check: Convert 360° to radians",
+      "options": [
+        "π/2",
+        "4π",
+        "π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Quick check: sin(30°) is used to find opposite when you know",
+      "options": [
+        "perimeter",
+        "hypotenuse",
+        "area only",
+        "adjacent only"
+      ],
+      "answer": 1,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Quick check: cos(60°) equals",
+      "options": [
+        "√3/2",
+        "1/2",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    }
+  ]
+}

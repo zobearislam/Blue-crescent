@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(ln x) is",
+      "options": [
+        "x",
+        "e^x",
+        "ln x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Review: Derivative means",
+      "options": [
+        "instantaneous rate of change",
+        "constant value",
+        "total area",
+        "average only"
+      ],
+      "answer": 0,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Review: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "x²",
+        "2x",
+        "x+3"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Review: Power rule: d/dx x^n is",
+      "options": [
+        "(n-1)x^n",
+        "n*x^n",
+        "n*x^(n-1)",
+        "x^n"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: d/dx(7) is",
+      "options": [
+        "1",
+        "x",
+        "7",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Quick check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Normal distribution shape",
+      "options": [
+        "square",
+        "line",
+        "bell curve",
+        "U-shape only"
+      ],
+      "answer": 2,
+      "explain": "Bell."
+    },
+    {
+      "q": "Try this: In normal distribution mean=median=",
+      "options": [
+        "range",
+        "0 always",
+        "1 always",
+        "mode"
+      ],
+      "answer": 3,
+      "explain": "Center."
+    },
+    {
+      "q": "Try this: Z-score measures",
+      "options": [
+        "range",
+        "standard deviations from mean",
+        "median",
+        "raw score only"
+      ],
+      "answer": 1,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Try this: z=0 means value is",
+      "options": [
+        "missing",
+        "above",
+        "at the mean",
+        "below"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    },
+    {
+      "q": "Try this: 68% within",
+      "options": [
+        "3 SD",
+        "0 SD",
+        "1 SD",
+        "2 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    }
+  ]
+}

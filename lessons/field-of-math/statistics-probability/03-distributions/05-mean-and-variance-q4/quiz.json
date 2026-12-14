@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "1",
+        "negative",
+        "0",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Try this: A distribution can be",
+      "options": [
+        "skewed",
+        "only uniform",
+        "never graphed",
+        "only normal"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Try this: Z-score formula uses",
+      "options": [
+        "(x-mean)/SD",
+        "x/2",
+        "mean*SD",
+        "x+mean"
+      ],
+      "answer": 0,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Try this: Normal distribution shape",
+      "options": [
+        "bell curve",
+        "line",
+        "square",
+        "U-shape only"
+      ],
+      "answer": 0,
+      "explain": "Bell."
+    },
+    {
+      "q": "Try this: In normal distribution mean=median=",
+      "options": [
+        "mode",
+        "1 always",
+        "range",
+        "0 always"
+      ],
+      "answer": 0,
+      "explain": "Center."
+    }
+  ]
+}

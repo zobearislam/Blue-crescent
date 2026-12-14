@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Checkpoint — Quiz 1",
+  "questions": [
+    {
+      "q": "Experiment uses control to help show",
+      "options": [
+        "bias",
+        "causation",
+        "correlation only",
+        "nothing"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Margin of error shows",
+      "options": [
+        "math error",
+        "mean",
+        "range only",
+        "estimate uncertainty"
+      ],
+      "answer": 3,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Larger sample gives usually",
+      "options": [
+        "larger margin",
+        "more bias",
+        "no effect",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    },
+    {
+      "q": "Statistical significance isn't always",
+      "options": [
+        "reported",
+        "a number",
+        "practical importance",
+        "computed"
+      ],
+      "answer": 2,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Control group is for",
+      "options": [
+        "nothing",
+        "bias",
+        "comparison",
+        "error"
+      ],
+      "answer": 2,
+      "explain": "Baseline."
+    }
+  ]
+}

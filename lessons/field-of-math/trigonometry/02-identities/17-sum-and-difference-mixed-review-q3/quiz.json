@@ -1,0 +1,60 @@
+{
+  "title": "Sum & difference Mixed review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: tan(45°) equals",
+      "options": [
+        "undefined",
+        "0",
+        "√3",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: sin(0°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "1",
+        "0",
+        "sin(θ)",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Practice: 1+tan²(θ) equals",
+      "options": [
+        "csc²(θ)",
+        "sec²(θ)",
+        "cos²(θ)",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: 1+cot²(θ) equals",
+      "options": [
+        "1",
+        "csc²(θ)",
+        "sec²(θ)",
+        "sin²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Spotlight — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Control group is for",
+      "options": [
+        "comparison",
+        "error",
+        "nothing",
+        "bias"
+      ],
+      "answer": 0,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Review: Random sampling reduces",
+      "options": [
+        "truth",
+        "data",
+        "bias",
+        "size"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Review: Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "any relationship at all",
+        "data",
+        "variables"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Review: p=0.03 with alpha 0.05 means",
+      "options": [
+        "prove H0",
+        "reject H0",
+        "no test",
+        "fail to reject"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Review: Type I error is",
+      "options": [
+        "typo",
+        "bias",
+        "keeping false H0",
+        "rejecting a true H0"
+      ],
+      "answer": 3,
+      "explain": "False positive."
+    }
+  ]
+}

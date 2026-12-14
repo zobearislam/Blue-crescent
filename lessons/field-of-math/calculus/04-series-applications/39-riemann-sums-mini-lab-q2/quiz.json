@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums Mini lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Optimization finds",
+      "options": [
+        "random values",
+        "only areas",
+        "max/min values",
+        "only slopes"
+      ],
+      "answer": 2,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Quick check: Tangent line has same",
+      "options": [
+        "slope as curve at point",
+        "length",
+        "area",
+        "y-intercept always"
+      ],
+      "answer": 0,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Quick check: Slope of y=x² at x=3 is",
+      "options": [
+        "9",
+        "12",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Quick check: If velocity is positive, position is",
+      "options": [
+        "increasing",
+        "decreasing",
+        "negative",
+        "constant"
+      ],
+      "answer": 0,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Quick check: Riemann sum approximates an",
+      "options": [
+        "integral",
+        "factor",
+        "matrix",
+        "derivative"
+      ],
+      "answer": 0,
+      "explain": "Area approximation."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Normal distribution shape",
+      "options": [
+        "line",
+        "square",
+        "U-shape only",
+        "bell curve"
+      ],
+      "answer": 3,
+      "explain": "Bell."
+    },
+    {
+      "q": "Practice: In normal distribution mean=median=",
+      "options": [
+        "range",
+        "mode",
+        "0 always",
+        "1 always"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Practice: Z-score measures",
+      "options": [
+        "median",
+        "raw score only",
+        "range",
+        "standard deviations from mean"
+      ],
+      "answer": 3,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Practice: z=0 means value is",
+      "options": [
+        "above",
+        "below",
+        "missing",
+        "at the mean"
+      ],
+      "answer": 3,
+      "explain": "At center."
+    },
+    {
+      "q": "Practice: 68% within",
+      "options": [
+        "0 SD",
+        "2 SD",
+        "1 SD",
+        "3 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    }
+  ]
+}

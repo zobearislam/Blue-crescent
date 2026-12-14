@@ -1,0 +1,60 @@
+{
+  "title": "Inverse trig Concept check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: arccos(0) is",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "π/2"
+      ],
+      "answer": 3,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Quick check: arctan(1) is",
+      "options": [
+        "π/2",
+        "π",
+        "1",
+        "π/4"
+      ],
+      "answer": 3,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Quick check: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=1",
+        "y=2",
+        "y=3",
+        "y=0"
+      ],
+      "answer": 1,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Quick check: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "up by π/2",
+        "down by π/2",
+        "right by π/2",
+        "left by π/2"
+      ],
+      "answer": 2,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Quick check: sin(x)=2 has how many real solutions?",
+      "options": [
+        "Infinite",
+        "Two",
+        "None",
+        "One"
+      ],
+      "answer": 2,
+      "explain": "Sine cannot exceed 1."
+    }
+  ]
+}

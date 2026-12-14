@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Daily drill — Quiz 1",
+  "questions": [
+    {
+      "q": "Random sampling reduces",
+      "options": [
+        "bias",
+        "truth",
+        "size",
+        "data"
+      ],
+      "answer": 0,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Correlation 0 means no",
+      "options": [
+        "data",
+        "linear relationship",
+        "variables",
+        "any relationship at all"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "no test",
+        "prove H0",
+        "fail to reject"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Type I error is",
+      "options": [
+        "typo",
+        "bias",
+        "keeping false H0",
+        "rejecting a true H0"
+      ],
+      "answer": 3,
+      "explain": "False positive."
+    },
+    {
+      "q": "Type II error is",
+      "options": [
+        "a bias fix",
+        "rejecting true H0",
+        "a typo",
+        "failing to reject a false H0"
+      ],
+      "answer": 3,
+      "explain": "False negative."
+    }
+  ]
+}

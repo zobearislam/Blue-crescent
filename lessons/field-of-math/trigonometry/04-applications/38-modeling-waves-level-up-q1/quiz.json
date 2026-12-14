@@ -1,0 +1,60 @@
+{
+  "title": "Modeling waves Level up — Quiz 1",
+  "questions": [
+    {
+      "q": "To solve SAS triangle, first use",
+      "options": [
+        "Law of Sines",
+        "Area formula",
+        "Pythagorean theorem only",
+        "Law of Cosines"
+      ],
+      "answer": 3,
+      "explain": "SAS needs cosine rule."
+    },
+    {
+      "q": "A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "5√3 m",
+        "10√3 m",
+        "10 m",
+        "5 m"
+      ],
+      "answer": 0,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "48"
+      ],
+      "answer": 0,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "A triangle with sides 5,12,13 is",
+      "options": [
+        "impossible",
+        "obtuse",
+        "acute",
+        "right-angled"
+      ],
+      "answer": 3,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Law of Sines is",
+      "options": [
+        "sin²+cos²=1",
+        "a²=b²+c²",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "A=bh/2"
+      ],
+      "answer": 2,
+      "explain": "Sine rule."
+    }
+  ]
+}

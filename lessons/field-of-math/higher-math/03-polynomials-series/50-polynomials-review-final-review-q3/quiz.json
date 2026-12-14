@@ -1,0 +1,60 @@
+{
+  "title": "Polynomials review Final review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: (x²)³ equals",
+      "options": [
+        "x⁵",
+        "x⁶",
+        "x^8",
+        "3x²"
+      ],
+      "answer": 1,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Practice: A degree 3 polynomial has at most",
+      "options": [
+        "3 roots",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Practice: If (x-2) is a factor, f(2) is",
+      "options": [
+        "2",
+        "-2",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Practice: 0! equals",
+      "options": [
+        "undefined",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Convention."
+    },
+    {
+      "q": "Practice: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "2",
+        "1",
+        "1.5"
+      ],
+      "answer": 1,
+      "explain": "a/(1-r)."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Real-world — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Zero vector magnitude is",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "No length."
+    },
+    {
+      "q": "Review: Transpose swaps",
+      "options": [
+        "determinant only",
+        "values randomly",
+        "signs",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Review: Matrix multiplication is usually",
+      "options": [
+        "impossible",
+        "undefined",
+        "not commutative",
+        "commutative"
+      ],
+      "answer": 2,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Review: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "y-axis",
+        "origin",
+        "positive x-axis"
+      ],
+      "answer": 3,
+      "explain": "X component only."
+    },
+    {
+      "q": "Review: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "scalar",
+        "square",
+        "a vector"
+      ],
+      "answer": 2,
+      "explain": "Same rows/cols."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits Test prep — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A hole means the function value may be",
+      "options": [
+        "infinite",
+        "always equal to limit",
+        "undefined but limit may exist",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Practice: Vertical asymptote suggests limit is",
+      "options": [
+        "infinite/non-existent",
+        "constant",
+        "zero",
+        "one"
+      ],
+      "answer": 0,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Practice: lim(x→5)(2x) equals",
+      "options": [
+        "2",
+        "5",
+        "10",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "10."
+    },
+    {
+      "q": "Practice: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "∞",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Practice: Squeeze theorem uses",
+      "options": [
+        "matrices",
+        "two bounding functions",
+        "derivatives",
+        "integrals"
+      ],
+      "answer": 1,
+      "explain": "Squeeze between bounds."
+    }
+  ]
+}

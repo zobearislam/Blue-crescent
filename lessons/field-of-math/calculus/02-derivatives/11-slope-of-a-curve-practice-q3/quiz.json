@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(4x³) is",
+      "options": [
+        "4x²",
+        "12x²",
+        "7x²",
+        "12x³"
+      ],
+      "answer": 1,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Practice: d/dx(√x) is",
+      "options": [
+        "2√x",
+        "√x",
+        "1/(2√x)",
+        "1/x"
+      ],
+      "answer": 2,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Practice: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "distance only",
+        "position only",
+        "velocity",
+        "time only"
+      ],
+      "answer": 2,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Practice: d/dx(x^5) is",
+      "options": [
+        "x^4",
+        "4x^5",
+        "5x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of x² is",
+      "options": [
+        "x²",
+        "x",
+        "2",
+        "2x"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    }
+  ]
+}

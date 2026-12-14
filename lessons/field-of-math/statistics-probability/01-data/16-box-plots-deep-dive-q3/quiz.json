@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Deep dive — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Q1 is the",
+      "options": [
+        "75th",
+        "100th",
+        "50th",
+        "25th percentile"
+      ],
+      "answer": 3,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Practice: Q2 is the",
+      "options": [
+        "median",
+        "min",
+        "mean",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Practice: Scatter plot shows",
+      "options": [
+        "a definition",
+        "a pie",
+        "one value",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Practice: Larger SD means data is",
+      "options": [
+        "more spread out",
+        "more uniform",
+        "all same",
+        "smaller"
+      ],
+      "answer": 0,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Practice: IQR is",
+      "options": [
+        "Q1+Q3",
+        "mean-median",
+        "max-min",
+        "Q3-Q1"
+      ],
+      "answer": 3,
+      "explain": "Interquartile range."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Subsets Step by step — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Empty set symbol",
+      "options": [
+        "{0}",
+        "0",
+        "∅",
+        "E"
+      ],
+      "answer": 2,
+      "explain": "Empty."
+    },
+    {
+      "q": "Try this: Subset A ⊆ B means",
+      "options": [
+        "no elements",
+        "A equals B only",
+        "every element of A is in B",
+        "A is bigger"
+      ],
+      "answer": 2,
+      "explain": "Subset."
+    },
+    {
+      "q": "Try this: Proof by contradiction assumes",
+      "options": [
+        "statement is false",
+        "statement is true",
+        "proof done",
+        "nothing"
+      ],
+      "answer": 0,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Try this: A counterexample can",
+      "options": [
+        "define it",
+        "prove it",
+        "ignore it",
+        "disprove a universal claim"
+      ],
+      "answer": 3,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Try this: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "P∧Q"
+      ],
+      "answer": 2,
+      "explain": "Equivalent."
+    }
+  ]
+}

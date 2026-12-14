@@ -1,0 +1,60 @@
+{
+  "title": "Exponential & log derivatives Milestone — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "position only",
+        "time only",
+        "distance only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Try this: d/dx(x^5) is",
+      "options": [
+        "4x^5",
+        "5x^4",
+        "x^4",
+        "5x^5"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x² is",
+      "options": [
+        "2",
+        "x",
+        "2x",
+        "x²"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x³ is",
+      "options": [
+        "3x",
+        "6x",
+        "x²",
+        "3x²"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of constant c is",
+      "options": [
+        "1",
+        "0",
+        "c",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    }
+  ]
+}

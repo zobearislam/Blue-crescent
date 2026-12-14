@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Skills lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Control group is for",
+      "options": [
+        "nothing",
+        "error",
+        "bias",
+        "comparison"
+      ],
+      "answer": 3,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Quick check: Random sampling reduces",
+      "options": [
+        "truth",
+        "size",
+        "data",
+        "bias"
+      ],
+      "answer": 3,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Quick check: Correlation 0 means no",
+      "options": [
+        "data",
+        "any relationship at all",
+        "linear relationship",
+        "variables"
+      ],
+      "answer": 2,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Quick check: p=0.03 with alpha 0.05 means",
+      "options": [
+        "prove H0",
+        "reject H0",
+        "no test",
+        "fail to reject"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Quick check: Type I error is",
+      "options": [
+        "typo",
+        "keeping false H0",
+        "rejecting a true H0",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    }
+  ]
+}

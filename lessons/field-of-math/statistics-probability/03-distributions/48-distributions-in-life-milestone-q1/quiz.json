@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Milestone — Quiz 1",
+  "questions": [
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "zero",
+        "max",
+        "expected value"
+      ],
+      "answer": 3,
+      "explain": "Converge."
+    },
+    {
+      "q": "Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "binary",
+        "skewed more",
+        "uniform only"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Variance is",
+      "options": [
+        "average squared deviation",
+        "mean",
+        "median",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Total probability in distribution",
+      "options": [
+        "0",
+        "n",
+        "1",
+        "100"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "A fair die expected value",
+      "options": [
+        "4",
+        "2",
+        "3.5",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    }
+  ]
+}

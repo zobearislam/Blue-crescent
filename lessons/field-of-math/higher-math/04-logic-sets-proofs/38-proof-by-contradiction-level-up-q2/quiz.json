@@ -1,0 +1,60 @@
+{
+  "title": "Proof by contradiction Level up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "A or B",
+        "both A and B",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Quick check: Empty set symbol",
+      "options": [
+        "0",
+        "E",
+        "∅",
+        "{0}"
+      ],
+      "answer": 2,
+      "explain": "Empty."
+    },
+    {
+      "q": "Quick check: Subset A ⊆ B means",
+      "options": [
+        "A equals B only",
+        "every element of A is in B",
+        "no elements",
+        "A is bigger"
+      ],
+      "answer": 1,
+      "explain": "Subset."
+    },
+    {
+      "q": "Quick check: Proof by contradiction assumes",
+      "options": [
+        "nothing",
+        "statement is true",
+        "proof done",
+        "statement is false"
+      ],
+      "answer": 3,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Quick check: A counterexample can",
+      "options": [
+        "prove it",
+        "ignore it",
+        "disprove a universal claim",
+        "define it"
+      ],
+      "answer": 2,
+      "explain": "One example breaks it."
+    }
+  ]
+}

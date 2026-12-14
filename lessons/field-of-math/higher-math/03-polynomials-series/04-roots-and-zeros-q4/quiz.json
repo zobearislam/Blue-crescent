@@ -1,0 +1,60 @@
+{
+  "title": "Roots & zeros — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A degree 3 polynomial has at most",
+      "options": [
+        "2",
+        "4",
+        "3 roots",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Try this: If (x-2) is a factor, f(2) is",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-2"
+      ],
+      "answer": 2,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Try this: 0! equals",
+      "options": [
+        "undefined",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Convention."
+    },
+    {
+      "q": "Try this: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "2",
+        "1",
+        "1.5",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Try this: Arithmetic series sum formula uses",
+      "options": [
+        "a*r^n",
+        "n(a1+an)/2",
+        "n!",
+        "a1-an"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    }
+  ]
+}

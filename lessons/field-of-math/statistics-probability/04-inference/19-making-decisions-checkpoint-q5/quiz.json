@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Double-blind means",
+      "options": [
+        "two means",
+        "two tests",
+        "participants and researchers unaware",
+        "two samples"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Review: A confounding variable",
+      "options": [
+        "is controlled always",
+        "is the answer",
+        "affects both variables",
+        "is irrelevant"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Review: Confidence interval estimates a",
+      "options": [
+        "single sample point only",
+        "population parameter",
+        "name",
+        "graph"
+      ],
+      "answer": 1,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Review: Null hypothesis is",
+      "options": [
+        "the answer",
+        "default claim to test",
+        "a graph",
+        "always false"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Review: Small p-value suggests",
+      "options": [
+        "no data",
+        "H0 true",
+        "bias proof",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

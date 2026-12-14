@@ -1,0 +1,60 @@
+{
+  "title": "Negative angles — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "13/12",
+        "12/13",
+        "5/12",
+        "1/13"
+      ],
+      "answer": 1,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "Quick check: sec(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "cos(θ)",
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Quick check: csc(θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)/sin(θ)",
+        "1/sin(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Quick check: Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "sec(θ)",
+        "tan²(θ)",
+        "1",
+        "1+tan²(θ)"
+      ],
+      "answer": 3,
+      "explain": "First two sum to 1."
+    },
+    {
+      "q": "Quick check: Which equals sec²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "cot²(θ)",
+        "tan²(θ)",
+        "cos²(θ)"
+      ],
+      "answer": 2,
+      "explain": "From 1+tan²=sec²."
+    }
+  ]
+}

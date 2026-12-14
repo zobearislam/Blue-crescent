@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Applied — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Variance is",
+      "options": [
+        "median",
+        "average squared deviation",
+        "mode",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Try this: Total probability in distribution",
+      "options": [
+        "n",
+        "1",
+        "0",
+        "100"
+      ],
+      "answer": 1,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "3.5."
+    },
+    {
+      "q": "Try this: Higher SD means",
+      "options": [
+        "less spread",
+        "no data",
+        "more spread",
+        "same spread"
+      ],
+      "answer": 2,
+      "explain": "Wider."
+    },
+    {
+      "q": "Try this: Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "continuous",
+        "any number only",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Vectors review Final review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A 3x3 matrix is",
+      "options": [
+        "a vector",
+        "scalar",
+        "square",
+        "rectangular only"
+      ],
+      "answer": 2,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Review: det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "6",
+        "5",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Review: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "identity",
+        "basis",
+        "zero vector"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    },
+    {
+      "q": "Review: (-1,2)+(1,-2) equals",
+      "options": [
+        "(-2,4)",
+        "(2,4)",
+        "(0,0)",
+        "(1,1)"
+      ],
+      "answer": 2,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Review: Scalar means a",
+      "options": [
+        "vector",
+        "single number",
+        "direction only",
+        "matrix"
+      ],
+      "answer": 1,
+      "explain": "Scale factor."
+    }
+  ]
+}

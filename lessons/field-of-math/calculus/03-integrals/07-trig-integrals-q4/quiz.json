@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Fundamental Theorem connects",
+      "options": [
+        "sets and logic",
+        "algebra and trig only",
+        "addition and subtraction",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Try this: If F'(x)=f(x), F is an",
+      "options": [
+        "derivative",
+        "asymptote",
+        "limit",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Try this: ∫ 0 dx is",
+      "options": [
+        "x",
+        "C",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: ∫ 5x^4 dx is",
+      "options": [
+        "x^5 + C",
+        "5x^5+C",
+        "x^4+C",
+        "20x^3+C"
+      ],
+      "answer": 0,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Try this: Riemann sums approximate",
+      "options": [
+        "a limit only",
+        "a slope",
+        "area under a curve",
+        "a root"
+      ],
+      "answer": 2,
+      "explain": "Rectangles."
+    }
+  ]
+}

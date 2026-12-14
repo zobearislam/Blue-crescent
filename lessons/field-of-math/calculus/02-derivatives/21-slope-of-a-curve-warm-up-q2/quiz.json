@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Warm-up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Derivative of 5x is",
+      "options": [
+        "x",
+        "0",
+        "5",
+        "5x"
+      ],
+      "answer": 2,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Quick check: d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(cos x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(e^x) is",
+      "options": [
+        "xe^x",
+        "1",
+        "e",
+        "e^x"
+      ],
+      "answer": 3,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Quick check: d/dx(ln x) is",
+      "options": [
+        "x",
+        "1/x",
+        "ln x",
+        "e^x"
+      ],
+      "answer": 1,
+      "explain": "Log derivative."
+    }
+  ]
+}

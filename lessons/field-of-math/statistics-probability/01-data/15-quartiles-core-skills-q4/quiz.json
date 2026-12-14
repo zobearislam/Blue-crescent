@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Box plot shows",
+      "options": [
+        "all names",
+        "mean only",
+        "mode only",
+        "five-number summary"
+      ],
+      "answer": 3,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Try this: Standard deviation measures",
+      "options": [
+        "max",
+        "spread",
+        "center only",
+        "count"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Try this: If all values equal, range is",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    },
+    {
+      "q": "Try this: Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "none",
+        "outliers",
+        "bin width"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Try this: Q1 is the",
+      "options": [
+        "25th percentile",
+        "75th",
+        "100th",
+        "50th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    }
+  ]
+}

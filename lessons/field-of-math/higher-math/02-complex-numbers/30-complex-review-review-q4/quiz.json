@@ -1,0 +1,60 @@
+{
+  "title": "Complex review Review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Complex number form",
+      "options": [
+        "ab",
+        "ix",
+        "a/b",
+        "a+bi"
+      ],
+      "answer": 3,
+      "explain": "Standard."
+    },
+    {
+      "q": "Try this: On complex plane, real axis is",
+      "options": [
+        "vertical",
+        "diagonal",
+        "horizontal",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Try this: (2i)^2 equals",
+      "options": [
+        "4",
+        "-2",
+        "4i",
+        "-4"
+      ],
+      "answer": 3,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Try this: i^1 equals",
+      "options": [
+        "-i",
+        "-1",
+        "i",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "i."
+    },
+    {
+      "q": "Try this: Conjugate of -2+5i is",
+      "options": [
+        "2-5i",
+        "-2+5i",
+        "-2-5i",
+        "2+5i"
+      ],
+      "answer": 2,
+      "explain": "Flip imaginary."
+    }
+  ]
+}

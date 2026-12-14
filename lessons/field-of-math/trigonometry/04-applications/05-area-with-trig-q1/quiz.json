@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig — Quiz 1",
+  "questions": [
+    {
+      "q": "Bearing 090° points",
+      "options": [
+        "South",
+        "East",
+        "West",
+        "North"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Bearing 180° points",
+      "options": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "answer": 0,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "On the unit circle, x-coordinate is",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "tan(θ)",
+        "θ"
+      ],
+      "answer": 0,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "On the unit circle, y-coordinate is",
+      "options": [
+        "1",
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "A unit circle has radius",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "Radius 1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro Quick check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(√x) is",
+      "options": [
+        "√x",
+        "2√x",
+        "1/x",
+        "1/(2√x)"
+      ],
+      "answer": 3,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Practice: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "time only",
+        "position only",
+        "distance only",
+        "velocity"
+      ],
+      "answer": 3,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Practice: d/dx(x^5) is",
+      "options": [
+        "4x^5",
+        "x^4",
+        "5x^4",
+        "5x^5"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of x² is",
+      "options": [
+        "x²",
+        "x",
+        "2x",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of x³ is",
+      "options": [
+        "x²",
+        "3x²",
+        "3x",
+        "6x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

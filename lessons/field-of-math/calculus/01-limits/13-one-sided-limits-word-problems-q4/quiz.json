@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits Word problems — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "0",
+        "1",
+        "∞",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Try this: Squeeze theorem uses",
+      "options": [
+        "integrals",
+        "derivatives",
+        "matrices",
+        "two bounding functions"
+      ],
+      "answer": 3,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Try this: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "a",
+        "their sum",
+        "does not exist",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Try this: lim(x→−1)(x+1) equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Try this: lim(x→4) √x equals",
+      "options": [
+        "4",
+        "16",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    }
+  ]
+}

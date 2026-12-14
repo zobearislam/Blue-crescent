@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives Extension — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Integral of 2x dx is",
+      "options": [
+        "x² + C",
+        "2x²+C",
+        "2+C",
+        "x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 3 dx is",
+      "options": [
+        "x+C",
+        "3+C",
+        "3x + C",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Integral of x dx is",
+      "options": [
+        "1+C",
+        "2x+C",
+        "x²/2 + C",
+        "x²+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Integral of x² dx is",
+      "options": [
+        "2x+C",
+        "x³+C",
+        "3x²+C",
+        "x³/3 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: ∫ cos x dx is",
+      "options": [
+        "tan x+C",
+        "cos x+C",
+        "sin x + C",
+        "-sin x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    }
+  ]
+}

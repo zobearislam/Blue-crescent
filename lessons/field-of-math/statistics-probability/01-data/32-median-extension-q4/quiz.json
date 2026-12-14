@@ -1,0 +1,60 @@
+{
+  "title": "Median Extension — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Histogram shows",
+      "options": [
+        "frequency by bins",
+        "names only",
+        "a map",
+        "a line equation"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    },
+    {
+      "q": "Try this: Box plot shows",
+      "options": [
+        "five-number summary",
+        "all names",
+        "mean only",
+        "mode only"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Try this: Standard deviation measures",
+      "options": [
+        "spread",
+        "center only",
+        "count",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Try this: If all values equal, range is",
+      "options": [
+        "0",
+        "1",
+        "undefined",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "No spread."
+    },
+    {
+      "q": "Try this: Mean is sensitive to",
+      "options": [
+        "bin width",
+        "alphabet",
+        "outliers",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    }
+  ]
+}

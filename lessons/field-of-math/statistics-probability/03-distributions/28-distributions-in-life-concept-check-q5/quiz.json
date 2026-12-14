@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Concept check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: In normal distribution mean=median=",
+      "options": [
+        "1 always",
+        "0 always",
+        "range",
+        "mode"
+      ],
+      "answer": 3,
+      "explain": "Center."
+    },
+    {
+      "q": "Review: Z-score measures",
+      "options": [
+        "median",
+        "raw score only",
+        "range",
+        "standard deviations from mean"
+      ],
+      "answer": 3,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Review: z=0 means value is",
+      "options": [
+        "missing",
+        "above",
+        "below",
+        "at the mean"
+      ],
+      "answer": 3,
+      "explain": "At center."
+    },
+    {
+      "q": "Review: 68% within",
+      "options": [
+        "2 SD",
+        "3 SD",
+        "1 SD",
+        "0 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Review: 95% within",
+      "options": [
+        "1 SD",
+        "3 SD",
+        "4 SD",
+        "2 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Puzzle set — Quiz 1",
+  "questions": [
+    {
+      "q": "A survey collects",
+      "options": [
+        "only lab measurements",
+        "no data",
+        "proofs",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Blind study reduces",
+      "options": [
+        "placebo/observer bias",
+        "truth",
+        "math",
+        "sample size"
+      ],
+      "answer": 0,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two tests",
+        "two means",
+        "two samples"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "A confounding variable",
+      "options": [
+        "is irrelevant",
+        "is the answer",
+        "affects both variables",
+        "is controlled always"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Confidence interval estimates a",
+      "options": [
+        "single sample point only",
+        "graph",
+        "population parameter",
+        "name"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude of complex numbers — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (3i)(2i) equals",
+      "options": [
+        "6i",
+        "6",
+        "-6",
+        "-6i"
+      ],
+      "answer": 2,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Quick check: Pure imaginary number example",
+      "options": [
+        "5i",
+        "5+i? no 5i",
+        "5",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "No real part."
+    },
+    {
+      "q": "Quick check: i is defined as",
+      "options": [
+        "1",
+        "0",
+        "√(-1)",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "Quick check: i² equals",
+      "options": [
+        "1",
+        "-1",
+        "i",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: (2+3i)+(1+4i)",
+      "options": [
+        "3+7i",
+        "2+7i",
+        "4+6i",
+        "3+12i"
+      ],
+      "answer": 0,
+      "explain": "Add parts."
+    }
+  ]
+}

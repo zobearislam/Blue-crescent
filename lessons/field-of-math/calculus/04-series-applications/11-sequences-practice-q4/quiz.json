@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Critical points occur where f'(x) is",
+      "options": [
+        "never zero",
+        "0 or undefined",
+        "1 only",
+        "always positive"
+      ],
+      "answer": 1,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Try this: A sequence is an",
+      "options": [
+        "single number",
+        "equation only",
+        "ordered list of numbers",
+        "unordered set"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Try this: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "product",
+        "difference",
+        "sum"
+      ],
+      "answer": 2,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Try this: Geometric sequence has constant",
+      "options": [
+        "sum",
+        "slope",
+        "difference",
+        "ratio"
+      ],
+      "answer": 3,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Try this: Next in 2,4,6,8,... is",
+      "options": [
+        "9",
+        "16",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "+2."
+    }
+  ]
+}

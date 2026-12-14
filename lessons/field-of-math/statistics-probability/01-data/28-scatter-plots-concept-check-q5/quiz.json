@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Concept check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Median of 1,3,9 is",
+      "options": [
+        "9",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Middle."
+    },
+    {
+      "q": "Review: Mode is the",
+      "options": [
+        "most frequent value",
+        "middle",
+        "range",
+        "average"
+      ],
+      "answer": 0,
+      "explain": "Most common."
+    },
+    {
+      "q": "Review: Range of 2,5,10 is",
+      "options": [
+        "3",
+        "10",
+        "8",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Review: Outlier is",
+      "options": [
+        "the median",
+        "the mode",
+        "the mean",
+        "far from the rest"
+      ],
+      "answer": 3,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Review: Median of 2,4,6,8 is",
+      "options": [
+        "5",
+        "20",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Middle two averaged."
+    }
+  ]
+}

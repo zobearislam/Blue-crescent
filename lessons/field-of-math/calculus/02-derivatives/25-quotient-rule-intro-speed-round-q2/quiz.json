@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Speed round — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(7) is",
+      "options": [
+        "x",
+        "0",
+        "1",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: d/dx(x) is",
+      "options": [
+        "x",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Quick check: A horizontal tangent means derivative is",
+      "options": [
+        "undefined",
+        "1",
+        "infinite",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Quick check: Product rule: (fg)' is",
+      "options": [
+        "fg",
+        "f'g'",
+        "f'g + fg'",
+        "f'+g'"
+      ],
+      "answer": 2,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Quick check: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'+g'",
+        "f'(g(x))*g'(x)",
+        "f'(x)g'(x)",
+        "f(g(x))"
+      ],
+      "answer": 1,
+      "explain": "Chain rule."
+    }
+  ]
+}

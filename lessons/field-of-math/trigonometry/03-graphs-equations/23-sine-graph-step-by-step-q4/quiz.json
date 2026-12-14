@@ -1,0 +1,60 @@
+{
+  "title": "Sine graph Step by step — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: The amplitude of y=3sin(x) is",
+      "options": [
+        "π",
+        "3",
+        "1",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Try this: The amplitude of y=−2cos(x) is",
+      "options": [
+        "−2",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Try this: Range of sin(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[0,1]",
+        "[−2,2]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Try this: Range of cos(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−π,π]",
+        "[0,1]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "Try this: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2",
+        "0, π",
+        "0 only",
+        "π/2, 3π/2"
+      ],
+      "answer": 1,
+      "explain": "Zeros at 0 and π."
+    }
+  ]
+}

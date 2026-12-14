@@ -1,0 +1,60 @@
+{
+  "title": "Right triangle solving — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: cot(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "sin(θ)",
+        "tan(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Try this: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "5/13",
+        "13/12",
+        "12/13",
+        "13/5"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Try this: In a right triangle, sin(θ) equals",
+      "options": [
+        "adjacent / hypotenuse",
+        "hypotenuse / opposite",
+        "opposite / adjacent",
+        "opposite / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "Try this: In a right triangle, cos(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "adjacent / hypotenuse",
+        "adjacent / opposite",
+        "hypotenuse / adjacent"
+      ],
+      "answer": 1,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    },
+    {
+      "q": "Try this: In a right triangle, tan(θ) equals",
+      "options": [
+        "opposite / adjacent",
+        "opposite / hypotenuse",
+        "hypotenuse / adjacent",
+        "adjacent / opposite"
+      ],
+      "answer": 0,
+      "explain": "TOA: tangent is opposite over adjacent."
+    }
+  ]
+}

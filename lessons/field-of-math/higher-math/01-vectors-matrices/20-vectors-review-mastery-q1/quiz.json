@@ -1,0 +1,60 @@
+{
+  "title": "Vectors review Mastery — Quiz 1",
+  "questions": [
+    {
+      "q": "Matrix multiplication is usually",
+      "options": [
+        "commutative",
+        "impossible",
+        "undefined",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "(5,0) points along",
+      "options": [
+        "y-axis",
+        "positive x-axis",
+        "negative x-axis",
+        "origin"
+      ],
+      "answer": 1,
+      "explain": "X component only."
+    },
+    {
+      "q": "A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "square",
+        "a vector",
+        "scalar"
+      ],
+      "answer": 1,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "det([[2,0],[0,3]]) is",
+      "options": [
+        "0",
+        "1",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Vector (0,0) is the",
+      "options": [
+        "zero vector",
+        "basis",
+        "unit vector",
+        "identity"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    }
+  ]
+}

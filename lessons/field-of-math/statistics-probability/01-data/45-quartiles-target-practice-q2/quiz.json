@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Target practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Q1 is the",
+      "options": [
+        "100th",
+        "75th",
+        "25th percentile",
+        "50th"
+      ],
+      "answer": 2,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Quick check: Q2 is the",
+      "options": [
+        "mean",
+        "mode",
+        "min",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Quick check: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a definition",
+        "one value",
+        "a pie"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Quick check: Larger SD means data is",
+      "options": [
+        "more uniform",
+        "smaller",
+        "more spread out",
+        "all same"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Quick check: IQR is",
+      "options": [
+        "mean-median",
+        "Q3-Q1",
+        "max-min",
+        "Q1+Q3"
+      ],
+      "answer": 1,
+      "explain": "Interquartile range."
+    }
+  ]
+}

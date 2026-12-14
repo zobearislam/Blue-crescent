@@ -1,0 +1,60 @@
+{
+  "title": "Expected value Checkpoint — Quiz 1",
+  "questions": [
+    {
+      "q": "Sample space is",
+      "options": [
+        "impossible only",
+        "favorable only",
+        "one outcome",
+        "all possible outcomes"
+      ],
+      "answer": 3,
+      "explain": "Everything possible."
+    },
+    {
+      "q": "P(not A) when P(A)=0.3",
+      "options": [
+        "0.7",
+        "1.3",
+        "0.3",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Complement."
+    },
+    {
+      "q": "Two coin flips outcomes count",
+      "options": [
+        "3",
+        "8",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Permutation cares about",
+      "options": [
+        "no order",
+        "order",
+        "shape only",
+        "color only"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Combination cares about",
+      "options": [
+        "order",
+        "speed",
+        "size only",
+        "selection not order"
+      ],
+      "answer": 3,
+      "explain": "Order doesn't matter."
+    }
+  ]
+}

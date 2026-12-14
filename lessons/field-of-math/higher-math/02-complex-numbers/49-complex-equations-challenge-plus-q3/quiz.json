@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations Challenge plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: (2+3i)+(1+4i)",
+      "options": [
+        "3+12i",
+        "4+6i",
+        "3+7i",
+        "2+7i"
+      ],
+      "answer": 2,
+      "explain": "Add parts."
+    },
+    {
+      "q": "Practice: (5+2i)-(3+i)",
+      "options": [
+        "2+i",
+        "8+3i",
+        "2+3i",
+        "2-i"
+      ],
+      "answer": 0,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Practice: Conjugate of 3+4i is",
+      "options": [
+        "-3+4i",
+        "4+3i",
+        "3-4i",
+        "-3-4i"
+      ],
+      "answer": 2,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Practice: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²",
+        "a²-b²i",
+        "2abi",
+        "a²+b²"
+      ],
+      "answer": 3,
+      "explain": "Real result."
+    },
+    {
+      "q": "Practice: |3+4i| equals",
+      "options": [
+        "1",
+        "5",
+        "25",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "sqrt(9+16)."
+    }
+  ]
+}

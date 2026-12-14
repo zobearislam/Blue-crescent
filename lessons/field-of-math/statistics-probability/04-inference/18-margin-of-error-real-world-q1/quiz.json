@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Real-world — Quiz 1",
+  "questions": [
+    {
+      "q": "A confounding variable",
+      "options": [
+        "affects both variables",
+        "is controlled always",
+        "is the answer",
+        "is irrelevant"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "single sample point only",
+        "graph",
+        "name"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Null hypothesis is",
+      "options": [
+        "always false",
+        "a graph",
+        "the answer",
+        "default claim to test"
+      ],
+      "answer": 3,
+      "explain": "H0."
+    },
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "bias proof",
+        "H0 true",
+        "evidence against H0",
+        "no data"
+      ],
+      "answer": 2,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Correlation measures",
+      "options": [
+        "count",
+        "linear relationship",
+        "causation",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "Not causation."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Truth & counterexamples Target practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A tautology is",
+      "options": [
+        "always true",
+        "always false",
+        "unknown",
+        "sometimes true"
+      ],
+      "answer": 0,
+      "explain": "Always true."
+    },
+    {
+      "q": "Practice: An axiom is",
+      "options": [
+        "a theorem",
+        "proven false",
+        "accepted without proof",
+        "a counterexample"
+      ],
+      "answer": 2,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Practice: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "disjoint from B",
+        "equal to B",
+        "a subset of B",
+        "empty"
+      ],
+      "answer": 2,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Practice: P∧Q is true when",
+      "options": [
+        "both P and Q are true",
+        "Q is false",
+        "either is true",
+        "P is false"
+      ],
+      "answer": 0,
+      "explain": "AND."
+    },
+    {
+      "q": "Practice: P∨Q (inclusive) is false when",
+      "options": [
+        "both are false",
+        "both true",
+        "P true",
+        "one is true"
+      ],
+      "answer": 0,
+      "explain": "OR."
+    }
+  ]
+}

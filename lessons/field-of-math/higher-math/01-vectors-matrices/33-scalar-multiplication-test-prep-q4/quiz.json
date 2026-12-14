@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication Test prep — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Matrix multiplication is usually",
+      "options": [
+        "not commutative",
+        "undefined",
+        "impossible",
+        "commutative"
+      ],
+      "answer": 0,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Try this: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "positive x-axis",
+        "y-axis",
+        "origin"
+      ],
+      "answer": 1,
+      "explain": "X component only."
+    },
+    {
+      "q": "Try this: A 3x3 matrix is",
+      "options": [
+        "square",
+        "rectangular only",
+        "a vector",
+        "scalar"
+      ],
+      "answer": 0,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Try this: det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "6",
+        "5",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Try this: Vector (0,0) is the",
+      "options": [
+        "basis",
+        "unit vector",
+        "identity",
+        "zero vector"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    }
+  ]
+}

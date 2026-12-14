@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Core skills — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Outlier is",
+      "options": [
+        "the mode",
+        "the mean",
+        "far from the rest",
+        "the median"
+      ],
+      "answer": 2,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Practice: Median of 2,4,6,8 is",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Practice: Histogram shows",
+      "options": [
+        "a line equation",
+        "frequency by bins",
+        "names only",
+        "a map"
+      ],
+      "answer": 1,
+      "explain": "Bins."
+    },
+    {
+      "q": "Practice: Box plot shows",
+      "options": [
+        "five-number summary",
+        "all names",
+        "mean only",
+        "mode only"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Practice: Standard deviation measures",
+      "options": [
+        "max",
+        "count",
+        "spread",
+        "center only"
+      ],
+      "answer": 2,
+      "explain": "Spread around mean."
+    }
+  ]
+}

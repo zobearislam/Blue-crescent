@@ -1,0 +1,60 @@
+{
+  "title": "Median Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "Box plot shows",
+      "options": [
+        "mode only",
+        "mean only",
+        "five-number summary",
+        "all names"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Standard deviation measures",
+      "options": [
+        "center only",
+        "spread",
+        "max",
+        "count"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "If all values equal, range is",
+      "options": [
+        "undefined",
+        "1",
+        "0",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "No spread."
+    },
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "none",
+        "alphabet",
+        "outliers",
+        "bin width"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Q1 is the",
+      "options": [
+        "25th percentile",
+        "75th",
+        "100th",
+        "50th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    }
+  ]
+}

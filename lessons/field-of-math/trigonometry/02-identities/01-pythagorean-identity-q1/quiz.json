@@ -1,0 +1,60 @@
+{
+  "title": "Pythagorean identity — Quiz 1",
+  "questions": [
+    {
+      "q": "sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "1+tan²(θ) equals",
+      "options": [
+        "1",
+        "cos²(θ)",
+        "csc²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "1+cot²(θ) equals",
+      "options": [
+        "1",
+        "csc²(θ)",
+        "sin²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "sin(−θ) equals",
+      "options": [
+        "cos(θ)",
+        "−sin(θ)",
+        "sin(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "cos(−θ) equals",
+      "options": [
+        "cos(θ)",
+        "−cos(θ)",
+        "−sin(θ)",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cosine is even."
+    }
+  ]
+}

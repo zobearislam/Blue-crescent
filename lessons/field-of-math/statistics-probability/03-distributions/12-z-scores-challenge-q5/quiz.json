@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores Challenge — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "expected value",
+        "zero",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    },
+    {
+      "q": "Review: Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "skewed more",
+        "binary",
+        "uniform only"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Review: Variance is",
+      "options": [
+        "median",
+        "mean",
+        "mode",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Review: Total probability in distribution",
+      "options": [
+        "1",
+        "100",
+        "0",
+        "n"
+      ],
+      "answer": 0,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "3",
+        "2",
+        "3.5",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    }
+  ]
+}

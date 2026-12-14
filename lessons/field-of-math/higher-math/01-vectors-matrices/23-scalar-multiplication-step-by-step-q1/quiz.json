@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication Step by step — Quiz 1",
+  "questions": [
+    {
+      "q": "(5,0) points along",
+      "options": [
+        "positive x-axis",
+        "y-axis",
+        "negative x-axis",
+        "origin"
+      ],
+      "answer": 0,
+      "explain": "X component only."
+    },
+    {
+      "q": "A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "a vector",
+        "square",
+        "scalar"
+      ],
+      "answer": 2,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "6",
+        "5",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Vector (0,0) is the",
+      "options": [
+        "zero vector",
+        "unit vector",
+        "basis",
+        "identity"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    },
+    {
+      "q": "(-1,2)+(1,-2) equals",
+      "options": [
+        "(-2,4)",
+        "(0,0)",
+        "(1,1)",
+        "(2,4)"
+      ],
+      "answer": 1,
+      "explain": "Opposites cancel."
+    }
+  ]
+}

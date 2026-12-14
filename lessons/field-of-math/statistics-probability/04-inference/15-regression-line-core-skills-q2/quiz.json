@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Core skills — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Null hypothesis is",
+      "options": [
+        "the answer",
+        "always false",
+        "default claim to test",
+        "a graph"
+      ],
+      "answer": 2,
+      "explain": "H0."
+    },
+    {
+      "q": "Quick check: Small p-value suggests",
+      "options": [
+        "no data",
+        "evidence against H0",
+        "bias proof",
+        "H0 true"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Quick check: Correlation measures",
+      "options": [
+        "count",
+        "mean",
+        "causation",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Quick check: Regression line is used to",
+      "options": [
+        "hide data",
+        "predict/model",
+        "count bins",
+        "prove causation alone"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Quick check: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "too random",
+        "not representative",
+        "perfect"
+      ],
+      "answer": 2,
+      "explain": "Skewed sample."
+    }
+  ]
+}

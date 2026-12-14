@@ -1,0 +1,60 @@
+{
+  "title": "Special angles Extra practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: cot(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "sec(θ)",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Practice: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/5",
+        "5/13",
+        "12/13",
+        "13/12"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Practice: In a right triangle, sin(θ) equals",
+      "options": [
+        "hypotenuse / opposite",
+        "opposite / adjacent",
+        "opposite / hypotenuse",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 2,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "Practice: In a right triangle, cos(θ) equals",
+      "options": [
+        "hypotenuse / adjacent",
+        "opposite / hypotenuse",
+        "adjacent / opposite",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    },
+    {
+      "q": "Practice: In a right triangle, tan(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "adjacent / opposite",
+        "opposite / adjacent",
+        "hypotenuse / adjacent"
+      ],
+      "answer": 2,
+      "explain": "TOA: tangent is opposite over adjacent."
+    }
+  ]
+}

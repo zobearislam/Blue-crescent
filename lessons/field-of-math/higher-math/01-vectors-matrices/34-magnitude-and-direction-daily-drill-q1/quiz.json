@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction Daily drill — Quiz 1",
+  "questions": [
+    {
+      "q": "Zero vector magnitude is",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "No length."
+    },
+    {
+      "q": "Transpose swaps",
+      "options": [
+        "values randomly",
+        "signs",
+        "rows and columns",
+        "determinant only"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Matrix multiplication is usually",
+      "options": [
+        "undefined",
+        "impossible",
+        "commutative",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "(5,0) points along",
+      "options": [
+        "negative x-axis",
+        "positive x-axis",
+        "origin",
+        "y-axis"
+      ],
+      "answer": 1,
+      "explain": "X component only."
+    },
+    {
+      "q": "A 3x3 matrix is",
+      "options": [
+        "a vector",
+        "rectangular only",
+        "scalar",
+        "square"
+      ],
+      "answer": 3,
+      "explain": "Same rows/cols."
+    }
+  ]
+}

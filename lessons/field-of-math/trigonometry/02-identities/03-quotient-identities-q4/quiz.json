@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: sin(−θ) equals",
+      "options": [
+        "sin(θ)",
+        "−cos(θ)",
+        "cos(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "Try this: cos(−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "sin(θ)",
+        "−cos(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cosine is even."
+    },
+    {
+      "q": "Try this: tan(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "cos(θ)/sin(θ)",
+        "1/cos(θ)",
+        "sin(θ)/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Quotient identity."
+    },
+    {
+      "q": "Try this: sin(2θ) equals",
+      "options": [
+        "sin²(θ)−cos²(θ)",
+        "2sin(θ)",
+        "2sin(θ)cos(θ)",
+        "2cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Try this: cos(2θ) equals",
+      "options": [
+        "2cos(θ)",
+        "cos²(θ)−sin²(θ)",
+        "1+sin²(θ)",
+        "2sin(θ)cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Double-angle."
+    }
+  ]
+}

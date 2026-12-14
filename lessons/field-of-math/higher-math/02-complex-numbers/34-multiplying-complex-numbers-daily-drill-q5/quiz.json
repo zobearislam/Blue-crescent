@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers Daily drill — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: (5+2i)-(3+i)",
+      "options": [
+        "2-i",
+        "8+3i",
+        "2+3i",
+        "2+i"
+      ],
+      "answer": 3,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Review: Conjugate of 3+4i is",
+      "options": [
+        "-3-4i",
+        "3-4i",
+        "-3+4i",
+        "4+3i"
+      ],
+      "answer": 1,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Review: (a+bi)(a-bi) equals",
+      "options": [
+        "2abi",
+        "a²-b²i",
+        "a²+b²",
+        "a²-b²"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "Review: |3+4i| equals",
+      "options": [
+        "1",
+        "5",
+        "7",
+        "25"
+      ],
+      "answer": 1,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Review: Real part of 7-2i is",
+      "options": [
+        "2",
+        "7",
+        "-2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    }
+  ]
+}

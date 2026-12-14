@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: P(not A) when P(A)=0.3",
+      "options": [
+        "0",
+        "1.3",
+        "0.3",
+        "0.7"
+      ],
+      "answer": 3,
+      "explain": "Complement."
+    },
+    {
+      "q": "Review: Two coin flips outcomes count",
+      "options": [
+        "2",
+        "8",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Review: Permutation cares about",
+      "options": [
+        "color only",
+        "shape only",
+        "order",
+        "no order"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Review: Combination cares about",
+      "options": [
+        "order",
+        "speed",
+        "selection not order",
+        "size only"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Review: Expected value is",
+      "options": [
+        "max",
+        "long-run average",
+        "mode",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "Weighted average."
+    }
+  ]
+}

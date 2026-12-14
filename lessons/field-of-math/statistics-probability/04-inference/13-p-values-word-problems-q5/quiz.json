@@ -1,0 +1,60 @@
+{
+  "title": "P-values Word problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A survey collects",
+      "options": [
+        "only lab measurements",
+        "proofs",
+        "no data",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Review: Blind study reduces",
+      "options": [
+        "placebo/observer bias",
+        "math",
+        "sample size",
+        "truth"
+      ],
+      "answer": 0,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Review: Double-blind means",
+      "options": [
+        "two tests",
+        "two samples",
+        "two means",
+        "participants and researchers unaware"
+      ],
+      "answer": 3,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Review: A confounding variable",
+      "options": [
+        "is irrelevant",
+        "is the answer",
+        "is controlled always",
+        "affects both variables"
+      ],
+      "answer": 3,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Review: Confidence interval estimates a",
+      "options": [
+        "graph",
+        "population parameter",
+        "single sample point only",
+        "name"
+      ],
+      "answer": 1,
+      "explain": "Range estimate."
+    }
+  ]
+}

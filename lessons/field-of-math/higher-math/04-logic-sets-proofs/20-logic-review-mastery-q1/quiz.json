@@ -1,0 +1,60 @@
+{
+  "title": "Logic review Mastery — Quiz 1",
+  "questions": [
+    {
+      "q": "{1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,4}",
+        "{2,3}",
+        "{1,2,3,4}",
+        "∅"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "A tautology is",
+      "options": [
+        "always false",
+        "unknown",
+        "always true",
+        "sometimes true"
+      ],
+      "answer": 2,
+      "explain": "Always true."
+    },
+    {
+      "q": "An axiom is",
+      "options": [
+        "a theorem",
+        "proven false",
+        "accepted without proof",
+        "a counterexample"
+      ],
+      "answer": 2,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "a subset of B",
+        "empty",
+        "disjoint from B",
+        "equal to B"
+      ],
+      "answer": 0,
+      "explain": "All A in B."
+    },
+    {
+      "q": "P∧Q is true when",
+      "options": [
+        "either is true",
+        "both P and Q are true",
+        "Q is false",
+        "P is false"
+      ],
+      "answer": 1,
+      "explain": "AND."
+    }
+  ]
+}

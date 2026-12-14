@@ -1,0 +1,60 @@
+{
+  "title": "Triangles in the wild Extension — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Law of Sines is",
+      "options": [
+        "a²=b²+c²",
+        "sin²+cos²=1",
+        "A=bh/2",
+        "a/sin(A)=b/sin(B)=c/sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Practice: Law of Cosines: c² equals",
+      "options": [
+        "2ab sin(C)",
+        "a²+b²−2ab cos(C)",
+        "a²+b²+2ab cos(C)",
+        "a²+b²"
+      ],
+      "answer": 1,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Practice: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab cos(C)",
+        "(1/2)ab sin(C)",
+        "ab sin(C)",
+        "a+b+c"
+      ],
+      "answer": 1,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Practice: An angle of elevation is measured",
+      "options": [
+        "inside the triangle only",
+        "from vertical",
+        "upward from horizontal",
+        "downward from horizontal"
+      ],
+      "answer": 2,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Practice: An angle of depression is measured",
+      "options": [
+        "downward from horizontal",
+        "upward from horizontal",
+        "at the ground only",
+        "from vertical only"
+      ],
+      "answer": 0,
+      "explain": "Looking down."
+    }
+  ]
+}

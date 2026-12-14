@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error — Quiz 1",
+  "questions": [
+    {
+      "q": "Statistical significance isn't always",
+      "options": [
+        "practical importance",
+        "reported",
+        "a number",
+        "computed"
+      ],
+      "answer": 0,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Control group is for",
+      "options": [
+        "error",
+        "comparison",
+        "nothing",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Random sampling reduces",
+      "options": [
+        "size",
+        "bias",
+        "truth",
+        "data"
+      ],
+      "answer": 1,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Correlation 0 means no",
+      "options": [
+        "any relationship at all",
+        "data",
+        "linear relationship",
+        "variables"
+      ],
+      "answer": 2,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "p=0.03 with alpha 0.05 means",
+      "options": [
+        "no test",
+        "prove H0",
+        "fail to reject",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    }
+  ]
+}

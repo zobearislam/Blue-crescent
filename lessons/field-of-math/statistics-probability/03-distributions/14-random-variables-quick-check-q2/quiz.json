@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Higher SD means",
+      "options": [
+        "same spread",
+        "more spread",
+        "no data",
+        "less spread"
+      ],
+      "answer": 1,
+      "explain": "Wider."
+    },
+    {
+      "q": "Quick check: Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "success/failure",
+        "none",
+        "any number only"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "0",
+        "greater than 1",
+        "1",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "negative",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Quick check: A distribution can be",
+      "options": [
+        "skewed",
+        "never graphed",
+        "only normal",
+        "only uniform"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    }
+  ]
+}

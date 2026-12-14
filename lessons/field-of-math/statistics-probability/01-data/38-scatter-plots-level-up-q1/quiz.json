@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Level up — Quiz 1",
+  "questions": [
+    {
+      "q": "Mean of 10,10,10 is",
+      "options": [
+        "1",
+        "30",
+        "10",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Same values."
+    },
+    {
+      "q": "Mean of 2,4,6 is",
+      "options": [
+        "4",
+        "12",
+        "6",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Average."
+    },
+    {
+      "q": "Median of 1,3,9 is",
+      "options": [
+        "3",
+        "9",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Middle."
+    },
+    {
+      "q": "Mode is the",
+      "options": [
+        "middle",
+        "most frequent value",
+        "range",
+        "average"
+      ],
+      "answer": 1,
+      "explain": "Most common."
+    },
+    {
+      "q": "Range of 2,5,10 is",
+      "options": [
+        "3",
+        "8",
+        "10",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "Max-min."
+    }
+  ]
+}

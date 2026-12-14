@@ -1,0 +1,60 @@
+{
+  "title": "Dependent events Daily drill — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: With replacement keeps",
+      "options": [
+        "pool smaller",
+        "no pool",
+        "pool larger",
+        "pool the same"
+      ],
+      "answer": 3,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "3.5",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Quick check: Complement of heads on a coin",
+      "options": [
+        "tails",
+        "heads",
+        "edge",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Quick check: How many outcomes for one die roll?",
+      "options": [
+        "3",
+        "1",
+        "6",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Quick check: If P(A)=1, A is",
+      "options": [
+        "certain",
+        "random",
+        "impossible",
+        "unlikely"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    }
+  ]
+}

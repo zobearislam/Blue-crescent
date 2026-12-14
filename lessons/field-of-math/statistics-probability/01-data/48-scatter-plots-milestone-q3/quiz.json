@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Milestone — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: IQR is",
+      "options": [
+        "Q3-Q1",
+        "mean-median",
+        "Q1+Q3",
+        "max-min"
+      ],
+      "answer": 0,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Practice: A sample is",
+      "options": [
+        "an error",
+        "a graph",
+        "a subset of a population",
+        "the whole population"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Practice: Population is",
+      "options": [
+        "a chart",
+        "a statistic",
+        "a sample",
+        "the whole group of interest"
+      ],
+      "answer": 3,
+      "explain": "Full group."
+    },
+    {
+      "q": "Practice: A bar chart is good for",
+      "options": [
+        "derivatives",
+        "proofs",
+        "continuous only",
+        "categorical data"
+      ],
+      "answer": 3,
+      "explain": "Categories."
+    },
+    {
+      "q": "Practice: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "1",
+        "0",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Same values."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Deep dive — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=1",
+        "y=2",
+        "y=3",
+        "y=0"
+      ],
+      "answer": 1,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Try this: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "down by π/2",
+        "up by π/2",
+        "right by π/2",
+        "left by π/2"
+      ],
+      "answer": 2,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Try this: sin(x)=2 has how many real solutions?",
+      "options": [
+        "None",
+        "Infinite",
+        "Two",
+        "One"
+      ],
+      "answer": 0,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Try this: Convert 180° to radians",
+      "options": [
+        "π/2",
+        "π",
+        "2π",
+        "360"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Try this: Convert π/6 to degrees",
+      "options": [
+        "90°",
+        "30°",
+        "45°",
+        "60°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    }
+  ]
+}

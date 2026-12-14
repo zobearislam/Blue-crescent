@@ -1,0 +1,60 @@
+{
+  "title": "What is probability? Basics plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Probability range",
+      "options": [
+        "-1 to 1",
+        "1 to 10",
+        "0 to 100 only",
+        "0 to 1"
+      ],
+      "answer": 3,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Review: P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "never",
+        "always even if biased",
+        "outcomes equally likely"
+      ],
+      "answer": 3,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Review: With replacement keeps",
+      "options": [
+        "pool the same",
+        "pool larger",
+        "no pool",
+        "pool smaller"
+      ],
+      "answer": 0,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Review: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "edge",
+        "none",
+        "tails"
+      ],
+      "answer": 3,
+      "explain": "Not heads."
+    }
+  ]
+}

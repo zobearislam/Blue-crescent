@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Build fluency — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Convert π/6 to degrees",
+      "options": [
+        "30°",
+        "60°",
+        "90°",
+        "45°"
+      ],
+      "answer": 0,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Quick check: Convert π/2 to degrees",
+      "options": [
+        "60°",
+        "90°",
+        "45°",
+        "180°"
+      ],
+      "answer": 1,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Quick check: The period of sin(x) is",
+      "options": [
+        "π/2",
+        "π",
+        "4π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of cos(x) is",
+      "options": [
+        "4π",
+        "π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of tan(x) is",
+      "options": [
+        "2π",
+        "3π",
+        "π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Tangent repeats every π."
+    }
+  ]
+}

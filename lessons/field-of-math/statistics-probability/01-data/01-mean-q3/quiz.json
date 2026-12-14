@@ -1,0 +1,60 @@
+{
+  "title": "Mean — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Histogram shows",
+      "options": [
+        "frequency by bins",
+        "a map",
+        "a line equation",
+        "names only"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    },
+    {
+      "q": "Practice: Box plot shows",
+      "options": [
+        "mode only",
+        "mean only",
+        "five-number summary",
+        "all names"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Practice: Standard deviation measures",
+      "options": [
+        "count",
+        "max",
+        "center only",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Practice: If all values equal, range is",
+      "options": [
+        "0",
+        "1",
+        "mean",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "No spread."
+    },
+    {
+      "q": "Practice: Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "outliers",
+        "none",
+        "bin width"
+      ],
+      "answer": 1,
+      "explain": "Extremes pull mean."
+    }
+  ]
+}

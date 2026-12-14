@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics Step by step — Quiz 1",
+  "questions": [
+    {
+      "q": "Higher SD means",
+      "options": [
+        "more spread",
+        "less spread",
+        "same spread",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "none",
+        "any number only",
+        "continuous"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "greater than 1",
+        "0.5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "negative",
+        "0",
+        "1",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    },
+    {
+      "q": "A distribution can be",
+      "options": [
+        "skewed",
+        "only normal",
+        "never graphed",
+        "only uniform"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives Mixed review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Derivative of x³ is",
+      "options": [
+        "3x",
+        "6x",
+        "3x²",
+        "x²"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of constant c is",
+      "options": [
+        "0",
+        "c",
+        "x",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Try this: Derivative of 5x is",
+      "options": [
+        "x",
+        "5",
+        "5x",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Try this: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "-cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "-cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    }
+  ]
+}

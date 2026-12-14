@@ -1,0 +1,60 @@
+{
+  "title": "Powers of i Concept check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Complex number form",
+      "options": [
+        "a+bi",
+        "ab",
+        "a/b",
+        "ix"
+      ],
+      "answer": 0,
+      "explain": "Standard."
+    },
+    {
+      "q": "Quick check: On complex plane, real axis is",
+      "options": [
+        "none",
+        "horizontal",
+        "vertical",
+        "diagonal"
+      ],
+      "answer": 1,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Quick check: (2i)^2 equals",
+      "options": [
+        "-4",
+        "4",
+        "-2",
+        "4i"
+      ],
+      "answer": 0,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Quick check: i^1 equals",
+      "options": [
+        "i",
+        "-1",
+        "1",
+        "-i"
+      ],
+      "answer": 0,
+      "explain": "i."
+    },
+    {
+      "q": "Quick check: Conjugate of -2+5i is",
+      "options": [
+        "-2-5i",
+        "2-5i",
+        "2+5i",
+        "-2+5i"
+      ],
+      "answer": 0,
+      "explain": "Flip imaginary."
+    }
+  ]
+}

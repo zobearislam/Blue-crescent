@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Challenge — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x",
+        "2x+3",
+        "x²",
+        "x+3"
+      ],
+      "answer": 1,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Review: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^n",
+        "n*x^(n-1)",
+        "(n-1)x^n",
+        "x^n"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: d/dx(7) is",
+      "options": [
+        "7",
+        "0",
+        "x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: d/dx(x) is",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Review: A horizontal tangent means derivative is",
+      "options": [
+        "undefined",
+        "0",
+        "infinite",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Slope 0."
+    }
+  ]
+}

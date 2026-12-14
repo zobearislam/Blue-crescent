@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(ln x) is",
+      "options": [
+        "ln x",
+        "x",
+        "1/x",
+        "e^x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Practice: Derivative means",
+      "options": [
+        "instantaneous rate of change",
+        "total area",
+        "constant value",
+        "average only"
+      ],
+      "answer": 0,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Practice: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "x+3",
+        "x²",
+        "2x+3",
+        "2x"
+      ],
+      "answer": 2,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Practice: Power rule: d/dx x^n is",
+      "options": [
+        "x^n",
+        "(n-1)x^n",
+        "n*x^n",
+        "n*x^(n-1)"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: d/dx(7) is",
+      "options": [
+        "0",
+        "7",
+        "1",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    }
+  ]
+}

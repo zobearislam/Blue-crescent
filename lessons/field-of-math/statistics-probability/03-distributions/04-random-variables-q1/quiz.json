@@ -1,0 +1,60 @@
+{
+  "title": "Random variables — Quiz 1",
+  "questions": [
+    {
+      "q": "In normal distribution mean=median=",
+      "options": [
+        "1 always",
+        "mode",
+        "0 always",
+        "range"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Z-score measures",
+      "options": [
+        "raw score only",
+        "standard deviations from mean",
+        "range",
+        "median"
+      ],
+      "answer": 1,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "z=0 means value is",
+      "options": [
+        "below",
+        "above",
+        "missing",
+        "at the mean"
+      ],
+      "answer": 3,
+      "explain": "At center."
+    },
+    {
+      "q": "68% within",
+      "options": [
+        "3 SD",
+        "2 SD",
+        "1 SD",
+        "0 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "95% within",
+      "options": [
+        "2 SD",
+        "4 SD",
+        "1 SD",
+        "3 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    }
+  ]
+}

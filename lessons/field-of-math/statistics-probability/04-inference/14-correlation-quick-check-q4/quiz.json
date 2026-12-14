@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Quick check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Confidence interval estimates a",
+      "options": [
+        "graph",
+        "population parameter",
+        "single sample point only",
+        "name"
+      ],
+      "answer": 1,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Try this: Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "the answer",
+        "always false",
+        "a graph"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Try this: Small p-value suggests",
+      "options": [
+        "bias proof",
+        "no data",
+        "evidence against H0",
+        "H0 true"
+      ],
+      "answer": 2,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Try this: Correlation measures",
+      "options": [
+        "linear relationship",
+        "count",
+        "mean",
+        "causation"
+      ],
+      "answer": 0,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Try this: Regression line is used to",
+      "options": [
+        "count bins",
+        "predict/model",
+        "hide data",
+        "prove causation alone"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    }
+  ]
+}

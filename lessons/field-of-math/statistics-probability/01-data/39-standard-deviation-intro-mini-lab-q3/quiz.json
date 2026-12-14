@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Mini lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Q2 is the",
+      "options": [
+        "mean",
+        "min",
+        "median",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Practice: Scatter plot shows",
+      "options": [
+        "one value",
+        "a pie",
+        "a definition",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Practice: Larger SD means data is",
+      "options": [
+        "more uniform",
+        "all same",
+        "smaller",
+        "more spread out"
+      ],
+      "answer": 3,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Practice: IQR is",
+      "options": [
+        "mean-median",
+        "Q1+Q3",
+        "Q3-Q1",
+        "max-min"
+      ],
+      "answer": 2,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Practice: A sample is",
+      "options": [
+        "a graph",
+        "an error",
+        "a subset of a population",
+        "the whole population"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: In normal distribution mean=median=",
+      "options": [
+        "0 always",
+        "mode",
+        "1 always",
+        "range"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Practice: Z-score measures",
+      "options": [
+        "raw score only",
+        "standard deviations from mean",
+        "range",
+        "median"
+      ],
+      "answer": 1,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Practice: z=0 means value is",
+      "options": [
+        "missing",
+        "at the mean",
+        "above",
+        "below"
+      ],
+      "answer": 1,
+      "explain": "At center."
+    },
+    {
+      "q": "Practice: 68% within",
+      "options": [
+        "1 SD",
+        "3 SD",
+        "0 SD",
+        "2 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 95% within",
+      "options": [
+        "2 SD",
+        "4 SD",
+        "3 SD",
+        "1 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    }
+  ]
+}

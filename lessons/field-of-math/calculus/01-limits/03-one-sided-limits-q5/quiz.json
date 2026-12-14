@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A limit exists if left and right limits are",
+      "options": [
+        "infinite",
+        "zero",
+        "different",
+        "equal"
+      ],
+      "answer": 3,
+      "explain": "Must match."
+    },
+    {
+      "q": "Review: Continuity at a requires limit equals",
+      "options": [
+        "f'(a)",
+        "f(a)",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: lim(x→0) x² equals",
+      "options": [
+        "∞",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "0."
+    },
+    {
+      "q": "Review: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "∞",
+        "0",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Review: A hole means the function value may be",
+      "options": [
+        "infinite",
+        "zero",
+        "always equal to limit",
+        "undefined but limit may exist"
+      ],
+      "answer": 3,
+      "explain": "Hole is removable."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro Basics plus — Quiz 1",
+  "questions": [
+    {
+      "q": "Confidence interval estimates a",
+      "options": [
+        "name",
+        "single sample point only",
+        "population parameter",
+        "graph"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Null hypothesis is",
+      "options": [
+        "always false",
+        "a graph",
+        "the answer",
+        "default claim to test"
+      ],
+      "answer": 3,
+      "explain": "H0."
+    },
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "bias proof",
+        "evidence against H0",
+        "no data",
+        "H0 true"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Correlation measures",
+      "options": [
+        "linear relationship",
+        "mean",
+        "causation",
+        "count"
+      ],
+      "answer": 0,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "prove causation alone",
+        "predict/model",
+        "hide data",
+        "count bins"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    }
+  ]
+}

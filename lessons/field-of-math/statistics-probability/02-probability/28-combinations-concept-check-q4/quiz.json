@@ -1,0 +1,60 @@
+{
+  "title": "Combinations Concept check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If P(A)=1, A is",
+      "options": [
+        "certain",
+        "random",
+        "impossible",
+        "unlikely"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: If P(A)=0, A is",
+      "options": [
+        "impossible",
+        "likely",
+        "certain",
+        "even"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Probability of a certain event",
+      "options": [
+        "0.5",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: Probability of impossible event",
+      "options": [
+        "1",
+        "0.5",
+        "-1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Fair coin P(heads)",
+      "options": [
+        "1/2",
+        "1/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Half."
+    }
+  ]
+}

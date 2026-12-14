@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Milestone — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Type II error is",
+      "options": [
+        "a bias fix",
+        "failing to reject a false H0",
+        "rejecting true H0",
+        "a typo"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Practice: A survey collects",
+      "options": [
+        "only lab measurements",
+        "no data",
+        "proofs",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Practice: Blind study reduces",
+      "options": [
+        "math",
+        "placebo/observer bias",
+        "sample size",
+        "truth"
+      ],
+      "answer": 1,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Practice: Double-blind means",
+      "options": [
+        "two means",
+        "two samples",
+        "participants and researchers unaware",
+        "two tests"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Practice: A confounding variable",
+      "options": [
+        "is irrelevant",
+        "affects both variables",
+        "is controlled always",
+        "is the answer"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    }
+  ]
+}

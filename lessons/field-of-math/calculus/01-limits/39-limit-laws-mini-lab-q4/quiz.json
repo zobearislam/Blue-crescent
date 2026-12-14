@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws Mini lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "a",
+        "zero",
+        "their sum",
+        "does not exist"
+      ],
+      "answer": 3,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Try this: lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Try this: lim(x→4) √x equals",
+      "options": [
+        "16",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Try this: A continuous function has no",
+      "options": [
+        "graphs",
+        "derivatives ever",
+        "values",
+        "breaks/jumps/holes in its domain context"
+      ],
+      "answer": 3,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Try this: lim(x→0) 5 equals",
+      "options": [
+        "5",
+        "0",
+        "1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    }
+  ]
+}

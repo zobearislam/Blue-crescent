@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle Brain stretch — Quiz 1",
+  "questions": [
+    {
+      "q": "A fair die expected value",
+      "options": [
+        "6",
+        "3",
+        "3.5",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Complement of heads on a coin",
+      "options": [
+        "heads",
+        "edge",
+        "tails",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Not heads."
+    },
+    {
+      "q": "How many outcomes for one die roll?",
+      "options": [
+        "6",
+        "1",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Six faces."
+    },
+    {
+      "q": "If P(A)=1, A is",
+      "options": [
+        "certain",
+        "unlikely",
+        "impossible",
+        "random"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "If P(A)=0, A is",
+      "options": [
+        "certain",
+        "likely",
+        "even",
+        "impossible"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    }
+  ]
+}

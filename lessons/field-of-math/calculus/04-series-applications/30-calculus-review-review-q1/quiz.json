@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review Review — Quiz 1",
+  "questions": [
+    {
+      "q": "Next in 2,4,6,8,... is",
+      "options": [
+        "16",
+        "12",
+        "9",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "+2."
+    },
+    {
+      "q": "Next in 3,6,12,24,... is",
+      "options": [
+        "36",
+        "48",
+        "30",
+        "27"
+      ],
+      "answer": 1,
+      "explain": "x2."
+    },
+    {
+      "q": "A series is the",
+      "options": [
+        "product of terms",
+        "sum of terms",
+        "list of terms",
+        "difference of terms"
+      ],
+      "answer": 1,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "10."
+    },
+    {
+      "q": "Geometric series converges when |r|",
+      "options": [
+        "> 1",
+        "= 1",
+        "= 2",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    }
+  ]
+}

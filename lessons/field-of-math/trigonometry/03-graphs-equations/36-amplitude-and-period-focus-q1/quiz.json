@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Focus — Quiz 1",
+  "questions": [
+    {
+      "q": "Range of sin(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−2,2]",
+        "[0,1]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Range of cos(x) is",
+      "options": [
+        "[−π,π]",
+        "[−1, 1]",
+        "[0,1]",
+        "(−∞,∞)"
+      ],
+      "answer": 1,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0 only",
+        "0, π",
+        "π/2, 3π/2",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0 only",
+        "π/2 only",
+        "0, π",
+        "π/2, 3π/2"
+      ],
+      "answer": 3,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Max value of sin(x) is",
+      "options": [
+        "1",
+        "π",
+        "0",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Peak is 1."
+    }
+  ]
+}

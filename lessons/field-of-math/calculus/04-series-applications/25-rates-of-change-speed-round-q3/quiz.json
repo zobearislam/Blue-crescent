@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change Speed round — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "2",
+        "1.5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Practice: Common difference of 5,8,11,14 is",
+      "options": [
+        "4",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "+3."
+    },
+    {
+      "q": "Practice: Common ratio of 2,6,18,54 is",
+      "options": [
+        "2",
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "x3."
+    },
+    {
+      "q": "Practice: A divergent series",
+      "options": [
+        "is finite always",
+        "equals zero",
+        "does not settle to a finite sum",
+        "always negative"
+      ],
+      "answer": 2,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Practice: Second derivative can indicate",
+      "options": [
+        "color",
+        "mode",
+        "median",
+        "concavity"
+      ],
+      "answer": 3,
+      "explain": "Curvature."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Complex plane — Quiz 1",
+  "questions": [
+    {
+      "q": "(2+3i)+(1+4i)",
+      "options": [
+        "3+12i",
+        "3+7i",
+        "4+6i",
+        "2+7i"
+      ],
+      "answer": 1,
+      "explain": "Add parts."
+    },
+    {
+      "q": "(5+2i)-(3+i)",
+      "options": [
+        "2+i",
+        "2+3i",
+        "8+3i",
+        "2-i"
+      ],
+      "answer": 0,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Conjugate of 3+4i is",
+      "options": [
+        "-3-4i",
+        "4+3i",
+        "3-4i",
+        "-3+4i"
+      ],
+      "answer": 2,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "(a+bi)(a-bi) equals",
+      "options": [
+        "a²+b²",
+        "a²-b²i",
+        "a²-b²",
+        "2abi"
+      ],
+      "answer": 0,
+      "explain": "Real result."
+    },
+    {
+      "q": "|3+4i| equals",
+      "options": [
+        "7",
+        "1",
+        "25",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "sqrt(9+16)."
+    }
+  ]
+}

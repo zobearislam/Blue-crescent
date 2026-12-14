@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Perpendicular vectors have dot product",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Quick check: A 2x3 matrix has",
+      "options": [
+        "2 rows, 3 columns",
+        "3 rows, 2 cols",
+        "5 rows",
+        "6 rows"
+      ],
+      "answer": 0,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Quick check: Identity matrix behaves like",
+      "options": [
+        "multiplicative 1",
+        "a vector",
+        "additive 0",
+        "zero matrix"
+      ],
+      "answer": 0,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Quick check: Matrices must match in size for",
+      "options": [
+        "determinant of any",
+        "any multiplication",
+        "addition",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Quick check: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "2",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    }
+  ]
+}

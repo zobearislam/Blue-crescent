@@ -1,0 +1,60 @@
+{
+  "title": "Range Daily drill — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Mean of 2,4,6 is",
+      "options": [
+        "6",
+        "12",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Average."
+    },
+    {
+      "q": "Try this: Median of 1,3,9 is",
+      "options": [
+        "4",
+        "1",
+        "3",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "Middle."
+    },
+    {
+      "q": "Try this: Mode is the",
+      "options": [
+        "average",
+        "most frequent value",
+        "middle",
+        "range"
+      ],
+      "answer": 1,
+      "explain": "Most common."
+    },
+    {
+      "q": "Try this: Range of 2,5,10 is",
+      "options": [
+        "5",
+        "3",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Try this: Outlier is",
+      "options": [
+        "the mode",
+        "the median",
+        "the mean",
+        "far from the rest"
+      ],
+      "answer": 3,
+      "explain": "Unusual value."
+    }
+  ]
+}

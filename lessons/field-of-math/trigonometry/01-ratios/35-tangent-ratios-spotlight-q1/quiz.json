@@ -1,0 +1,60 @@
+{
+  "title": "Tangent ratios Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "cot(θ) is the reciprocal of",
+      "options": [
+        "sin(θ)",
+        "tan(θ)",
+        "cos(θ)",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/5",
+        "12/13",
+        "5/13",
+        "13/12"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "In a right triangle, sin(θ) equals",
+      "options": [
+        "adjacent / hypotenuse",
+        "opposite / adjacent",
+        "opposite / hypotenuse",
+        "hypotenuse / opposite"
+      ],
+      "answer": 2,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "In a right triangle, cos(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "hypotenuse / adjacent",
+        "adjacent / opposite",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    },
+    {
+      "q": "In a right triangle, tan(θ) equals",
+      "options": [
+        "adjacent / opposite",
+        "opposite / hypotenuse",
+        "hypotenuse / adjacent",
+        "opposite / adjacent"
+      ],
+      "answer": 3,
+      "explain": "TOA: tangent is opposite over adjacent."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude of complex numbers — Quiz 1",
+  "questions": [
+    {
+      "q": "i^1 equals",
+      "options": [
+        "i",
+        "1",
+        "-1",
+        "-i"
+      ],
+      "answer": 0,
+      "explain": "i."
+    },
+    {
+      "q": "Conjugate of -2+5i is",
+      "options": [
+        "-2-5i",
+        "2-5i",
+        "2+5i",
+        "-2+5i"
+      ],
+      "answer": 0,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "|1+i| equals",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "√2"
+      ],
+      "answer": 3,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "(3i)(2i) equals",
+      "options": [
+        "-6",
+        "6",
+        "-6i",
+        "6i"
+      ],
+      "answer": 0,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Pure imaginary number example",
+      "options": [
+        "5i",
+        "5+i? no 5i",
+        "0",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "No real part."
+    }
+  ]
+}

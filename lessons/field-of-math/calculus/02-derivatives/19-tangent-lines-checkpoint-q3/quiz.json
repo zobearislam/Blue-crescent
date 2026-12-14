@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Checkpoint — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(x) is",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Practice: A horizontal tangent means derivative is",
+      "options": [
+        "1",
+        "infinite",
+        "undefined",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Practice: Product rule: (fg)' is",
+      "options": [
+        "f'g + fg'",
+        "fg",
+        "f'g'",
+        "f'+g'"
+      ],
+      "answer": 0,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Practice: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(g(x))*g'(x)",
+        "f'(x)g'(x)",
+        "f(g(x))",
+        "f'+g'"
+      ],
+      "answer": 0,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Practice: d/dx(4x³) is",
+      "options": [
+        "12x³",
+        "12x²",
+        "7x²",
+        "4x²"
+      ],
+      "answer": 1,
+      "explain": "4*3x²."
+    }
+  ]
+}

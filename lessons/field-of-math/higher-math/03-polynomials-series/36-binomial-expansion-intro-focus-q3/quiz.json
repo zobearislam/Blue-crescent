@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro Focus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If (x-2) is a factor, f(2) is",
+      "options": [
+        "0",
+        "2",
+        "-2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Practice: 0! equals",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Convention."
+    },
+    {
+      "q": "Practice: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "2",
+        "1.5",
+        "1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Practice: Arithmetic series sum formula uses",
+      "options": [
+        "n!",
+        "a1-an",
+        "a*r^n",
+        "n(a1+an)/2"
+      ],
+      "answer": 3,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Practice: Factor x²+5x+6",
+      "options": [
+        "(x+2)(x+3)",
+        "(x-2)(x-3)",
+        "(x+1)(x+6)",
+        "(x+5)(x+1)"
+      ],
+      "answer": 0,
+      "explain": "2+3=5,2*3=6."
+    }
+  ]
+}

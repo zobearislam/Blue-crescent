@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Indefinite integral returns",
+      "options": [
+        "a function + C",
+        "a graph only",
+        "only C",
+        "only a number"
+      ],
+      "answer": 0,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Review: Integral of 2x dx is",
+      "options": [
+        "x² + C",
+        "2x²+C",
+        "x+C",
+        "2+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: Integral of 3 dx is",
+      "options": [
+        "3x + C",
+        "0",
+        "3+C",
+        "x+C"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Integral of x dx is",
+      "options": [
+        "x²/2 + C",
+        "x²+C",
+        "2x+C",
+        "1+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Integral of x² dx is",
+      "options": [
+        "3x²+C",
+        "x³+C",
+        "2x+C",
+        "x³/3 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    }
+  ]
+}

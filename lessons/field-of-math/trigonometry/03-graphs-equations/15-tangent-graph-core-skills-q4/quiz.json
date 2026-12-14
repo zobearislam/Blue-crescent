@@ -1,0 +1,60 @@
+{
+  "title": "Tangent graph Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2, 3π/2",
+        "0, π",
+        "π/2",
+        "0 only"
+      ],
+      "answer": 1,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "Try this: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2, 3π/2",
+        "0, π",
+        "0 only",
+        "π/2 only"
+      ],
+      "answer": 0,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Try this: Max value of sin(x) is",
+      "options": [
+        "0",
+        "π",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Try this: Min value of cos(x) is",
+      "options": [
+        "−2",
+        "−π",
+        "−1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Try this: arcsin(1) (principal) is",
+      "options": [
+        "π/2",
+        "π",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "sin(π/2)=1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "P-values Step by step — Quiz 1",
+  "questions": [
+    {
+      "q": "Type I error is",
+      "options": [
+        "typo",
+        "bias",
+        "rejecting a true H0",
+        "keeping false H0"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Type II error is",
+      "options": [
+        "rejecting true H0",
+        "a bias fix",
+        "a typo",
+        "failing to reject a false H0"
+      ],
+      "answer": 3,
+      "explain": "False negative."
+    },
+    {
+      "q": "A survey collects",
+      "options": [
+        "only lab measurements",
+        "no data",
+        "proofs",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Blind study reduces",
+      "options": [
+        "truth",
+        "placebo/observer bias",
+        "sample size",
+        "math"
+      ],
+      "answer": 1,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Double-blind means",
+      "options": [
+        "two means",
+        "two tests",
+        "participants and researchers unaware",
+        "two samples"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    }
+  ]
+}

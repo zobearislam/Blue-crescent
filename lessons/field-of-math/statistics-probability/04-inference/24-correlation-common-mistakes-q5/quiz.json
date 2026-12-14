@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Common mistakes — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "reject H0",
+        "prove H0",
+        "no test"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Review: Type I error is",
+      "options": [
+        "typo",
+        "rejecting a true H0",
+        "keeping false H0",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "False positive."
+    },
+    {
+      "q": "Review: Type II error is",
+      "options": [
+        "a bias fix",
+        "a typo",
+        "failing to reject a false H0",
+        "rejecting true H0"
+      ],
+      "answer": 2,
+      "explain": "False negative."
+    },
+    {
+      "q": "Review: A survey collects",
+      "options": [
+        "self-reported data",
+        "no data",
+        "proofs",
+        "only lab measurements"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    },
+    {
+      "q": "Review: Blind study reduces",
+      "options": [
+        "math",
+        "truth",
+        "placebo/observer bias",
+        "sample size"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    }
+  ]
+}

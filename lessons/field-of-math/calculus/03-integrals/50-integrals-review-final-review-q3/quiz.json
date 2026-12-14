@@ -1,0 +1,60 @@
+{
+  "title": "Integrals review Final review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a number",
+        "a slope",
+        "a function family"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Practice: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "2*3."
+    },
+    {
+      "q": "Practice: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "sets and logic",
+        "algebra and trig only",
+        "addition and subtraction"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Practice: If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "limit",
+        "antiderivative",
+        "derivative"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    },
+    {
+      "q": "Practice: ∫ 0 dx is",
+      "options": [
+        "0",
+        "x",
+        "C",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    }
+  ]
+}

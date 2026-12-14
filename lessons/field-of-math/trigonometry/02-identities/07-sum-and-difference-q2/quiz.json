@@ -1,0 +1,60 @@
+{
+  "title": "Sum & difference — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: tan(θ) equals",
+      "options": [
+        "sin(θ)/cos(θ)",
+        "cos(θ)/sin(θ)",
+        "1/cos(θ)",
+        "1/sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "Quotient identity."
+    },
+    {
+      "q": "Quick check: sin(2θ) equals",
+      "options": [
+        "2cos(θ)",
+        "2sin(θ)",
+        "2sin(θ)cos(θ)",
+        "sin²(θ)−cos²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Quick check: cos(2θ) equals",
+      "options": [
+        "1+sin²(θ)",
+        "2cos(θ)",
+        "2sin(θ)cos(θ)",
+        "cos²(θ)−sin²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Quick check: sin(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "−cos(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Quick check: cos(90°−θ) equals",
+      "options": [
+        "cot(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cofunction."
+    }
+  ]
+}

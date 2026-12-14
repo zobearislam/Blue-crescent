@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers Common mistakes — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Conjugate of 3+4i is",
+      "options": [
+        "4+3i",
+        "-3-4i",
+        "3-4i",
+        "-3+4i"
+      ],
+      "answer": 2,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Quick check: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²",
+        "a²-b²i",
+        "a²+b²",
+        "2abi"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "Quick check: |3+4i| equals",
+      "options": [
+        "1",
+        "5",
+        "7",
+        "25"
+      ],
+      "answer": 1,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Quick check: Real part of 7-2i is",
+      "options": [
+        "2",
+        "7",
+        "-2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    },
+    {
+      "q": "Quick check: Imaginary part of 7-2i is",
+      "options": [
+        "7",
+        "-7",
+        "-2",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Coefficient of i."
+    }
+  ]
+}

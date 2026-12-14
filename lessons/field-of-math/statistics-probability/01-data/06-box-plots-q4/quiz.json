@@ -1,0 +1,60 @@
+{
+  "title": "Box plots — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Outlier is",
+      "options": [
+        "far from the rest",
+        "the mode",
+        "the median",
+        "the mean"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Try this: Median of 2,4,6,8 is",
+      "options": [
+        "20",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Try this: Histogram shows",
+      "options": [
+        "a line equation",
+        "names only",
+        "frequency by bins",
+        "a map"
+      ],
+      "answer": 2,
+      "explain": "Bins."
+    },
+    {
+      "q": "Try this: Box plot shows",
+      "options": [
+        "five-number summary",
+        "mean only",
+        "all names",
+        "mode only"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Try this: Standard deviation measures",
+      "options": [
+        "spread",
+        "max",
+        "count",
+        "center only"
+      ],
+      "answer": 0,
+      "explain": "Spread around mean."
+    }
+  ]
+}

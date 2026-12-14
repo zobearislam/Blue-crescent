@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Brain stretch — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Binomial has",
+      "options": [
+        "one outcome only",
+        "fixed number of trials",
+        "infinite trials",
+        "no trials"
+      ],
+      "answer": 1,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Review: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "letters only",
+        "graphs",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Review: Law of large numbers: averages approach",
+      "options": [
+        "zero",
+        "min",
+        "max",
+        "expected value"
+      ],
+      "answer": 3,
+      "explain": "Converge."
+    },
+    {
+      "q": "Review: Central limit: sample means become",
+      "options": [
+        "uniform only",
+        "binary",
+        "skewed more",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Review: Variance is",
+      "options": [
+        "median",
+        "mean",
+        "mode",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    }
+  ]
+}

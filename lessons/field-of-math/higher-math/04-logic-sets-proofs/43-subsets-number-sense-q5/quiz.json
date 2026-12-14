@@ -1,0 +1,60 @@
+{
+  "title": "Subsets Number sense — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A counterexample can",
+      "options": [
+        "disprove a universal claim",
+        "define it",
+        "prove it",
+        "ignore it"
+      ],
+      "answer": 0,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Review: Contrapositive of P→Q is",
+      "options": [
+        "P∧Q",
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "Q→P"
+      ],
+      "answer": 1,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Review: Converse of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "P→Q",
+        "Q→P"
+      ],
+      "answer": 3,
+      "explain": "Swap."
+    },
+    {
+      "q": "Review: A theorem is",
+      "options": [
+        "a proven statement",
+        "a counterexample",
+        "an axiom only",
+        "a guess"
+      ],
+      "answer": 0,
+      "explain": "Proved."
+    },
+    {
+      "q": "Review: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "A∨B",
+        "(¬A)∨(¬B)",
+        "(¬A)∧(¬B)",
+        "A∧B"
+      ],
+      "answer": 1,
+      "explain": "Negate and flip."
+    }
+  ]
+}

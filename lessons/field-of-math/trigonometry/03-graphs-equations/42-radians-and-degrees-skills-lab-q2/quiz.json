@@ -1,0 +1,60 @@
+{
+  "title": "Radians & degrees Skills lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Min value of cos(x) is",
+      "options": [
+        "−2",
+        "−π",
+        "0",
+        "−1"
+      ],
+      "answer": 3,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Quick check: arcsin(1) (principal) is",
+      "options": [
+        "π/2",
+        "π",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Quick check: arccos(0) is",
+      "options": [
+        "1",
+        "0",
+        "π/2",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Quick check: arctan(1) is",
+      "options": [
+        "π",
+        "π/4",
+        "π/2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Quick check: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=1",
+        "y=3",
+        "y=2",
+        "y=0"
+      ],
+      "answer": 2,
+      "explain": "Shifted up 2."
+    }
+  ]
+}

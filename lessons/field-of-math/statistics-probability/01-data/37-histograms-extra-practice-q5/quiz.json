@@ -1,0 +1,60 @@
+{
+  "title": "Histograms Extra practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Outlier is",
+      "options": [
+        "the mean",
+        "the median",
+        "the mode",
+        "far from the rest"
+      ],
+      "answer": 3,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Review: Median of 2,4,6,8 is",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "20"
+      ],
+      "answer": 2,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Review: Histogram shows",
+      "options": [
+        "frequency by bins",
+        "a line equation",
+        "names only",
+        "a map"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    },
+    {
+      "q": "Review: Box plot shows",
+      "options": [
+        "five-number summary",
+        "mean only",
+        "mode only",
+        "all names"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Review: Standard deviation measures",
+      "options": [
+        "spread",
+        "center only",
+        "count",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Spread around mean."
+    }
+  ]
+}

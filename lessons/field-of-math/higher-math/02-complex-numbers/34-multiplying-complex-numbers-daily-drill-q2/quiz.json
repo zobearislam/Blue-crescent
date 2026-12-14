@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers Daily drill — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (2i)^2 equals",
+      "options": [
+        "4",
+        "-4",
+        "-2",
+        "4i"
+      ],
+      "answer": 1,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Quick check: i^1 equals",
+      "options": [
+        "-1",
+        "1",
+        "i",
+        "-i"
+      ],
+      "answer": 2,
+      "explain": "i."
+    },
+    {
+      "q": "Quick check: Conjugate of -2+5i is",
+      "options": [
+        "2+5i",
+        "2-5i",
+        "-2-5i",
+        "-2+5i"
+      ],
+      "answer": 2,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "Quick check: |1+i| equals",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "√2"
+      ],
+      "answer": 3,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "Quick check: (3i)(2i) equals",
+      "options": [
+        "6i",
+        "-6",
+        "-6i",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "6*i^2=-6."
+    }
+  ]
+}

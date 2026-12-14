@@ -1,0 +1,60 @@
+{
+  "title": "Exponential & log derivatives Real-world — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Derivative of constant c is",
+      "options": [
+        "0",
+        "1",
+        "x",
+        "c"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Derivative of 5x is",
+      "options": [
+        "5",
+        "5x",
+        "0",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Quick check: d/dx(sin x) is",
+      "options": [
+        "-sin x",
+        "-cos x",
+        "sin x",
+        "cos x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(cos x) is",
+      "options": [
+        "-sin x",
+        "-cos x",
+        "cos x",
+        "sin x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(e^x) is",
+      "options": [
+        "1",
+        "xe^x",
+        "e",
+        "e^x"
+      ],
+      "answer": 3,
+      "explain": "Exponential."
+    }
+  ]
+}

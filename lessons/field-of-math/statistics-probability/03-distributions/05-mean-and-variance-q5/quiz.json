@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Normal distribution shape",
+      "options": [
+        "bell curve",
+        "line",
+        "square",
+        "U-shape only"
+      ],
+      "answer": 0,
+      "explain": "Bell."
+    },
+    {
+      "q": "Review: In normal distribution mean=median=",
+      "options": [
+        "mode",
+        "1 always",
+        "0 always",
+        "range"
+      ],
+      "answer": 0,
+      "explain": "Center."
+    },
+    {
+      "q": "Review: Z-score measures",
+      "options": [
+        "median",
+        "range",
+        "raw score only",
+        "standard deviations from mean"
+      ],
+      "answer": 3,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Review: z=0 means value is",
+      "options": [
+        "at the mean",
+        "above",
+        "missing",
+        "below"
+      ],
+      "answer": 0,
+      "explain": "At center."
+    },
+    {
+      "q": "Review: 68% within",
+      "options": [
+        "1 SD",
+        "0 SD",
+        "2 SD",
+        "3 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    }
+  ]
+}

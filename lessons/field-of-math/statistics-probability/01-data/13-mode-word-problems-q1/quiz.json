@@ -1,0 +1,60 @@
+{
+  "title": "Mode Word problems — Quiz 1",
+  "questions": [
+    {
+      "q": "Outlier is",
+      "options": [
+        "far from the rest",
+        "the mean",
+        "the median",
+        "the mode"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Median of 2,4,6,8 is",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "20"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Histogram shows",
+      "options": [
+        "a map",
+        "a line equation",
+        "names only",
+        "frequency by bins"
+      ],
+      "answer": 3,
+      "explain": "Bins."
+    },
+    {
+      "q": "Box plot shows",
+      "options": [
+        "mode only",
+        "mean only",
+        "all names",
+        "five-number summary"
+      ],
+      "answer": 3,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Standard deviation measures",
+      "options": [
+        "spread",
+        "center only",
+        "count",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Spread around mean."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Core skills — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Regression line is used to",
+      "options": [
+        "predict/model",
+        "prove causation alone",
+        "hide data",
+        "count bins"
+      ],
+      "answer": 0,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Practice: Sampling bias means sample is",
+      "options": [
+        "perfect",
+        "not representative",
+        "too large",
+        "too random"
+      ],
+      "answer": 1,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Practice: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "correlation only",
+        "nothing",
+        "causation"
+      ],
+      "answer": 3,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Practice: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "math error",
+        "range only",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Practice: Larger sample gives usually",
+      "options": [
+        "larger margin",
+        "smaller margin of error",
+        "more bias",
+        "no effect"
+      ],
+      "answer": 1,
+      "explain": "More precision."
+    }
+  ]
+}

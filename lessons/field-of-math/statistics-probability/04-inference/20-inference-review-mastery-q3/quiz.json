@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Mastery — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A confounding variable",
+      "options": [
+        "is irrelevant",
+        "is controlled always",
+        "affects both variables",
+        "is the answer"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Practice: Confidence interval estimates a",
+      "options": [
+        "single sample point only",
+        "name",
+        "population parameter",
+        "graph"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Practice: Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "the answer",
+        "a graph",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Practice: Small p-value suggests",
+      "options": [
+        "bias proof",
+        "no data",
+        "evidence against H0",
+        "H0 true"
+      ],
+      "answer": 2,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Practice: Correlation measures",
+      "options": [
+        "causation",
+        "linear relationship",
+        "mean",
+        "count"
+      ],
+      "answer": 1,
+      "explain": "Not causation."
+    }
+  ]
+}

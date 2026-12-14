@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals Extra practice — Quiz 1",
+  "questions": [
+    {
+      "q": "If F'(x)=f(x), F is an",
+      "options": [
+        "derivative",
+        "limit",
+        "asymptote",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "∫ 0 dx is",
+      "options": [
+        "0",
+        "x",
+        "C",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "∫ 5x^4 dx is",
+      "options": [
+        "x^4+C",
+        "x^5 + C",
+        "20x^3+C",
+        "5x^5+C"
+      ],
+      "answer": 1,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Riemann sums approximate",
+      "options": [
+        "a slope",
+        "a limit only",
+        "a root",
+        "area under a curve"
+      ],
+      "answer": 3,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "∫ sec²x dx is",
+      "options": [
+        "sec x+C",
+        "cos x+C",
+        "sin x+C",
+        "tan x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    }
+  ]
+}

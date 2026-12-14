@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Milestone — Quiz 1",
+  "questions": [
+    {
+      "q": "A definite integral gives",
+      "options": [
+        "a function family",
+        "a number",
+        "a matrix",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "6",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    },
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "sets and logic",
+        "algebra and trig only",
+        "addition and subtraction"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "antiderivative",
+        "derivative",
+        "limit"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "∫ 0 dx is",
+      "options": [
+        "1",
+        "C",
+        "0",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    }
+  ]
+}

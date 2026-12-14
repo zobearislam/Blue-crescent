@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Deep dive — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2, 3π/2",
+        "0 only",
+        "0, π",
+        "π/2 only"
+      ],
+      "answer": 0,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Quick check: Max value of sin(x) is",
+      "options": [
+        "1",
+        "π",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Quick check: Min value of cos(x) is",
+      "options": [
+        "−π",
+        "−1",
+        "−2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Quick check: arcsin(1) (principal) is",
+      "options": [
+        "0",
+        "1",
+        "π",
+        "π/2"
+      ],
+      "answer": 3,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Quick check: arccos(0) is",
+      "options": [
+        "π",
+        "1",
+        "0",
+        "π/2"
+      ],
+      "answer": 3,
+      "explain": "cos(π/2)=0."
+    }
+  ]
+}

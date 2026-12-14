@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Speed round — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Confidence interval estimates a",
+      "options": [
+        "graph",
+        "name",
+        "population parameter",
+        "single sample point only"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Review: Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "the answer",
+        "a graph",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Review: Small p-value suggests",
+      "options": [
+        "no data",
+        "bias proof",
+        "evidence against H0",
+        "H0 true"
+      ],
+      "answer": 2,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Review: Correlation measures",
+      "options": [
+        "causation",
+        "mean",
+        "linear relationship",
+        "count"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Review: Regression line is used to",
+      "options": [
+        "count bins",
+        "prove causation alone",
+        "hide data",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Brain stretch — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2",
+        "0, π",
+        "0 only",
+        "π/2, 3π/2"
+      ],
+      "answer": 1,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "Review: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2 only",
+        "0, π",
+        "π/2, 3π/2",
+        "0 only"
+      ],
+      "answer": 2,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Review: Max value of sin(x) is",
+      "options": [
+        "2",
+        "1",
+        "π",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Review: Min value of cos(x) is",
+      "options": [
+        "0",
+        "−1",
+        "−π",
+        "−2"
+      ],
+      "answer": 1,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Review: arcsin(1) (principal) is",
+      "options": [
+        "π",
+        "π/2",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "sin(π/2)=1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Level up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Random sampling reduces",
+      "options": [
+        "bias",
+        "size",
+        "truth",
+        "data"
+      ],
+      "answer": 0,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Review: Correlation 0 means no",
+      "options": [
+        "any relationship at all",
+        "linear relationship",
+        "variables",
+        "data"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Review: p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "prove H0",
+        "fail to reject",
+        "no test"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Review: Type I error is",
+      "options": [
+        "bias",
+        "rejecting a true H0",
+        "keeping false H0",
+        "typo"
+      ],
+      "answer": 1,
+      "explain": "False positive."
+    },
+    {
+      "q": "Review: Type II error is",
+      "options": [
+        "failing to reject a false H0",
+        "a typo",
+        "rejecting true H0",
+        "a bias fix"
+      ],
+      "answer": 0,
+      "explain": "False negative."
+    }
+  ]
+}

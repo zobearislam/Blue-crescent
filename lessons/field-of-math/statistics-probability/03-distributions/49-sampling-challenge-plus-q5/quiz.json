@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Challenge plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Random variable maps outcomes to",
+      "options": [
+        "letters only",
+        "numbers",
+        "graphs",
+        "colors"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Review: Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "min",
+        "expected value",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Review: Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "skewed more",
+        "uniform only",
+        "binary"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Review: Variance is",
+      "options": [
+        "mode",
+        "median",
+        "mean",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Review: Total probability in distribution",
+      "options": [
+        "n",
+        "100",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    }
+  ]
+}

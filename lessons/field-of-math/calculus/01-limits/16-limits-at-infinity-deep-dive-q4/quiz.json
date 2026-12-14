@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity Deep dive — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Squeeze theorem uses",
+      "options": [
+        "matrices",
+        "integrals",
+        "two bounding functions",
+        "derivatives"
+      ],
+      "answer": 2,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Try this: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "does not exist",
+        "a",
+        "zero",
+        "their sum"
+      ],
+      "answer": 0,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Try this: lim(x→−1)(x+1) equals",
+      "options": [
+        "2",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Try this: lim(x→4) √x equals",
+      "options": [
+        "4",
+        "2",
+        "16",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Try this: A continuous function has no",
+      "options": [
+        "derivatives ever",
+        "graphs",
+        "values",
+        "breaks/jumps/holes in its domain context"
+      ],
+      "answer": 3,
+      "explain": "Continuous means unbroken."
+    }
+  ]
+}

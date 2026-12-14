@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Mini lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(g(x))*g'(x)",
+        "f'(x)g'(x)",
+        "f'+g'",
+        "f(g(x))"
+      ],
+      "answer": 0,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Try this: d/dx(4x³) is",
+      "options": [
+        "12x²",
+        "7x²",
+        "4x²",
+        "12x³"
+      ],
+      "answer": 0,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Try this: d/dx(√x) is",
+      "options": [
+        "1/(2√x)",
+        "1/x",
+        "√x",
+        "2√x"
+      ],
+      "answer": 0,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Try this: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "distance only",
+        "time only",
+        "velocity",
+        "position only"
+      ],
+      "answer": 2,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Try this: d/dx(x^5) is",
+      "options": [
+        "x^4",
+        "5x^5",
+        "4x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    }
+  ]
+}

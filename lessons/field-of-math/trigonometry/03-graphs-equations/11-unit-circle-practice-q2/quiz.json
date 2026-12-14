@@ -1,0 +1,60 @@
+{
+  "title": "Unit circle Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: arctan(1) is",
+      "options": [
+        "π",
+        "π/2",
+        "1",
+        "π/4"
+      ],
+      "answer": 3,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Quick check: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=0",
+        "y=1",
+        "y=3",
+        "y=2"
+      ],
+      "answer": 3,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Quick check: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "right by π/2",
+        "down by π/2",
+        "up by π/2",
+        "left by π/2"
+      ],
+      "answer": 0,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Quick check: sin(x)=2 has how many real solutions?",
+      "options": [
+        "Two",
+        "One",
+        "Infinite",
+        "None"
+      ],
+      "answer": 3,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Quick check: Convert 180° to radians",
+      "options": [
+        "360",
+        "π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    }
+  ]
+}

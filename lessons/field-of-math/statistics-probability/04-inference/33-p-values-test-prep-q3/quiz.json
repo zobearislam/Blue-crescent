@@ -1,0 +1,60 @@
+{
+  "title": "P-values Test prep — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Control group is for",
+      "options": [
+        "nothing",
+        "bias",
+        "comparison",
+        "error"
+      ],
+      "answer": 2,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Practice: Random sampling reduces",
+      "options": [
+        "data",
+        "bias",
+        "size",
+        "truth"
+      ],
+      "answer": 1,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Practice: Correlation 0 means no",
+      "options": [
+        "any relationship at all",
+        "linear relationship",
+        "data",
+        "variables"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Practice: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "reject H0",
+        "prove H0",
+        "no test"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Practice: Type I error is",
+      "options": [
+        "typo",
+        "keeping false H0",
+        "rejecting a true H0",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    }
+  ]
+}

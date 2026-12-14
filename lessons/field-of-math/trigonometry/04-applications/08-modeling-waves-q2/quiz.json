@@ -1,0 +1,60 @@
+{
+  "title": "Modeling waves — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A unit circle has radius",
+      "options": [
+        "0",
+        "1",
+        "π",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Quick check: Convert 360° to radians",
+      "options": [
+        "π",
+        "4π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Quick check: sin(30°) is used to find opposite when you know",
+      "options": [
+        "hypotenuse",
+        "area only",
+        "adjacent only",
+        "perimeter"
+      ],
+      "answer": 0,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Quick check: cos(60°) equals",
+      "options": [
+        "1/2",
+        "√3/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: If shadow length = height, angle of elevation is",
+      "options": [
+        "60°",
+        "90°",
+        "45°",
+        "30°"
+      ],
+      "answer": 2,
+      "explain": "tan=1 => 45°."
+    }
+  ]
+}

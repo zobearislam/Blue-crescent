@@ -1,0 +1,60 @@
+{
+  "title": "Geometric series Real-world — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: x³*x² equals",
+      "options": [
+        "2x⁵",
+        "x⁶",
+        "x^9",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Try this: (x²)³ equals",
+      "options": [
+        "x^8",
+        "3x²",
+        "x⁶",
+        "x⁵"
+      ],
+      "answer": 2,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Try this: A degree 3 polynomial has at most",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "3 roots"
+      ],
+      "answer": 3,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Try this: If (x-2) is a factor, f(2) is",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-2"
+      ],
+      "answer": 0,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Try this: 0! equals",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "Convention."
+    }
+  ]
+}

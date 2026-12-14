@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Extra practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A distribution can be",
+      "options": [
+        "only uniform",
+        "skewed",
+        "only normal",
+        "never graphed"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Practice: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "(x-mean)/SD",
+        "mean*SD",
+        "x/2"
+      ],
+      "answer": 1,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Practice: Normal distribution shape",
+      "options": [
+        "U-shape only",
+        "line",
+        "bell curve",
+        "square"
+      ],
+      "answer": 2,
+      "explain": "Bell."
+    },
+    {
+      "q": "Practice: In normal distribution mean=median=",
+      "options": [
+        "range",
+        "mode",
+        "0 always",
+        "1 always"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Practice: Z-score measures",
+      "options": [
+        "standard deviations from mean",
+        "range",
+        "raw score only",
+        "median"
+      ],
+      "answer": 0,
+      "explain": "Standardized distance."
+    }
+  ]
+}

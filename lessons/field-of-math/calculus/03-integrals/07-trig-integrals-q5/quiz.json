@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ 5x^4 dx is",
+      "options": [
+        "x^4+C",
+        "20x^3+C",
+        "5x^5+C",
+        "x^5 + C"
+      ],
+      "answer": 3,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Review: Riemann sums approximate",
+      "options": [
+        "a slope",
+        "a root",
+        "area under a curve",
+        "a limit only"
+      ],
+      "answer": 2,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Review: ∫ sec²x dx is",
+      "options": [
+        "sin x+C",
+        "sec x+C",
+        "cos x+C",
+        "tan x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: Area below x-axis in integral is counted as",
+      "options": [
+        "positive",
+        "undefined",
+        "negative",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Review: ∫_0^1 x dx equals",
+      "options": [
+        "2",
+        "0",
+        "1/2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "x²/2 from 0 to 1."
+    }
+  ]
+}

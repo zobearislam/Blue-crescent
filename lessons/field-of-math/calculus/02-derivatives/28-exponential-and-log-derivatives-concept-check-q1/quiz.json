@@ -1,0 +1,60 @@
+{
+  "title": "Exponential & log derivatives Concept check — Quiz 1",
+  "questions": [
+    {
+      "q": "If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "2x",
+        "x+3",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Power rule: d/dx x^n is",
+      "options": [
+        "x^n",
+        "n*x^n",
+        "(n-1)x^n",
+        "n*x^(n-1)"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "d/dx(7) is",
+      "options": [
+        "7",
+        "1",
+        "0",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "d/dx(x) is",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "A horizontal tangent means derivative is",
+      "options": [
+        "infinite",
+        "1",
+        "undefined",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Slope 0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Dependent events Common mistakes — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Combination cares about",
+      "options": [
+        "order",
+        "size only",
+        "speed",
+        "selection not order"
+      ],
+      "answer": 3,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Try this: Expected value is",
+      "options": [
+        "mode",
+        "max",
+        "long-run average",
+        "min"
+      ],
+      "answer": 2,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Try this: Probability range",
+      "options": [
+        "0 to 1",
+        "1 to 10",
+        "0 to 100 only",
+        "-1 to 1"
+      ],
+      "answer": 0,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Try this: P(event)=favorable/total when",
+      "options": [
+        "outcomes equally likely",
+        "always even if biased",
+        "only coins",
+        "never"
+      ],
+      "answer": 0,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Try this: With replacement keeps",
+      "options": [
+        "pool larger",
+        "pool the same",
+        "no pool",
+        "pool smaller"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    }
+  ]
+}

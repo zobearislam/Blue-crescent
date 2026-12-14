@@ -1,0 +1,60 @@
+{
+  "title": "Complex review Final review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: i^1 equals",
+      "options": [
+        "1",
+        "-i",
+        "i",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "i."
+    },
+    {
+      "q": "Review: Conjugate of -2+5i is",
+      "options": [
+        "2+5i",
+        "-2+5i",
+        "2-5i",
+        "-2-5i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "Review: |1+i| equals",
+      "options": [
+        "1",
+        "√2",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "Review: (3i)(2i) equals",
+      "options": [
+        "-6",
+        "6",
+        "-6i",
+        "6i"
+      ],
+      "answer": 0,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Review: Pure imaginary number example",
+      "options": [
+        "5",
+        "5i",
+        "0",
+        "5+i? no 5i"
+      ],
+      "answer": 1,
+      "explain": "No real part."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Ratios review Final review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If opposite=3 and hypotenuse=5, sin(θ) is",
+      "options": [
+        "3/5",
+        "4/5",
+        "5/3",
+        "3/4"
+      ],
+      "answer": 0,
+      "explain": "sin = opposite/hypotenuse."
+    },
+    {
+      "q": "Try this: If adjacent=4 and hypotenuse=5, cos(θ) is",
+      "options": [
+        "4/3",
+        "3/5",
+        "4/5",
+        "5/4"
+      ],
+      "answer": 2,
+      "explain": "cos = adjacent/hypotenuse."
+    },
+    {
+      "q": "Try this: If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "3/4",
+        "3/5",
+        "4/3",
+        "5/4"
+      ],
+      "answer": 0,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "Try this: The hypotenuse is the side",
+      "options": [
+        "adjacent to the right angle",
+        "any side",
+        "shortest side",
+        "opposite the right angle"
+      ],
+      "answer": 3,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Try this: csc(θ) is the reciprocal of",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "sec(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "csc=1/sin."
+    }
+  ]
+}

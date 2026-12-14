@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics Number sense — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: 99.7% within",
+      "options": [
+        "2 SD",
+        "1 SD",
+        "3 SD",
+        "4 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Review: Binomial has",
+      "options": [
+        "one outcome only",
+        "no trials",
+        "infinite trials",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Review: Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "numbers",
+        "colors",
+        "letters only"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Review: Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "expected value",
+        "max",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    },
+    {
+      "q": "Review: Central limit: sample means become",
+      "options": [
+        "uniform only",
+        "binary",
+        "skewed more",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    }
+  ]
+}

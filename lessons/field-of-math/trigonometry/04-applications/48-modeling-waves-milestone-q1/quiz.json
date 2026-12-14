@@ -1,0 +1,60 @@
+{
+  "title": "Modeling waves Milestone — Quiz 1",
+  "questions": [
+    {
+      "q": "Bearing 180° points",
+      "options": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "On the unit circle, x-coordinate is",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "θ",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "A unit circle has radius",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Convert 360° to radians",
+      "options": [
+        "π/2",
+        "π",
+        "4π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Full circle = 2π."
+    }
+  ]
+}

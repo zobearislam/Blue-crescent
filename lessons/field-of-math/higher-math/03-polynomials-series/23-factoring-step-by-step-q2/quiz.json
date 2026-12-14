@@ -1,0 +1,60 @@
+{
+  "title": "Factoring Step by step — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A monomial has",
+      "options": [
+        "1 term",
+        "3 terms",
+        "2 terms",
+        "0 terms"
+      ],
+      "answer": 0,
+      "explain": "One."
+    },
+    {
+      "q": "Quick check: If f(x)=x²-4, roots are",
+      "options": [
+        "4 and -4",
+        "2 and -2",
+        "2 only",
+        "0 and 4"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Quick check: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "-5",
+        "1",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    },
+    {
+      "q": "Quick check: Degree of 4x³+2x−1 is",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Quick check: A polynomial root makes value",
+      "options": [
+        "x",
+        "1",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    }
+  ]
+}

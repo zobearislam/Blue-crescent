@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Statistical significance isn't always",
+      "options": [
+        "practical importance",
+        "reported",
+        "a number",
+        "computed"
+      ],
+      "answer": 0,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Practice: Control group is for",
+      "options": [
+        "error",
+        "bias",
+        "nothing",
+        "comparison"
+      ],
+      "answer": 3,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Practice: Random sampling reduces",
+      "options": [
+        "truth",
+        "data",
+        "bias",
+        "size"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Practice: Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "variables",
+        "any relationship at all",
+        "data"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Practice: p=0.03 with alpha 0.05 means",
+      "options": [
+        "prove H0",
+        "fail to reject",
+        "no test",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    }
+  ]
+}

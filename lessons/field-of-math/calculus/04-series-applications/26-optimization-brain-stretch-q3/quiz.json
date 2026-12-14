@@ -1,0 +1,60 @@
+{
+  "title": "Optimization Brain stretch — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "product",
+        "sum",
+        "difference"
+      ],
+      "answer": 3,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Practice: Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "difference",
+        "sum",
+        "slope"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Practice: Next in 2,4,6,8,... is",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "explain": "+2."
+    },
+    {
+      "q": "Practice: Next in 3,6,12,24,... is",
+      "options": [
+        "27",
+        "48",
+        "30",
+        "36"
+      ],
+      "answer": 1,
+      "explain": "x2."
+    },
+    {
+      "q": "Practice: A series is the",
+      "options": [
+        "product of terms",
+        "list of terms",
+        "difference of terms",
+        "sum of terms"
+      ],
+      "answer": 3,
+      "explain": "Add terms."
+    }
+  ]
+}

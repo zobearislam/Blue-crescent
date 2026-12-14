@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Checkpoint — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Factor x²+5x+6",
+      "options": [
+        "(x+2)(x+3)",
+        "(x-2)(x-3)",
+        "(x+5)(x+1)",
+        "(x+1)(x+6)"
+      ],
+      "answer": 0,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Try this: Expand (x+1)²",
+      "options": [
+        "x²+x+1",
+        "2x+2",
+        "x²+2x+1",
+        "x²+1"
+      ],
+      "answer": 2,
+      "explain": "Square."
+    },
+    {
+      "q": "Try this: A monomial has",
+      "options": [
+        "0 terms",
+        "3 terms",
+        "1 term",
+        "2 terms"
+      ],
+      "answer": 2,
+      "explain": "One."
+    },
+    {
+      "q": "Try this: If f(x)=x²-4, roots are",
+      "options": [
+        "0 and 4",
+        "4 and -4",
+        "2 and -2",
+        "2 only"
+      ],
+      "answer": 2,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Try this: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "5",
+        "-5",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "x=0."
+    }
+  ]
+}

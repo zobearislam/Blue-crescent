@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If f(x)=x²-4, roots are",
+      "options": [
+        "0 and 4",
+        "2 and -2",
+        "4 and -4",
+        "2 only"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Quick check: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "5",
+        "1",
+        "-5",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "x=0."
+    },
+    {
+      "q": "Quick check: Degree of 4x³+2x−1 is",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Quick check: A polynomial root makes value",
+      "options": [
+        "∞",
+        "x",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Quick check: x²−1 factors as",
+      "options": [
+        "(x−1)²",
+        "x(x-1)",
+        "(x+1)²",
+        "(x−1)(x+1)"
+      ],
+      "answer": 3,
+      "explain": "Difference of squares."
+    }
+  ]
+}

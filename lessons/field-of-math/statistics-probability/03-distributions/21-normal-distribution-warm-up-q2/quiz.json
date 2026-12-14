@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Warm-up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: z=0 means value is",
+      "options": [
+        "below",
+        "at the mean",
+        "missing",
+        "above"
+      ],
+      "answer": 1,
+      "explain": "At center."
+    },
+    {
+      "q": "Quick check: 68% within",
+      "options": [
+        "1 SD",
+        "3 SD",
+        "2 SD",
+        "0 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Quick check: 95% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "2 SD",
+        "4 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Quick check: 99.7% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "2 SD",
+        "4 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Quick check: Binomial has",
+      "options": [
+        "no trials",
+        "fixed number of trials",
+        "infinite trials",
+        "one outcome only"
+      ],
+      "answer": 1,
+      "explain": "Fixed n."
+    }
+  ]
+}

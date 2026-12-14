@@ -1,0 +1,60 @@
+{
+  "title": "Union & intersection Skills lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,2,3,4}",
+        "{1,4}",
+        "{2,3}",
+        "∅"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Practice: A tautology is",
+      "options": [
+        "unknown",
+        "always true",
+        "always false",
+        "sometimes true"
+      ],
+      "answer": 1,
+      "explain": "Always true."
+    },
+    {
+      "q": "Practice: An axiom is",
+      "options": [
+        "proven false",
+        "a theorem",
+        "accepted without proof",
+        "a counterexample"
+      ],
+      "answer": 2,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Practice: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "disjoint from B",
+        "a subset of B",
+        "empty",
+        "equal to B"
+      ],
+      "answer": 1,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Practice: P∧Q is true when",
+      "options": [
+        "Q is false",
+        "both P and Q are true",
+        "P is false",
+        "either is true"
+      ],
+      "answer": 1,
+      "explain": "AND."
+    }
+  ]
+}

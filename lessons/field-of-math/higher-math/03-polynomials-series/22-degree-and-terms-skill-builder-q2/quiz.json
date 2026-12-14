@@ -1,0 +1,60 @@
+{
+  "title": "Degree & terms Skill builder — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A degree 3 polynomial has at most",
+      "options": [
+        "3 roots",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Quick check: If (x-2) is a factor, f(2) is",
+      "options": [
+        "-2",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Quick check: 0! equals",
+      "options": [
+        "undefined",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Convention."
+    },
+    {
+      "q": "Quick check: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "∞",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Quick check: Arithmetic series sum formula uses",
+      "options": [
+        "n(a1+an)/2",
+        "a*r^n",
+        "a1-an",
+        "n!"
+      ],
+      "answer": 0,
+      "explain": "Average times count."
+    }
+  ]
+}

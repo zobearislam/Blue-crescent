@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability Target practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Expected value is",
+      "options": [
+        "max",
+        "mode",
+        "min",
+        "long-run average"
+      ],
+      "answer": 3,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Quick check: Probability range",
+      "options": [
+        "0 to 1",
+        "1 to 10",
+        "-1 to 1",
+        "0 to 100 only"
+      ],
+      "answer": 0,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Quick check: P(event)=favorable/total when",
+      "options": [
+        "outcomes equally likely",
+        "always even if biased",
+        "never",
+        "only coins"
+      ],
+      "answer": 0,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Quick check: With replacement keeps",
+      "options": [
+        "pool smaller",
+        "pool the same",
+        "pool larger",
+        "no pool"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "3.5",
+        "3",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Average 1-6."
+    }
+  ]
+}

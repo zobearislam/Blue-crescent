@@ -1,0 +1,60 @@
+{
+  "title": "Law of Sines Test prep — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Convert 360° to radians",
+      "options": [
+        "π",
+        "4π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Try this: sin(30°) is used to find opposite when you know",
+      "options": [
+        "perimeter",
+        "area only",
+        "adjacent only",
+        "hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Try this: cos(60°) equals",
+      "options": [
+        "1/2",
+        "√3/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: If shadow length = height, angle of elevation is",
+      "options": [
+        "30°",
+        "90°",
+        "45°",
+        "60°"
+      ],
+      "answer": 2,
+      "explain": "tan=1 => 45°."
+    },
+    {
+      "q": "Try this: A 45-45-90 triangle has legs in ratio",
+      "options": [
+        "3 : 4 : 5",
+        "1 : 2 : 3",
+        "1 : √3 : 2",
+        "1 : 1 : √2"
+      ],
+      "answer": 3,
+      "explain": "Isosceles right triangle."
+    }
+  ]
+}

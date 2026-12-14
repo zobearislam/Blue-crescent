@@ -1,0 +1,60 @@
+{
+  "title": "Area under curves Foundations — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: ∫ sec²x dx is",
+      "options": [
+        "sec x+C",
+        "cos x+C",
+        "sin x+C",
+        "tan x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: Area below x-axis in integral is counted as",
+      "options": [
+        "undefined",
+        "zero",
+        "negative",
+        "positive"
+      ],
+      "answer": 2,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Practice: ∫_0^1 x dx equals",
+      "options": [
+        "1/2",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Practice: Indefinite integral returns",
+      "options": [
+        "a graph only",
+        "only C",
+        "a function + C",
+        "only a number"
+      ],
+      "answer": 2,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Practice: Integral of 2x dx is",
+      "options": [
+        "2x²+C",
+        "x+C",
+        "x² + C",
+        "2+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    }
+  ]
+}

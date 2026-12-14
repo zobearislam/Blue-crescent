@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Applied — Quiz 1",
+  "questions": [
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "no data",
+        "bias proof",
+        "H0 true",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Correlation measures",
+      "options": [
+        "mean",
+        "linear relationship",
+        "count",
+        "causation"
+      ],
+      "answer": 1,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "predict/model",
+        "prove causation alone",
+        "count bins",
+        "hide data"
+      ],
+      "answer": 0,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Sampling bias means sample is",
+      "options": [
+        "too random",
+        "too large",
+        "perfect",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Experiment uses control to help show",
+      "options": [
+        "nothing",
+        "bias",
+        "causation",
+        "correlation only"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    }
+  ]
+}

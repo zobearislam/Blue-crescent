@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Speed round — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "1",
+        "tan(θ)"
+      ],
+      "answer": 1,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Quick check: A unit circle has radius",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Quick check: Convert 360° to radians",
+      "options": [
+        "π/2",
+        "2π",
+        "4π",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Quick check: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "perimeter",
+        "area only",
+        "hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Quick check: cos(60°) equals",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    }
+  ]
+}

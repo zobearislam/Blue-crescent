@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Focus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Random sampling reduces",
+      "options": [
+        "data",
+        "size",
+        "truth",
+        "bias"
+      ],
+      "answer": 3,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Practice: Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "data",
+        "any relationship at all",
+        "variables"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Practice: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "no test",
+        "prove H0",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Practice: Type I error is",
+      "options": [
+        "keeping false H0",
+        "typo",
+        "bias",
+        "rejecting a true H0"
+      ],
+      "answer": 3,
+      "explain": "False positive."
+    },
+    {
+      "q": "Practice: Type II error is",
+      "options": [
+        "a bias fix",
+        "failing to reject a false H0",
+        "a typo",
+        "rejecting true H0"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    }
+  ]
+}

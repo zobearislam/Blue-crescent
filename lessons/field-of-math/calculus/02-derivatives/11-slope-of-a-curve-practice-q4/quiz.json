@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "4x^5",
+        "x^4",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x² is",
+      "options": [
+        "2",
+        "2x",
+        "x",
+        "x²"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x³ is",
+      "options": [
+        "3x",
+        "3x²",
+        "x²",
+        "6x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of constant c is",
+      "options": [
+        "0",
+        "1",
+        "x",
+        "c"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Try this: Derivative of 5x is",
+      "options": [
+        "5",
+        "0",
+        "x",
+        "5x"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    }
+  ]
+}

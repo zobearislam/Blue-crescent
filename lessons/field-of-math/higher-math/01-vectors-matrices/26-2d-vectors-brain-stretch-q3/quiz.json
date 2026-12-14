@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Brain stretch — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Magnitude of (3,4) is",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Practice: (1,2)+(3,4) equals",
+      "options": [
+        "(4,6)",
+        "(3,8)",
+        "(2,2)",
+        "(4,8)"
+      ],
+      "answer": 0,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Practice: 2*(3,1) equals",
+      "options": [
+        "(3,2)",
+        "(6,1)",
+        "(6,2)",
+        "(5,3)"
+      ],
+      "answer": 2,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Practice: Dot product (1,2)·(3,4) is",
+      "options": [
+        "10",
+        "7",
+        "11",
+        "14"
+      ],
+      "answer": 2,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Practice: Perpendicular vectors have dot product",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Orthogonal."
+    }
+  ]
+}

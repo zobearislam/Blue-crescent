@@ -1,0 +1,60 @@
+{
+  "title": "Complex review Final review — Quiz 1",
+  "questions": [
+    {
+      "q": "(5+2i)-(3+i)",
+      "options": [
+        "2-i",
+        "2+3i",
+        "2+i",
+        "8+3i"
+      ],
+      "answer": 2,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Conjugate of 3+4i is",
+      "options": [
+        "3-4i",
+        "-3+4i",
+        "-3-4i",
+        "4+3i"
+      ],
+      "answer": 0,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "(a+bi)(a-bi) equals",
+      "options": [
+        "2abi",
+        "a²-b²",
+        "a²+b²",
+        "a²-b²i"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "|3+4i| equals",
+      "options": [
+        "5",
+        "7",
+        "1",
+        "25"
+      ],
+      "answer": 0,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Real part of 7-2i is",
+      "options": [
+        "7",
+        "2",
+        "-2",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "Real component."
+    }
+  ]
+}

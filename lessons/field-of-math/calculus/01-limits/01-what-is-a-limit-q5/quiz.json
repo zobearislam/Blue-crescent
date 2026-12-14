@@ -1,0 +1,60 @@
+{
+  "title": "What is a limit? — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→5)(2x) equals",
+      "options": [
+        "7",
+        "10",
+        "2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "10."
+    },
+    {
+      "q": "Review: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "∞"
+      ],
+      "answer": 1,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Review: Squeeze theorem uses",
+      "options": [
+        "derivatives",
+        "two bounding functions",
+        "integrals",
+        "matrices"
+      ],
+      "answer": 1,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Review: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "their sum",
+        "does not exist",
+        "zero",
+        "a"
+      ],
+      "answer": 1,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Review: lim(x→−1)(x+1) equals",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "-1+1=0."
+    }
+  ]
+}

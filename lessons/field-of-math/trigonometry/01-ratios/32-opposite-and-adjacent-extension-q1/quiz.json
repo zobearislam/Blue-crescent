@@ -1,0 +1,60 @@
+{
+  "title": "Opposite & adjacent Extension — Quiz 1",
+  "questions": [
+    {
+      "q": "sec(θ) is the reciprocal of",
+      "options": [
+        "cot(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 1,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "cot(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "5/13",
+        "12/13",
+        "13/5",
+        "13/12"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "In a right triangle, sin(θ) equals",
+      "options": [
+        "adjacent / hypotenuse",
+        "hypotenuse / opposite",
+        "opposite / adjacent",
+        "opposite / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "In a right triangle, cos(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "adjacent / opposite",
+        "hypotenuse / adjacent",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    }
+  ]
+}

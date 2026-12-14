@@ -1,0 +1,60 @@
+{
+  "title": "Reciprocal identities Extension — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: cos(90°−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "cot(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Review: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "5/3",
+        "1/5",
+        "4/5",
+        "3/4"
+      ],
+      "answer": 2,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Review: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "5/12",
+        "12/13",
+        "13/12",
+        "1/13"
+      ],
+      "answer": 1,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "Review: sec(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Review: csc(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "sin(θ)",
+        "1/sin(θ)",
+        "cos(θ)/sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal."
+    }
+  ]
+}

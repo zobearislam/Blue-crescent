@@ -1,0 +1,60 @@
+{
+  "title": "Angles of elevation Foundations — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: To solve SAS triangle, first use",
+      "options": [
+        "Law of Sines",
+        "Pythagorean theorem only",
+        "Law of Cosines",
+        "Area formula"
+      ],
+      "answer": 2,
+      "explain": "SAS needs cosine rule."
+    },
+    {
+      "q": "Try this: A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "10√3 m",
+        "5√3 m",
+        "10 m",
+        "5 m"
+      ],
+      "answer": 1,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "Try this: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "14",
+        "48",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Try this: A triangle with sides 5,12,13 is",
+      "options": [
+        "acute",
+        "right-angled",
+        "obtuse",
+        "impossible"
+      ],
+      "answer": 1,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Try this: Law of Sines is",
+      "options": [
+        "sin²+cos²=1",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "A=bh/2",
+        "a²=b²+c²"
+      ],
+      "answer": 1,
+      "explain": "Sine rule."
+    }
+  ]
+}

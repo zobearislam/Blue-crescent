@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication Word problems — Quiz 1",
+  "questions": [
+    {
+      "q": "Dot product (1,2)·(3,4) is",
+      "options": [
+        "7",
+        "11",
+        "10",
+        "14"
+      ],
+      "answer": 1,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Perpendicular vectors have dot product",
+      "options": [
+        "0",
+        "2",
+        "-1",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "A 2x3 matrix has",
+      "options": [
+        "3 rows, 2 cols",
+        "6 rows",
+        "5 rows",
+        "2 rows, 3 columns"
+      ],
+      "answer": 3,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Identity matrix behaves like",
+      "options": [
+        "multiplicative 1",
+        "additive 0",
+        "zero matrix",
+        "a vector"
+      ],
+      "answer": 0,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Matrices must match in size for",
+      "options": [
+        "addition",
+        "any multiplication",
+        "determinant of any",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Same dimensions."
+    }
+  ]
+}

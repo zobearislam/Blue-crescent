@@ -1,0 +1,60 @@
+{
+  "title": "Roots & zeros Common mistakes — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A binomial has",
+      "options": [
+        "2 terms",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Two."
+    },
+    {
+      "q": "Quick check: A trinomial has",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "3 terms"
+      ],
+      "answer": 3,
+      "explain": "Three."
+    },
+    {
+      "q": "Quick check: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "4",
+        "5",
+        "0",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Quick check: Constant term of 3x²+5 is",
+      "options": [
+        "0",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "No x."
+    },
+    {
+      "q": "Quick check: x³*x² equals",
+      "options": [
+        "x^9",
+        "x⁵",
+        "x⁶",
+        "2x⁵"
+      ],
+      "answer": 1,
+      "explain": "Add exponents."
+    }
+  ]
+}

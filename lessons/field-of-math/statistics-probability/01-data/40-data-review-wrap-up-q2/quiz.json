@@ -1,0 +1,60 @@
+{
+  "title": "Data review Wrap-up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A sample is",
+      "options": [
+        "a graph",
+        "the whole population",
+        "a subset of a population",
+        "an error"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Quick check: Population is",
+      "options": [
+        "a chart",
+        "a statistic",
+        "the whole group of interest",
+        "a sample"
+      ],
+      "answer": 2,
+      "explain": "Full group."
+    },
+    {
+      "q": "Quick check: A bar chart is good for",
+      "options": [
+        "derivatives",
+        "proofs",
+        "continuous only",
+        "categorical data"
+      ],
+      "answer": 3,
+      "explain": "Categories."
+    },
+    {
+      "q": "Quick check: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "10",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Same values."
+    },
+    {
+      "q": "Quick check: Mean of 2,4,6 is",
+      "options": [
+        "4",
+        "3",
+        "12",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Average."
+    }
+  ]
+}

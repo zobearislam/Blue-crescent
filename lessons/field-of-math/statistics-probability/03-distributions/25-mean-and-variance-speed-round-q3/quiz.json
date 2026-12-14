@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Speed round — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Higher SD means",
+      "options": [
+        "no data",
+        "more spread",
+        "less spread",
+        "same spread"
+      ],
+      "answer": 1,
+      "explain": "Wider."
+    },
+    {
+      "q": "Practice: Binomial outcome each trial is",
+      "options": [
+        "any number only",
+        "none",
+        "continuous",
+        "success/failure"
+      ],
+      "answer": 3,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "1",
+        "0",
+        "greater than 1",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "negative",
+        "1",
+        "0",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Practice: A distribution can be",
+      "options": [
+        "never graphed",
+        "skewed",
+        "only normal",
+        "only uniform"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    }
+  ]
+}

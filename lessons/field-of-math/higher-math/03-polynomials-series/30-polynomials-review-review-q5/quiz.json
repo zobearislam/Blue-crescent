@@ -1,0 +1,60 @@
+{
+  "title": "Polynomials review Review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Factor x²+5x+6",
+      "options": [
+        "(x+1)(x+6)",
+        "(x-2)(x-3)",
+        "(x+5)(x+1)",
+        "(x+2)(x+3)"
+      ],
+      "answer": 3,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Review: Expand (x+1)²",
+      "options": [
+        "2x+2",
+        "x²+x+1",
+        "x²+2x+1",
+        "x²+1"
+      ],
+      "answer": 2,
+      "explain": "Square."
+    },
+    {
+      "q": "Review: A monomial has",
+      "options": [
+        "2 terms",
+        "3 terms",
+        "1 term",
+        "0 terms"
+      ],
+      "answer": 2,
+      "explain": "One."
+    },
+    {
+      "q": "Review: If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "0 and 4",
+        "4 and -4",
+        "2 and -2"
+      ],
+      "answer": 3,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Review: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "5",
+        "-5",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "x=0."
+    }
+  ]
+}

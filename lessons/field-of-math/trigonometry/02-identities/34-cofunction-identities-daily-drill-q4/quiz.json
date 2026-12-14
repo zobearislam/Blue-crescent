@@ -1,0 +1,60 @@
+{
+  "title": "Cofunction identities Daily drill — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "2",
+        "sin(θ)",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Try this: 1+tan²(θ) equals",
+      "options": [
+        "1",
+        "sec²(θ)",
+        "cos²(θ)",
+        "csc²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: 1+cot²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "1",
+        "csc²(θ)",
+        "sin²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: sin(−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "−cos(θ)",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "Try this: cos(−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cosine is even."
+    }
+  ]
+}
