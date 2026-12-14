@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "2",
+        "∞",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Review: Common difference of 5,8,11,14 is",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "+3."
+    },
+    {
+      "q": "Review: Common ratio of 2,6,18,54 is",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "x3."
+    },
+    {
+      "q": "Review: A divergent series",
+      "options": [
+        "always negative",
+        "is finite always",
+        "does not settle to a finite sum",
+        "equals zero"
+      ],
+      "answer": 2,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Review: Second derivative can indicate",
+      "options": [
+        "median",
+        "mode",
+        "concavity",
+        "color"
+      ],
+      "answer": 2,
+      "explain": "Curvature."
+    }
+  ]
+}

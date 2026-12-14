@@ -1,0 +1,60 @@
+{
+  "title": "Accumulation Puzzle set — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: ∫ sin x dx is",
+      "options": [
+        "sin x+C",
+        "-cos x + C",
+        "-sin x+C",
+        "cos x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: ∫ e^x dx is",
+      "options": [
+        "ln x+C",
+        "e^x + C",
+        "e^x",
+        "xe^x+C"
+      ],
+      "answer": 1,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Try this: ∫ 1/x dx is",
+      "options": [
+        "x+C",
+        "e^x+C",
+        "-1/x²+C",
+        "ln|x| + C"
+      ],
+      "answer": 3,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Try this: +C represents",
+      "options": [
+        "curve name",
+        "complex number",
+        "coefficient",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Try this: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a function family",
+        "a slope",
+        "a number"
+      ],
+      "answer": 3,
+      "explain": "Evaluates to value."
+    }
+  ]
+}

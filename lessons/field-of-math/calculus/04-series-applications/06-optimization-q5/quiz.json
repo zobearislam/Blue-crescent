@@ -1,0 +1,60 @@
+{
+  "title": "Optimization — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Geometric series converges when |r|",
+      "options": [
+        "> 1",
+        "< 1",
+        "= 1",
+        "= 2"
+      ],
+      "answer": 1,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Review: Derivative gives velocity when position depends on",
+      "options": [
+        "time",
+        "volume",
+        "color",
+        "mass"
+      ],
+      "answer": 0,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Review: Optimization finds",
+      "options": [
+        "only slopes",
+        "max/min values",
+        "only areas",
+        "random values"
+      ],
+      "answer": 1,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Review: Tangent line has same",
+      "options": [
+        "length",
+        "slope as curve at point",
+        "y-intercept always",
+        "area"
+      ],
+      "answer": 1,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Review: Slope of y=x² at x=3 is",
+      "options": [
+        "6",
+        "3",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "2x=6."
+    }
+  ]
+}

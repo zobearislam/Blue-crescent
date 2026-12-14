@@ -1,0 +1,60 @@
+{
+  "title": "Integrals review Wrap-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ sin x dx is",
+      "options": [
+        "sin x+C",
+        "-cos x + C",
+        "-sin x+C",
+        "cos x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: ∫ e^x dx is",
+      "options": [
+        "ln x+C",
+        "e^x",
+        "e^x + C",
+        "xe^x+C"
+      ],
+      "answer": 2,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Review: ∫ 1/x dx is",
+      "options": [
+        "-1/x²+C",
+        "ln|x| + C",
+        "x+C",
+        "e^x+C"
+      ],
+      "answer": 1,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Review: +C represents",
+      "options": [
+        "constant of integration",
+        "curve name",
+        "complex number",
+        "coefficient"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Review: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a number",
+        "a function family",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    }
+  ]
+}

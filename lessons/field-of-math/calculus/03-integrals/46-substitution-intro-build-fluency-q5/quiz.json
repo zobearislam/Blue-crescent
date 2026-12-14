@@ -1,0 +1,60 @@
+{
+  "title": "Substitution intro Build fluency — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ 1/x dx is",
+      "options": [
+        "x+C",
+        "ln|x| + C",
+        "-1/x²+C",
+        "e^x+C"
+      ],
+      "answer": 1,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Review: +C represents",
+      "options": [
+        "curve name",
+        "coefficient",
+        "constant of integration",
+        "complex number"
+      ],
+      "answer": 2,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Review: A definite integral gives",
+      "options": [
+        "a slope",
+        "a function family",
+        "a number",
+        "a matrix"
+      ],
+      "answer": 2,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Review: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "2*3."
+    },
+    {
+      "q": "Review: Fundamental Theorem connects",
+      "options": [
+        "sets and logic",
+        "addition and subtraction",
+        "algebra and trig only",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    }
+  ]
+}

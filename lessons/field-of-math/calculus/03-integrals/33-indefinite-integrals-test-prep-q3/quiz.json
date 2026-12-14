@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Test prep — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    },
+    {
+      "q": "Practice: Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "derivatives and integrals",
+        "addition and subtraction",
+        "sets and logic"
+      ],
+      "answer": 1,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Practice: If F'(x)=f(x), F is an",
+      "options": [
+        "limit",
+        "antiderivative",
+        "derivative",
+        "asymptote"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Practice: ∫ 0 dx is",
+      "options": [
+        "C",
+        "1",
+        "x",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: ∫ 5x^4 dx is",
+      "options": [
+        "x^4+C",
+        "x^5 + C",
+        "20x^3+C",
+        "5x^5+C"
+      ],
+      "answer": 1,
+      "explain": "Reverse power rule."
+    }
+  ]
+}

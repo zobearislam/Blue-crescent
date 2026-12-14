@@ -1,0 +1,60 @@
+{
+  "title": "Integrals review Wrap-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Indefinite integral returns",
+      "options": [
+        "only a number",
+        "a graph only",
+        "only C",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Practice: Integral of 2x dx is",
+      "options": [
+        "x+C",
+        "x² + C",
+        "2x²+C",
+        "2+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: Integral of 3 dx is",
+      "options": [
+        "x+C",
+        "3+C",
+        "0",
+        "3x + C"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Integral of x dx is",
+      "options": [
+        "2x+C",
+        "1+C",
+        "x²+C",
+        "x²/2 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Integral of x² dx is",
+      "options": [
+        "x³/3 + C",
+        "3x²+C",
+        "x³+C",
+        "2x+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    }
+  ]
+}

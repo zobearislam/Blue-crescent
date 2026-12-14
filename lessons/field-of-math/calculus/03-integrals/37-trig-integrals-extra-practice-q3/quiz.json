@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals Extra practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: ∫_0^1 x dx equals",
+      "options": [
+        "1",
+        "1/2",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Practice: Indefinite integral returns",
+      "options": [
+        "only C",
+        "only a number",
+        "a function + C",
+        "a graph only"
+      ],
+      "answer": 2,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Practice: Integral of 2x dx is",
+      "options": [
+        "x+C",
+        "x² + C",
+        "2+C",
+        "2x²+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: Integral of 3 dx is",
+      "options": [
+        "x+C",
+        "3+C",
+        "0",
+        "3x + C"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Integral of x dx is",
+      "options": [
+        "2x+C",
+        "x²/2 + C",
+        "x²+C",
+        "1+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

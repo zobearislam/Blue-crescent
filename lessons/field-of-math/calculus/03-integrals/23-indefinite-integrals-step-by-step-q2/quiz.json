@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Step by step — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Area below x-axis in integral is counted as",
+      "options": [
+        "zero",
+        "positive",
+        "negative",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Quick check: ∫_0^1 x dx equals",
+      "options": [
+        "2",
+        "1/2",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Quick check: Indefinite integral returns",
+      "options": [
+        "a function + C",
+        "a graph only",
+        "only a number",
+        "only C"
+      ],
+      "answer": 0,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 2x dx is",
+      "options": [
+        "2x²+C",
+        "2+C",
+        "x² + C",
+        "x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 3 dx is",
+      "options": [
+        "0",
+        "3+C",
+        "3x + C",
+        "x+C"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Next in 3,6,12,24,... is",
+      "options": [
+        "36",
+        "27",
+        "48",
+        "30"
+      ],
+      "answer": 2,
+      "explain": "x2."
+    },
+    {
+      "q": "Quick check: A series is the",
+      "options": [
+        "product of terms",
+        "difference of terms",
+        "sum of terms",
+        "list of terms"
+      ],
+      "answer": 2,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Quick check: Sum 1+2+3+4 is",
+      "options": [
+        "10",
+        "8",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explain": "10."
+    },
+    {
+      "q": "Quick check: Geometric series converges when |r|",
+      "options": [
+        "= 1",
+        "> 1",
+        "= 2",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Quick check: Derivative gives velocity when position depends on",
+      "options": [
+        "time",
+        "color",
+        "mass",
+        "volume"
+      ],
+      "answer": 0,
+      "explain": "Rate of change."
+    }
+  ]
+}

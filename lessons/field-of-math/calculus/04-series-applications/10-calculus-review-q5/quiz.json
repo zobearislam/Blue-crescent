@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Common difference of 5,8,11,14 is",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "+3."
+    },
+    {
+      "q": "Review: Common ratio of 2,6,18,54 is",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "x3."
+    },
+    {
+      "q": "Review: A divergent series",
+      "options": [
+        "does not settle to a finite sum",
+        "equals zero",
+        "always negative",
+        "is finite always"
+      ],
+      "answer": 0,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Review: Second derivative can indicate",
+      "options": [
+        "mode",
+        "median",
+        "concavity",
+        "color"
+      ],
+      "answer": 2,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Review: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "always positive",
+        "never zero",
+        "0 or undefined"
+      ],
+      "answer": 3,
+      "explain": "Candidates for extrema."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Accumulation Puzzle set — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: +C represents",
+      "options": [
+        "coefficient",
+        "complex number",
+        "constant of integration",
+        "curve name"
+      ],
+      "answer": 2,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Review: A definite integral gives",
+      "options": [
+        "a slope",
+        "a number",
+        "a matrix",
+        "a function family"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Review: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "6",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "2*3."
+    },
+    {
+      "q": "Review: Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "addition and subtraction",
+        "derivatives and integrals",
+        "sets and logic"
+      ],
+      "answer": 2,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Review: If F'(x)=f(x), F is an",
+      "options": [
+        "derivative",
+        "antiderivative",
+        "limit",
+        "asymptote"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    }
+  ]
+}

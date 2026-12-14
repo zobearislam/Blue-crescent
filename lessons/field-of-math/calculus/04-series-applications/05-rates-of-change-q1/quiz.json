@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change — Quiz 1",
+  "questions": [
+    {
+      "q": "Derivative gives velocity when position depends on",
+      "options": [
+        "mass",
+        "volume",
+        "color",
+        "time"
+      ],
+      "answer": 3,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Optimization finds",
+      "options": [
+        "max/min values",
+        "only areas",
+        "only slopes",
+        "random values"
+      ],
+      "answer": 0,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Tangent line has same",
+      "options": [
+        "area",
+        "length",
+        "y-intercept always",
+        "slope as curve at point"
+      ],
+      "answer": 3,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Slope of y=x² at x=3 is",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "2x=6."
+    },
+    {
+      "q": "If velocity is positive, position is",
+      "options": [
+        "constant",
+        "increasing",
+        "decreasing",
+        "negative"
+      ],
+      "answer": 1,
+      "explain": "Moving forward."
+    }
+  ]
+}

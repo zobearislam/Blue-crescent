@@ -1,0 +1,60 @@
+{
+  "title": "Substitution intro Build fluency — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫_0^1 x dx equals",
+      "options": [
+        "1",
+        "2",
+        "1/2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Quick check: Indefinite integral returns",
+      "options": [
+        "a graph only",
+        "only a number",
+        "a function + C",
+        "only C"
+      ],
+      "answer": 2,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 2x dx is",
+      "options": [
+        "x² + C",
+        "2x²+C",
+        "2+C",
+        "x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 3 dx is",
+      "options": [
+        "0",
+        "3+C",
+        "3x + C",
+        "x+C"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Integral of x dx is",
+      "options": [
+        "2x+C",
+        "x²+C",
+        "x²/2 + C",
+        "1+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

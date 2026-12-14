@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Number sense — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Area below x-axis in integral is counted as",
+      "options": [
+        "negative",
+        "zero",
+        "positive",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Quick check: ∫_0^1 x dx equals",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Quick check: Indefinite integral returns",
+      "options": [
+        "only a number",
+        "only C",
+        "a graph only",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 2x dx is",
+      "options": [
+        "x+C",
+        "2x²+C",
+        "x² + C",
+        "2+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 3 dx is",
+      "options": [
+        "3+C",
+        "3x + C",
+        "0",
+        "x+C"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    }
+  ]
+}

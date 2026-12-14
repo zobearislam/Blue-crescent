@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Sum 1+2+3+4 is",
+      "options": [
+        "8",
+        "9",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "Quick check: Geometric series converges when |r|",
+      "options": [
+        "< 1",
+        "> 1",
+        "= 1",
+        "= 2"
+      ],
+      "answer": 0,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Quick check: Derivative gives velocity when position depends on",
+      "options": [
+        "mass",
+        "volume",
+        "time",
+        "color"
+      ],
+      "answer": 2,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Quick check: Optimization finds",
+      "options": [
+        "random values",
+        "only slopes",
+        "max/min values",
+        "only areas"
+      ],
+      "answer": 2,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Quick check: Tangent line has same",
+      "options": [
+        "y-intercept always",
+        "slope as curve at point",
+        "area",
+        "length"
+      ],
+      "answer": 1,
+      "explain": "Touches with same slope."
+    }
+  ]
+}

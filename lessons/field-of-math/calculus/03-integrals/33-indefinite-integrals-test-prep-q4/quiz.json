@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Test prep — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: ∫ 0 dx is",
+      "options": [
+        "x",
+        "C",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: ∫ 5x^4 dx is",
+      "options": [
+        "5x^5+C",
+        "x^5 + C",
+        "x^4+C",
+        "20x^3+C"
+      ],
+      "answer": 1,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Try this: Riemann sums approximate",
+      "options": [
+        "a root",
+        "area under a curve",
+        "a limit only",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Try this: ∫ sec²x dx is",
+      "options": [
+        "sin x+C",
+        "tan x + C",
+        "cos x+C",
+        "sec x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: Area below x-axis in integral is counted as",
+      "options": [
+        "undefined",
+        "negative",
+        "positive",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Signed area."
+    }
+  ]
+}

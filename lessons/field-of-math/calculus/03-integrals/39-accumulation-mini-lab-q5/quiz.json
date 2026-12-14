@@ -1,0 +1,60 @@
+{
+  "title": "Accumulation Mini lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫_0^1 x dx equals",
+      "options": [
+        "2",
+        "0",
+        "1/2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Review: Indefinite integral returns",
+      "options": [
+        "only a number",
+        "only C",
+        "a function + C",
+        "a graph only"
+      ],
+      "answer": 2,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Review: Integral of 2x dx is",
+      "options": [
+        "2x²+C",
+        "x+C",
+        "2+C",
+        "x² + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: Integral of 3 dx is",
+      "options": [
+        "0",
+        "3+C",
+        "3x + C",
+        "x+C"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Integral of x dx is",
+      "options": [
+        "x²+C",
+        "x²/2 + C",
+        "2x+C",
+        "1+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

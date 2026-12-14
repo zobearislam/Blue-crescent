@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives Extension — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A definite integral gives",
+      "options": [
+        "a slope",
+        "a function family",
+        "a matrix",
+        "a number"
+      ],
+      "answer": 3,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Review: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "6",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "2*3."
+    },
+    {
+      "q": "Review: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "sets and logic",
+        "algebra and trig only",
+        "addition and subtraction"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Review: If F'(x)=f(x), F is an",
+      "options": [
+        "limit",
+        "derivative",
+        "asymptote",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: ∫ 0 dx is",
+      "options": [
+        "1",
+        "0",
+        "C",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    }
+  ]
+}

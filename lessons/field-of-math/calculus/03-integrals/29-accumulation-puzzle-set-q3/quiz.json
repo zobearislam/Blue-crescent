@@ -1,0 +1,60 @@
+{
+  "title": "Accumulation Puzzle set — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Integral of x dx is",
+      "options": [
+        "2x+C",
+        "x²+C",
+        "x²/2 + C",
+        "1+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Integral of x² dx is",
+      "options": [
+        "3x²+C",
+        "x³+C",
+        "x³/3 + C",
+        "2x+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: ∫ cos x dx is",
+      "options": [
+        "sin x + C",
+        "-sin x+C",
+        "cos x+C",
+        "tan x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: ∫ sin x dx is",
+      "options": [
+        "-sin x+C",
+        "sin x+C",
+        "cos x+C",
+        "-cos x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: ∫ e^x dx is",
+      "options": [
+        "xe^x+C",
+        "ln x+C",
+        "e^x + C",
+        "e^x"
+      ],
+      "answer": 2,
+      "explain": "Own antiderivative."
+    }
+  ]
+}

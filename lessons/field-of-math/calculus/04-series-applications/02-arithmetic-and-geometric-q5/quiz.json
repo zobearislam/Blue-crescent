@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Critical points occur where f'(x) is",
+      "options": [
+        "always positive",
+        "0 or undefined",
+        "never zero",
+        "1 only"
+      ],
+      "answer": 1,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Review: A sequence is an",
+      "options": [
+        "equation only",
+        "unordered set",
+        "ordered list of numbers",
+        "single number"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Review: Arithmetic sequence has constant",
+      "options": [
+        "sum",
+        "difference",
+        "product",
+        "ratio"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Review: Geometric sequence has constant",
+      "options": [
+        "sum",
+        "ratio",
+        "difference",
+        "slope"
+      ],
+      "answer": 1,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Review: Next in 2,4,6,8,... is",
+      "options": [
+        "10",
+        "12",
+        "9",
+        "16"
+      ],
+      "answer": 0,
+      "explain": "+2."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Integrals review Review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫ e^x dx is",
+      "options": [
+        "ln x+C",
+        "e^x",
+        "e^x + C",
+        "xe^x+C"
+      ],
+      "answer": 2,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ 1/x dx is",
+      "options": [
+        "e^x+C",
+        "-1/x²+C",
+        "x+C",
+        "ln|x| + C"
+      ],
+      "answer": 3,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Quick check: +C represents",
+      "options": [
+        "curve name",
+        "constant of integration",
+        "complex number",
+        "coefficient"
+      ],
+      "answer": 1,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Quick check: A definite integral gives",
+      "options": [
+        "a function family",
+        "a slope",
+        "a number",
+        "a matrix"
+      ],
+      "answer": 2,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Quick check: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Accumulation Challenge plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: +C represents",
+      "options": [
+        "constant of integration",
+        "curve name",
+        "complex number",
+        "coefficient"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Review: A definite integral gives",
+      "options": [
+        "a slope",
+        "a number",
+        "a function family",
+        "a matrix"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Review: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "6",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    },
+    {
+      "q": "Review: Fundamental Theorem connects",
+      "options": [
+        "sets and logic",
+        "addition and subtraction",
+        "derivatives and integrals",
+        "algebra and trig only"
+      ],
+      "answer": 2,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Review: If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "antiderivative",
+        "limit",
+        "derivative"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    }
+  ]
+}

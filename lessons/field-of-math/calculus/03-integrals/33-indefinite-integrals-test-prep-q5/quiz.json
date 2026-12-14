@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Test prep — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ sec²x dx is",
+      "options": [
+        "sec x+C",
+        "cos x+C",
+        "sin x+C",
+        "tan x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: Area below x-axis in integral is counted as",
+      "options": [
+        "zero",
+        "negative",
+        "positive",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Review: ∫_0^1 x dx equals",
+      "options": [
+        "1/2",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Review: Indefinite integral returns",
+      "options": [
+        "only C",
+        "only a number",
+        "a graph only",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Review: Integral of 2x dx is",
+      "options": [
+        "x+C",
+        "x² + C",
+        "2x²+C",
+        "2+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    }
+  ]
+}

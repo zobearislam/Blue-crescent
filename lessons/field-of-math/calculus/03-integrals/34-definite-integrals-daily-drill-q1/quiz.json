@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals Daily drill — Quiz 1",
+  "questions": [
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "sets and logic",
+        "addition and subtraction",
+        "derivatives and integrals",
+        "algebra and trig only"
+      ],
+      "answer": 2,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "If F'(x)=f(x), F is an",
+      "options": [
+        "antiderivative",
+        "asymptote",
+        "limit",
+        "derivative"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "∫ 0 dx is",
+      "options": [
+        "x",
+        "1",
+        "C",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "∫ 5x^4 dx is",
+      "options": [
+        "x^5 + C",
+        "5x^5+C",
+        "x^4+C",
+        "20x^3+C"
+      ],
+      "answer": 0,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Riemann sums approximate",
+      "options": [
+        "a root",
+        "area under a curve",
+        "a limit only",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Rectangles."
+    }
+  ]
+}

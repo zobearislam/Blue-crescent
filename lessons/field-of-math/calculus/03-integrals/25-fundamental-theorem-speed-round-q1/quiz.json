@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Speed round — Quiz 1",
+  "questions": [
+    {
+      "q": "+C represents",
+      "options": [
+        "curve name",
+        "coefficient",
+        "complex number",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "A definite integral gives",
+      "options": [
+        "a function family",
+        "a slope",
+        "a matrix",
+        "a number"
+      ],
+      "answer": 3,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    },
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "addition and subtraction",
+        "algebra and trig only",
+        "sets and logic"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "limit",
+        "antiderivative",
+        "derivative"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    }
+  ]
+}

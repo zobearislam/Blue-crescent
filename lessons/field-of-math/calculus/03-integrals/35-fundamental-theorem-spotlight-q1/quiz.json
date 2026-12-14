@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "∫_0^1 x dx equals",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Indefinite integral returns",
+      "options": [
+        "a graph only",
+        "a function + C",
+        "only a number",
+        "only C"
+      ],
+      "answer": 1,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Integral of 2x dx is",
+      "options": [
+        "2+C",
+        "x² + C",
+        "x+C",
+        "2x²+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Integral of 3 dx is",
+      "options": [
+        "3+C",
+        "x+C",
+        "3x + C",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Integral of x dx is",
+      "options": [
+        "x²/2 + C",
+        "1+C",
+        "x²+C",
+        "2x+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    }
+  ]
+}

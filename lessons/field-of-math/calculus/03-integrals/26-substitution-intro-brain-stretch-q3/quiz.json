@@ -1,0 +1,60 @@
+{
+  "title": "Substitution intro Brain stretch — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Integral of 3 dx is",
+      "options": [
+        "3x + C",
+        "0",
+        "x+C",
+        "3+C"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Integral of x dx is",
+      "options": [
+        "2x+C",
+        "1+C",
+        "x²+C",
+        "x²/2 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Integral of x² dx is",
+      "options": [
+        "x³/3 + C",
+        "x³+C",
+        "2x+C",
+        "3x²+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: ∫ cos x dx is",
+      "options": [
+        "cos x+C",
+        "sin x + C",
+        "-sin x+C",
+        "tan x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: ∫ sin x dx is",
+      "options": [
+        "-sin x+C",
+        "cos x+C",
+        "-cos x + C",
+        "sin x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    }
+  ]
+}

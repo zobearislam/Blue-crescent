@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals Think it through — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫ cos x dx is",
+      "options": [
+        "cos x+C",
+        "tan x+C",
+        "-sin x+C",
+        "sin x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ sin x dx is",
+      "options": [
+        "-sin x+C",
+        "-cos x + C",
+        "cos x+C",
+        "sin x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ e^x dx is",
+      "options": [
+        "e^x",
+        "e^x + C",
+        "xe^x+C",
+        "ln x+C"
+      ],
+      "answer": 1,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ 1/x dx is",
+      "options": [
+        "e^x+C",
+        "x+C",
+        "ln|x| + C",
+        "-1/x²+C"
+      ],
+      "answer": 2,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Quick check: +C represents",
+      "options": [
+        "curve name",
+        "complex number",
+        "coefficient",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    }
+  ]
+}

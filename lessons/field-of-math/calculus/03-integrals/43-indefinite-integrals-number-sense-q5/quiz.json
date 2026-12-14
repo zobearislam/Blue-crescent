@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Number sense — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ e^x dx is",
+      "options": [
+        "ln x+C",
+        "e^x",
+        "e^x + C",
+        "xe^x+C"
+      ],
+      "answer": 2,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Review: ∫ 1/x dx is",
+      "options": [
+        "x+C",
+        "-1/x²+C",
+        "e^x+C",
+        "ln|x| + C"
+      ],
+      "answer": 3,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Review: +C represents",
+      "options": [
+        "curve name",
+        "complex number",
+        "coefficient",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Review: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a number",
+        "a function family",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Review: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    }
+  ]
+}

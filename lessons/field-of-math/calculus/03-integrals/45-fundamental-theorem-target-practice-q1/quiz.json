@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Target practice — Quiz 1",
+  "questions": [
+    {
+      "q": "+C represents",
+      "options": [
+        "complex number",
+        "coefficient",
+        "curve name",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "A definite integral gives",
+      "options": [
+        "a function family",
+        "a number",
+        "a matrix",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    },
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "addition and subtraction",
+        "derivatives and integrals",
+        "algebra and trig only",
+        "sets and logic"
+      ],
+      "answer": 1,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "If F'(x)=f(x), F is an",
+      "options": [
+        "derivative",
+        "antiderivative",
+        "limit",
+        "asymptote"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    }
+  ]
+}

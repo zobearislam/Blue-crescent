@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals Confidence — Quiz 1",
+  "questions": [
+    {
+      "q": "Integral of x dx is",
+      "options": [
+        "1+C",
+        "x²/2 + C",
+        "2x+C",
+        "x²+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Integral of x² dx is",
+      "options": [
+        "x³/3 + C",
+        "3x²+C",
+        "2x+C",
+        "x³+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "∫ cos x dx is",
+      "options": [
+        "sin x + C",
+        "tan x+C",
+        "cos x+C",
+        "-sin x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "∫ sin x dx is",
+      "options": [
+        "sin x+C",
+        "-cos x + C",
+        "-sin x+C",
+        "cos x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "∫ e^x dx is",
+      "options": [
+        "xe^x+C",
+        "ln x+C",
+        "e^x + C",
+        "e^x"
+      ],
+      "answer": 2,
+      "explain": "Own antiderivative."
+    }
+  ]
+}

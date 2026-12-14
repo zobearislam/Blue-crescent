@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Milestone — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Integral of 3 dx is",
+      "options": [
+        "0",
+        "3+C",
+        "3x + C",
+        "x+C"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Integral of x dx is",
+      "options": [
+        "1+C",
+        "x²/2 + C",
+        "2x+C",
+        "x²+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Integral of x² dx is",
+      "options": [
+        "x³/3 + C",
+        "3x²+C",
+        "2x+C",
+        "x³+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: ∫ cos x dx is",
+      "options": [
+        "sin x + C",
+        "cos x+C",
+        "tan x+C",
+        "-sin x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: ∫ sin x dx is",
+      "options": [
+        "-cos x + C",
+        "sin x+C",
+        "-sin x+C",
+        "cos x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    }
+  ]
+}
