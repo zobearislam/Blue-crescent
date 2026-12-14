@@ -1,0 +1,60 @@
+{
+  "title": "Sampling — Quiz 1",
+  "questions": [
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "0.5",
+        "greater than 1",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Min 0."
+    },
+    {
+      "q": "A distribution can be",
+      "options": [
+        "only uniform",
+        "never graphed",
+        "skewed",
+        "only normal"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Z-score formula uses",
+      "options": [
+        "x/2",
+        "x+mean",
+        "mean*SD",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Normal distribution shape",
+      "options": [
+        "bell curve",
+        "line",
+        "square",
+        "U-shape only"
+      ],
+      "answer": 0,
+      "explain": "Bell."
+    }
+  ]
+}

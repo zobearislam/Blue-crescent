@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Total probability in distribution",
+      "options": [
+        "0",
+        "n",
+        "100",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "4",
+        "3.5",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "3.5."
+    },
+    {
+      "q": "Quick check: Higher SD means",
+      "options": [
+        "more spread",
+        "less spread",
+        "no data",
+        "same spread"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Quick check: Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "any number only",
+        "continuous",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "greater than 1",
+        "0",
+        "1",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Max 1."
+    }
+  ]
+}

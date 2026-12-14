@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores — Quiz 1",
+  "questions": [
+    {
+      "q": "Binomial has",
+      "options": [
+        "fixed number of trials",
+        "no trials",
+        "one outcome only",
+        "infinite trials"
+      ],
+      "answer": 0,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "colors",
+        "letters only",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "zero",
+        "expected value",
+        "max"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Central limit: sample means become",
+      "options": [
+        "binary",
+        "uniform only",
+        "approximately normal",
+        "skewed more"
+      ],
+      "answer": 2,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Variance is",
+      "options": [
+        "average squared deviation",
+        "mean",
+        "mode",
+        "median"
+      ],
+      "answer": 0,
+      "explain": "Spread measure."
+    }
+  ]
+}

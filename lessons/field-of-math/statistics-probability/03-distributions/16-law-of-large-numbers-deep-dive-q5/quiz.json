@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Deep dive — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "negative",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Review: A distribution can be",
+      "options": [
+        "only uniform",
+        "skewed",
+        "never graphed",
+        "only normal"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Review: Z-score formula uses",
+      "options": [
+        "(x-mean)/SD",
+        "x+mean",
+        "x/2",
+        "mean*SD"
+      ],
+      "answer": 0,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Review: Normal distribution shape",
+      "options": [
+        "line",
+        "U-shape only",
+        "square",
+        "bell curve"
+      ],
+      "answer": 3,
+      "explain": "Bell."
+    },
+    {
+      "q": "Review: In normal distribution mean=median=",
+      "options": [
+        "0 always",
+        "range",
+        "mode",
+        "1 always"
+      ],
+      "answer": 2,
+      "explain": "Center."
+    }
+  ]
+}

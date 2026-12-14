@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Checkpoint — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "any number only",
+        "continuous",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "1",
+        "greater than 1",
+        "0.5",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "1",
+        "negative",
+        "0.5",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Try this: A distribution can be",
+      "options": [
+        "skewed",
+        "only normal",
+        "never graphed",
+        "only uniform"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Try this: Z-score formula uses",
+      "options": [
+        "(x-mean)/SD",
+        "mean*SD",
+        "x/2",
+        "x+mean"
+      ],
+      "answer": 0,
+      "explain": "Standardize."
+    }
+  ]
+}

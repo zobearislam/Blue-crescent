@@ -1,0 +1,60 @@
+{
+  "title": "What is probability? Foundations — Quiz 1",
+  "questions": [
+    {
+      "q": "Combination cares about",
+      "options": [
+        "speed",
+        "order",
+        "selection not order",
+        "size only"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Expected value is",
+      "options": [
+        "long-run average",
+        "min",
+        "max",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Probability range",
+      "options": [
+        "1 to 10",
+        "-1 to 1",
+        "0 to 100 only",
+        "0 to 1"
+      ],
+      "answer": 3,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "outcomes equally likely",
+        "never",
+        "always even if biased"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "With replacement keeps",
+      "options": [
+        "pool smaller",
+        "pool the same",
+        "no pool",
+        "pool larger"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    }
+  ]
+}

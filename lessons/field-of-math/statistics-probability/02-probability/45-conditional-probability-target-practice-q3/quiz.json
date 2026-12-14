@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability Target practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: With replacement keeps",
+      "options": [
+        "no pool",
+        "pool the same",
+        "pool larger",
+        "pool smaller"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Practice: A fair die expected value",
+      "options": [
+        "3.5",
+        "3",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Practice: Complement of heads on a coin",
+      "options": [
+        "edge",
+        "none",
+        "tails",
+        "heads"
+      ],
+      "answer": 2,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Practice: How many outcomes for one die roll?",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Practice: If P(A)=1, A is",
+      "options": [
+        "impossible",
+        "random",
+        "certain",
+        "unlikely"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Expected value Challenge plus — Quiz 1",
+  "questions": [
+    {
+      "q": "Complement of heads on a coin",
+      "options": [
+        "heads",
+        "tails",
+        "none",
+        "edge"
+      ],
+      "answer": 1,
+      "explain": "Not heads."
+    },
+    {
+      "q": "How many outcomes for one die roll?",
+      "options": [
+        "12",
+        "1",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Six faces."
+    },
+    {
+      "q": "If P(A)=1, A is",
+      "options": [
+        "unlikely",
+        "impossible",
+        "certain",
+        "random"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "If P(A)=0, A is",
+      "options": [
+        "impossible",
+        "likely",
+        "even",
+        "certain"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Probability of a certain event",
+      "options": [
+        "0.5",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    }
+  ]
+}

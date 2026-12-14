@@ -1,0 +1,60 @@
+{
+  "title": "Permutations Confidence — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Expected value is",
+      "options": [
+        "mode",
+        "long-run average",
+        "min",
+        "max"
+      ],
+      "answer": 1,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Try this: Probability range",
+      "options": [
+        "-1 to 1",
+        "1 to 10",
+        "0 to 1",
+        "0 to 100 only"
+      ],
+      "answer": 2,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Try this: P(event)=favorable/total when",
+      "options": [
+        "always even if biased",
+        "outcomes equally likely",
+        "only coins",
+        "never"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Try this: With replacement keeps",
+      "options": [
+        "pool larger",
+        "no pool",
+        "pool the same",
+        "pool smaller"
+      ],
+      "answer": 2,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "Average 1-6."
+    }
+  ]
+}

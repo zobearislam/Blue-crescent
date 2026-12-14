@@ -1,0 +1,60 @@
+{
+  "title": "Combinations Milestone — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A fair die expected value",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Practice: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "tails",
+        "edge",
+        "none"
+      ],
+      "answer": 1,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Practice: How many outcomes for one die roll?",
+      "options": [
+        "12",
+        "1",
+        "3",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Practice: If P(A)=1, A is",
+      "options": [
+        "unlikely",
+        "random",
+        "certain",
+        "impossible"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "Practice: If P(A)=0, A is",
+      "options": [
+        "even",
+        "certain",
+        "likely",
+        "impossible"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    }
+  ]
+}

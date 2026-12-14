@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces Extension — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Permutation cares about",
+      "options": [
+        "color only",
+        "order",
+        "no order",
+        "shape only"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Review: Combination cares about",
+      "options": [
+        "speed",
+        "size only",
+        "selection not order",
+        "order"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Review: Expected value is",
+      "options": [
+        "min",
+        "mode",
+        "max",
+        "long-run average"
+      ],
+      "answer": 3,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Review: Probability range",
+      "options": [
+        "1 to 10",
+        "0 to 1",
+        "0 to 100 only",
+        "-1 to 1"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Review: P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "always even if biased",
+        "never",
+        "outcomes equally likely"
+      ],
+      "answer": 3,
+      "explain": "Classical probability."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Core skills — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Central limit: sample means become",
+      "options": [
+        "binary",
+        "approximately normal",
+        "uniform only",
+        "skewed more"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Review: Variance is",
+      "options": [
+        "mode",
+        "average squared deviation",
+        "mean",
+        "median"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Review: Total probability in distribution",
+      "options": [
+        "100",
+        "n",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "2",
+        "4",
+        "3.5",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    },
+    {
+      "q": "Review: Higher SD means",
+      "options": [
+        "no data",
+        "less spread",
+        "more spread",
+        "same spread"
+      ],
+      "answer": 2,
+      "explain": "Wider."
+    }
+  ]
+}

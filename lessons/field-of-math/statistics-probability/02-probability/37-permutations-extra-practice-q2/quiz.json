@@ -1,0 +1,60 @@
+{
+  "title": "Permutations Extra practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "6",
+        "3.5",
+        "4",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Quick check: Complement of heads on a coin",
+      "options": [
+        "edge",
+        "none",
+        "heads",
+        "tails"
+      ],
+      "answer": 3,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Quick check: How many outcomes for one die roll?",
+      "options": [
+        "6",
+        "1",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Quick check: If P(A)=1, A is",
+      "options": [
+        "certain",
+        "impossible",
+        "random",
+        "unlikely"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "Quick check: If P(A)=0, A is",
+      "options": [
+        "likely",
+        "certain",
+        "even",
+        "impossible"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    }
+  ]
+}

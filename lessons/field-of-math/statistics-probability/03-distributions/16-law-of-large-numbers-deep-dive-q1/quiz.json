@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Deep dive — Quiz 1",
+  "questions": [
+    {
+      "q": "95% within",
+      "options": [
+        "4 SD",
+        "3 SD",
+        "2 SD",
+        "1 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "99.7% within",
+      "options": [
+        "1 SD",
+        "4 SD",
+        "3 SD",
+        "2 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Binomial has",
+      "options": [
+        "infinite trials",
+        "fixed number of trials",
+        "one outcome only",
+        "no trials"
+      ],
+      "answer": 1,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "numbers",
+        "colors",
+        "letters only"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "zero",
+        "min",
+        "max",
+        "expected value"
+      ],
+      "answer": 3,
+      "explain": "Converge."
+    }
+  ]
+}

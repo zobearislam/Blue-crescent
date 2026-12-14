@@ -1,0 +1,60 @@
+{
+  "title": "Independent events Test prep — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: P(event)=favorable/total when",
+      "options": [
+        "always even if biased",
+        "only coins",
+        "outcomes equally likely",
+        "never"
+      ],
+      "answer": 2,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Try this: With replacement keeps",
+      "options": [
+        "pool smaller",
+        "pool the same",
+        "no pool",
+        "pool larger"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "3",
+        "3.5",
+        "6",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Try this: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "edge",
+        "none",
+        "tails"
+      ],
+      "answer": 3,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Try this: How many outcomes for one die roll?",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Six faces."
+    }
+  ]
+}

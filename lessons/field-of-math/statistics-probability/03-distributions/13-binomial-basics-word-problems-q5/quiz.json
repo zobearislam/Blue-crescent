@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics Word problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "1",
+        "greater than 1",
+        "0.5",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "1",
+        "negative",
+        "0",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Review: A distribution can be",
+      "options": [
+        "only uniform",
+        "skewed",
+        "only normal",
+        "never graphed"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Review: Z-score formula uses",
+      "options": [
+        "mean*SD",
+        "x/2",
+        "(x-mean)/SD",
+        "x+mean"
+      ],
+      "answer": 2,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Review: Normal distribution shape",
+      "options": [
+        "U-shape only",
+        "square",
+        "line",
+        "bell curve"
+      ],
+      "answer": 3,
+      "explain": "Bell."
+    }
+  ]
+}

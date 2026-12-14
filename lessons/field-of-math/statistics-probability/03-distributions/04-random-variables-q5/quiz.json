@@ -1,0 +1,60 @@
+{
+  "title": "Random variables — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "2",
+        "4",
+        "3.5",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    },
+    {
+      "q": "Review: Higher SD means",
+      "options": [
+        "no data",
+        "less spread",
+        "same spread",
+        "more spread"
+      ],
+      "answer": 3,
+      "explain": "Wider."
+    },
+    {
+      "q": "Review: Binomial outcome each trial is",
+      "options": [
+        "none",
+        "success/failure",
+        "any number only",
+        "continuous"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "1",
+        "greater than 1",
+        "0",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "0.5",
+        "1",
+        "0",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Min 0."
+    }
+  ]
+}

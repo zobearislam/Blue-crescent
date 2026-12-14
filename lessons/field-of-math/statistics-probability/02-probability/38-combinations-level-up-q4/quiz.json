@@ -1,0 +1,60 @@
+{
+  "title": "Combinations Level up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Two coin flips outcomes count",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Try this: Permutation cares about",
+      "options": [
+        "order",
+        "shape only",
+        "color only",
+        "no order"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Try this: Combination cares about",
+      "options": [
+        "selection not order",
+        "order",
+        "size only",
+        "speed"
+      ],
+      "answer": 0,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Try this: Expected value is",
+      "options": [
+        "long-run average",
+        "min",
+        "mode",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Try this: Probability range",
+      "options": [
+        "0 to 100 only",
+        "1 to 10",
+        "-1 to 1",
+        "0 to 1"
+      ],
+      "answer": 3,
+      "explain": "Between 0 and 1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "What is probability? Basics plus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Permutation cares about",
+      "options": [
+        "no order",
+        "shape only",
+        "order",
+        "color only"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Try this: Combination cares about",
+      "options": [
+        "speed",
+        "selection not order",
+        "size only",
+        "order"
+      ],
+      "answer": 1,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Try this: Expected value is",
+      "options": [
+        "long-run average",
+        "min",
+        "mode",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Try this: Probability range",
+      "options": [
+        "0 to 100 only",
+        "0 to 1",
+        "1 to 10",
+        "-1 to 1"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Try this: P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "outcomes equally likely",
+        "always even if biased",
+        "never"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    }
+  ]
+}

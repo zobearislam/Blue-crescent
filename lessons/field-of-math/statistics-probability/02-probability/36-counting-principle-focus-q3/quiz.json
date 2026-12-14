@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle Focus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Expected value is",
+      "options": [
+        "min",
+        "long-run average",
+        "mode",
+        "max"
+      ],
+      "answer": 1,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Practice: Probability range",
+      "options": [
+        "0 to 100 only",
+        "0 to 1",
+        "-1 to 1",
+        "1 to 10"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Practice: P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "outcomes equally likely",
+        "never",
+        "always even if biased"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Practice: With replacement keeps",
+      "options": [
+        "pool larger",
+        "pool smaller",
+        "no pool",
+        "pool the same"
+      ],
+      "answer": 3,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Practice: A fair die expected value",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "Average 1-6."
+    }
+  ]
+}

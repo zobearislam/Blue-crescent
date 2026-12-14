@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Binomial has",
+      "options": [
+        "no trials",
+        "infinite trials",
+        "one outcome only",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Review: Random variable maps outcomes to",
+      "options": [
+        "letters only",
+        "graphs",
+        "colors",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Review: Law of large numbers: averages approach",
+      "options": [
+        "expected value",
+        "min",
+        "zero",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Converge."
+    },
+    {
+      "q": "Review: Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "binary",
+        "skewed more",
+        "uniform only"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Review: Variance is",
+      "options": [
+        "average squared deviation",
+        "mean",
+        "mode",
+        "median"
+      ],
+      "answer": 0,
+      "explain": "Spread measure."
+    }
+  ]
+}

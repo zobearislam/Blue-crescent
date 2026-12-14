@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "3.5."
+    },
+    {
+      "q": "Quick check: Higher SD means",
+      "options": [
+        "less spread",
+        "no data",
+        "more spread",
+        "same spread"
+      ],
+      "answer": 2,
+      "explain": "Wider."
+    },
+    {
+      "q": "Quick check: Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "success/failure",
+        "none",
+        "any number only"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "0.5",
+        "0",
+        "1",
+        "greater than 1"
+      ],
+      "answer": 3,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "0",
+        "1",
+        "negative",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    }
+  ]
+}

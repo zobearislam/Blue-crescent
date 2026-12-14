@@ -1,0 +1,60 @@
+{
+  "title": "Probability review Final review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Permutation cares about",
+      "options": [
+        "order",
+        "no order",
+        "color only",
+        "shape only"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Practice: Combination cares about",
+      "options": [
+        "order",
+        "selection not order",
+        "speed",
+        "size only"
+      ],
+      "answer": 1,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Practice: Expected value is",
+      "options": [
+        "max",
+        "long-run average",
+        "min",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Practice: Probability range",
+      "options": [
+        "1 to 10",
+        "0 to 100 only",
+        "0 to 1",
+        "-1 to 1"
+      ],
+      "answer": 2,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Practice: P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "outcomes equally likely",
+        "never",
+        "always even if biased"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    }
+  ]
+}

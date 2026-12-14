@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Core skills — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: 68% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "0 SD",
+        "2 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 95% within",
+      "options": [
+        "3 SD",
+        "4 SD",
+        "2 SD",
+        "1 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 99.7% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "4 SD",
+        "2 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: Binomial has",
+      "options": [
+        "infinite trials",
+        "one outcome only",
+        "no trials",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Practice: Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "colors",
+        "letters only",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    }
+  ]
+}

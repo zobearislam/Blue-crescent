@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores Challenge — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: 99.7% within",
+      "options": [
+        "3 SD",
+        "2 SD",
+        "4 SD",
+        "1 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Try this: Binomial has",
+      "options": [
+        "fixed number of trials",
+        "no trials",
+        "infinite trials",
+        "one outcome only"
+      ],
+      "answer": 0,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Try this: Random variable maps outcomes to",
+      "options": [
+        "numbers",
+        "letters only",
+        "graphs",
+        "colors"
+      ],
+      "answer": 0,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Try this: Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "min",
+        "expected value",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Try this: Central limit: sample means become",
+      "options": [
+        "skewed more",
+        "approximately normal",
+        "binary",
+        "uniform only"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    }
+  ]
+}

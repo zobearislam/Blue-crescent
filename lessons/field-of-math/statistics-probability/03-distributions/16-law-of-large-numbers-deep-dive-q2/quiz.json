@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Deep dive — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "letters only",
+        "numbers",
+        "colors"
+      ],
+      "answer": 2,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Quick check: Law of large numbers: averages approach",
+      "options": [
+        "expected value",
+        "max",
+        "zero",
+        "min"
+      ],
+      "answer": 0,
+      "explain": "Converge."
+    },
+    {
+      "q": "Quick check: Central limit: sample means become",
+      "options": [
+        "uniform only",
+        "binary",
+        "skewed more",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Quick check: Variance is",
+      "options": [
+        "mode",
+        "median",
+        "mean",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Quick check: Total probability in distribution",
+      "options": [
+        "n",
+        "0",
+        "1",
+        "100"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    }
+  ]
+}

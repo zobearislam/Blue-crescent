@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Checkpoint — Quiz 1",
+  "questions": [
+    {
+      "q": "99.7% within",
+      "options": [
+        "3 SD",
+        "4 SD",
+        "1 SD",
+        "2 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Binomial has",
+      "options": [
+        "one outcome only",
+        "infinite trials",
+        "fixed number of trials",
+        "no trials"
+      ],
+      "answer": 2,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "numbers",
+        "graphs",
+        "colors",
+        "letters only"
+      ],
+      "answer": 0,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "zero",
+        "min",
+        "expected value"
+      ],
+      "answer": 3,
+      "explain": "Converge."
+    },
+    {
+      "q": "Central limit: sample means become",
+      "options": [
+        "binary",
+        "uniform only",
+        "approximately normal",
+        "skewed more"
+      ],
+      "answer": 2,
+      "explain": "As n grows."
+    }
+  ]
+}

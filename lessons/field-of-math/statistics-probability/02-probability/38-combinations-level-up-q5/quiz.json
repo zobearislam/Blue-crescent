@@ -1,0 +1,60 @@
+{
+  "title": "Combinations Level up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Expected value is",
+      "options": [
+        "long-run average",
+        "mode",
+        "max",
+        "min"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Review: Probability range",
+      "options": [
+        "0 to 1",
+        "-1 to 1",
+        "0 to 100 only",
+        "1 to 10"
+      ],
+      "answer": 0,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Review: P(event)=favorable/total when",
+      "options": [
+        "never",
+        "outcomes equally likely",
+        "always even if biased",
+        "only coins"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Review: With replacement keeps",
+      "options": [
+        "pool smaller",
+        "no pool",
+        "pool larger",
+        "pool the same"
+      ],
+      "answer": 3,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "3.5",
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Average 1-6."
+    }
+  ]
+}

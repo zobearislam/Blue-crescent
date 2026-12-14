@@ -1,0 +1,60 @@
+{
+  "title": "Permutations Extra practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If P(A)=1, A is",
+      "options": [
+        "impossible",
+        "certain",
+        "unlikely",
+        "random"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Practice: If P(A)=0, A is",
+      "options": [
+        "impossible",
+        "even",
+        "likely",
+        "certain"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Practice: Probability of a certain event",
+      "options": [
+        "0.5",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Practice: Probability of impossible event",
+      "options": [
+        "-1",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Practice: Fair coin P(heads)",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "1/4"
+      ],
+      "answer": 2,
+      "explain": "Half."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Higher SD means",
+      "options": [
+        "no data",
+        "more spread",
+        "same spread",
+        "less spread"
+      ],
+      "answer": 1,
+      "explain": "Wider."
+    },
+    {
+      "q": "Practice: Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "continuous",
+        "any number only",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "greater than 1",
+        "0",
+        "1",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "0",
+        "0.5",
+        "negative",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Practice: A distribution can be",
+      "options": [
+        "skewed",
+        "only uniform",
+        "only normal",
+        "never graphed"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    }
+  ]
+}

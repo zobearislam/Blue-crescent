@@ -1,0 +1,60 @@
+{
+  "title": "Combinations Milestone — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If P(A)=1, A is",
+      "options": [
+        "impossible",
+        "certain",
+        "random",
+        "unlikely"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: If P(A)=0, A is",
+      "options": [
+        "impossible",
+        "certain",
+        "even",
+        "likely"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Probability of a certain event",
+      "options": [
+        "1",
+        "2",
+        "0.5",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: Probability of impossible event",
+      "options": [
+        "1",
+        "-1",
+        "0.5",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Fair coin P(heads)",
+      "options": [
+        "1",
+        "1/2",
+        "0",
+        "1/4"
+      ],
+      "answer": 1,
+      "explain": "Half."
+    }
+  ]
+}

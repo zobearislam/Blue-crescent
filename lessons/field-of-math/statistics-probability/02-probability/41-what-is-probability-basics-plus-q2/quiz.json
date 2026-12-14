@@ -1,0 +1,60 @@
+{
+  "title": "What is probability? Basics plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Fair die P(3)",
+      "options": [
+        "1/6",
+        "1/2",
+        "1/3",
+        "3/6"
+      ],
+      "answer": 0,
+      "explain": "One of six."
+    },
+    {
+      "q": "Quick check: Independent P(A and B)",
+      "options": [
+        "P(A)-P(B)",
+        "P(A)*P(B)",
+        "P(A)",
+        "P(A)+P(B)"
+      ],
+      "answer": 1,
+      "explain": "Multiply."
+    },
+    {
+      "q": "Quick check: Mutually exclusive P(A or B)",
+      "options": [
+        "0",
+        "P(A)+P(B)",
+        "P(A)-P(B)",
+        "P(A)*P(B)"
+      ],
+      "answer": 1,
+      "explain": "Add."
+    },
+    {
+      "q": "Quick check: Sample space is",
+      "options": [
+        "impossible only",
+        "all possible outcomes",
+        "one outcome",
+        "favorable only"
+      ],
+      "answer": 1,
+      "explain": "Everything possible."
+    },
+    {
+      "q": "Quick check: P(not A) when P(A)=0.3",
+      "options": [
+        "0",
+        "1.3",
+        "0.7",
+        "0.3"
+      ],
+      "answer": 2,
+      "explain": "Complement."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "0",
+        "1",
+        "negative",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Quick check: A distribution can be",
+      "options": [
+        "only uniform",
+        "only normal",
+        "never graphed",
+        "skewed"
+      ],
+      "answer": 3,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Quick check: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "x/2",
+        "mean*SD",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Quick check: Normal distribution shape",
+      "options": [
+        "square",
+        "line",
+        "bell curve",
+        "U-shape only"
+      ],
+      "answer": 2,
+      "explain": "Bell."
+    },
+    {
+      "q": "Quick check: In normal distribution mean=median=",
+      "options": [
+        "range",
+        "mode",
+        "1 always",
+        "0 always"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    }
+  ]
+}

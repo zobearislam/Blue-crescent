@@ -1,0 +1,60 @@
+{
+  "title": "Independent events Test prep — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: P(not A) when P(A)=0.3",
+      "options": [
+        "0.7",
+        "0.3",
+        "0",
+        "1.3"
+      ],
+      "answer": 0,
+      "explain": "Complement."
+    },
+    {
+      "q": "Quick check: Two coin flips outcomes count",
+      "options": [
+        "8",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Quick check: Permutation cares about",
+      "options": [
+        "no order",
+        "color only",
+        "order",
+        "shape only"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Combination cares about",
+      "options": [
+        "order",
+        "speed",
+        "selection not order",
+        "size only"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Quick check: Expected value is",
+      "options": [
+        "long-run average",
+        "mode",
+        "min",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle Focus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: With replacement keeps",
+      "options": [
+        "no pool",
+        "pool the same",
+        "pool larger",
+        "pool smaller"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "3.5",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Try this: Complement of heads on a coin",
+      "options": [
+        "edge",
+        "tails",
+        "none",
+        "heads"
+      ],
+      "answer": 1,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Try this: How many outcomes for one die roll?",
+      "options": [
+        "6",
+        "3",
+        "12",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Try this: If P(A)=1, A is",
+      "options": [
+        "random",
+        "unlikely",
+        "certain",
+        "impossible"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Random variables — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Binomial has",
+      "options": [
+        "infinite trials",
+        "no trials",
+        "one outcome only",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Practice: Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "colors",
+        "letters only",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Practice: Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "max",
+        "zero",
+        "expected value"
+      ],
+      "answer": 3,
+      "explain": "Converge."
+    },
+    {
+      "q": "Practice: Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "uniform only",
+        "skewed more",
+        "binary"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Practice: Variance is",
+      "options": [
+        "mean",
+        "median",
+        "mode",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    }
+  ]
+}

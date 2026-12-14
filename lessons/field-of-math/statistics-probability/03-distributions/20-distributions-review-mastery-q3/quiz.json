@@ -1,0 +1,60 @@
+{
+  "title": "Distributions review Mastery — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Z-score formula uses",
+      "options": [
+        "x/2",
+        "(x-mean)/SD",
+        "x+mean",
+        "mean*SD"
+      ],
+      "answer": 1,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Practice: Normal distribution shape",
+      "options": [
+        "square",
+        "bell curve",
+        "line",
+        "U-shape only"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    },
+    {
+      "q": "Practice: In normal distribution mean=median=",
+      "options": [
+        "range",
+        "1 always",
+        "0 always",
+        "mode"
+      ],
+      "answer": 3,
+      "explain": "Center."
+    },
+    {
+      "q": "Practice: Z-score measures",
+      "options": [
+        "median",
+        "standard deviations from mean",
+        "range",
+        "raw score only"
+      ],
+      "answer": 1,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Practice: z=0 means value is",
+      "options": [
+        "above",
+        "below",
+        "at the mean",
+        "missing"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    }
+  ]
+}

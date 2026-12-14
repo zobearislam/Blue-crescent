@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "If P(A)=1, A is",
+      "options": [
+        "certain",
+        "impossible",
+        "unlikely",
+        "random"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "If P(A)=0, A is",
+      "options": [
+        "likely",
+        "impossible",
+        "even",
+        "certain"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Probability of a certain event",
+      "options": [
+        "2",
+        "0.5",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Probability of impossible event",
+      "options": [
+        "1",
+        "0.5",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Fair coin P(heads)",
+      "options": [
+        "0",
+        "1/2",
+        "1/4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Half."
+    }
+  ]
+}

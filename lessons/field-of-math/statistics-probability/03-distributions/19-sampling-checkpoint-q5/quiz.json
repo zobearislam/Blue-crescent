@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A distribution can be",
+      "options": [
+        "only uniform",
+        "skewed",
+        "only normal",
+        "never graphed"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Review: Z-score formula uses",
+      "options": [
+        "(x-mean)/SD",
+        "x/2",
+        "x+mean",
+        "mean*SD"
+      ],
+      "answer": 0,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Review: Normal distribution shape",
+      "options": [
+        "square",
+        "U-shape only",
+        "bell curve",
+        "line"
+      ],
+      "answer": 2,
+      "explain": "Bell."
+    },
+    {
+      "q": "Review: In normal distribution mean=median=",
+      "options": [
+        "1 always",
+        "range",
+        "0 always",
+        "mode"
+      ],
+      "answer": 3,
+      "explain": "Center."
+    },
+    {
+      "q": "Review: Z-score measures",
+      "options": [
+        "standard deviations from mean",
+        "range",
+        "median",
+        "raw score only"
+      ],
+      "answer": 0,
+      "explain": "Standardized distance."
+    }
+  ]
+}

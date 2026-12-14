@@ -1,0 +1,60 @@
+{
+  "title": "Combinations Milestone — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Probability range",
+      "options": [
+        "0 to 100 only",
+        "0 to 1",
+        "1 to 10",
+        "-1 to 1"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Quick check: P(event)=favorable/total when",
+      "options": [
+        "outcomes equally likely",
+        "always even if biased",
+        "only coins",
+        "never"
+      ],
+      "answer": 0,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Quick check: With replacement keeps",
+      "options": [
+        "pool smaller",
+        "pool larger",
+        "no pool",
+        "pool the same"
+      ],
+      "answer": 3,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "4",
+        "3.5",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Quick check: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "tails",
+        "edge",
+        "none"
+      ],
+      "answer": 1,
+      "explain": "Not heads."
+    }
+  ]
+}

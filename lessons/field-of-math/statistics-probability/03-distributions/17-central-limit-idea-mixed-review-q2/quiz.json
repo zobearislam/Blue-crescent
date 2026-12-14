@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Mixed review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Binomial outcome each trial is",
+      "options": [
+        "none",
+        "any number only",
+        "success/failure",
+        "continuous"
+      ],
+      "answer": 2,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "greater than 1",
+        "1",
+        "0.5",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "negative",
+        "1",
+        "0.5",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Quick check: A distribution can be",
+      "options": [
+        "only normal",
+        "skewed",
+        "never graphed",
+        "only uniform"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Quick check: Z-score formula uses",
+      "options": [
+        "mean*SD",
+        "x+mean",
+        "x/2",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "mean*SD",
+        "x/2",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Try this: Normal distribution shape",
+      "options": [
+        "U-shape only",
+        "bell curve",
+        "square",
+        "line"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    },
+    {
+      "q": "Try this: In normal distribution mean=median=",
+      "options": [
+        "mode",
+        "0 always",
+        "1 always",
+        "range"
+      ],
+      "answer": 0,
+      "explain": "Center."
+    },
+    {
+      "q": "Try this: Z-score measures",
+      "options": [
+        "median",
+        "standard deviations from mean",
+        "range",
+        "raw score only"
+      ],
+      "answer": 1,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Try this: z=0 means value is",
+      "options": [
+        "above",
+        "below",
+        "missing",
+        "at the mean"
+      ],
+      "answer": 3,
+      "explain": "At center."
+    }
+  ]
+}
