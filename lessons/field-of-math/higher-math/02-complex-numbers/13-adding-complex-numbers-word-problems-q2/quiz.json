@@ -1,0 +1,60 @@
+{
+  "title": "Adding complex numbers Word problems — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Real part of 7-2i is",
+      "options": [
+        "-2",
+        "5",
+        "2",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Real component."
+    },
+    {
+      "q": "Quick check: Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "-7",
+        "7",
+        "-2"
+      ],
+      "answer": 3,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Quick check: i^4 equals",
+      "options": [
+        "1",
+        "-i",
+        "i",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Quick check: i^3 equals",
+      "options": [
+        "-1",
+        "-i",
+        "i",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Quick check: (1+i)(1-i) equals",
+      "options": [
+        "0",
+        "2i",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1 - (-1)=2."
+    }
+  ]
+}

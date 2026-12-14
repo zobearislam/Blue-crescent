@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition Skills lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Scalar means a",
+      "options": [
+        "direction only",
+        "matrix",
+        "single number",
+        "vector"
+      ],
+      "answer": 2,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Review: A vector has",
+      "options": [
+        "only magnitude",
+        "neither",
+        "magnitude and direction",
+        "only direction"
+      ],
+      "answer": 2,
+      "explain": "Both."
+    },
+    {
+      "q": "Review: Magnitude of (3,4) is",
+      "options": [
+        "1",
+        "12",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Review: (1,2)+(3,4) equals",
+      "options": [
+        "(4,6)",
+        "(4,8)",
+        "(3,8)",
+        "(2,2)"
+      ],
+      "answer": 0,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Review: 2*(3,1) equals",
+      "options": [
+        "(3,2)",
+        "(5,3)",
+        "(6,2)",
+        "(6,1)"
+      ],
+      "answer": 2,
+      "explain": "Scale components."
+    }
+  ]
+}

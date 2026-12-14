@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations Checkpoint — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Complex number form",
+      "options": [
+        "a+bi",
+        "ab",
+        "a/b",
+        "ix"
+      ],
+      "answer": 0,
+      "explain": "Standard."
+    },
+    {
+      "q": "Practice: On complex plane, real axis is",
+      "options": [
+        "none",
+        "diagonal",
+        "vertical",
+        "horizontal"
+      ],
+      "answer": 3,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Practice: (2i)^2 equals",
+      "options": [
+        "-2",
+        "4i",
+        "4",
+        "-4"
+      ],
+      "answer": 3,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Practice: i^1 equals",
+      "options": [
+        "1",
+        "-1",
+        "i",
+        "-i"
+      ],
+      "answer": 2,
+      "explain": "i."
+    },
+    {
+      "q": "Practice: Conjugate of -2+5i is",
+      "options": [
+        "-2+5i",
+        "2+5i",
+        "-2-5i",
+        "2-5i"
+      ],
+      "answer": 2,
+      "explain": "Flip imaginary."
+    }
+  ]
+}

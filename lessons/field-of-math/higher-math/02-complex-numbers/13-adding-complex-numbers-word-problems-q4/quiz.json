@@ -1,0 +1,60 @@
+{
+  "title": "Adding complex numbers Word problems — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: On complex plane, real axis is",
+      "options": [
+        "none",
+        "diagonal",
+        "vertical",
+        "horizontal"
+      ],
+      "answer": 3,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Try this: (2i)^2 equals",
+      "options": [
+        "-4",
+        "4i",
+        "-2",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Try this: i^1 equals",
+      "options": [
+        "i",
+        "-1",
+        "-i",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "i."
+    },
+    {
+      "q": "Try this: Conjugate of -2+5i is",
+      "options": [
+        "-2-5i",
+        "2+5i",
+        "2-5i",
+        "-2+5i"
+      ],
+      "answer": 0,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "Try this: |1+i| equals",
+      "options": [
+        "√2",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "sqrt(1+1)."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Imaginary unit i Practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: (2+3i)+(1+4i)",
+      "options": [
+        "4+6i",
+        "3+12i",
+        "3+7i",
+        "2+7i"
+      ],
+      "answer": 2,
+      "explain": "Add parts."
+    },
+    {
+      "q": "Review: (5+2i)-(3+i)",
+      "options": [
+        "2+i",
+        "2+3i",
+        "2-i",
+        "8+3i"
+      ],
+      "answer": 0,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Review: Conjugate of 3+4i is",
+      "options": [
+        "-3+4i",
+        "3-4i",
+        "-3-4i",
+        "4+3i"
+      ],
+      "answer": 1,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Review: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²i",
+        "a²-b²",
+        "2abi",
+        "a²+b²"
+      ],
+      "answer": 3,
+      "explain": "Real result."
+    },
+    {
+      "q": "Review: |3+4i| equals",
+      "options": [
+        "7",
+        "25",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "sqrt(9+16)."
+    }
+  ]
+}

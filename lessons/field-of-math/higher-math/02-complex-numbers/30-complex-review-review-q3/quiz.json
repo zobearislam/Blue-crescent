@@ -1,0 +1,60 @@
+{
+  "title": "Complex review Review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: i^4 equals",
+      "options": [
+        "i",
+        "1",
+        "-i",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Practice: i^3 equals",
+      "options": [
+        "-i",
+        "i",
+        "-1",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Practice: (1+i)(1-i) equals",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "2i"
+      ],
+      "answer": 1,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Practice: Complex number form",
+      "options": [
+        "a+bi",
+        "ab",
+        "ix",
+        "a/b"
+      ],
+      "answer": 0,
+      "explain": "Standard."
+    },
+    {
+      "q": "Practice: On complex plane, real axis is",
+      "options": [
+        "vertical",
+        "none",
+        "horizontal",
+        "diagonal"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    }
+  ]
+}

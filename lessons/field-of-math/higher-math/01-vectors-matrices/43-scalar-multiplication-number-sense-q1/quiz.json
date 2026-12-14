@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication Number sense — Quiz 1",
+  "questions": [
+    {
+      "q": "(5,0) points along",
+      "options": [
+        "positive x-axis",
+        "origin",
+        "negative x-axis",
+        "y-axis"
+      ],
+      "answer": 0,
+      "explain": "X component only."
+    },
+    {
+      "q": "A 3x3 matrix is",
+      "options": [
+        "scalar",
+        "rectangular only",
+        "a vector",
+        "square"
+      ],
+      "answer": 3,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "0",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Vector (0,0) is the",
+      "options": [
+        "identity",
+        "zero vector",
+        "basis",
+        "unit vector"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    },
+    {
+      "q": "(-1,2)+(1,-2) equals",
+      "options": [
+        "(0,0)",
+        "(1,1)",
+        "(-2,4)",
+        "(2,4)"
+      ],
+      "answer": 0,
+      "explain": "Opposites cancel."
+    }
+  ]
+}

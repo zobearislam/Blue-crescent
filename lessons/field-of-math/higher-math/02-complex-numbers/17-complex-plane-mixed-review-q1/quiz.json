@@ -1,0 +1,60 @@
+{
+  "title": "Complex plane Mixed review — Quiz 1",
+  "questions": [
+    {
+      "q": "Complex number form",
+      "options": [
+        "ab",
+        "ix",
+        "a+bi",
+        "a/b"
+      ],
+      "answer": 2,
+      "explain": "Standard."
+    },
+    {
+      "q": "On complex plane, real axis is",
+      "options": [
+        "none",
+        "vertical",
+        "horizontal",
+        "diagonal"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "(2i)^2 equals",
+      "options": [
+        "-4",
+        "4",
+        "-2",
+        "4i"
+      ],
+      "answer": 0,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "i^1 equals",
+      "options": [
+        "i",
+        "-i",
+        "1",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "i."
+    },
+    {
+      "q": "Conjugate of -2+5i is",
+      "options": [
+        "2+5i",
+        "-2+5i",
+        "2-5i",
+        "-2-5i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary."
+    }
+  ]
+}

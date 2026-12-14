@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Challenge plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Scalar means a",
+      "options": [
+        "matrix",
+        "direction only",
+        "single number",
+        "vector"
+      ],
+      "answer": 2,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Quick check: A vector has",
+      "options": [
+        "magnitude and direction",
+        "only direction",
+        "only magnitude",
+        "neither"
+      ],
+      "answer": 0,
+      "explain": "Both."
+    },
+    {
+      "q": "Quick check: Magnitude of (3,4) is",
+      "options": [
+        "1",
+        "12",
+        "7",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Quick check: (1,2)+(3,4) equals",
+      "options": [
+        "(2,2)",
+        "(4,8)",
+        "(4,6)",
+        "(3,8)"
+      ],
+      "answer": 2,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Quick check: 2*(3,1) equals",
+      "options": [
+        "(3,2)",
+        "(6,1)",
+        "(6,2)",
+        "(5,3)"
+      ],
+      "answer": 2,
+      "explain": "Scale components."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Complex form a+bi Challenge — Quiz 1",
+  "questions": [
+    {
+      "q": "|1+i| equals",
+      "options": [
+        "√2",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "(3i)(2i) equals",
+      "options": [
+        "-6",
+        "-6i",
+        "6i",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Pure imaginary number example",
+      "options": [
+        "5i",
+        "0",
+        "5+i? no 5i",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "No real part."
+    },
+    {
+      "q": "i is defined as",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "√(-1)"
+      ],
+      "answer": 3,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "i² equals",
+      "options": [
+        "0",
+        "i",
+        "-1",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    }
+  ]
+}

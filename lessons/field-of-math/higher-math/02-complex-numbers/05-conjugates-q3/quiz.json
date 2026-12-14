@@ -1,0 +1,60 @@
+{
+  "title": "Conjugates — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: (2i)^2 equals",
+      "options": [
+        "-2",
+        "-4",
+        "4",
+        "4i"
+      ],
+      "answer": 1,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Practice: i^1 equals",
+      "options": [
+        "1",
+        "-i",
+        "-1",
+        "i"
+      ],
+      "answer": 3,
+      "explain": "i."
+    },
+    {
+      "q": "Practice: Conjugate of -2+5i is",
+      "options": [
+        "-2+5i",
+        "2+5i",
+        "2-5i",
+        "-2-5i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "Practice: |1+i| equals",
+      "options": [
+        "0",
+        "√2",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "Practice: (3i)(2i) equals",
+      "options": [
+        "6i",
+        "6",
+        "-6i",
+        "-6"
+      ],
+      "answer": 3,
+      "explain": "6*i^2=-6."
+    }
+  ]
+}

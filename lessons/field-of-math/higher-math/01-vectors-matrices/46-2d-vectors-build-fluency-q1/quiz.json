@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Build fluency — Quiz 1",
+  "questions": [
+    {
+      "q": "A 3x3 matrix is",
+      "options": [
+        "square",
+        "a vector",
+        "rectangular only",
+        "scalar"
+      ],
+      "answer": 0,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "det([[2,0],[0,3]]) is",
+      "options": [
+        "6",
+        "0",
+        "1",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "basis",
+        "identity",
+        "zero vector"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    },
+    {
+      "q": "(-1,2)+(1,-2) equals",
+      "options": [
+        "(2,4)",
+        "(0,0)",
+        "(-2,4)",
+        "(1,1)"
+      ],
+      "answer": 1,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Scalar means a",
+      "options": [
+        "matrix",
+        "single number",
+        "direction only",
+        "vector"
+      ],
+      "answer": 1,
+      "explain": "Scale factor."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Imaginary unit i Warm-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Complex number form",
+      "options": [
+        "ab",
+        "ix",
+        "a/b",
+        "a+bi"
+      ],
+      "answer": 3,
+      "explain": "Standard."
+    },
+    {
+      "q": "Review: On complex plane, real axis is",
+      "options": [
+        "none",
+        "diagonal",
+        "horizontal",
+        "vertical"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Review: (2i)^2 equals",
+      "options": [
+        "-4",
+        "4i",
+        "-2",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Review: i^1 equals",
+      "options": [
+        "-1",
+        "1",
+        "-i",
+        "i"
+      ],
+      "answer": 3,
+      "explain": "i."
+    },
+    {
+      "q": "Review: Conjugate of -2+5i is",
+      "options": [
+        "-2+5i",
+        "2-5i",
+        "2+5i",
+        "-2-5i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary."
+    }
+  ]
+}

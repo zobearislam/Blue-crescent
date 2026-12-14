@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition Skills lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: det([[2,0],[0,3]]) is",
+      "options": [
+        "5",
+        "0",
+        "6",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Try this: Vector (0,0) is the",
+      "options": [
+        "zero vector",
+        "identity",
+        "unit vector",
+        "basis"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    },
+    {
+      "q": "Try this: (-1,2)+(1,-2) equals",
+      "options": [
+        "(2,4)",
+        "(1,1)",
+        "(0,0)",
+        "(-2,4)"
+      ],
+      "answer": 2,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Try this: Scalar means a",
+      "options": [
+        "single number",
+        "matrix",
+        "direction only",
+        "vector"
+      ],
+      "answer": 0,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Try this: A vector has",
+      "options": [
+        "neither",
+        "magnitude and direction",
+        "only magnitude",
+        "only direction"
+      ],
+      "answer": 1,
+      "explain": "Both."
+    }
+  ]
+}

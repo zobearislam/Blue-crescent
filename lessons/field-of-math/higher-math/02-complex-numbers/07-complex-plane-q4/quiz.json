@@ -1,0 +1,60 @@
+{
+  "title": "Complex plane — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (1+i)(1-i) equals",
+      "options": [
+        "2i",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Try this: Complex number form",
+      "options": [
+        "a+bi",
+        "a/b",
+        "ix",
+        "ab"
+      ],
+      "answer": 0,
+      "explain": "Standard."
+    },
+    {
+      "q": "Try this: On complex plane, real axis is",
+      "options": [
+        "none",
+        "horizontal",
+        "diagonal",
+        "vertical"
+      ],
+      "answer": 1,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Try this: (2i)^2 equals",
+      "options": [
+        "4",
+        "-4",
+        "-2",
+        "4i"
+      ],
+      "answer": 1,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Try this: i^1 equals",
+      "options": [
+        "-i",
+        "1",
+        "i",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "i."
+    }
+  ]
+}

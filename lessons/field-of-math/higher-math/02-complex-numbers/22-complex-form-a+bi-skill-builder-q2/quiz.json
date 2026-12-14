@@ -1,0 +1,60 @@
+{
+  "title": "Complex form a+bi Skill builder — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: i^3 equals",
+      "options": [
+        "i",
+        "-1",
+        "-i",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Quick check: (1+i)(1-i) equals",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "2i"
+      ],
+      "answer": 2,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Quick check: Complex number form",
+      "options": [
+        "a+bi",
+        "ix",
+        "a/b",
+        "ab"
+      ],
+      "answer": 0,
+      "explain": "Standard."
+    },
+    {
+      "q": "Quick check: On complex plane, real axis is",
+      "options": [
+        "diagonal",
+        "vertical",
+        "none",
+        "horizontal"
+      ],
+      "answer": 3,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Quick check: (2i)^2 equals",
+      "options": [
+        "-2",
+        "4i",
+        "-4",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "4*i^2=-4."
+    }
+  ]
+}

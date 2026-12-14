@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? Basics plus — Quiz 1",
+  "questions": [
+    {
+      "q": "A vector has",
+      "options": [
+        "magnitude and direction",
+        "only magnitude",
+        "only direction",
+        "neither"
+      ],
+      "answer": 0,
+      "explain": "Both."
+    },
+    {
+      "q": "Magnitude of (3,4) is",
+      "options": [
+        "5",
+        "1",
+        "7",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "(1,2)+(3,4) equals",
+      "options": [
+        "(3,8)",
+        "(2,2)",
+        "(4,6)",
+        "(4,8)"
+      ],
+      "answer": 2,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "2*(3,1) equals",
+      "options": [
+        "(5,3)",
+        "(3,2)",
+        "(6,1)",
+        "(6,2)"
+      ],
+      "answer": 3,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Dot product (1,2)·(3,4) is",
+      "options": [
+        "10",
+        "11",
+        "7",
+        "14"
+      ],
+      "answer": 1,
+      "explain": "3+8=11."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers Common mistakes — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: i^3 equals",
+      "options": [
+        "1",
+        "-1",
+        "-i",
+        "i"
+      ],
+      "answer": 2,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Try this: (1+i)(1-i) equals",
+      "options": [
+        "1",
+        "2",
+        "2i",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Try this: Complex number form",
+      "options": [
+        "ix",
+        "a+bi",
+        "ab",
+        "a/b"
+      ],
+      "answer": 1,
+      "explain": "Standard."
+    },
+    {
+      "q": "Try this: On complex plane, real axis is",
+      "options": [
+        "none",
+        "diagonal",
+        "horizontal",
+        "vertical"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Try this: (2i)^2 equals",
+      "options": [
+        "-4",
+        "-2",
+        "4",
+        "4i"
+      ],
+      "answer": 0,
+      "explain": "4*i^2=-4."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude of complex numbers — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Conjugate of 3+4i is",
+      "options": [
+        "3-4i",
+        "-3+4i",
+        "4+3i",
+        "-3-4i"
+      ],
+      "answer": 0,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Try this: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²",
+        "a²+b²",
+        "2abi",
+        "a²-b²i"
+      ],
+      "answer": 1,
+      "explain": "Real result."
+    },
+    {
+      "q": "Try this: |3+4i| equals",
+      "options": [
+        "25",
+        "1",
+        "7",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Try this: Real part of 7-2i is",
+      "options": [
+        "-2",
+        "7",
+        "2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    },
+    {
+      "q": "Try this: Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "7",
+        "-2",
+        "-7"
+      ],
+      "answer": 2,
+      "explain": "Coefficient of i."
+    }
+  ]
+}

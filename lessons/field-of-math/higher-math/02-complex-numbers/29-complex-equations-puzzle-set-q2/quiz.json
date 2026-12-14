@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations Puzzle set — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Pure imaginary number example",
+      "options": [
+        "5+i? no 5i",
+        "5i",
+        "5",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "No real part."
+    },
+    {
+      "q": "Quick check: i is defined as",
+      "options": [
+        "√(-1)",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "Quick check: i² equals",
+      "options": [
+        "0",
+        "i",
+        "1",
+        "-1"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: (2+3i)+(1+4i)",
+      "options": [
+        "3+12i",
+        "3+7i",
+        "2+7i",
+        "4+6i"
+      ],
+      "answer": 1,
+      "explain": "Add parts."
+    },
+    {
+      "q": "Quick check: (5+2i)-(3+i)",
+      "options": [
+        "8+3i",
+        "2-i",
+        "2+3i",
+        "2+i"
+      ],
+      "answer": 3,
+      "explain": "Subtract."
+    }
+  ]
+}

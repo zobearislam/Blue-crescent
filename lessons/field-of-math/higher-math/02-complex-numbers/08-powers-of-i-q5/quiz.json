@@ -1,0 +1,60 @@
+{
+  "title": "Powers of i — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: i² equals",
+      "options": [
+        "-1",
+        "0",
+        "i",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: (2+3i)+(1+4i)",
+      "options": [
+        "3+7i",
+        "2+7i",
+        "3+12i",
+        "4+6i"
+      ],
+      "answer": 0,
+      "explain": "Add parts."
+    },
+    {
+      "q": "Review: (5+2i)-(3+i)",
+      "options": [
+        "2-i",
+        "8+3i",
+        "2+i",
+        "2+3i"
+      ],
+      "answer": 2,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Review: Conjugate of 3+4i is",
+      "options": [
+        "3-4i",
+        "-3-4i",
+        "4+3i",
+        "-3+4i"
+      ],
+      "answer": 0,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Review: (a+bi)(a-bi) equals",
+      "options": [
+        "2abi",
+        "a²-b²",
+        "a²+b²",
+        "a²-b²i"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    }
+  ]
+}

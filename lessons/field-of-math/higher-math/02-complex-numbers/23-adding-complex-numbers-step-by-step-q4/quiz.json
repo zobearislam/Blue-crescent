@@ -1,0 +1,60 @@
+{
+  "title": "Adding complex numbers Step by step — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (5+2i)-(3+i)",
+      "options": [
+        "2+3i",
+        "8+3i",
+        "2-i",
+        "2+i"
+      ],
+      "answer": 3,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Try this: Conjugate of 3+4i is",
+      "options": [
+        "-3+4i",
+        "-3-4i",
+        "4+3i",
+        "3-4i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Try this: (a+bi)(a-bi) equals",
+      "options": [
+        "2abi",
+        "a²-b²i",
+        "a²-b²",
+        "a²+b²"
+      ],
+      "answer": 3,
+      "explain": "Real result."
+    },
+    {
+      "q": "Try this: |3+4i| equals",
+      "options": [
+        "25",
+        "7",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Try this: Real part of 7-2i is",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "-2"
+      ],
+      "answer": 2,
+      "explain": "Real component."
+    }
+  ]
+}

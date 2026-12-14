@@ -1,0 +1,60 @@
+{
+  "title": "Conjugates Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Real part of 7-2i is",
+      "options": [
+        "7",
+        "2",
+        "5",
+        "-2"
+      ],
+      "answer": 0,
+      "explain": "Real component."
+    },
+    {
+      "q": "Try this: Imaginary part of 7-2i is",
+      "options": [
+        "-7",
+        "-2",
+        "2",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Try this: i^4 equals",
+      "options": [
+        "i",
+        "-i",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Try this: i^3 equals",
+      "options": [
+        "i",
+        "1",
+        "-i",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Try this: (1+i)(1-i) equals",
+      "options": [
+        "1",
+        "2",
+        "2i",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "1 - (-1)=2."
+    }
+  ]
+}
