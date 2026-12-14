@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If f(x)=x²-4, roots are",
+      "options": [
+        "2 and -2",
+        "2 only",
+        "4 and -4",
+        "0 and 4"
+      ],
+      "answer": 0,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Review: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "1",
+        "-5",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    },
+    {
+      "q": "Review: Degree of 4x³+2x−1 is",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Review: A polynomial root makes value",
+      "options": [
+        "1",
+        "∞",
+        "0",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Review: x²−1 factors as",
+      "options": [
+        "(x+1)²",
+        "(x−1)²",
+        "(x−1)(x+1)",
+        "x(x-1)"
+      ],
+      "answer": 2,
+      "explain": "Difference of squares."
+    }
+  ]
+}

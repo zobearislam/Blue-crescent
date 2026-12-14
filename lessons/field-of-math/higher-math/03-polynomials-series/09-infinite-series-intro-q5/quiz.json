@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: x³*x² equals",
+      "options": [
+        "x⁵",
+        "x⁶",
+        "x^9",
+        "2x⁵"
+      ],
+      "answer": 0,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Review: (x²)³ equals",
+      "options": [
+        "3x²",
+        "x⁶",
+        "x⁵",
+        "x^8"
+      ],
+      "answer": 1,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Review: A degree 3 polynomial has at most",
+      "options": [
+        "4",
+        "3 roots",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Review: If (x-2) is a factor, f(2) is",
+      "options": [
+        "1",
+        "-2",
+        "2",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Review: 0! equals",
+      "options": [
+        "-1",
+        "0",
+        "undefined",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Convention."
+    }
+  ]
+}

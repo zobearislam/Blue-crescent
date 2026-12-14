@@ -1,0 +1,60 @@
+{
+  "title": "Adding complex numbers Number sense — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: |1+i| equals",
+      "options": [
+        "√2",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "Quick check: (3i)(2i) equals",
+      "options": [
+        "-6i",
+        "-6",
+        "6i",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Quick check: Pure imaginary number example",
+      "options": [
+        "5+i? no 5i",
+        "0",
+        "5",
+        "5i"
+      ],
+      "answer": 3,
+      "explain": "No real part."
+    },
+    {
+      "q": "Quick check: i is defined as",
+      "options": [
+        "0",
+        "1",
+        "√(-1)",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "Quick check: i² equals",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "i"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    }
+  ]
+}

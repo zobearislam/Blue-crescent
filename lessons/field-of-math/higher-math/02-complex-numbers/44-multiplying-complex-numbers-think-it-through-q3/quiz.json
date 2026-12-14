@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers Think it through — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Real part of 7-2i is",
+      "options": [
+        "2",
+        "7",
+        "-2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    },
+    {
+      "q": "Practice: Imaginary part of 7-2i is",
+      "options": [
+        "-7",
+        "-2",
+        "7",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Practice: i^4 equals",
+      "options": [
+        "-1",
+        "1",
+        "-i",
+        "i"
+      ],
+      "answer": 1,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Practice: i^3 equals",
+      "options": [
+        "i",
+        "-1",
+        "-i",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Practice: (1+i)(1-i) equals",
+      "options": [
+        "2",
+        "1",
+        "2i",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "1 - (-1)=2."
+    }
+  ]
+}

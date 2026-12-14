@@ -1,0 +1,60 @@
+{
+  "title": "Complex review Wrap-up — Quiz 1",
+  "questions": [
+    {
+      "q": "On complex plane, real axis is",
+      "options": [
+        "none",
+        "diagonal",
+        "horizontal",
+        "vertical"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "(2i)^2 equals",
+      "options": [
+        "4",
+        "-4",
+        "-2",
+        "4i"
+      ],
+      "answer": 1,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "i^1 equals",
+      "options": [
+        "i",
+        "-i",
+        "-1",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "i."
+    },
+    {
+      "q": "Conjugate of -2+5i is",
+      "options": [
+        "2-5i",
+        "-2+5i",
+        "2+5i",
+        "-2-5i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "|1+i| equals",
+      "options": [
+        "2",
+        "√2",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "sqrt(1+1)."
+    }
+  ]
+}

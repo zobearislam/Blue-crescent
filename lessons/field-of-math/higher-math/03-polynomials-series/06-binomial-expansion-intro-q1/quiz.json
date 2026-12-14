@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro — Quiz 1",
+  "questions": [
+    {
+      "q": "Factor x²+5x+6",
+      "options": [
+        "(x+2)(x+3)",
+        "(x+5)(x+1)",
+        "(x+1)(x+6)",
+        "(x-2)(x-3)"
+      ],
+      "answer": 0,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Expand (x+1)²",
+      "options": [
+        "x²+x+1",
+        "x²+2x+1",
+        "x²+1",
+        "2x+2"
+      ],
+      "answer": 1,
+      "explain": "Square."
+    },
+    {
+      "q": "A monomial has",
+      "options": [
+        "0 terms",
+        "1 term",
+        "2 terms",
+        "3 terms"
+      ],
+      "answer": 1,
+      "explain": "One."
+    },
+    {
+      "q": "If f(x)=x²-4, roots are",
+      "options": [
+        "4 and -4",
+        "2 and -2",
+        "0 and 4",
+        "2 only"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    },
+    {
+      "q": "The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "-5",
+        "1",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    }
+  ]
+}

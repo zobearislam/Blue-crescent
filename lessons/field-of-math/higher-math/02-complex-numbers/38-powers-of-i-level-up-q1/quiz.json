@@ -1,0 +1,60 @@
+{
+  "title": "Powers of i Level up — Quiz 1",
+  "questions": [
+    {
+      "q": "Pure imaginary number example",
+      "options": [
+        "5+i? no 5i",
+        "0",
+        "5",
+        "5i"
+      ],
+      "answer": 3,
+      "explain": "No real part."
+    },
+    {
+      "q": "i is defined as",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "√(-1)"
+      ],
+      "answer": 3,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "i² equals",
+      "options": [
+        "i",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "(2+3i)+(1+4i)",
+      "options": [
+        "4+6i",
+        "3+12i",
+        "2+7i",
+        "3+7i"
+      ],
+      "answer": 3,
+      "explain": "Add parts."
+    },
+    {
+      "q": "(5+2i)-(3+i)",
+      "options": [
+        "2+i",
+        "8+3i",
+        "2+3i",
+        "2-i"
+      ],
+      "answer": 0,
+      "explain": "Subtract."
+    }
+  ]
+}

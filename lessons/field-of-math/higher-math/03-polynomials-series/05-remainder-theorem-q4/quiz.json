@@ -1,0 +1,60 @@
+{
+  "title": "Remainder theorem — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A monomial has",
+      "options": [
+        "0 terms",
+        "2 terms",
+        "3 terms",
+        "1 term"
+      ],
+      "answer": 3,
+      "explain": "One."
+    },
+    {
+      "q": "Try this: If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "2 and -2",
+        "0 and 4",
+        "4 and -4"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Try this: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "1",
+        "0",
+        "-5",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "x=0."
+    },
+    {
+      "q": "Try this: Degree of 4x³+2x−1 is",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Try this: A polynomial root makes value",
+      "options": [
+        "1",
+        "∞",
+        "0",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    }
+  ]
+}

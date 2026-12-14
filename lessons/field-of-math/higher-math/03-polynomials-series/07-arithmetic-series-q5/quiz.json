@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic series — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Arithmetic series sum formula uses",
+      "options": [
+        "n!",
+        "a1-an",
+        "a*r^n",
+        "n(a1+an)/2"
+      ],
+      "answer": 3,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Review: Factor x²+5x+6",
+      "options": [
+        "(x+1)(x+6)",
+        "(x+5)(x+1)",
+        "(x-2)(x-3)",
+        "(x+2)(x+3)"
+      ],
+      "answer": 3,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Review: Expand (x+1)²",
+      "options": [
+        "x²+2x+1",
+        "x²+1",
+        "2x+2",
+        "x²+x+1"
+      ],
+      "answer": 0,
+      "explain": "Square."
+    },
+    {
+      "q": "Review: A monomial has",
+      "options": [
+        "1 term",
+        "0 terms",
+        "3 terms",
+        "2 terms"
+      ],
+      "answer": 0,
+      "explain": "One."
+    },
+    {
+      "q": "Review: If f(x)=x²-4, roots are",
+      "options": [
+        "2 and -2",
+        "0 and 4",
+        "4 and -4",
+        "2 only"
+      ],
+      "answer": 0,
+      "explain": "x²=4."
+    }
+  ]
+}

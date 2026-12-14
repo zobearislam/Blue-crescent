@@ -1,0 +1,60 @@
+{
+  "title": "Roots & zeros Quick check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Degree of 4x³+2x−1 is",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Try this: A polynomial root makes value",
+      "options": [
+        "0",
+        "∞",
+        "1",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    },
+    {
+      "q": "Try this: x²−1 factors as",
+      "options": [
+        "(x−1)²",
+        "(x+1)²",
+        "(x−1)(x+1)",
+        "x(x-1)"
+      ],
+      "answer": 2,
+      "explain": "Difference of squares."
+    },
+    {
+      "q": "Try this: (x+2)(x+3) equals",
+      "options": [
+        "x²+6x+5",
+        "x²+6",
+        "x²+5x+6",
+        "2x+5"
+      ],
+      "answer": 2,
+      "explain": "FOIL."
+    },
+    {
+      "q": "Try this: A binomial has",
+      "options": [
+        "2 terms",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Two."
+    }
+  ]
+}

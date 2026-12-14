@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Checkpoint — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: 0! equals",
+      "options": [
+        "0",
+        "undefined",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Convention."
+    },
+    {
+      "q": "Practice: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "2",
+        "1",
+        "1.5"
+      ],
+      "answer": 1,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Practice: Arithmetic series sum formula uses",
+      "options": [
+        "a1-an",
+        "n!",
+        "n(a1+an)/2",
+        "a*r^n"
+      ],
+      "answer": 2,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Practice: Factor x²+5x+6",
+      "options": [
+        "(x-2)(x-3)",
+        "(x+1)(x+6)",
+        "(x+5)(x+1)",
+        "(x+2)(x+3)"
+      ],
+      "answer": 3,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Practice: Expand (x+1)²",
+      "options": [
+        "x²+x+1",
+        "2x+2",
+        "x²+2x+1",
+        "x²+1"
+      ],
+      "answer": 2,
+      "explain": "Square."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Remainder theorem — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Arithmetic series sum formula uses",
+      "options": [
+        "a1-an",
+        "n(a1+an)/2",
+        "n!",
+        "a*r^n"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Practice: Factor x²+5x+6",
+      "options": [
+        "(x-2)(x-3)",
+        "(x+1)(x+6)",
+        "(x+2)(x+3)",
+        "(x+5)(x+1)"
+      ],
+      "answer": 2,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Practice: Expand (x+1)²",
+      "options": [
+        "x²+1",
+        "2x+2",
+        "x²+x+1",
+        "x²+2x+1"
+      ],
+      "answer": 3,
+      "explain": "Square."
+    },
+    {
+      "q": "Practice: A monomial has",
+      "options": [
+        "1 term",
+        "2 terms",
+        "3 terms",
+        "0 terms"
+      ],
+      "answer": 0,
+      "explain": "One."
+    },
+    {
+      "q": "Practice: If f(x)=x²-4, roots are",
+      "options": [
+        "0 and 4",
+        "2 and -2",
+        "2 only",
+        "4 and -4"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    }
+  ]
+}

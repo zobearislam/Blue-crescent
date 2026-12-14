@@ -1,0 +1,60 @@
+{
+  "title": "Powers of i Milestone — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: i² equals",
+      "options": [
+        "-1",
+        "i",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: (2+3i)+(1+4i)",
+      "options": [
+        "3+12i",
+        "4+6i",
+        "2+7i",
+        "3+7i"
+      ],
+      "answer": 3,
+      "explain": "Add parts."
+    },
+    {
+      "q": "Review: (5+2i)-(3+i)",
+      "options": [
+        "2+3i",
+        "8+3i",
+        "2-i",
+        "2+i"
+      ],
+      "answer": 3,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Review: Conjugate of 3+4i is",
+      "options": [
+        "4+3i",
+        "-3+4i",
+        "-3-4i",
+        "3-4i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Review: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²i",
+        "2abi",
+        "a²+b²",
+        "a²-b²"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    }
+  ]
+}

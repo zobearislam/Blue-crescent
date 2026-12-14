@@ -1,0 +1,60 @@
+{
+  "title": "Adding complex numbers Test prep — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Real part of 7-2i is",
+      "options": [
+        "7",
+        "-2",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "Real component."
+    },
+    {
+      "q": "Quick check: Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "-7",
+        "-2",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Quick check: i^4 equals",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "answer": 0,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Quick check: i^3 equals",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "answer": 3,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Quick check: (1+i)(1-i) equals",
+      "options": [
+        "2i",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "1 - (-1)=2."
+    }
+  ]
+}

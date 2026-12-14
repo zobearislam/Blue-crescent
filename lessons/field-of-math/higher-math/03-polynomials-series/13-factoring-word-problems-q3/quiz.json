@@ -1,0 +1,60 @@
+{
+  "title": "Factoring Word problems — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A degree 3 polynomial has at most",
+      "options": [
+        "3 roots",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Practice: If (x-2) is a factor, f(2) is",
+      "options": [
+        "-2",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Practice: 0! equals",
+      "options": [
+        "undefined",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Convention."
+    },
+    {
+      "q": "Practice: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "∞",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Practice: Arithmetic series sum formula uses",
+      "options": [
+        "n!",
+        "n(a1+an)/2",
+        "a*r^n",
+        "a1-an"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    }
+  ]
+}

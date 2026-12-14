@@ -1,0 +1,60 @@
+{
+  "title": "Factoring Word problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Expand (x+1)²",
+      "options": [
+        "2x+2",
+        "x²+1",
+        "x²+2x+1",
+        "x²+x+1"
+      ],
+      "answer": 2,
+      "explain": "Square."
+    },
+    {
+      "q": "Review: A monomial has",
+      "options": [
+        "3 terms",
+        "2 terms",
+        "0 terms",
+        "1 term"
+      ],
+      "answer": 3,
+      "explain": "One."
+    },
+    {
+      "q": "Review: If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "4 and -4",
+        "2 and -2",
+        "0 and 4"
+      ],
+      "answer": 2,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Review: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "5",
+        "-5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "x=0."
+    },
+    {
+      "q": "Review: Degree of 4x³+2x−1 is",
+      "options": [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Highest power."
+    }
+  ]
+}

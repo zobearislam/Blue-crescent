@@ -1,0 +1,60 @@
+{
+  "title": "Polynomials review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: 0! equals",
+      "options": [
+        "undefined",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Convention."
+    },
+    {
+      "q": "Try this: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "2",
+        "1",
+        "1.5",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Try this: Arithmetic series sum formula uses",
+      "options": [
+        "n!",
+        "n(a1+an)/2",
+        "a*r^n",
+        "a1-an"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Try this: Factor x²+5x+6",
+      "options": [
+        "(x+5)(x+1)",
+        "(x+1)(x+6)",
+        "(x-2)(x-3)",
+        "(x+2)(x+3)"
+      ],
+      "answer": 3,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Try this: Expand (x+1)²",
+      "options": [
+        "x²+2x+1",
+        "x²+1",
+        "x²+x+1",
+        "2x+2"
+      ],
+      "answer": 0,
+      "explain": "Square."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Complex review Wrap-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²",
+        "a²-b²i",
+        "a²+b²",
+        "2abi"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "Review: |3+4i| equals",
+      "options": [
+        "1",
+        "5",
+        "25",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Review: Real part of 7-2i is",
+      "options": [
+        "-2",
+        "5",
+        "2",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Real component."
+    },
+    {
+      "q": "Review: Imaginary part of 7-2i is",
+      "options": [
+        "-2",
+        "7",
+        "-7",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Review: i^4 equals",
+      "options": [
+        "-i",
+        "-1",
+        "1",
+        "i"
+      ],
+      "answer": 2,
+      "explain": "Cycle of 4."
+    }
+  ]
+}

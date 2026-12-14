@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude of complex numbers Focus — Quiz 1",
+  "questions": [
+    {
+      "q": "(a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²i",
+        "a²-b²",
+        "a²+b²",
+        "2abi"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "|3+4i| equals",
+      "options": [
+        "5",
+        "1",
+        "25",
+        "7"
+      ],
+      "answer": 0,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Real part of 7-2i is",
+      "options": [
+        "2",
+        "7",
+        "-2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    },
+    {
+      "q": "Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "-7",
+        "-2",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "i^4 equals",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "answer": 0,
+      "explain": "Cycle of 4."
+    }
+  ]
+}

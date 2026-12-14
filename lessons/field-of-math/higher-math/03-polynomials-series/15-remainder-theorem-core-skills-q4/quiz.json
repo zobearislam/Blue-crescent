@@ -1,0 +1,60 @@
+{
+  "title": "Remainder theorem Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Constant term of 3x²+5 is",
+      "options": [
+        "3",
+        "5",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "No x."
+    },
+    {
+      "q": "Try this: x³*x² equals",
+      "options": [
+        "x^9",
+        "x⁶",
+        "x⁵",
+        "2x⁵"
+      ],
+      "answer": 2,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Try this: (x²)³ equals",
+      "options": [
+        "x⁵",
+        "x^8",
+        "x⁶",
+        "3x²"
+      ],
+      "answer": 2,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Try this: A degree 3 polynomial has at most",
+      "options": [
+        "4",
+        "3 roots",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Try this: If (x-2) is a factor, f(2) is",
+      "options": [
+        "0",
+        "1",
+        "-2",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Factor theorem."
+    }
+  ]
+}
