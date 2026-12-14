@@ -1,0 +1,60 @@
+{
+  "title": "Graphs review Wrap-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Range of sin(x) is",
+      "options": [
+        "[0,1]",
+        "(−∞,∞)",
+        "[−2,2]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Review: Range of cos(x) is",
+      "options": [
+        "[−π,π]",
+        "[0,1]",
+        "(−∞,∞)",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "Review: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0, π",
+        "0 only",
+        "π/2, 3π/2",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "Review: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0, π",
+        "π/2 only",
+        "π/2, 3π/2",
+        "0 only"
+      ],
+      "answer": 2,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Review: Max value of sin(x) is",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Peak is 1."
+    }
+  ]
+}

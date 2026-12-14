@@ -1,0 +1,60 @@
+{
+  "title": "Law of Cosines — Quiz 1",
+  "questions": [
+    {
+      "q": "A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "48"
+      ],
+      "answer": 0,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "A triangle with sides 5,12,13 is",
+      "options": [
+        "acute",
+        "obtuse",
+        "impossible",
+        "right-angled"
+      ],
+      "answer": 3,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Law of Sines is",
+      "options": [
+        "sin²+cos²=1",
+        "a²=b²+c²",
+        "A=bh/2",
+        "a/sin(A)=b/sin(B)=c/sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Law of Cosines: c² equals",
+      "options": [
+        "2ab sin(C)",
+        "a²+b²−2ab cos(C)",
+        "a²+b²",
+        "a²+b²+2ab cos(C)"
+      ],
+      "answer": 1,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab cos(C)",
+        "a+b+c",
+        "(1/2)ab sin(C)",
+        "ab sin(C)"
+      ],
+      "answer": 2,
+      "explain": "Trig area formula."
+    }
+  ]
+}

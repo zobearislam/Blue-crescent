@@ -1,0 +1,60 @@
+{
+  "title": "Inverse trig Level up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: The period of tan(x) is",
+      "options": [
+        "π/2",
+        "3π",
+        "2π",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Quick check: The amplitude of y=3sin(x) is",
+      "options": [
+        "1",
+        "π",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Quick check: The amplitude of y=−2cos(x) is",
+      "options": [
+        "−2",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Quick check: Range of sin(x) is",
+      "options": [
+        "[−2,2]",
+        "[0,1]",
+        "[−1, 1]",
+        "(−∞,∞)"
+      ],
+      "answer": 2,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Quick check: Range of cos(x) is",
+      "options": [
+        "[0,1]",
+        "(−∞,∞)",
+        "[−1, 1]",
+        "[−π,π]"
+      ],
+      "answer": 2,
+      "explain": "Cosine stays between -1 and 1."
+    }
+  ]
+}

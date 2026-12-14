@@ -1,0 +1,60 @@
+{
+  "title": "Cosine graph Common mistakes — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0 only",
+        "π/2, 3π/2",
+        "0, π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "Practice: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2 only",
+        "0, π",
+        "0 only",
+        "π/2, 3π/2"
+      ],
+      "answer": 3,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Practice: Max value of sin(x) is",
+      "options": [
+        "π",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Practice: Min value of cos(x) is",
+      "options": [
+        "−2",
+        "0",
+        "−1",
+        "−π"
+      ],
+      "answer": 2,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Practice: arcsin(1) (principal) is",
+      "options": [
+        "π",
+        "1",
+        "0",
+        "π/2"
+      ],
+      "answer": 3,
+      "explain": "sin(π/2)=1."
+    }
+  ]
+}

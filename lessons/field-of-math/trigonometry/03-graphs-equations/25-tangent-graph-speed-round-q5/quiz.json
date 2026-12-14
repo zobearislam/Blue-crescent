@@ -1,0 +1,60 @@
+{
+  "title": "Tangent graph Speed round — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: The period of sin(x) is",
+      "options": [
+        "π/2",
+        "4π",
+        "2π",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of cos(x) is",
+      "options": [
+        "π",
+        "π/2",
+        "4π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of tan(x) is",
+      "options": [
+        "2π",
+        "3π",
+        "π/2",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Review: The amplitude of y=3sin(x) is",
+      "options": [
+        "3",
+        "6",
+        "1",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Review: The amplitude of y=−2cos(x) is",
+      "options": [
+        "1",
+        "−2",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |−2|."
+    }
+  ]
+}

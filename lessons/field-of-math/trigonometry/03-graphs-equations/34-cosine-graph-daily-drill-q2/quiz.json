@@ -1,0 +1,60 @@
+{
+  "title": "Cosine graph Daily drill — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=0",
+        "y=2",
+        "y=1",
+        "y=3"
+      ],
+      "answer": 1,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Quick check: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "up by π/2",
+        "left by π/2",
+        "down by π/2",
+        "right by π/2"
+      ],
+      "answer": 3,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Quick check: sin(x)=2 has how many real solutions?",
+      "options": [
+        "Infinite",
+        "None",
+        "Two",
+        "One"
+      ],
+      "answer": 1,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Quick check: Convert 180° to radians",
+      "options": [
+        "2π",
+        "π",
+        "360",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Quick check: Convert π/6 to degrees",
+      "options": [
+        "90°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "answer": 2,
+      "explain": "π/6=30°."
+    }
+  ]
+}

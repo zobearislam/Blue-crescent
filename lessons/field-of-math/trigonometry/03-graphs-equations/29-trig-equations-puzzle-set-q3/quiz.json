@@ -1,0 +1,60 @@
+{
+  "title": "Trig equations Puzzle set — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: The period of tan(x) is",
+      "options": [
+        "π/2",
+        "π",
+        "3π",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Practice: The amplitude of y=3sin(x) is",
+      "options": [
+        "1",
+        "π",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Practice: The amplitude of y=−2cos(x) is",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "−2"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Practice: Range of sin(x) is",
+      "options": [
+        "[0,1]",
+        "[−1, 1]",
+        "(−∞,∞)",
+        "[−2,2]"
+      ],
+      "answer": 1,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Practice: Range of cos(x) is",
+      "options": [
+        "[0,1]",
+        "[−1, 1]",
+        "[−π,π]",
+        "(−∞,∞)"
+      ],
+      "answer": 1,
+      "explain": "Cosine stays between -1 and 1."
+    }
+  ]
+}

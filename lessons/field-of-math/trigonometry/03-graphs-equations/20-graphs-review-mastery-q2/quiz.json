@@ -1,0 +1,60 @@
+{
+  "title": "Graphs review Mastery — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: sin(x)=2 has how many real solutions?",
+      "options": [
+        "None",
+        "Infinite",
+        "One",
+        "Two"
+      ],
+      "answer": 0,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Quick check: Convert 180° to radians",
+      "options": [
+        "360",
+        "π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Quick check: Convert π/6 to degrees",
+      "options": [
+        "90°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "answer": 2,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Quick check: Convert π/2 to degrees",
+      "options": [
+        "180°",
+        "60°",
+        "90°",
+        "45°"
+      ],
+      "answer": 2,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Quick check: The period of sin(x) is",
+      "options": [
+        "π",
+        "2π",
+        "π/2",
+        "4π"
+      ],
+      "answer": 1,
+      "explain": "Sine repeats every 2π."
+    }
+  ]
+}

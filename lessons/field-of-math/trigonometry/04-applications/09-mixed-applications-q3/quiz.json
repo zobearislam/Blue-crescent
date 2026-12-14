@@ -1,0 +1,60 @@
+{
+  "title": "Mixed applications — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A triangle with sides 5,12,13 is",
+      "options": [
+        "acute",
+        "right-angled",
+        "impossible",
+        "obtuse"
+      ],
+      "answer": 1,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Practice: Law of Sines is",
+      "options": [
+        "A=bh/2",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "sin²+cos²=1",
+        "a²=b²+c²"
+      ],
+      "answer": 1,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Practice: Law of Cosines: c² equals",
+      "options": [
+        "a²+b²",
+        "a²+b²+2ab cos(C)",
+        "2ab sin(C)",
+        "a²+b²−2ab cos(C)"
+      ],
+      "answer": 3,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Practice: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab cos(C)",
+        "a+b+c",
+        "ab sin(C)",
+        "(1/2)ab sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Practice: An angle of elevation is measured",
+      "options": [
+        "upward from horizontal",
+        "from vertical",
+        "inside the triangle only",
+        "downward from horizontal"
+      ],
+      "answer": 0,
+      "explain": "Looking up."
+    }
+  ]
+}

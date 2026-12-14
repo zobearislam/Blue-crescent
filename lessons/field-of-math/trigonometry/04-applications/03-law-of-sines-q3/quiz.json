@@ -1,0 +1,60 @@
+{
+  "title": "Law of Sines — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "10 m",
+        "5 m",
+        "10√3 m",
+        "5√3 m"
+      ],
+      "answer": 3,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "Practice: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "48",
+        "12",
+        "10",
+        "14"
+      ],
+      "answer": 2,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Practice: A triangle with sides 5,12,13 is",
+      "options": [
+        "obtuse",
+        "acute",
+        "right-angled",
+        "impossible"
+      ],
+      "answer": 2,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Practice: Law of Sines is",
+      "options": [
+        "a²=b²+c²",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "A=bh/2",
+        "sin²+cos²=1"
+      ],
+      "answer": 1,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Practice: Law of Cosines: c² equals",
+      "options": [
+        "a²+b²",
+        "a²+b²+2ab cos(C)",
+        "2ab sin(C)",
+        "a²+b²−2ab cos(C)"
+      ],
+      "answer": 3,
+      "explain": "Cosine rule."
+    }
+  ]
+}

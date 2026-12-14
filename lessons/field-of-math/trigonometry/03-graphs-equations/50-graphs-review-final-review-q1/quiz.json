@@ -1,0 +1,60 @@
+{
+  "title": "Graphs review Final review — Quiz 1",
+  "questions": [
+    {
+      "q": "The amplitude of y=3sin(x) is",
+      "options": [
+        "6",
+        "1",
+        "3",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "The amplitude of y=−2cos(x) is",
+      "options": [
+        "2",
+        "−2",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Range of sin(x) is",
+      "options": [
+        "[−1, 1]",
+        "[−2,2]",
+        "[0,1]",
+        "(−∞,∞)"
+      ],
+      "answer": 0,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Range of cos(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−π,π]",
+        "[−1, 1]",
+        "[0,1]"
+      ],
+      "answer": 2,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2, 3π/2",
+        "0, π",
+        "0 only",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "Zeros at 0 and π."
+    }
+  ]
+}

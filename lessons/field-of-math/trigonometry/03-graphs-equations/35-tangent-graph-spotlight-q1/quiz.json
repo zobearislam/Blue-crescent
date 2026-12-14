@@ -1,0 +1,60 @@
+{
+  "title": "Tangent graph Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "Convert π/6 to degrees",
+      "options": [
+        "45°",
+        "90°",
+        "30°",
+        "60°"
+      ],
+      "answer": 2,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Convert π/2 to degrees",
+      "options": [
+        "180°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "answer": 3,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "The period of sin(x) is",
+      "options": [
+        "π/2",
+        "4π",
+        "2π",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "The period of cos(x) is",
+      "options": [
+        "4π",
+        "2π",
+        "π/2",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "The period of tan(x) is",
+      "options": [
+        "π/2",
+        "π",
+        "2π",
+        "3π"
+      ],
+      "answer": 1,
+      "explain": "Tangent repeats every π."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Angles of elevation — Quiz 1",
+  "questions": [
+    {
+      "q": "A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "5 m",
+        "10 m",
+        "10√3 m",
+        "5√3 m"
+      ],
+      "answer": 3,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "14",
+        "12",
+        "48",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "A triangle with sides 5,12,13 is",
+      "options": [
+        "impossible",
+        "acute",
+        "obtuse",
+        "right-angled"
+      ],
+      "answer": 3,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Law of Sines is",
+      "options": [
+        "A=bh/2",
+        "a²=b²+c²",
+        "sin²+cos²=1",
+        "a/sin(A)=b/sin(B)=c/sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Law of Cosines: c² equals",
+      "options": [
+        "2ab sin(C)",
+        "a²+b²",
+        "a²+b²−2ab cos(C)",
+        "a²+b²+2ab cos(C)"
+      ],
+      "answer": 2,
+      "explain": "Cosine rule."
+    }
+  ]
+}

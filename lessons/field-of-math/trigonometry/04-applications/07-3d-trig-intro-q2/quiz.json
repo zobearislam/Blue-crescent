@@ -1,0 +1,60 @@
+{
+  "title": "3D trig intro — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab cos(C)",
+        "ab sin(C)",
+        "a+b+c",
+        "(1/2)ab sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Quick check: An angle of elevation is measured",
+      "options": [
+        "from vertical",
+        "inside the triangle only",
+        "upward from horizontal",
+        "downward from horizontal"
+      ],
+      "answer": 2,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Quick check: An angle of depression is measured",
+      "options": [
+        "from vertical only",
+        "upward from horizontal",
+        "downward from horizontal",
+        "at the ground only"
+      ],
+      "answer": 2,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Quick check: Bearing 090° points",
+      "options": [
+        "South",
+        "East",
+        "North",
+        "West"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Quick check: Bearing 180° points",
+      "options": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    }
+  ]
+}

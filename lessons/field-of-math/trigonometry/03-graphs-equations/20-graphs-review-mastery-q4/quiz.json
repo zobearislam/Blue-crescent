@@ -1,0 +1,60 @@
+{
+  "title": "Graphs review Mastery — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: The period of tan(x) is",
+      "options": [
+        "π",
+        "π/2",
+        "3π",
+        "2π"
+      ],
+      "answer": 0,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Try this: The amplitude of y=3sin(x) is",
+      "options": [
+        "π",
+        "6",
+        "1",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Try this: The amplitude of y=−2cos(x) is",
+      "options": [
+        "−2",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Try this: Range of sin(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−1, 1]",
+        "[−2,2]",
+        "[0,1]"
+      ],
+      "answer": 1,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Try this: Range of cos(x) is",
+      "options": [
+        "[−1, 1]",
+        "[−π,π]",
+        "(−∞,∞)",
+        "[0,1]"
+      ],
+      "answer": 0,
+      "explain": "Cosine stays between -1 and 1."
+    }
+  ]
+}

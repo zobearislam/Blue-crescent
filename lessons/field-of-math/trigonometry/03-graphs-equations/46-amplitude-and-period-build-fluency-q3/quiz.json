@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Build fluency — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: The period of cos(x) is",
+      "options": [
+        "π",
+        "π/2",
+        "2π",
+        "4π"
+      ],
+      "answer": 2,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Practice: The period of tan(x) is",
+      "options": [
+        "π/2",
+        "π",
+        "3π",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Practice: The amplitude of y=3sin(x) is",
+      "options": [
+        "π",
+        "6",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Practice: The amplitude of y=−2cos(x) is",
+      "options": [
+        "−2",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Practice: Range of sin(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−2,2]",
+        "[−1, 1]",
+        "[0,1]"
+      ],
+      "answer": 2,
+      "explain": "Sine stays between -1 and 1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Inverse trig Milestone — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Convert π/6 to degrees",
+      "options": [
+        "45°",
+        "90°",
+        "60°",
+        "30°"
+      ],
+      "answer": 3,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Try this: Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "180°",
+        "60°",
+        "45°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Try this: The period of sin(x) is",
+      "options": [
+        "π/2",
+        "4π",
+        "2π",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Try this: The period of cos(x) is",
+      "options": [
+        "π",
+        "4π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Try this: The period of tan(x) is",
+      "options": [
+        "3π",
+        "2π",
+        "π/2",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "Tangent repeats every π."
+    }
+  ]
+}

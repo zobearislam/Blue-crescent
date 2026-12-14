@@ -1,0 +1,60 @@
+{
+  "title": "Radians & degrees Extension — Quiz 1",
+  "questions": [
+    {
+      "q": "Convert 180° to radians",
+      "options": [
+        "π/2",
+        "360",
+        "2π",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "45°",
+        "180°",
+        "60°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "The period of sin(x) is",
+      "options": [
+        "π/2",
+        "2π",
+        "4π",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "The period of cos(x) is",
+      "options": [
+        "π/2",
+        "π",
+        "2π",
+        "4π"
+      ],
+      "answer": 2,
+      "explain": "Cosine repeats every 2π."
+    }
+  ]
+}

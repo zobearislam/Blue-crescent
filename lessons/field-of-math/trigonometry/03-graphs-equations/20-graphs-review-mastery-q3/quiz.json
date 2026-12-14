@@ -1,0 +1,60 @@
+{
+  "title": "Graphs review Mastery — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Convert π/2 to degrees",
+      "options": [
+        "60°",
+        "45°",
+        "180°",
+        "90°"
+      ],
+      "answer": 3,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Practice: The period of sin(x) is",
+      "options": [
+        "π/2",
+        "π",
+        "2π",
+        "4π"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Practice: The period of cos(x) is",
+      "options": [
+        "π",
+        "2π",
+        "4π",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Practice: The period of tan(x) is",
+      "options": [
+        "3π",
+        "π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Practice: The amplitude of y=3sin(x) is",
+      "options": [
+        "6",
+        "π",
+        "1",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |3|."
+    }
+  ]
+}

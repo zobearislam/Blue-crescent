@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Brain stretch — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: The period of cos(x) is",
+      "options": [
+        "4π",
+        "π/2",
+        "π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Practice: The period of tan(x) is",
+      "options": [
+        "2π",
+        "π",
+        "3π",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Practice: The amplitude of y=3sin(x) is",
+      "options": [
+        "π",
+        "6",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Practice: The amplitude of y=−2cos(x) is",
+      "options": [
+        "4",
+        "1",
+        "−2",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Practice: Range of sin(x) is",
+      "options": [
+        "[−1, 1]",
+        "[0,1]",
+        "[−2,2]",
+        "(−∞,∞)"
+      ],
+      "answer": 0,
+      "explain": "Sine stays between -1 and 1."
+    }
+  ]
+}

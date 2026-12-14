@@ -1,0 +1,60 @@
+{
+  "title": "Graphs review Review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "right by π/2",
+        "up by π/2",
+        "left by π/2",
+        "down by π/2"
+      ],
+      "answer": 0,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Review: sin(x)=2 has how many real solutions?",
+      "options": [
+        "One",
+        "None",
+        "Two",
+        "Infinite"
+      ],
+      "answer": 1,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Review: Convert 180° to radians",
+      "options": [
+        "360",
+        "π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Review: Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "90°",
+        "45°",
+        "30°"
+      ],
+      "answer": 3,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Review: Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "45°",
+        "180°",
+        "60°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    }
+  ]
+}

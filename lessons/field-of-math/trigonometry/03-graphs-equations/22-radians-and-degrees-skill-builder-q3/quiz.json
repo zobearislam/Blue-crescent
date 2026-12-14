@@ -1,0 +1,60 @@
+{
+  "title": "Radians & degrees Skill builder — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: arctan(1) is",
+      "options": [
+        "π",
+        "π/4",
+        "1",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Practice: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=0",
+        "y=3",
+        "y=1",
+        "y=2"
+      ],
+      "answer": 3,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Practice: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "right by π/2",
+        "left by π/2",
+        "down by π/2",
+        "up by π/2"
+      ],
+      "answer": 0,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Practice: sin(x)=2 has how many real solutions?",
+      "options": [
+        "One",
+        "Infinite",
+        "Two",
+        "None"
+      ],
+      "answer": 3,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Practice: Convert 180° to radians",
+      "options": [
+        "2π",
+        "π/2",
+        "360",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "180°=π."
+    }
+  ]
+}

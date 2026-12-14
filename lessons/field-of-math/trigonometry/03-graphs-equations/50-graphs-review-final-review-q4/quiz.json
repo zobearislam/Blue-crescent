@@ -1,0 +1,60 @@
+{
+  "title": "Graphs review Final review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: arccos(0) is",
+      "options": [
+        "0",
+        "π",
+        "π/2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Try this: arctan(1) is",
+      "options": [
+        "π",
+        "π/2",
+        "1",
+        "π/4"
+      ],
+      "answer": 3,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Try this: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=1",
+        "y=0",
+        "y=3",
+        "y=2"
+      ],
+      "answer": 3,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Try this: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "right by π/2",
+        "left by π/2",
+        "up by π/2",
+        "down by π/2"
+      ],
+      "answer": 0,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Try this: sin(x)=2 has how many real solutions?",
+      "options": [
+        "None",
+        "One",
+        "Infinite",
+        "Two"
+      ],
+      "answer": 0,
+      "explain": "Sine cannot exceed 1."
+    }
+  ]
+}

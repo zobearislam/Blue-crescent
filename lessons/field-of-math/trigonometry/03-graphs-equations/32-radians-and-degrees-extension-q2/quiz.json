@@ -1,0 +1,60 @@
+{
+  "title": "Radians & degrees Extension — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: The period of sin(x) is",
+      "options": [
+        "π",
+        "π/2",
+        "4π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of cos(x) is",
+      "options": [
+        "2π",
+        "π",
+        "π/2",
+        "4π"
+      ],
+      "answer": 0,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of tan(x) is",
+      "options": [
+        "π",
+        "2π",
+        "π/2",
+        "3π"
+      ],
+      "answer": 0,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Quick check: The amplitude of y=3sin(x) is",
+      "options": [
+        "π",
+        "6",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Quick check: The amplitude of y=−2cos(x) is",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "−2"
+      ],
+      "answer": 0,
+      "explain": "Amplitude is |−2|."
+    }
+  ]
+}

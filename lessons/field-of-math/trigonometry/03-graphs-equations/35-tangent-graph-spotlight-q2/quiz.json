@@ -1,0 +1,60 @@
+{
+  "title": "Tangent graph Spotlight — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: The period of cos(x) is",
+      "options": [
+        "2π",
+        "4π",
+        "π/2",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of tan(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "π",
+        "3π"
+      ],
+      "answer": 2,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Quick check: The amplitude of y=3sin(x) is",
+      "options": [
+        "6",
+        "1",
+        "3",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Quick check: The amplitude of y=−2cos(x) is",
+      "options": [
+        "−2",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Quick check: Range of sin(x) is",
+      "options": [
+        "[0,1]",
+        "[−2,2]",
+        "[−1, 1]",
+        "(−∞,∞)"
+      ],
+      "answer": 2,
+      "explain": "Sine stays between -1 and 1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Radians & degrees Skills lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "60°",
+        "45°",
+        "180°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Review: The period of sin(x) is",
+      "options": [
+        "π",
+        "π/2",
+        "2π",
+        "4π"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of cos(x) is",
+      "options": [
+        "2π",
+        "4π",
+        "π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of tan(x) is",
+      "options": [
+        "π/2",
+        "3π",
+        "2π",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Review: The amplitude of y=3sin(x) is",
+      "options": [
+        "6",
+        "1",
+        "π",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |3|."
+    }
+  ]
+}

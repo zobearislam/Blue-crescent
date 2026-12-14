@@ -1,0 +1,60 @@
+{
+  "title": "Sine graph Step by step — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: The period of sin(x) is",
+      "options": [
+        "π",
+        "4π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Practice: The period of cos(x) is",
+      "options": [
+        "2π",
+        "π",
+        "π/2",
+        "4π"
+      ],
+      "answer": 0,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Practice: The period of tan(x) is",
+      "options": [
+        "π",
+        "3π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 0,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Practice: The amplitude of y=3sin(x) is",
+      "options": [
+        "3",
+        "1",
+        "π",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Practice: The amplitude of y=−2cos(x) is",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "−2"
+      ],
+      "answer": 0,
+      "explain": "Amplitude is |−2|."
+    }
+  ]
+}

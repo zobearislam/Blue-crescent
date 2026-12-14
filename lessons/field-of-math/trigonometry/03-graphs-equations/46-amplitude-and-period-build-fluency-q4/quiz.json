@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Build fluency — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: The amplitude of y=−2cos(x) is",
+      "options": [
+        "−2",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Try this: Range of sin(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[0,1]",
+        "[−2,2]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Try this: Range of cos(x) is",
+      "options": [
+        "[−π,π]",
+        "[0,1]",
+        "[−1, 1]",
+        "(−∞,∞)"
+      ],
+      "answer": 2,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "Try this: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0 only",
+        "0, π",
+        "π/2, 3π/2",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "Try this: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2 only",
+        "0, π",
+        "π/2, 3π/2",
+        "0 only"
+      ],
+      "answer": 2,
+      "explain": "Zeros at 90° and 270°."
+    }
+  ]
+}

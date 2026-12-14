@@ -1,0 +1,60 @@
+{
+  "title": "Phase shift Applied — Quiz 1",
+  "questions": [
+    {
+      "q": "The period of tan(x) is",
+      "options": [
+        "π",
+        "2π",
+        "3π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "The amplitude of y=3sin(x) is",
+      "options": [
+        "3",
+        "6",
+        "π",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "The amplitude of y=−2cos(x) is",
+      "options": [
+        "4",
+        "2",
+        "−2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Range of sin(x) is",
+      "options": [
+        "[0,1]",
+        "[−2,2]",
+        "(−∞,∞)",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Range of cos(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−1, 1]",
+        "[−π,π]",
+        "[0,1]"
+      ],
+      "answer": 1,
+      "explain": "Cosine stays between -1 and 1."
+    }
+  ]
+}

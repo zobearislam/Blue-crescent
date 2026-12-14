@@ -1,0 +1,60 @@
+{
+  "title": "Sine graph Number sense — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Convert 180° to radians",
+      "options": [
+        "360",
+        "π/2",
+        "π",
+        "2π"
+      ],
+      "answer": 2,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Quick check: Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "45°",
+        "30°",
+        "90°"
+      ],
+      "answer": 2,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Quick check: Convert π/2 to degrees",
+      "options": [
+        "180°",
+        "45°",
+        "90°",
+        "60°"
+      ],
+      "answer": 2,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Quick check: The period of sin(x) is",
+      "options": [
+        "2π",
+        "4π",
+        "π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of cos(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "π",
+        "4π"
+      ],
+      "answer": 0,
+      "explain": "Cosine repeats every 2π."
+    }
+  ]
+}

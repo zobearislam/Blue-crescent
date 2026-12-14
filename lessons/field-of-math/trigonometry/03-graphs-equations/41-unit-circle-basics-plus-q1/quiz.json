@@ -1,0 +1,60 @@
+{
+  "title": "Unit circle Basics plus — Quiz 1",
+  "questions": [
+    {
+      "q": "The period of sin(x) is",
+      "options": [
+        "4π",
+        "2π",
+        "π/2",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "The period of cos(x) is",
+      "options": [
+        "π",
+        "4π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "The period of tan(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "π",
+        "3π"
+      ],
+      "answer": 2,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "The amplitude of y=3sin(x) is",
+      "options": [
+        "3",
+        "1",
+        "6",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "The amplitude of y=−2cos(x) is",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "−2"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |−2|."
+    }
+  ]
+}

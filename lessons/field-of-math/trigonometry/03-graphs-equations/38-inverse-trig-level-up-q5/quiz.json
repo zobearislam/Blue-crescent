@@ -1,0 +1,60 @@
+{
+  "title": "Inverse trig Level up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: arcsin(1) (principal) is",
+      "options": [
+        "1",
+        "π/2",
+        "0",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Review: arccos(0) is",
+      "options": [
+        "1",
+        "π/2",
+        "0",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Review: arctan(1) is",
+      "options": [
+        "π/2",
+        "π",
+        "π/4",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Review: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=1",
+        "y=0",
+        "y=3",
+        "y=2"
+      ],
+      "answer": 3,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Review: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "right by π/2",
+        "down by π/2",
+        "up by π/2",
+        "left by π/2"
+      ],
+      "answer": 0,
+      "explain": "Minus inside means right."
+    }
+  ]
+}

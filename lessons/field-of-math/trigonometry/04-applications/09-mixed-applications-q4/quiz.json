@@ -1,0 +1,60 @@
+{
+  "title": "Mixed applications — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab cos(C)",
+        "a+b+c",
+        "ab sin(C)",
+        "(1/2)ab sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Try this: An angle of elevation is measured",
+      "options": [
+        "upward from horizontal",
+        "inside the triangle only",
+        "downward from horizontal",
+        "from vertical"
+      ],
+      "answer": 0,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Try this: An angle of depression is measured",
+      "options": [
+        "downward from horizontal",
+        "from vertical only",
+        "at the ground only",
+        "upward from horizontal"
+      ],
+      "answer": 0,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Try this: Bearing 090° points",
+      "options": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "answer": 0,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: Bearing 180° points",
+      "options": [
+        "East",
+        "West",
+        "South",
+        "North"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    }
+  ]
+}

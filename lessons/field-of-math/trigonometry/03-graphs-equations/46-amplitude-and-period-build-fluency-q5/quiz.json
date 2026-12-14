@@ -1,0 +1,60 @@
+{
+  "title": "Amplitude & period Build fluency — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2",
+        "0 only",
+        "0, π",
+        "π/2, 3π/2"
+      ],
+      "answer": 2,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "Review: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0 only",
+        "π/2 only",
+        "π/2, 3π/2",
+        "0, π"
+      ],
+      "answer": 2,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Review: Max value of sin(x) is",
+      "options": [
+        "1",
+        "π",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Review: Min value of cos(x) is",
+      "options": [
+        "−1",
+        "0",
+        "−π",
+        "−2"
+      ],
+      "answer": 0,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Review: arcsin(1) (principal) is",
+      "options": [
+        "π",
+        "π/2",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "sin(π/2)=1."
+    }
+  ]
+}

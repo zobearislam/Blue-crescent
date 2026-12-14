@@ -1,0 +1,60 @@
+{
+  "title": "3D trig intro — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "1",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Try this: A unit circle has radius",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Try this: Convert 360° to radians",
+      "options": [
+        "π",
+        "2π",
+        "4π",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Try this: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "perimeter",
+        "hypotenuse",
+        "area only"
+      ],
+      "answer": 2,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Try this: cos(60°) equals",
+      "options": [
+        "0",
+        "1/2",
+        "√3/2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    }
+  ]
+}

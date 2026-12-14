@@ -1,0 +1,60 @@
+{
+  "title": "Unit circle Warm-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: arccos(0) is",
+      "options": [
+        "π/2",
+        "1",
+        "0",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Review: arctan(1) is",
+      "options": [
+        "π/2",
+        "1",
+        "π/4",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Review: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=3",
+        "y=1",
+        "y=2",
+        "y=0"
+      ],
+      "answer": 2,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Review: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "left by π/2",
+        "right by π/2",
+        "down by π/2",
+        "up by π/2"
+      ],
+      "answer": 1,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Review: sin(x)=2 has how many real solutions?",
+      "options": [
+        "One",
+        "None",
+        "Infinite",
+        "Two"
+      ],
+      "answer": 1,
+      "explain": "Sine cannot exceed 1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Tangent graph Target practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: arcsin(1) (principal) is",
+      "options": [
+        "π/2",
+        "0",
+        "1",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Quick check: arccos(0) is",
+      "options": [
+        "1",
+        "π",
+        "π/2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Quick check: arctan(1) is",
+      "options": [
+        "π",
+        "π/4",
+        "1",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Quick check: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=1",
+        "y=3",
+        "y=0",
+        "y=2"
+      ],
+      "answer": 3,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "Quick check: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "down by π/2",
+        "left by π/2",
+        "up by π/2",
+        "right by π/2"
+      ],
+      "answer": 3,
+      "explain": "Minus inside means right."
+    }
+  ]
+}

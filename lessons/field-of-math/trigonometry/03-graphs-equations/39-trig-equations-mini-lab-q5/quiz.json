@@ -1,0 +1,60 @@
+{
+  "title": "Trig equations Mini lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "30°",
+        "90°",
+        "45°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Review: Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "60°",
+        "180°",
+        "45°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Review: The period of sin(x) is",
+      "options": [
+        "π",
+        "π/2",
+        "2π",
+        "4π"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of cos(x) is",
+      "options": [
+        "4π",
+        "π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of tan(x) is",
+      "options": [
+        "π/2",
+        "π",
+        "3π",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "Tangent repeats every π."
+    }
+  ]
+}

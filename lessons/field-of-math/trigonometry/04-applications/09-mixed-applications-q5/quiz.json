@@ -1,0 +1,60 @@
+{
+  "title": "Mixed applications — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Bearing 090° points",
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Review: Bearing 180° points",
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Review: On the unit circle, x-coordinate is",
+      "options": [
+        "θ",
+        "tan(θ)",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Review: On the unit circle, y-coordinate is",
+      "options": [
+        "sin(θ)",
+        "tan(θ)",
+        "1",
+        "cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Review: A unit circle has radius",
+      "options": [
+        "π",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    }
+  ]
+}

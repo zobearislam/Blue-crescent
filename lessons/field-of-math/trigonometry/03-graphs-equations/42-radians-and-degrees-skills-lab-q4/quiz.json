@@ -1,0 +1,60 @@
+{
+  "title": "Radians & degrees Skills lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: sin(x)=2 has how many real solutions?",
+      "options": [
+        "Infinite",
+        "Two",
+        "None",
+        "One"
+      ],
+      "answer": 2,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Try this: Convert 180° to radians",
+      "options": [
+        "2π",
+        "360",
+        "π/2",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Try this: Convert π/6 to degrees",
+      "options": [
+        "90°",
+        "30°",
+        "60°",
+        "45°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Try this: Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "60°",
+        "45°",
+        "180°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Try this: The period of sin(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "π",
+        "4π"
+      ],
+      "answer": 0,
+      "explain": "Sine repeats every 2π."
+    }
+  ]
+}

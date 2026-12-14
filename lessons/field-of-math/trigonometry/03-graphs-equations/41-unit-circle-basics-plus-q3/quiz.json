@@ -1,0 +1,60 @@
+{
+  "title": "Unit circle Basics plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Range of cos(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−π,π]",
+        "[0,1]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "Practice: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2, 3π/2",
+        "π/2",
+        "0 only",
+        "0, π"
+      ],
+      "answer": 3,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "Practice: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2 only",
+        "0, π",
+        "0 only",
+        "π/2, 3π/2"
+      ],
+      "answer": 3,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Practice: Max value of sin(x) is",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Peak is 1."
+    },
+    {
+      "q": "Practice: Min value of cos(x) is",
+      "options": [
+        "−π",
+        "0",
+        "−1",
+        "−2"
+      ],
+      "answer": 2,
+      "explain": "Minimum is -1."
+    }
+  ]
+}

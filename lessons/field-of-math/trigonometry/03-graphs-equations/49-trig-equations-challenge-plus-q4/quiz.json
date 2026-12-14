@@ -1,0 +1,60 @@
+{
+  "title": "Trig equations Challenge plus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Range of sin(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[0,1]",
+        "[−1, 1]",
+        "[−2,2]"
+      ],
+      "answer": 2,
+      "explain": "Sine stays between -1 and 1."
+    },
+    {
+      "q": "Try this: Range of cos(x) is",
+      "options": [
+        "[0,1]",
+        "(−∞,∞)",
+        "[−π,π]",
+        "[−1, 1]"
+      ],
+      "answer": 3,
+      "explain": "Cosine stays between -1 and 1."
+    },
+    {
+      "q": "Try this: sin(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "π/2",
+        "0 only",
+        "π/2, 3π/2",
+        "0, π"
+      ],
+      "answer": 3,
+      "explain": "Zeros at 0 and π."
+    },
+    {
+      "q": "Try this: cos(x)=0 at (0 ≤ x < 2π)",
+      "options": [
+        "0 only",
+        "0, π",
+        "π/2, 3π/2",
+        "π/2 only"
+      ],
+      "answer": 2,
+      "explain": "Zeros at 90° and 270°."
+    },
+    {
+      "q": "Try this: Max value of sin(x) is",
+      "options": [
+        "π",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Peak is 1."
+    }
+  ]
+}
