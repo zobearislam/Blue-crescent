@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro Basics plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Correlation 0 means no",
+      "options": [
+        "data",
+        "variables",
+        "any relationship at all",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Review: p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "fail to reject",
+        "no test",
+        "prove H0"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Review: Type I error is",
+      "options": [
+        "rejecting a true H0",
+        "bias",
+        "keeping false H0",
+        "typo"
+      ],
+      "answer": 0,
+      "explain": "False positive."
+    },
+    {
+      "q": "Review: Type II error is",
+      "options": [
+        "a typo",
+        "failing to reject a false H0",
+        "a bias fix",
+        "rejecting true H0"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Review: A survey collects",
+      "options": [
+        "no data",
+        "proofs",
+        "only lab measurements",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    }
+  ]
+}

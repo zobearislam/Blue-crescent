@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Think it through — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Regression line is used to",
+      "options": [
+        "count bins",
+        "prove causation alone",
+        "predict/model",
+        "hide data"
+      ],
+      "answer": 2,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Quick check: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "not representative",
+        "perfect",
+        "too random"
+      ],
+      "answer": 1,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Quick check: Experiment uses control to help show",
+      "options": [
+        "nothing",
+        "causation",
+        "bias",
+        "correlation only"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Quick check: Margin of error shows",
+      "options": [
+        "math error",
+        "estimate uncertainty",
+        "range only",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Quick check: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "larger margin",
+        "smaller margin of error",
+        "no effect"
+      ],
+      "answer": 2,
+      "explain": "More precision."
+    }
+  ]
+}

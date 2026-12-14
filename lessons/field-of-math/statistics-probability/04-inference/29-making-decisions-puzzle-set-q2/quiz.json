@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Puzzle set — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A confounding variable",
+      "options": [
+        "is the answer",
+        "is irrelevant",
+        "affects both variables",
+        "is controlled always"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Quick check: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "name",
+        "single sample point only",
+        "graph"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Quick check: Null hypothesis is",
+      "options": [
+        "the answer",
+        "default claim to test",
+        "a graph",
+        "always false"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Quick check: Small p-value suggests",
+      "options": [
+        "no data",
+        "bias proof",
+        "evidence against H0",
+        "H0 true"
+      ],
+      "answer": 2,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Quick check: Correlation measures",
+      "options": [
+        "linear relationship",
+        "causation",
+        "count",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "Not causation."
+    }
+  ]
+}

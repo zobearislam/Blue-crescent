@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Spotlight — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Regression line is used to",
+      "options": [
+        "count bins",
+        "predict/model",
+        "prove causation alone",
+        "hide data"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Practice: Sampling bias means sample is",
+      "options": [
+        "not representative",
+        "too random",
+        "perfect",
+        "too large"
+      ],
+      "answer": 0,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Practice: Experiment uses control to help show",
+      "options": [
+        "causation",
+        "bias",
+        "correlation only",
+        "nothing"
+      ],
+      "answer": 0,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Practice: Margin of error shows",
+      "options": [
+        "math error",
+        "range only",
+        "mean",
+        "estimate uncertainty"
+      ],
+      "answer": 3,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Practice: Larger sample gives usually",
+      "options": [
+        "larger margin",
+        "smaller margin of error",
+        "no effect",
+        "more bias"
+      ],
+      "answer": 1,
+      "explain": "More precision."
+    }
+  ]
+}

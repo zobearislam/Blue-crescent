@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro Practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A survey collects",
+      "options": [
+        "only lab measurements",
+        "no data",
+        "proofs",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Practice: Blind study reduces",
+      "options": [
+        "truth",
+        "math",
+        "placebo/observer bias",
+        "sample size"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Practice: Double-blind means",
+      "options": [
+        "two tests",
+        "two means",
+        "participants and researchers unaware",
+        "two samples"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Practice: A confounding variable",
+      "options": [
+        "is controlled always",
+        "affects both variables",
+        "is irrelevant",
+        "is the answer"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Practice: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "single sample point only",
+        "name",
+        "graph"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    }
+  ]
+}

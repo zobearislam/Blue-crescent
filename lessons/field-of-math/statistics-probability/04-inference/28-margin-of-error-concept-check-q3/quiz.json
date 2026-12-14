@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Concept check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Type II error is",
+      "options": [
+        "rejecting true H0",
+        "a typo",
+        "a bias fix",
+        "failing to reject a false H0"
+      ],
+      "answer": 3,
+      "explain": "False negative."
+    },
+    {
+      "q": "Practice: A survey collects",
+      "options": [
+        "only lab measurements",
+        "proofs",
+        "no data",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Practice: Blind study reduces",
+      "options": [
+        "sample size",
+        "math",
+        "truth",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Practice: Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two samples",
+        "two means",
+        "two tests"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Practice: A confounding variable",
+      "options": [
+        "affects both variables",
+        "is the answer",
+        "is irrelevant",
+        "is controlled always"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    }
+  ]
+}

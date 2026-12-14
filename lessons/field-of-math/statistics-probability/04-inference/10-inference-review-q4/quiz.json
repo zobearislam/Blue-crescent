@@ -1,0 +1,60 @@
+{
+  "title": "Inference review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Correlation 0 means no",
+      "options": [
+        "data",
+        "linear relationship",
+        "variables",
+        "any relationship at all"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Try this: p=0.03 with alpha 0.05 means",
+      "options": [
+        "prove H0",
+        "reject H0",
+        "fail to reject",
+        "no test"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Try this: Type I error is",
+      "options": [
+        "keeping false H0",
+        "typo",
+        "rejecting a true H0",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Try this: Type II error is",
+      "options": [
+        "rejecting true H0",
+        "failing to reject a false H0",
+        "a bias fix",
+        "a typo"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Try this: A survey collects",
+      "options": [
+        "self-reported data",
+        "no data",
+        "only lab measurements",
+        "proofs"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    }
+  ]
+}

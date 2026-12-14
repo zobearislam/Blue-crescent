@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Milestone — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Correlation 0 means no",
+      "options": [
+        "any relationship at all",
+        "data",
+        "linear relationship",
+        "variables"
+      ],
+      "answer": 2,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Quick check: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "reject H0",
+        "prove H0",
+        "no test"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Quick check: Type I error is",
+      "options": [
+        "keeping false H0",
+        "bias",
+        "rejecting a true H0",
+        "typo"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Quick check: Type II error is",
+      "options": [
+        "a bias fix",
+        "a typo",
+        "failing to reject a false H0",
+        "rejecting true H0"
+      ],
+      "answer": 2,
+      "explain": "False negative."
+    },
+    {
+      "q": "Quick check: A survey collects",
+      "options": [
+        "self-reported data",
+        "no data",
+        "proofs",
+        "only lab measurements"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    }
+  ]
+}

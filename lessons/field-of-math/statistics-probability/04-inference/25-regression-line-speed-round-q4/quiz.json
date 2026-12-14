@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Speed round — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Blind study reduces",
+      "options": [
+        "math",
+        "placebo/observer bias",
+        "truth",
+        "sample size"
+      ],
+      "answer": 1,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Try this: Double-blind means",
+      "options": [
+        "two tests",
+        "two means",
+        "two samples",
+        "participants and researchers unaware"
+      ],
+      "answer": 3,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Try this: A confounding variable",
+      "options": [
+        "is controlled always",
+        "is irrelevant",
+        "is the answer",
+        "affects both variables"
+      ],
+      "answer": 3,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Try this: Confidence interval estimates a",
+      "options": [
+        "graph",
+        "name",
+        "population parameter",
+        "single sample point only"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Try this: Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "the answer",
+        "always false",
+        "a graph"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    }
+  ]
+}

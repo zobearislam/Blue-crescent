@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Puzzle set — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Sampling bias means sample is",
+      "options": [
+        "too random",
+        "perfect",
+        "not representative",
+        "too large"
+      ],
+      "answer": 2,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Try this: Experiment uses control to help show",
+      "options": [
+        "correlation only",
+        "bias",
+        "nothing",
+        "causation"
+      ],
+      "answer": 3,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Try this: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "mean",
+        "range only",
+        "math error"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Try this: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "no effect",
+        "larger margin",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    },
+    {
+      "q": "Try this: Statistical significance isn't always",
+      "options": [
+        "practical importance",
+        "reported",
+        "computed",
+        "a number"
+      ],
+      "answer": 0,
+      "explain": "Effect size matters."
+    }
+  ]
+}

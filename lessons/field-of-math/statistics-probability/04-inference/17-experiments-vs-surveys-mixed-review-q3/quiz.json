@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Mixed review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two tests",
+        "two samples",
+        "two means"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Practice: A confounding variable",
+      "options": [
+        "is irrelevant",
+        "is the answer",
+        "is controlled always",
+        "affects both variables"
+      ],
+      "answer": 3,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Practice: Confidence interval estimates a",
+      "options": [
+        "name",
+        "graph",
+        "population parameter",
+        "single sample point only"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Practice: Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "the answer",
+        "a graph",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Practice: Small p-value suggests",
+      "options": [
+        "bias proof",
+        "evidence against H0",
+        "no data",
+        "H0 true"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

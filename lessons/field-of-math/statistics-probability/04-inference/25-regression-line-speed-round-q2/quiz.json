@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Speed round — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Random sampling reduces",
+      "options": [
+        "data",
+        "size",
+        "truth",
+        "bias"
+      ],
+      "answer": 3,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Quick check: Correlation 0 means no",
+      "options": [
+        "variables",
+        "linear relationship",
+        "data",
+        "any relationship at all"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Quick check: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "no test",
+        "prove H0",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Quick check: Type I error is",
+      "options": [
+        "typo",
+        "keeping false H0",
+        "bias",
+        "rejecting a true H0"
+      ],
+      "answer": 3,
+      "explain": "False positive."
+    },
+    {
+      "q": "Quick check: Type II error is",
+      "options": [
+        "rejecting true H0",
+        "a typo",
+        "a bias fix",
+        "failing to reject a false H0"
+      ],
+      "answer": 3,
+      "explain": "False negative."
+    }
+  ]
+}

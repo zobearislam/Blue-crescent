@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Real-world — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Small p-value suggests",
+      "options": [
+        "H0 true",
+        "no data",
+        "evidence against H0",
+        "bias proof"
+      ],
+      "answer": 2,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Quick check: Correlation measures",
+      "options": [
+        "mean",
+        "count",
+        "linear relationship",
+        "causation"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Quick check: Regression line is used to",
+      "options": [
+        "predict/model",
+        "hide data",
+        "prove causation alone",
+        "count bins"
+      ],
+      "answer": 0,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Quick check: Sampling bias means sample is",
+      "options": [
+        "not representative",
+        "too random",
+        "perfect",
+        "too large"
+      ],
+      "answer": 0,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Quick check: Experiment uses control to help show",
+      "options": [
+        "causation",
+        "bias",
+        "nothing",
+        "correlation only"
+      ],
+      "answer": 0,
+      "explain": "Controlled."
+    }
+  ]
+}

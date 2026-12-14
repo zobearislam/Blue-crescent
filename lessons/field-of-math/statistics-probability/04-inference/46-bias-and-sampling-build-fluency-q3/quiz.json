@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Build fluency — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Null hypothesis is",
+      "options": [
+        "the answer",
+        "default claim to test",
+        "a graph",
+        "always false"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Practice: Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "bias proof",
+        "H0 true",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Practice: Correlation measures",
+      "options": [
+        "mean",
+        "linear relationship",
+        "count",
+        "causation"
+      ],
+      "answer": 1,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Practice: Regression line is used to",
+      "options": [
+        "predict/model",
+        "prove causation alone",
+        "hide data",
+        "count bins"
+      ],
+      "answer": 0,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Practice: Sampling bias means sample is",
+      "options": [
+        "not representative",
+        "perfect",
+        "too large",
+        "too random"
+      ],
+      "answer": 0,
+      "explain": "Skewed sample."
+    }
+  ]
+}

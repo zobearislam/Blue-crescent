@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Common mistakes — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Margin of error shows",
+      "options": [
+        "range only",
+        "estimate uncertainty",
+        "math error",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Practice: Larger sample gives usually",
+      "options": [
+        "larger margin",
+        "more bias",
+        "no effect",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    },
+    {
+      "q": "Practice: Statistical significance isn't always",
+      "options": [
+        "practical importance",
+        "a number",
+        "reported",
+        "computed"
+      ],
+      "answer": 0,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Practice: Control group is for",
+      "options": [
+        "nothing",
+        "comparison",
+        "error",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Practice: Random sampling reduces",
+      "options": [
+        "truth",
+        "size",
+        "bias",
+        "data"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    }
+  ]
+}

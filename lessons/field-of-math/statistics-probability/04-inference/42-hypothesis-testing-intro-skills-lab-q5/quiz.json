@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Skills lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A confounding variable",
+      "options": [
+        "is the answer",
+        "is irrelevant",
+        "affects both variables",
+        "is controlled always"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Review: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "graph",
+        "single sample point only",
+        "name"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Review: Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "the answer",
+        "a graph",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Review: Small p-value suggests",
+      "options": [
+        "no data",
+        "evidence against H0",
+        "bias proof",
+        "H0 true"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Review: Correlation measures",
+      "options": [
+        "mean",
+        "count",
+        "causation",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Final review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "correlation only",
+        "nothing",
+        "causation"
+      ],
+      "answer": 3,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Quick check: Margin of error shows",
+      "options": [
+        "mean",
+        "math error",
+        "estimate uncertainty",
+        "range only"
+      ],
+      "answer": 2,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Quick check: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "smaller margin of error",
+        "no effect",
+        "larger margin"
+      ],
+      "answer": 1,
+      "explain": "More precision."
+    },
+    {
+      "q": "Quick check: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "practical importance",
+        "a number",
+        "computed"
+      ],
+      "answer": 1,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Quick check: Control group is for",
+      "options": [
+        "nothing",
+        "bias",
+        "error",
+        "comparison"
+      ],
+      "answer": 3,
+      "explain": "Baseline."
+    }
+  ]
+}

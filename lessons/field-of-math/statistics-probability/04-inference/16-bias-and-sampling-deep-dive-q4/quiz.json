@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Deep dive — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Type I error is",
+      "options": [
+        "bias",
+        "keeping false H0",
+        "rejecting a true H0",
+        "typo"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Try this: Type II error is",
+      "options": [
+        "failing to reject a false H0",
+        "a typo",
+        "a bias fix",
+        "rejecting true H0"
+      ],
+      "answer": 0,
+      "explain": "False negative."
+    },
+    {
+      "q": "Try this: A survey collects",
+      "options": [
+        "no data",
+        "only lab measurements",
+        "self-reported data",
+        "proofs"
+      ],
+      "answer": 2,
+      "explain": "Responses."
+    },
+    {
+      "q": "Try this: Blind study reduces",
+      "options": [
+        "math",
+        "sample size",
+        "truth",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Try this: Double-blind means",
+      "options": [
+        "two means",
+        "participants and researchers unaware",
+        "two tests",
+        "two samples"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    }
+  ]
+}

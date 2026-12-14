@@ -1,0 +1,60 @@
+{
+  "title": "P-values Number sense — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Blind study reduces",
+      "options": [
+        "placebo/observer bias",
+        "sample size",
+        "truth",
+        "math"
+      ],
+      "answer": 0,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Quick check: Double-blind means",
+      "options": [
+        "two samples",
+        "participants and researchers unaware",
+        "two means",
+        "two tests"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Quick check: A confounding variable",
+      "options": [
+        "is irrelevant",
+        "affects both variables",
+        "is the answer",
+        "is controlled always"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Quick check: Confidence interval estimates a",
+      "options": [
+        "graph",
+        "single sample point only",
+        "name",
+        "population parameter"
+      ],
+      "answer": 3,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Quick check: Null hypothesis is",
+      "options": [
+        "the answer",
+        "always false",
+        "a graph",
+        "default claim to test"
+      ],
+      "answer": 3,
+      "explain": "H0."
+    }
+  ]
+}

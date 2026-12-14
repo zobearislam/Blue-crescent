@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Challenge plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "more bias",
+        "larger margin",
+        "no effect"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    },
+    {
+      "q": "Review: Statistical significance isn't always",
+      "options": [
+        "a number",
+        "practical importance",
+        "reported",
+        "computed"
+      ],
+      "answer": 1,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Review: Control group is for",
+      "options": [
+        "comparison",
+        "error",
+        "bias",
+        "nothing"
+      ],
+      "answer": 0,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Review: Random sampling reduces",
+      "options": [
+        "data",
+        "size",
+        "truth",
+        "bias"
+      ],
+      "answer": 3,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Review: Correlation 0 means no",
+      "options": [
+        "variables",
+        "linear relationship",
+        "any relationship at all",
+        "data"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    }
+  ]
+}

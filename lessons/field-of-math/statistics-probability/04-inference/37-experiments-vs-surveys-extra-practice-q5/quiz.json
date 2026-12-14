@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Extra practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Regression line is used to",
+      "options": [
+        "hide data",
+        "count bins",
+        "prove causation alone",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Review: Sampling bias means sample is",
+      "options": [
+        "too random",
+        "too large",
+        "not representative",
+        "perfect"
+      ],
+      "answer": 2,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Review: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "causation",
+        "nothing",
+        "correlation only"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Review: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "math error",
+        "range only",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Review: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "no effect",
+        "larger margin",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    }
+  ]
+}

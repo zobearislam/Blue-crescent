@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Build fluency — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "range only",
+        "mean",
+        "math error"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Review: Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "no effect",
+        "larger margin",
+        "more bias"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    },
+    {
+      "q": "Review: Statistical significance isn't always",
+      "options": [
+        "computed",
+        "a number",
+        "reported",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Review: Control group is for",
+      "options": [
+        "comparison",
+        "nothing",
+        "error",
+        "bias"
+      ],
+      "answer": 0,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Review: Random sampling reduces",
+      "options": [
+        "size",
+        "data",
+        "bias",
+        "truth"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Think it through — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Margin of error shows",
+      "options": [
+        "mean",
+        "range only",
+        "math error",
+        "estimate uncertainty"
+      ],
+      "answer": 3,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Practice: Larger sample gives usually",
+      "options": [
+        "no effect",
+        "more bias",
+        "larger margin",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    },
+    {
+      "q": "Practice: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "a number",
+        "practical importance",
+        "computed"
+      ],
+      "answer": 2,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Practice: Control group is for",
+      "options": [
+        "error",
+        "bias",
+        "nothing",
+        "comparison"
+      ],
+      "answer": 3,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Practice: Random sampling reduces",
+      "options": [
+        "size",
+        "data",
+        "bias",
+        "truth"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    }
+  ]
+}

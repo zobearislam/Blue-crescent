@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Wrap-up — Quiz 1",
+  "questions": [
+    {
+      "q": "p=0.03 with alpha 0.05 means",
+      "options": [
+        "no test",
+        "reject H0",
+        "prove H0",
+        "fail to reject"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Type I error is",
+      "options": [
+        "bias",
+        "rejecting a true H0",
+        "keeping false H0",
+        "typo"
+      ],
+      "answer": 1,
+      "explain": "False positive."
+    },
+    {
+      "q": "Type II error is",
+      "options": [
+        "a bias fix",
+        "rejecting true H0",
+        "failing to reject a false H0",
+        "a typo"
+      ],
+      "answer": 2,
+      "explain": "False negative."
+    },
+    {
+      "q": "A survey collects",
+      "options": [
+        "self-reported data",
+        "proofs",
+        "no data",
+        "only lab measurements"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    },
+    {
+      "q": "Blind study reduces",
+      "options": [
+        "truth",
+        "sample size",
+        "math",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    }
+  ]
+}

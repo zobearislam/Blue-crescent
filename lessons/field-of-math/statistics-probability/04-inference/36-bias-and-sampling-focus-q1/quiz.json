@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Focus — Quiz 1",
+  "questions": [
+    {
+      "q": "Sampling bias means sample is",
+      "options": [
+        "perfect",
+        "too large",
+        "not representative",
+        "too random"
+      ],
+      "answer": 2,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Experiment uses control to help show",
+      "options": [
+        "nothing",
+        "bias",
+        "causation",
+        "correlation only"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Margin of error shows",
+      "options": [
+        "mean",
+        "estimate uncertainty",
+        "range only",
+        "math error"
+      ],
+      "answer": 1,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "larger margin",
+        "more bias",
+        "no effect"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    },
+    {
+      "q": "Statistical significance isn't always",
+      "options": [
+        "reported",
+        "practical importance",
+        "computed",
+        "a number"
+      ],
+      "answer": 1,
+      "explain": "Effect size matters."
+    }
+  ]
+}

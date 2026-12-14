@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Challenge — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Experiment uses control to help show",
+      "options": [
+        "correlation only",
+        "causation",
+        "bias",
+        "nothing"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Try this: Margin of error shows",
+      "options": [
+        "range only",
+        "mean",
+        "math error",
+        "estimate uncertainty"
+      ],
+      "answer": 3,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Try this: Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "more bias",
+        "no effect",
+        "larger margin"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    },
+    {
+      "q": "Try this: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "computed",
+        "a number",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Try this: Control group is for",
+      "options": [
+        "bias",
+        "comparison",
+        "error",
+        "nothing"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    }
+  ]
+}

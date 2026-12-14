@@ -1,0 +1,60 @@
+{
+  "title": "P-values Word problems — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "reject H0",
+        "no test",
+        "prove H0"
+      ],
+      "answer": 1,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Try this: Type I error is",
+      "options": [
+        "keeping false H0",
+        "rejecting a true H0",
+        "bias",
+        "typo"
+      ],
+      "answer": 1,
+      "explain": "False positive."
+    },
+    {
+      "q": "Try this: Type II error is",
+      "options": [
+        "a typo",
+        "a bias fix",
+        "failing to reject a false H0",
+        "rejecting true H0"
+      ],
+      "answer": 2,
+      "explain": "False negative."
+    },
+    {
+      "q": "Try this: A survey collects",
+      "options": [
+        "self-reported data",
+        "proofs",
+        "only lab measurements",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    },
+    {
+      "q": "Try this: Blind study reduces",
+      "options": [
+        "sample size",
+        "math",
+        "truth",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    }
+  ]
+}

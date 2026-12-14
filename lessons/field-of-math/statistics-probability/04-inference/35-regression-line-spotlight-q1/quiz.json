@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "Double-blind means",
+      "options": [
+        "two samples",
+        "two tests",
+        "two means",
+        "participants and researchers unaware"
+      ],
+      "answer": 3,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "A confounding variable",
+      "options": [
+        "is the answer",
+        "affects both variables",
+        "is irrelevant",
+        "is controlled always"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "single sample point only",
+        "graph",
+        "name"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Null hypothesis is",
+      "options": [
+        "always false",
+        "a graph",
+        "default claim to test",
+        "the answer"
+      ],
+      "answer": 2,
+      "explain": "H0."
+    },
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "bias proof",
+        "no data",
+        "H0 true"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Build fluency — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Double-blind means",
+      "options": [
+        "two samples",
+        "two tests",
+        "participants and researchers unaware",
+        "two means"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Quick check: A confounding variable",
+      "options": [
+        "affects both variables",
+        "is irrelevant",
+        "is the answer",
+        "is controlled always"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Quick check: Confidence interval estimates a",
+      "options": [
+        "name",
+        "single sample point only",
+        "population parameter",
+        "graph"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Quick check: Null hypothesis is",
+      "options": [
+        "the answer",
+        "a graph",
+        "default claim to test",
+        "always false"
+      ],
+      "answer": 2,
+      "explain": "H0."
+    },
+    {
+      "q": "Quick check: Small p-value suggests",
+      "options": [
+        "H0 true",
+        "evidence against H0",
+        "no data",
+        "bias proof"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

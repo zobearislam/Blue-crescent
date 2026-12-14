@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Extension — Quiz 1",
+  "questions": [
+    {
+      "q": "Blind study reduces",
+      "options": [
+        "truth",
+        "sample size",
+        "placebo/observer bias",
+        "math"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two samples",
+        "two means",
+        "two tests"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "A confounding variable",
+      "options": [
+        "affects both variables",
+        "is the answer",
+        "is controlled always",
+        "is irrelevant"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Confidence interval estimates a",
+      "options": [
+        "single sample point only",
+        "graph",
+        "name",
+        "population parameter"
+      ],
+      "answer": 3,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "the answer",
+        "always false",
+        "a graph"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    }
+  ]
+}

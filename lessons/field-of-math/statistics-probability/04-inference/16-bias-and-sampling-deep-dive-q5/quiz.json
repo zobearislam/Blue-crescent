@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Deep dive — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Blind study reduces",
+      "options": [
+        "sample size",
+        "truth",
+        "math",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Review: Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two means",
+        "two tests",
+        "two samples"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Review: A confounding variable",
+      "options": [
+        "is controlled always",
+        "affects both variables",
+        "is the answer",
+        "is irrelevant"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Review: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "name",
+        "graph",
+        "single sample point only"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Review: Null hypothesis is",
+      "options": [
+        "the answer",
+        "a graph",
+        "always false",
+        "default claim to test"
+      ],
+      "answer": 3,
+      "explain": "H0."
+    }
+  ]
+}

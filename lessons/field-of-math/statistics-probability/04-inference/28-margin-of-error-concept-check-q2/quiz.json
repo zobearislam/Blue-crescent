@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Concept check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Correlation 0 means no",
+      "options": [
+        "variables",
+        "linear relationship",
+        "data",
+        "any relationship at all"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Quick check: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "prove H0",
+        "no test",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Quick check: Type I error is",
+      "options": [
+        "keeping false H0",
+        "rejecting a true H0",
+        "bias",
+        "typo"
+      ],
+      "answer": 1,
+      "explain": "False positive."
+    },
+    {
+      "q": "Quick check: Type II error is",
+      "options": [
+        "failing to reject a false H0",
+        "a bias fix",
+        "a typo",
+        "rejecting true H0"
+      ],
+      "answer": 0,
+      "explain": "False negative."
+    },
+    {
+      "q": "Quick check: A survey collects",
+      "options": [
+        "only lab measurements",
+        "self-reported data",
+        "proofs",
+        "no data"
+      ],
+      "answer": 1,
+      "explain": "Responses."
+    }
+  ]
+}

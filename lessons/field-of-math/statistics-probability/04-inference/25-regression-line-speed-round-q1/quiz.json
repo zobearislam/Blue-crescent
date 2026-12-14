@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Speed round — Quiz 1",
+  "questions": [
+    {
+      "q": "Larger sample gives usually",
+      "options": [
+        "more bias",
+        "larger margin",
+        "smaller margin of error",
+        "no effect"
+      ],
+      "answer": 2,
+      "explain": "More precision."
+    },
+    {
+      "q": "Statistical significance isn't always",
+      "options": [
+        "a number",
+        "reported",
+        "computed",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Control group is for",
+      "options": [
+        "nothing",
+        "error",
+        "comparison",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Random sampling reduces",
+      "options": [
+        "truth",
+        "data",
+        "bias",
+        "size"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "variables",
+        "any relationship at all",
+        "data"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    }
+  ]
+}

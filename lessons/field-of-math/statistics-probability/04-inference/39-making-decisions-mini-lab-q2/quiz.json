@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Mini lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Statistical significance isn't always",
+      "options": [
+        "computed",
+        "practical importance",
+        "reported",
+        "a number"
+      ],
+      "answer": 1,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Quick check: Control group is for",
+      "options": [
+        "error",
+        "nothing",
+        "comparison",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Quick check: Random sampling reduces",
+      "options": [
+        "data",
+        "truth",
+        "size",
+        "bias"
+      ],
+      "answer": 3,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Quick check: Correlation 0 means no",
+      "options": [
+        "data",
+        "linear relationship",
+        "variables",
+        "any relationship at all"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Quick check: p=0.03 with alpha 0.05 means",
+      "options": [
+        "fail to reject",
+        "prove H0",
+        "no test",
+        "reject H0"
+      ],
+      "answer": 3,
+      "explain": "p < alpha."
+    }
+  ]
+}

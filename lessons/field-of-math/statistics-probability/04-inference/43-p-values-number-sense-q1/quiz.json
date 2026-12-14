@@ -1,0 +1,60 @@
+{
+  "title": "P-values Number sense — Quiz 1",
+  "questions": [
+    {
+      "q": "Type I error is",
+      "options": [
+        "bias",
+        "keeping false H0",
+        "typo",
+        "rejecting a true H0"
+      ],
+      "answer": 3,
+      "explain": "False positive."
+    },
+    {
+      "q": "Type II error is",
+      "options": [
+        "a bias fix",
+        "failing to reject a false H0",
+        "a typo",
+        "rejecting true H0"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "A survey collects",
+      "options": [
+        "proofs",
+        "no data",
+        "self-reported data",
+        "only lab measurements"
+      ],
+      "answer": 2,
+      "explain": "Responses."
+    },
+    {
+      "q": "Blind study reduces",
+      "options": [
+        "sample size",
+        "placebo/observer bias",
+        "math",
+        "truth"
+      ],
+      "answer": 1,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Double-blind means",
+      "options": [
+        "two means",
+        "two tests",
+        "two samples",
+        "participants and researchers unaware"
+      ],
+      "answer": 3,
+      "explain": "Both blinded."
+    }
+  ]
+}

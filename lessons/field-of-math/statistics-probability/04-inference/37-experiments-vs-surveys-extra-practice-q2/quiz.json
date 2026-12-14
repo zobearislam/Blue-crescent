@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Extra practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Type II error is",
+      "options": [
+        "rejecting true H0",
+        "a typo",
+        "failing to reject a false H0",
+        "a bias fix"
+      ],
+      "answer": 2,
+      "explain": "False negative."
+    },
+    {
+      "q": "Quick check: A survey collects",
+      "options": [
+        "self-reported data",
+        "no data",
+        "only lab measurements",
+        "proofs"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    },
+    {
+      "q": "Quick check: Blind study reduces",
+      "options": [
+        "truth",
+        "math",
+        "placebo/observer bias",
+        "sample size"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Quick check: Double-blind means",
+      "options": [
+        "two samples",
+        "two tests",
+        "participants and researchers unaware",
+        "two means"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Quick check: A confounding variable",
+      "options": [
+        "is irrelevant",
+        "is controlled always",
+        "affects both variables",
+        "is the answer"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    }
+  ]
+}

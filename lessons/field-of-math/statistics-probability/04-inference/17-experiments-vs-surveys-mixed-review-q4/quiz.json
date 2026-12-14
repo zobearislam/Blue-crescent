@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Mixed review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "the answer",
+        "a graph",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Try this: Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "no data",
+        "bias proof",
+        "H0 true"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Try this: Correlation measures",
+      "options": [
+        "mean",
+        "count",
+        "causation",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Try this: Regression line is used to",
+      "options": [
+        "predict/model",
+        "prove causation alone",
+        "hide data",
+        "count bins"
+      ],
+      "answer": 0,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Try this: Sampling bias means sample is",
+      "options": [
+        "too random",
+        "too large",
+        "perfect",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    }
+  ]
+}

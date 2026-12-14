@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions Mini lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Type II error is",
+      "options": [
+        "a typo",
+        "failing to reject a false H0",
+        "a bias fix",
+        "rejecting true H0"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Try this: A survey collects",
+      "options": [
+        "only lab measurements",
+        "self-reported data",
+        "no data",
+        "proofs"
+      ],
+      "answer": 1,
+      "explain": "Responses."
+    },
+    {
+      "q": "Try this: Blind study reduces",
+      "options": [
+        "placebo/observer bias",
+        "math",
+        "truth",
+        "sample size"
+      ],
+      "answer": 0,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Try this: Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two tests",
+        "two samples",
+        "two means"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Try this: A confounding variable",
+      "options": [
+        "is the answer",
+        "affects both variables",
+        "is controlled always",
+        "is irrelevant"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    }
+  ]
+}

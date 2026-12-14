@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Confidence — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "no effect",
+        "larger margin",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    },
+    {
+      "q": "Practice: Statistical significance isn't always",
+      "options": [
+        "computed",
+        "reported",
+        "a number",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Practice: Control group is for",
+      "options": [
+        "error",
+        "bias",
+        "nothing",
+        "comparison"
+      ],
+      "answer": 3,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Practice: Random sampling reduces",
+      "options": [
+        "truth",
+        "data",
+        "size",
+        "bias"
+      ],
+      "answer": 3,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Practice: Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "variables",
+        "data",
+        "any relationship at all"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    }
+  ]
+}

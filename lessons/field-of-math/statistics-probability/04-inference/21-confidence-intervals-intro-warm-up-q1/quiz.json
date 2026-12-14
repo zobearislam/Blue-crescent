@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro Warm-up — Quiz 1",
+  "questions": [
+    {
+      "q": "Confidence interval estimates a",
+      "options": [
+        "name",
+        "graph",
+        "population parameter",
+        "single sample point only"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Null hypothesis is",
+      "options": [
+        "always false",
+        "default claim to test",
+        "a graph",
+        "the answer"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "evidence against H0",
+        "H0 true",
+        "no data",
+        "bias proof"
+      ],
+      "answer": 0,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Correlation measures",
+      "options": [
+        "mean",
+        "count",
+        "linear relationship",
+        "causation"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "hide data",
+        "prove causation alone",
+        "count bins",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    }
+  ]
+}

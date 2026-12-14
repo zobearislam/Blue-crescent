@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error Real-world — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "no effect",
+        "larger margin",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    },
+    {
+      "q": "Try this: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "a number",
+        "practical importance",
+        "computed"
+      ],
+      "answer": 2,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Try this: Control group is for",
+      "options": [
+        "comparison",
+        "nothing",
+        "bias",
+        "error"
+      ],
+      "answer": 0,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Try this: Random sampling reduces",
+      "options": [
+        "size",
+        "data",
+        "bias",
+        "truth"
+      ],
+      "answer": 2,
+      "explain": "Fairer."
+    },
+    {
+      "q": "Try this: Correlation 0 means no",
+      "options": [
+        "linear relationship",
+        "data",
+        "any relationship at all",
+        "variables"
+      ],
+      "answer": 0,
+      "explain": "Could be nonlinear."
+    }
+  ]
+}

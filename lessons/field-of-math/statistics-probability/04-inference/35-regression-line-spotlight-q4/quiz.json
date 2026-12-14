@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Spotlight — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Margin of error shows",
+      "options": [
+        "math error",
+        "mean",
+        "range only",
+        "estimate uncertainty"
+      ],
+      "answer": 3,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Try this: Larger sample gives usually",
+      "options": [
+        "more bias",
+        "larger margin",
+        "no effect",
+        "smaller margin of error"
+      ],
+      "answer": 3,
+      "explain": "More precision."
+    },
+    {
+      "q": "Try this: Statistical significance isn't always",
+      "options": [
+        "computed",
+        "reported",
+        "a number",
+        "practical importance"
+      ],
+      "answer": 3,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Try this: Control group is for",
+      "options": [
+        "nothing",
+        "error",
+        "comparison",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Try this: Random sampling reduces",
+      "options": [
+        "data",
+        "bias",
+        "truth",
+        "size"
+      ],
+      "answer": 1,
+      "explain": "Fairer."
+    }
+  ]
+}

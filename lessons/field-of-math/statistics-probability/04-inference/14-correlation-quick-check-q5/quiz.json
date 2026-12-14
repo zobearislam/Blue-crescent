@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Quick check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Correlation measures",
+      "options": [
+        "count",
+        "causation",
+        "mean",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Review: Regression line is used to",
+      "options": [
+        "hide data",
+        "prove causation alone",
+        "count bins",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Review: Sampling bias means sample is",
+      "options": [
+        "too random",
+        "too large",
+        "not representative",
+        "perfect"
+      ],
+      "answer": 2,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Review: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "correlation only",
+        "causation",
+        "nothing"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Review: Margin of error shows",
+      "options": [
+        "range only",
+        "mean",
+        "estimate uncertainty",
+        "math error"
+      ],
+      "answer": 2,
+      "explain": "Wiggle room."
+    }
+  ]
+}

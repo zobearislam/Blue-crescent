@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Wrap-up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A survey collects",
+      "options": [
+        "self-reported data",
+        "proofs",
+        "only lab measurements",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Responses."
+    },
+    {
+      "q": "Quick check: Blind study reduces",
+      "options": [
+        "sample size",
+        "truth",
+        "math",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Quick check: Double-blind means",
+      "options": [
+        "two tests",
+        "two samples",
+        "participants and researchers unaware",
+        "two means"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Quick check: A confounding variable",
+      "options": [
+        "affects both variables",
+        "is controlled always",
+        "is irrelevant",
+        "is the answer"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Quick check: Confidence interval estimates a",
+      "options": [
+        "name",
+        "graph",
+        "single sample point only",
+        "population parameter"
+      ],
+      "answer": 3,
+      "explain": "Range estimate."
+    }
+  ]
+}

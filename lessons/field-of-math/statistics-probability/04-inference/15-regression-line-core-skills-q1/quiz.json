@@ -1,0 +1,60 @@
+{
+  "title": "Regression line Core skills — Quiz 1",
+  "questions": [
+    {
+      "q": "Double-blind means",
+      "options": [
+        "two means",
+        "two tests",
+        "participants and researchers unaware",
+        "two samples"
+      ],
+      "answer": 2,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "A confounding variable",
+      "options": [
+        "is irrelevant",
+        "is controlled always",
+        "affects both variables",
+        "is the answer"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Confidence interval estimates a",
+      "options": [
+        "graph",
+        "single sample point only",
+        "name",
+        "population parameter"
+      ],
+      "answer": 3,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "a graph",
+        "the answer",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "bias proof",
+        "H0 true",
+        "no data",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

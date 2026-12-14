@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Skills lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A survey collects",
+      "options": [
+        "proofs",
+        "self-reported data",
+        "only lab measurements",
+        "no data"
+      ],
+      "answer": 1,
+      "explain": "Responses."
+    },
+    {
+      "q": "Try this: Blind study reduces",
+      "options": [
+        "sample size",
+        "placebo/observer bias",
+        "truth",
+        "math"
+      ],
+      "answer": 1,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Try this: Double-blind means",
+      "options": [
+        "two tests",
+        "participants and researchers unaware",
+        "two samples",
+        "two means"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Try this: A confounding variable",
+      "options": [
+        "is the answer",
+        "is controlled always",
+        "affects both variables",
+        "is irrelevant"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Try this: Confidence interval estimates a",
+      "options": [
+        "name",
+        "single sample point only",
+        "graph",
+        "population parameter"
+      ],
+      "answer": 3,
+      "explain": "Range estimate."
+    }
+  ]
+}

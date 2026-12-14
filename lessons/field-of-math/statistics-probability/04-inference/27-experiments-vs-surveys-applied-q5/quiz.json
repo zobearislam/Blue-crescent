@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Applied — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Type I error is",
+      "options": [
+        "bias",
+        "keeping false H0",
+        "typo",
+        "rejecting a true H0"
+      ],
+      "answer": 3,
+      "explain": "False positive."
+    },
+    {
+      "q": "Review: Type II error is",
+      "options": [
+        "failing to reject a false H0",
+        "rejecting true H0",
+        "a bias fix",
+        "a typo"
+      ],
+      "answer": 0,
+      "explain": "False negative."
+    },
+    {
+      "q": "Review: A survey collects",
+      "options": [
+        "no data",
+        "self-reported data",
+        "only lab measurements",
+        "proofs"
+      ],
+      "answer": 1,
+      "explain": "Responses."
+    },
+    {
+      "q": "Review: Blind study reduces",
+      "options": [
+        "math",
+        "placebo/observer bias",
+        "truth",
+        "sample size"
+      ],
+      "answer": 1,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Review: Double-blind means",
+      "options": [
+        "two samples",
+        "two means",
+        "two tests",
+        "participants and researchers unaware"
+      ],
+      "answer": 3,
+      "explain": "Both blinded."
+    }
+  ]
+}

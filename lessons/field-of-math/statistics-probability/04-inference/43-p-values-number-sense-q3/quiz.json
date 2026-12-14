@@ -1,0 +1,60 @@
+{
+  "title": "P-values Number sense — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "name",
+        "single sample point only",
+        "graph"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Practice: Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "a graph",
+        "always false",
+        "the answer"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Practice: Small p-value suggests",
+      "options": [
+        "bias proof",
+        "H0 true",
+        "no data",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Practice: Correlation measures",
+      "options": [
+        "mean",
+        "count",
+        "linear relationship",
+        "causation"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Practice: Regression line is used to",
+      "options": [
+        "count bins",
+        "hide data",
+        "prove causation alone",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    }
+  ]
+}

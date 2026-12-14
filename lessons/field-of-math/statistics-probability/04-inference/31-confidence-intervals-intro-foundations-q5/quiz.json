@@ -1,0 +1,60 @@
+{
+  "title": "Confidence intervals intro Foundations — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Small p-value suggests",
+      "options": [
+        "bias proof",
+        "evidence against H0",
+        "H0 true",
+        "no data"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Review: Correlation measures",
+      "options": [
+        "count",
+        "mean",
+        "linear relationship",
+        "causation"
+      ],
+      "answer": 2,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Review: Regression line is used to",
+      "options": [
+        "hide data",
+        "predict/model",
+        "prove causation alone",
+        "count bins"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Review: Sampling bias means sample is",
+      "options": [
+        "too random",
+        "not representative",
+        "perfect",
+        "too large"
+      ],
+      "answer": 1,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Review: Experiment uses control to help show",
+      "options": [
+        "causation",
+        "nothing",
+        "correlation only",
+        "bias"
+      ],
+      "answer": 0,
+      "explain": "Controlled."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys Extra practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Double-blind means",
+      "options": [
+        "two tests",
+        "participants and researchers unaware",
+        "two means",
+        "two samples"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Practice: A confounding variable",
+      "options": [
+        "is irrelevant",
+        "affects both variables",
+        "is controlled always",
+        "is the answer"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Practice: Confidence interval estimates a",
+      "options": [
+        "single sample point only",
+        "graph",
+        "name",
+        "population parameter"
+      ],
+      "answer": 3,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Practice: Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "always false",
+        "a graph",
+        "the answer"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Practice: Small p-value suggests",
+      "options": [
+        "no data",
+        "bias proof",
+        "evidence against H0",
+        "H0 true"
+      ],
+      "answer": 2,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

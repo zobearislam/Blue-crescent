@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Review — Quiz 1",
+  "questions": [
+    {
+      "q": "Correlation measures",
+      "options": [
+        "count",
+        "causation",
+        "mean",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "prove causation alone",
+        "hide data",
+        "count bins",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Sampling bias means sample is",
+      "options": [
+        "too random",
+        "perfect",
+        "too large",
+        "not representative"
+      ],
+      "answer": 3,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Experiment uses control to help show",
+      "options": [
+        "nothing",
+        "correlation only",
+        "causation",
+        "bias"
+      ],
+      "answer": 2,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Margin of error shows",
+      "options": [
+        "math error",
+        "range only",
+        "mean",
+        "estimate uncertainty"
+      ],
+      "answer": 3,
+      "explain": "Wiggle room."
+    }
+  ]
+}

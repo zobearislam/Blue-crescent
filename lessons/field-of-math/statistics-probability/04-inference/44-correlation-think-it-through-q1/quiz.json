@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Think it through — Quiz 1",
+  "questions": [
+    {
+      "q": "Null hypothesis is",
+      "options": [
+        "default claim to test",
+        "always false",
+        "the answer",
+        "a graph"
+      ],
+      "answer": 0,
+      "explain": "H0."
+    },
+    {
+      "q": "Small p-value suggests",
+      "options": [
+        "no data",
+        "bias proof",
+        "H0 true",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Correlation measures",
+      "options": [
+        "count",
+        "mean",
+        "causation",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "prove causation alone",
+        "hide data",
+        "count bins",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Sampling bias means sample is",
+      "options": [
+        "too random",
+        "perfect",
+        "not representative",
+        "too large"
+      ],
+      "answer": 2,
+      "explain": "Skewed sample."
+    }
+  ]
+}

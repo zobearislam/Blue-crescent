@@ -1,0 +1,60 @@
+{
+  "title": "Correlation Daily drill — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Blind study reduces",
+      "options": [
+        "math",
+        "truth",
+        "placebo/observer bias",
+        "sample size"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Practice: Double-blind means",
+      "options": [
+        "participants and researchers unaware",
+        "two means",
+        "two tests",
+        "two samples"
+      ],
+      "answer": 0,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Practice: A confounding variable",
+      "options": [
+        "is controlled always",
+        "affects both variables",
+        "is the answer",
+        "is irrelevant"
+      ],
+      "answer": 1,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Practice: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "graph",
+        "name",
+        "single sample point only"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Practice: Null hypothesis is",
+      "options": [
+        "a graph",
+        "always false",
+        "default claim to test",
+        "the answer"
+      ],
+      "answer": 2,
+      "explain": "H0."
+    }
+  ]
+}

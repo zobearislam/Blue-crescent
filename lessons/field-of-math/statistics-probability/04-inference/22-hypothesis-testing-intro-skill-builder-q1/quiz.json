@@ -1,0 +1,60 @@
+{
+  "title": "Hypothesis testing intro Skill builder — Quiz 1",
+  "questions": [
+    {
+      "q": "Margin of error shows",
+      "options": [
+        "range only",
+        "estimate uncertainty",
+        "math error",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Larger sample gives usually",
+      "options": [
+        "no effect",
+        "more bias",
+        "smaller margin of error",
+        "larger margin"
+      ],
+      "answer": 2,
+      "explain": "More precision."
+    },
+    {
+      "q": "Statistical significance isn't always",
+      "options": [
+        "a number",
+        "reported",
+        "practical importance",
+        "computed"
+      ],
+      "answer": 2,
+      "explain": "Effect size matters."
+    },
+    {
+      "q": "Control group is for",
+      "options": [
+        "error",
+        "comparison",
+        "nothing",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "Baseline."
+    },
+    {
+      "q": "Random sampling reduces",
+      "options": [
+        "bias",
+        "size",
+        "data",
+        "truth"
+      ],
+      "answer": 0,
+      "explain": "Fairer."
+    }
+  ]
+}

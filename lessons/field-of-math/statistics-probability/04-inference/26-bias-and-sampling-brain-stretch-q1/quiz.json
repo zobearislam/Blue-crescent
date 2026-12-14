@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Brain stretch — Quiz 1",
+  "questions": [
+    {
+      "q": "Type II error is",
+      "options": [
+        "rejecting true H0",
+        "a bias fix",
+        "failing to reject a false H0",
+        "a typo"
+      ],
+      "answer": 2,
+      "explain": "False negative."
+    },
+    {
+      "q": "A survey collects",
+      "options": [
+        "no data",
+        "only lab measurements",
+        "self-reported data",
+        "proofs"
+      ],
+      "answer": 2,
+      "explain": "Responses."
+    },
+    {
+      "q": "Blind study reduces",
+      "options": [
+        "sample size",
+        "truth",
+        "placebo/observer bias",
+        "math"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Double-blind means",
+      "options": [
+        "two means",
+        "participants and researchers unaware",
+        "two tests",
+        "two samples"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "A confounding variable",
+      "options": [
+        "affects both variables",
+        "is irrelevant",
+        "is the answer",
+        "is controlled always"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    }
+  ]
+}

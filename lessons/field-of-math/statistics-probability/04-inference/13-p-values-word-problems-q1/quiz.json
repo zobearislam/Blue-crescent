@@ -1,0 +1,60 @@
+{
+  "title": "P-values Word problems — Quiz 1",
+  "questions": [
+    {
+      "q": "Regression line is used to",
+      "options": [
+        "count bins",
+        "hide data",
+        "prove causation alone",
+        "predict/model"
+      ],
+      "answer": 3,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Sampling bias means sample is",
+      "options": [
+        "perfect",
+        "not representative",
+        "too large",
+        "too random"
+      ],
+      "answer": 1,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Experiment uses control to help show",
+      "options": [
+        "causation",
+        "nothing",
+        "bias",
+        "correlation only"
+      ],
+      "answer": 0,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Margin of error shows",
+      "options": [
+        "estimate uncertainty",
+        "range only",
+        "mean",
+        "math error"
+      ],
+      "answer": 0,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "more bias",
+        "no effect",
+        "larger margin"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Bias & sampling Build fluency — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Regression line is used to",
+      "options": [
+        "predict/model",
+        "count bins",
+        "hide data",
+        "prove causation alone"
+      ],
+      "answer": 0,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Try this: Sampling bias means sample is",
+      "options": [
+        "not representative",
+        "too random",
+        "too large",
+        "perfect"
+      ],
+      "answer": 0,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Try this: Experiment uses control to help show",
+      "options": [
+        "bias",
+        "causation",
+        "nothing",
+        "correlation only"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Try this: Margin of error shows",
+      "options": [
+        "math error",
+        "range only",
+        "estimate uncertainty",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Try this: Larger sample gives usually",
+      "options": [
+        "larger margin",
+        "smaller margin of error",
+        "more bias",
+        "no effect"
+      ],
+      "answer": 1,
+      "explain": "More precision."
+    }
+  ]
+}
