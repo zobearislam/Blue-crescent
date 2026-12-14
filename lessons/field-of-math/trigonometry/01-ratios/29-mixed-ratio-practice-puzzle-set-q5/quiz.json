@@ -1,0 +1,60 @@
+{
+  "title": "Mixed ratio practice Puzzle set — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: sin(45°) equals",
+      "options": [
+        "1",
+        "√3/2",
+        "1/2",
+        "√2/2"
+      ],
+      "answer": 3,
+      "explain": "sin(45°)=√2/2."
+    },
+    {
+      "q": "Review: cos(45°) equals",
+      "options": [
+        "√3/2",
+        "0",
+        "√2/2",
+        "1/2"
+      ],
+      "answer": 2,
+      "explain": "cos(45°)=√2/2."
+    },
+    {
+      "q": "Review: tan(30°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/√3",
+        "√3"
+      ],
+      "answer": 2,
+      "explain": "tan(30°)=1/√3."
+    },
+    {
+      "q": "Review: tan(60°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/√3",
+        "√3"
+      ],
+      "answer": 3,
+      "explain": "tan(60°)=√3."
+    },
+    {
+      "q": "Review: If opposite=3 and hypotenuse=5, sin(θ) is",
+      "options": [
+        "3/4",
+        "4/5",
+        "5/3",
+        "3/5"
+      ],
+      "answer": 3,
+      "explain": "sin = opposite/hypotenuse."
+    }
+  ]
+}

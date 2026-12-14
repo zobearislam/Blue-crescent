@@ -1,0 +1,60 @@
+{
+  "title": "Mixed ratio practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/12",
+        "5/13",
+        "13/5",
+        "12/13"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Quick check: In a right triangle, sin(θ) equals",
+      "options": [
+        "hypotenuse / opposite",
+        "adjacent / hypotenuse",
+        "opposite / adjacent",
+        "opposite / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "Quick check: In a right triangle, cos(θ) equals",
+      "options": [
+        "hypotenuse / adjacent",
+        "adjacent / opposite",
+        "opposite / hypotenuse",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    },
+    {
+      "q": "Quick check: In a right triangle, tan(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "adjacent / opposite",
+        "hypotenuse / adjacent",
+        "opposite / adjacent"
+      ],
+      "answer": 3,
+      "explain": "TOA: tangent is opposite over adjacent."
+    },
+    {
+      "q": "Quick check: sin(30°) equals",
+      "options": [
+        "1",
+        "√3/2",
+        "√2/2",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "sin(30°)=1/2."
+    }
+  ]
+}

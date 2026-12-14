@@ -1,0 +1,60 @@
+{
+  "title": "Mixed ratio practice Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: cot(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "tan(θ)",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Review: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/5",
+        "12/13",
+        "13/12",
+        "5/13"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Review: In a right triangle, sin(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "hypotenuse / opposite",
+        "adjacent / hypotenuse",
+        "opposite / adjacent"
+      ],
+      "answer": 0,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "Review: In a right triangle, cos(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "adjacent / opposite",
+        "hypotenuse / adjacent",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    },
+    {
+      "q": "Review: In a right triangle, tan(θ) equals",
+      "options": [
+        "hypotenuse / adjacent",
+        "adjacent / opposite",
+        "opposite / adjacent",
+        "opposite / hypotenuse"
+      ],
+      "answer": 2,
+      "explain": "TOA: tangent is opposite over adjacent."
+    }
+  ]
+}

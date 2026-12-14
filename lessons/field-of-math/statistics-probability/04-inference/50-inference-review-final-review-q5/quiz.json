@@ -1,0 +1,60 @@
+{
+  "title": "Inference review Final review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Type II error is",
+      "options": [
+        "failing to reject a false H0",
+        "rejecting true H0",
+        "a typo",
+        "a bias fix"
+      ],
+      "answer": 0,
+      "explain": "False negative."
+    },
+    {
+      "q": "Review: A survey collects",
+      "options": [
+        "only lab measurements",
+        "proofs",
+        "no data",
+        "self-reported data"
+      ],
+      "answer": 3,
+      "explain": "Responses."
+    },
+    {
+      "q": "Review: Blind study reduces",
+      "options": [
+        "math",
+        "truth",
+        "placebo/observer bias",
+        "sample size"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Review: Double-blind means",
+      "options": [
+        "two means",
+        "two samples",
+        "two tests",
+        "participants and researchers unaware"
+      ],
+      "answer": 3,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Review: A confounding variable",
+      "options": [
+        "affects both variables",
+        "is the answer",
+        "is irrelevant",
+        "is controlled always"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    }
+  ]
+}

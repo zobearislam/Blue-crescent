@@ -1,0 +1,60 @@
+{
+  "title": "Reciprocal ratios — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: cot(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "sec(θ)",
+        "tan(θ)"
+      ],
+      "answer": 3,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Quick check: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "5/13",
+        "13/5",
+        "13/12",
+        "12/13"
+      ],
+      "answer": 1,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Quick check: In a right triangle, sin(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "hypotenuse / opposite",
+        "opposite / adjacent",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 0,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "Quick check: In a right triangle, cos(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "hypotenuse / adjacent",
+        "adjacent / opposite",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    },
+    {
+      "q": "Quick check: In a right triangle, tan(θ) equals",
+      "options": [
+        "hypotenuse / adjacent",
+        "opposite / adjacent",
+        "adjacent / opposite",
+        "opposite / hypotenuse"
+      ],
+      "answer": 1,
+      "explain": "TOA: tangent is opposite over adjacent."
+    }
+  ]
+}

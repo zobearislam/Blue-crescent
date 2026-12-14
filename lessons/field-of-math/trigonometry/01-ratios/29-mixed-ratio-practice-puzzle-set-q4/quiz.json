@@ -1,0 +1,60 @@
+{
+  "title": "Mixed ratio practice Puzzle set — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: tan(45°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "√3"
+      ],
+      "answer": 1,
+      "explain": "tan(45°)=1."
+    },
+    {
+      "q": "Try this: sin(90°) equals",
+      "options": [
+        "1/2",
+        "0",
+        "√2/2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "sin(90°)=1."
+    },
+    {
+      "q": "Try this: cos(0°) equals",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "answer": 2,
+      "explain": "cos(0°)=1."
+    },
+    {
+      "q": "Try this: sin(45°) equals",
+      "options": [
+        "1/2",
+        "√3/2",
+        "1",
+        "√2/2"
+      ],
+      "answer": 3,
+      "explain": "sin(45°)=√2/2."
+    },
+    {
+      "q": "Try this: cos(45°) equals",
+      "options": [
+        "√2/2",
+        "1/2",
+        "√3/2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "cos(45°)=√2/2."
+    }
+  ]
+}

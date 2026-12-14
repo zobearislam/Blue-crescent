@@ -1,0 +1,60 @@
+{
+  "title": "Opposite & adjacent — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: csc(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Try this: sec(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "tan(θ)",
+        "cot(θ)"
+      ],
+      "answer": 0,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Try this: cot(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "sec(θ)"
+      ],
+      "answer": 0,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Try this: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/12",
+        "12/13",
+        "5/13",
+        "13/5"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Try this: In a right triangle, sin(θ) equals",
+      "options": [
+        "hypotenuse / opposite",
+        "opposite / adjacent",
+        "adjacent / hypotenuse",
+        "opposite / hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    }
+  ]
+}

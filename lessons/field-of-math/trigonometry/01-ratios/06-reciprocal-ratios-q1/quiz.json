@@ -1,0 +1,60 @@
+{
+  "title": "Reciprocal ratios — Quiz 1",
+  "questions": [
+    {
+      "q": "The hypotenuse is the side",
+      "options": [
+        "opposite the right angle",
+        "adjacent to the right angle",
+        "shortest side",
+        "any side"
+      ],
+      "answer": 0,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "csc(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "sec(θ) is the reciprocal of",
+      "options": [
+        "cot(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "cot(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sec(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/12",
+        "5/13",
+        "13/5",
+        "12/13"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal of 5/13."
+    }
+  ]
+}

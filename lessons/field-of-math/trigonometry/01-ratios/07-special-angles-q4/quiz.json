@@ -1,0 +1,60 @@
+{
+  "title": "Special angles — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: tan(60°) equals",
+      "options": [
+        "0",
+        "√3",
+        "1/√3",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "tan(60°)=√3."
+    },
+    {
+      "q": "Try this: If opposite=3 and hypotenuse=5, sin(θ) is",
+      "options": [
+        "3/5",
+        "4/5",
+        "3/4",
+        "5/3"
+      ],
+      "answer": 0,
+      "explain": "sin = opposite/hypotenuse."
+    },
+    {
+      "q": "Try this: If adjacent=4 and hypotenuse=5, cos(θ) is",
+      "options": [
+        "3/5",
+        "5/4",
+        "4/5",
+        "4/3"
+      ],
+      "answer": 2,
+      "explain": "cos = adjacent/hypotenuse."
+    },
+    {
+      "q": "Try this: If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "4/3",
+        "5/4",
+        "3/5",
+        "3/4"
+      ],
+      "answer": 3,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "Try this: The hypotenuse is the side",
+      "options": [
+        "adjacent to the right angle",
+        "opposite the right angle",
+        "any side",
+        "shortest side"
+      ],
+      "answer": 1,
+      "explain": "It's the longest side, across from 90°."
+    }
+  ]
+}

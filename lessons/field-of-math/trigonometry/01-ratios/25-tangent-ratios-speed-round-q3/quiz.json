@@ -1,0 +1,60 @@
+{
+  "title": "Tangent ratios Speed round — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "4/3",
+        "3/4",
+        "5/4",
+        "3/5"
+      ],
+      "answer": 1,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "Practice: The hypotenuse is the side",
+      "options": [
+        "opposite the right angle",
+        "adjacent to the right angle",
+        "any side",
+        "shortest side"
+      ],
+      "answer": 0,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Practice: csc(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Practice: sec(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "cot(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Practice: cot(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "sec(θ)"
+      ],
+      "answer": 0,
+      "explain": "cot=1/tan."
+    }
+  ]
+}

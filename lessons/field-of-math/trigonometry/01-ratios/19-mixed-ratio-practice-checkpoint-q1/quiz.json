@@ -1,0 +1,60 @@
+{
+  "title": "Mixed ratio practice Checkpoint — Quiz 1",
+  "questions": [
+    {
+      "q": "sin(90°) equals",
+      "options": [
+        "√2/2",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "answer": 2,
+      "explain": "sin(90°)=1."
+    },
+    {
+      "q": "cos(0°) equals",
+      "options": [
+        "0",
+        "-1",
+        "1/2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "cos(0°)=1."
+    },
+    {
+      "q": "sin(45°) equals",
+      "options": [
+        "1/2",
+        "√2/2",
+        "1",
+        "√3/2"
+      ],
+      "answer": 1,
+      "explain": "sin(45°)=√2/2."
+    },
+    {
+      "q": "cos(45°) equals",
+      "options": [
+        "0",
+        "√3/2",
+        "1/2",
+        "√2/2"
+      ],
+      "answer": 3,
+      "explain": "cos(45°)=√2/2."
+    },
+    {
+      "q": "tan(30°) equals",
+      "options": [
+        "1",
+        "1/√3",
+        "√3",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "tan(30°)=1/√3."
+    }
+  ]
+}

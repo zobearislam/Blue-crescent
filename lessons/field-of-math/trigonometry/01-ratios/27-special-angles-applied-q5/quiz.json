@@ -1,0 +1,60 @@
+{
+  "title": "Special angles Applied — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "5/4",
+        "4/3",
+        "3/4",
+        "3/5"
+      ],
+      "answer": 2,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "Review: The hypotenuse is the side",
+      "options": [
+        "any side",
+        "opposite the right angle",
+        "shortest side",
+        "adjacent to the right angle"
+      ],
+      "answer": 1,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Review: csc(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "sec(θ)",
+        "tan(θ)"
+      ],
+      "answer": 1,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Review: sec(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "cot(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Review: cot(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "cot=1/tan."
+    }
+  ]
+}

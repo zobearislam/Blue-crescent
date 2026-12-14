@@ -1,0 +1,60 @@
+{
+  "title": "Cosine ratios Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "3/5",
+        "5/4",
+        "4/3",
+        "3/4"
+      ],
+      "answer": 3,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "Quick check: The hypotenuse is the side",
+      "options": [
+        "any side",
+        "shortest side",
+        "adjacent to the right angle",
+        "opposite the right angle"
+      ],
+      "answer": 3,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Quick check: csc(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "sec(θ)",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Quick check: sec(θ) is the reciprocal of",
+      "options": [
+        "cos(θ)",
+        "cot(θ)",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Quick check: cot(θ) is the reciprocal of",
+      "options": [
+        "sin(θ)",
+        "tan(θ)",
+        "sec(θ)",
+        "cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "cot=1/tan."
+    }
+  ]
+}
