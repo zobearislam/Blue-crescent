@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives — Quiz 1",
+  "questions": [
+    {
+      "q": "∫ 1/x dx is",
+      "options": [
+        "ln|x| + C",
+        "-1/x²+C",
+        "x+C",
+        "e^x+C"
+      ],
+      "answer": 0,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "+C represents",
+      "options": [
+        "constant of integration",
+        "complex number",
+        "coefficient",
+        "curve name"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "A definite integral gives",
+      "options": [
+        "a function family",
+        "a slope",
+        "a number",
+        "a matrix"
+      ],
+      "answer": 2,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "6",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    },
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "addition and subtraction",
+        "derivatives and integrals",
+        "sets and logic"
+      ],
+      "answer": 2,
+      "explain": "Core theorem."
+    }
+  ]
+}

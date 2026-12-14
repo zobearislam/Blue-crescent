@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Mini lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(x) is",
+      "options": [
+        "x",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Practice: A horizontal tangent means derivative is",
+      "options": [
+        "0",
+        "infinite",
+        "undefined",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Practice: Product rule: (fg)' is",
+      "options": [
+        "f'+g'",
+        "f'g + fg'",
+        "fg",
+        "f'g'"
+      ],
+      "answer": 1,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Practice: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'+g'",
+        "f'(g(x))*g'(x)",
+        "f(g(x))",
+        "f'(x)g'(x)"
+      ],
+      "answer": 1,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Practice: d/dx(4x³) is",
+      "options": [
+        "7x²",
+        "12x²",
+        "12x³",
+        "4x²"
+      ],
+      "answer": 1,
+      "explain": "4*3x²."
+    }
+  ]
+}

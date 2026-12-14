@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Skills lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(x^5) is",
+      "options": [
+        "x^4",
+        "4x^5",
+        "5x^4",
+        "5x^5"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x² is",
+      "options": [
+        "x²",
+        "2x",
+        "2",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x³ is",
+      "options": [
+        "3x²",
+        "3x",
+        "x²",
+        "6x"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of constant c is",
+      "options": [
+        "c",
+        "1",
+        "x",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Derivative of 5x is",
+      "options": [
+        "x",
+        "5",
+        "5x",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Linear rule."
+    }
+  ]
+}

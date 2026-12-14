@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals Quick check — Quiz 1",
+  "questions": [
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "sets and logic",
+        "derivatives and integrals",
+        "addition and subtraction",
+        "algebra and trig only"
+      ],
+      "answer": 1,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "derivative",
+        "antiderivative",
+        "limit"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    },
+    {
+      "q": "∫ 0 dx is",
+      "options": [
+        "1",
+        "C",
+        "0",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "∫ 5x^4 dx is",
+      "options": [
+        "x^4+C",
+        "x^5 + C",
+        "5x^5+C",
+        "20x^3+C"
+      ],
+      "answer": 1,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Riemann sums approximate",
+      "options": [
+        "a root",
+        "a limit only",
+        "a slope",
+        "area under a curve"
+      ],
+      "answer": 3,
+      "explain": "Rectangles."
+    }
+  ]
+}

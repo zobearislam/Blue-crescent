@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives Confidence — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(7) is",
+      "options": [
+        "0",
+        "x",
+        "7",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: d/dx(x) is",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Try this: A horizontal tangent means derivative is",
+      "options": [
+        "infinite",
+        "1",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Try this: Product rule: (fg)' is",
+      "options": [
+        "f'g + fg'",
+        "fg",
+        "f'g'",
+        "f'+g'"
+      ],
+      "answer": 0,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Try this: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'+g'",
+        "f'(x)g'(x)",
+        "f(g(x))",
+        "f'(g(x))*g'(x)"
+      ],
+      "answer": 3,
+      "explain": "Chain rule."
+    }
+  ]
+}

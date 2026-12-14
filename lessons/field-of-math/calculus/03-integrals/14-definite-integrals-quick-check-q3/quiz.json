@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals Quick check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Area below x-axis in integral is counted as",
+      "options": [
+        "zero",
+        "positive",
+        "negative",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Practice: ∫_0^1 x dx equals",
+      "options": [
+        "2",
+        "1/2",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Practice: Indefinite integral returns",
+      "options": [
+        "a graph only",
+        "only C",
+        "only a number",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Practice: Integral of 2x dx is",
+      "options": [
+        "2x²+C",
+        "x+C",
+        "x² + C",
+        "2+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: Integral of 3 dx is",
+      "options": [
+        "3+C",
+        "3x + C",
+        "0",
+        "x+C"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    }
+  ]
+}

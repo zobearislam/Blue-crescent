@@ -1,0 +1,60 @@
+{
+  "title": "Constant & sum rules Test prep — Quiz 1",
+  "questions": [
+    {
+      "q": "d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "-sin x",
+        "sin x",
+        "-cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "d/dx(cos x) is",
+      "options": [
+        "-cos x",
+        "-sin x",
+        "cos x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "d/dx(e^x) is",
+      "options": [
+        "e^x",
+        "xe^x",
+        "e",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Exponential."
+    },
+    {
+      "q": "d/dx(ln x) is",
+      "options": [
+        "ln x",
+        "e^x",
+        "1/x",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Derivative means",
+      "options": [
+        "constant value",
+        "total area",
+        "instantaneous rate of change",
+        "average only"
+      ],
+      "answer": 2,
+      "explain": "Slope of tangent."
+    }
+  ]
+}

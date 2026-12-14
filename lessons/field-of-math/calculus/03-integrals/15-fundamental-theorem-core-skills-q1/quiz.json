@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Core skills — Quiz 1",
+  "questions": [
+    {
+      "q": "∫_0^1 x dx equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Indefinite integral returns",
+      "options": [
+        "only C",
+        "only a number",
+        "a graph only",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Integral of 2x dx is",
+      "options": [
+        "x+C",
+        "x² + C",
+        "2+C",
+        "2x²+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Integral of 3 dx is",
+      "options": [
+        "3+C",
+        "x+C",
+        "3x + C",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Integral of x dx is",
+      "options": [
+        "x²+C",
+        "x²/2 + C",
+        "2x+C",
+        "1+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Integrals review Mastery — Quiz 1",
+  "questions": [
+    {
+      "q": "∫ 0 dx is",
+      "options": [
+        "C",
+        "1",
+        "0",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "∫ 5x^4 dx is",
+      "options": [
+        "x^5 + C",
+        "5x^5+C",
+        "20x^3+C",
+        "x^4+C"
+      ],
+      "answer": 0,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Riemann sums approximate",
+      "options": [
+        "a slope",
+        "area under a curve",
+        "a limit only",
+        "a root"
+      ],
+      "answer": 1,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "∫ sec²x dx is",
+      "options": [
+        "cos x+C",
+        "tan x + C",
+        "sin x+C",
+        "sec x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Area below x-axis in integral is counted as",
+      "options": [
+        "negative",
+        "positive",
+        "undefined",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "Signed area."
+    }
+  ]
+}

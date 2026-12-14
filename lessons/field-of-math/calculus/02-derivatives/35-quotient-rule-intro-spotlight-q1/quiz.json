@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "position only",
+        "time only",
+        "distance only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "5x^4",
+        "4x^5",
+        "x^4"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of x² is",
+      "options": [
+        "2x",
+        "2",
+        "x²",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of x³ is",
+      "options": [
+        "3x",
+        "6x",
+        "x²",
+        "3x²"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of constant c is",
+      "options": [
+        "0",
+        "c",
+        "1",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    }
+  ]
+}

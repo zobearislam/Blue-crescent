@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals Word problems — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: ∫ 0 dx is",
+      "options": [
+        "0",
+        "x",
+        "1",
+        "C"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: ∫ 5x^4 dx is",
+      "options": [
+        "5x^5+C",
+        "x^4+C",
+        "x^5 + C",
+        "20x^3+C"
+      ],
+      "answer": 2,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Try this: Riemann sums approximate",
+      "options": [
+        "a root",
+        "a slope",
+        "a limit only",
+        "area under a curve"
+      ],
+      "answer": 3,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Try this: ∫ sec²x dx is",
+      "options": [
+        "tan x + C",
+        "sec x+C",
+        "cos x+C",
+        "sin x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: Area below x-axis in integral is counted as",
+      "options": [
+        "zero",
+        "negative",
+        "positive",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "Signed area."
+    }
+  ]
+}

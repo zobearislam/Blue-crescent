@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫ 5x^4 dx is",
+      "options": [
+        "x^5 + C",
+        "20x^3+C",
+        "5x^5+C",
+        "x^4+C"
+      ],
+      "answer": 0,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Quick check: Riemann sums approximate",
+      "options": [
+        "a slope",
+        "area under a curve",
+        "a root",
+        "a limit only"
+      ],
+      "answer": 1,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Quick check: ∫ sec²x dx is",
+      "options": [
+        "tan x + C",
+        "cos x+C",
+        "sin x+C",
+        "sec x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Area below x-axis in integral is counted as",
+      "options": [
+        "zero",
+        "positive",
+        "undefined",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Quick check: ∫_0^1 x dx equals",
+      "options": [
+        "0",
+        "2",
+        "1/2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "x²/2 from 0 to 1."
+    }
+  ]
+}

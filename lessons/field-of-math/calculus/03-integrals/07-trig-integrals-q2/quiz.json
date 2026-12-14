@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫ sin x dx is",
+      "options": [
+        "-sin x+C",
+        "-cos x + C",
+        "sin x+C",
+        "cos x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ e^x dx is",
+      "options": [
+        "e^x + C",
+        "xe^x+C",
+        "ln x+C",
+        "e^x"
+      ],
+      "answer": 0,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ 1/x dx is",
+      "options": [
+        "-1/x²+C",
+        "e^x+C",
+        "ln|x| + C",
+        "x+C"
+      ],
+      "answer": 2,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Quick check: +C represents",
+      "options": [
+        "coefficient",
+        "curve name",
+        "complex number",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Quick check: A definite integral gives",
+      "options": [
+        "a number",
+        "a slope",
+        "a function family",
+        "a matrix"
+      ],
+      "answer": 0,
+      "explain": "Evaluates to value."
+    }
+  ]
+}

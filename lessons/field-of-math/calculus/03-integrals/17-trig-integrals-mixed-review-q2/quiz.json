@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals Mixed review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Riemann sums approximate",
+      "options": [
+        "area under a curve",
+        "a slope",
+        "a limit only",
+        "a root"
+      ],
+      "answer": 0,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Quick check: ∫ sec²x dx is",
+      "options": [
+        "tan x + C",
+        "sec x+C",
+        "cos x+C",
+        "sin x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Area below x-axis in integral is counted as",
+      "options": [
+        "positive",
+        "undefined",
+        "negative",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Quick check: ∫_0^1 x dx equals",
+      "options": [
+        "0",
+        "1/2",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Quick check: Indefinite integral returns",
+      "options": [
+        "only C",
+        "a graph only",
+        "a function + C",
+        "only a number"
+      ],
+      "answer": 2,
+      "explain": "General antiderivative."
+    }
+  ]
+}

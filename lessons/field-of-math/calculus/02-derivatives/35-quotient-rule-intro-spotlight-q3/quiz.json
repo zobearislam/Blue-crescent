@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Spotlight — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "-sin x",
+        "sin x",
+        "-cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "-cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(e^x) is",
+      "options": [
+        "1",
+        "e",
+        "e^x",
+        "xe^x"
+      ],
+      "answer": 2,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Practice: d/dx(ln x) is",
+      "options": [
+        "x",
+        "e^x",
+        "ln x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Practice: Derivative means",
+      "options": [
+        "average only",
+        "total area",
+        "constant value",
+        "instantaneous rate of change"
+      ],
+      "answer": 3,
+      "explain": "Slope of tangent."
+    }
+  ]
+}

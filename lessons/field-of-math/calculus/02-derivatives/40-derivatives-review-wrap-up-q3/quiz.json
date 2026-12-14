@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review Wrap-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(x^5) is",
+      "options": [
+        "4x^5",
+        "5x^4",
+        "5x^5",
+        "x^4"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of x² is",
+      "options": [
+        "x",
+        "2",
+        "2x",
+        "x²"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of x³ is",
+      "options": [
+        "3x²",
+        "x²",
+        "3x",
+        "6x"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of constant c is",
+      "options": [
+        "c",
+        "x",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Derivative of 5x is",
+      "options": [
+        "5x",
+        "0",
+        "5",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Linear rule."
+    }
+  ]
+}

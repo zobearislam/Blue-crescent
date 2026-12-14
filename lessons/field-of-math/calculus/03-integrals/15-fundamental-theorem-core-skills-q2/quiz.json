@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Core skills — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Integral of 3 dx is",
+      "options": [
+        "3+C",
+        "0",
+        "x+C",
+        "3x + C"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Integral of x dx is",
+      "options": [
+        "2x+C",
+        "x²/2 + C",
+        "1+C",
+        "x²+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Integral of x² dx is",
+      "options": [
+        "x³+C",
+        "2x+C",
+        "3x²+C",
+        "x³/3 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: ∫ cos x dx is",
+      "options": [
+        "-sin x+C",
+        "sin x + C",
+        "cos x+C",
+        "tan x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ sin x dx is",
+      "options": [
+        "-cos x + C",
+        "-sin x+C",
+        "cos x+C",
+        "sin x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    }
+  ]
+}

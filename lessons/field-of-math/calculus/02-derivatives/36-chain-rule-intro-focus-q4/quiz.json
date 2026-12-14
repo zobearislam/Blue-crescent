@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Focus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Product rule: (fg)' is",
+      "options": [
+        "fg",
+        "f'+g'",
+        "f'g'",
+        "f'g + fg'"
+      ],
+      "answer": 3,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Try this: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'+g'",
+        "f'(x)g'(x)",
+        "f(g(x))",
+        "f'(g(x))*g'(x)"
+      ],
+      "answer": 3,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Try this: d/dx(4x³) is",
+      "options": [
+        "12x²",
+        "12x³",
+        "4x²",
+        "7x²"
+      ],
+      "answer": 0,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Try this: d/dx(√x) is",
+      "options": [
+        "1/x",
+        "√x",
+        "2√x",
+        "1/(2√x)"
+      ],
+      "answer": 3,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Try this: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "distance only",
+        "time only",
+        "position only",
+        "velocity"
+      ],
+      "answer": 3,
+      "explain": "Second derivative of position."
+    }
+  ]
+}

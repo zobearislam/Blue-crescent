@@ -1,0 +1,60 @@
+{
+  "title": "Indefinite integrals — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Integral of x² dx is",
+      "options": [
+        "x³+C",
+        "x³/3 + C",
+        "2x+C",
+        "3x²+C"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: ∫ cos x dx is",
+      "options": [
+        "-sin x+C",
+        "tan x+C",
+        "cos x+C",
+        "sin x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: ∫ sin x dx is",
+      "options": [
+        "-sin x+C",
+        "sin x+C",
+        "-cos x + C",
+        "cos x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: ∫ e^x dx is",
+      "options": [
+        "e^x + C",
+        "xe^x+C",
+        "ln x+C",
+        "e^x"
+      ],
+      "answer": 0,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Try this: ∫ 1/x dx is",
+      "options": [
+        "-1/x²+C",
+        "e^x+C",
+        "ln|x| + C",
+        "x+C"
+      ],
+      "answer": 2,
+      "explain": "Log antiderivative."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    },
+    {
+      "q": "Try this: Fundamental Theorem connects",
+      "options": [
+        "sets and logic",
+        "derivatives and integrals",
+        "addition and subtraction",
+        "algebra and trig only"
+      ],
+      "answer": 1,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Try this: If F'(x)=f(x), F is an",
+      "options": [
+        "derivative",
+        "limit",
+        "asymptote",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Try this: ∫ 0 dx is",
+      "options": [
+        "0",
+        "1",
+        "x",
+        "C"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: ∫ 5x^4 dx is",
+      "options": [
+        "x^5 + C",
+        "5x^5+C",
+        "x^4+C",
+        "20x^3+C"
+      ],
+      "answer": 0,
+      "explain": "Reverse power rule."
+    }
+  ]
+}

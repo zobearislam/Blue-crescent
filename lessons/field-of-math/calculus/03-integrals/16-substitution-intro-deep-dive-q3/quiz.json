@@ -1,0 +1,60 @@
+{
+  "title": "Substitution intro Deep dive — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Fundamental Theorem connects",
+      "options": [
+        "addition and subtraction",
+        "derivatives and integrals",
+        "sets and logic",
+        "algebra and trig only"
+      ],
+      "answer": 1,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Practice: If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "limit",
+        "derivative",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Practice: ∫ 0 dx is",
+      "options": [
+        "x",
+        "1",
+        "0",
+        "C"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: ∫ 5x^4 dx is",
+      "options": [
+        "x^5 + C",
+        "20x^3+C",
+        "x^4+C",
+        "5x^5+C"
+      ],
+      "answer": 0,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Practice: Riemann sums approximate",
+      "options": [
+        "a slope",
+        "area under a curve",
+        "a limit only",
+        "a root"
+      ],
+      "answer": 1,
+      "explain": "Rectangles."
+    }
+  ]
+}

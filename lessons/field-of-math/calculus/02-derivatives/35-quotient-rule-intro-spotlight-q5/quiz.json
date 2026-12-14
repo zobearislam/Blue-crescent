@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Spotlight — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^(n-1)",
+        "x^n",
+        "(n-1)x^n",
+        "n*x^n"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: d/dx(7) is",
+      "options": [
+        "x",
+        "7",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: d/dx(x) is",
+      "options": [
+        "1",
+        "2",
+        "x",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Review: A horizontal tangent means derivative is",
+      "options": [
+        "infinite",
+        "undefined",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Review: Product rule: (fg)' is",
+      "options": [
+        "f'+g'",
+        "f'g'",
+        "fg",
+        "f'g + fg'"
+      ],
+      "answer": 3,
+      "explain": "Product rule."
+    }
+  ]
+}

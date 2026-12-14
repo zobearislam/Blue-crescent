@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review Wrap-up — Quiz 1",
+  "questions": [
+    {
+      "q": "A horizontal tangent means derivative is",
+      "options": [
+        "0",
+        "1",
+        "infinite",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Product rule: (fg)' is",
+      "options": [
+        "f'+g'",
+        "f'g + fg'",
+        "f'g'",
+        "fg"
+      ],
+      "answer": 1,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(x)g'(x)",
+        "f'+g'",
+        "f(g(x))",
+        "f'(g(x))*g'(x)"
+      ],
+      "answer": 3,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "d/dx(4x³) is",
+      "options": [
+        "7x²",
+        "4x²",
+        "12x²",
+        "12x³"
+      ],
+      "answer": 2,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "d/dx(√x) is",
+      "options": [
+        "√x",
+        "1/x",
+        "1/(2√x)",
+        "2√x"
+      ],
+      "answer": 2,
+      "explain": "x^(1/2) derivative."
+    }
+  ]
+}
