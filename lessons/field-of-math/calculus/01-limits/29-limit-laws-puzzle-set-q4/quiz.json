@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws Puzzle set — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "2",
+        "0",
+        "4",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Try this: A limit exists if left and right limits are",
+      "options": [
+        "different",
+        "equal",
+        "infinite",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Must match."
+    },
+    {
+      "q": "Try this: Continuity at a requires limit equals",
+      "options": [
+        "f'(a)",
+        "1",
+        "0",
+        "f(a)"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Try this: lim(x→0) x² equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "0."
+    },
+    {
+      "q": "Try this: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "1",
+        "∞",
+        "0",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Approaches 3."
+    }
+  ]
+}

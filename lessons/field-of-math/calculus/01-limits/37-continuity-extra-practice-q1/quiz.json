@@ -1,0 +1,60 @@
+{
+  "title": "Continuity Extra practice — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→5)(2x) equals",
+      "options": [
+        "5",
+        "7",
+        "2",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "1",
+        "2",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Squeeze theorem uses",
+      "options": [
+        "matrices",
+        "two bounding functions",
+        "derivatives",
+        "integrals"
+      ],
+      "answer": 1,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "a",
+        "their sum",
+        "does not exist",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "-1+1=0."
+    }
+  ]
+}

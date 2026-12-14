@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Spotlight — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Continuity at a requires limit equals",
+      "options": [
+        "1",
+        "f'(a)",
+        "0",
+        "f(a)"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Try this: lim(x→0) x² equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "0."
+    },
+    {
+      "q": "Try this: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Try this: A hole means the function value may be",
+      "options": [
+        "infinite",
+        "always equal to limit",
+        "undefined but limit may exist",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Try this: Vertical asymptote suggests limit is",
+      "options": [
+        "constant",
+        "one",
+        "infinite/non-existent",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Blows up."
+    }
+  ]
+}

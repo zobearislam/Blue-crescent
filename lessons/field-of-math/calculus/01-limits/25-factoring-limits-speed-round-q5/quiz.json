@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Speed round — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→2)(x+3) equals",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Review: lim(x→0)(sin x/x) equals",
+      "options": [
+        "∞",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Review: Limit of constant 7 as x→3 is",
+      "options": [
+        "21",
+        "3",
+        "0",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Review: lim(x→∞) 1/x equals",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "∞"
+      ],
+      "answer": 1,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Review: lim(x→1)(x²+x) equals",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1+1=2."
+    }
+  ]
+}

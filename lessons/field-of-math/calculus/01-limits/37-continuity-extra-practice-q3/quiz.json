@@ -1,0 +1,60 @@
+{
+  "title": "Continuity Extra practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A continuous function has no",
+      "options": [
+        "values",
+        "derivatives ever",
+        "graphs",
+        "breaks/jumps/holes in its domain context"
+      ],
+      "answer": 3,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Practice: lim(x→0) 5 equals",
+      "options": [
+        "5",
+        "∞",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: lim(x→2)(x+3) equals",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Practice: lim(x→0)(sin x/x) equals",
+      "options": [
+        "∞",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Practice: Limit of constant 7 as x→3 is",
+      "options": [
+        "7",
+        "21",
+        "0",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Constant limit."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Limit notation Skill builder — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→−1)(x+1) equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Try this: lim(x→4) √x equals",
+      "options": [
+        "16",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Try this: A continuous function has no",
+      "options": [
+        "values",
+        "derivatives ever",
+        "graphs",
+        "breaks/jumps/holes in its domain context"
+      ],
+      "answer": 3,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Try this: lim(x→0) 5 equals",
+      "options": [
+        "1",
+        "0",
+        "5",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: lim(x→2)(x+3) equals",
+      "options": [
+        "2",
+        "6",
+        "5",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Substitute: 5."
+    }
+  ]
+}

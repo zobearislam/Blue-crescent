@@ -1,0 +1,60 @@
+{
+  "title": "Limit notation Extension — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→4) √x equals",
+      "options": [
+        "16",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "√4=2."
+    },
+    {
+      "q": "A continuous function has no",
+      "options": [
+        "derivatives ever",
+        "breaks/jumps/holes in its domain context",
+        "graphs",
+        "values"
+      ],
+      "answer": 1,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "lim(x→0) 5 equals",
+      "options": [
+        "∞",
+        "1",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "lim(x→2)(x+3) equals",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "lim(x→0)(sin x/x) equals",
+      "options": [
+        "∞",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Fundamental trig limit."
+    }
+  ]
+}

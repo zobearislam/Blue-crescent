@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Core skills — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→1)(x²+x) equals",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Practice: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "2",
+        "4",
+        "undefined",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Practice: A limit exists if left and right limits are",
+      "options": [
+        "infinite",
+        "equal",
+        "zero",
+        "different"
+      ],
+      "answer": 1,
+      "explain": "Must match."
+    },
+    {
+      "q": "Practice: Continuity at a requires limit equals",
+      "options": [
+        "1",
+        "f'(a)",
+        "0",
+        "f(a)"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Practice: lim(x→0) x² equals",
+      "options": [
+        "0",
+        "∞",
+        "1",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "0."
+    }
+  ]
+}

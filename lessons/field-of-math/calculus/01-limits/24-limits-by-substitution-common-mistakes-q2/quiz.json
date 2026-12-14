@@ -1,0 +1,60 @@
+{
+  "title": "Limits by substitution Common mistakes — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: lim(x→1)(x²+x) equals",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Quick check: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "2",
+        "0",
+        "undefined",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Quick check: A limit exists if left and right limits are",
+      "options": [
+        "zero",
+        "different",
+        "equal",
+        "infinite"
+      ],
+      "answer": 2,
+      "explain": "Must match."
+    },
+    {
+      "q": "Quick check: Continuity at a requires limit equals",
+      "options": [
+        "f(a)",
+        "0",
+        "f'(a)",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: lim(x→0) x² equals",
+      "options": [
+        "-1",
+        "1",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "0."
+    }
+  ]
+}

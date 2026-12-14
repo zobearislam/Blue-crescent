@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits — Quiz 1",
+  "questions": [
+    {
+      "q": "Squeeze theorem uses",
+      "options": [
+        "matrices",
+        "derivatives",
+        "two bounding functions",
+        "integrals"
+      ],
+      "answer": 2,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "zero",
+        "their sum",
+        "a",
+        "does not exist"
+      ],
+      "answer": 3,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "lim(x→−1)(x+1) equals",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "lim(x→4) √x equals",
+      "options": [
+        "4",
+        "1",
+        "16",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    },
+    {
+      "q": "A continuous function has no",
+      "options": [
+        "graphs",
+        "breaks/jumps/holes in its domain context",
+        "values",
+        "derivatives ever"
+      ],
+      "answer": 1,
+      "explain": "Continuous means unbroken."
+    }
+  ]
+}

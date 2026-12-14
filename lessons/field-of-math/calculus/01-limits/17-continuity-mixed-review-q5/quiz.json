@@ -1,0 +1,60 @@
+{
+  "title": "Continuity Mixed review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→1)(x²+x) equals",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Review: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "undefined",
+        "2",
+        "0",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Review: A limit exists if left and right limits are",
+      "options": [
+        "equal",
+        "zero",
+        "different",
+        "infinite"
+      ],
+      "answer": 0,
+      "explain": "Must match."
+    },
+    {
+      "q": "Review: Continuity at a requires limit equals",
+      "options": [
+        "f(a)",
+        "1",
+        "f'(a)",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: lim(x→0) x² equals",
+      "options": [
+        "-1",
+        "∞",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "0."
+    }
+  ]
+}

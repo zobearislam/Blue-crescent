@@ -1,0 +1,60 @@
+{
+  "title": "What is a limit? — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "∞",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Try this: A hole means the function value may be",
+      "options": [
+        "undefined but limit may exist",
+        "infinite",
+        "always equal to limit",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Try this: Vertical asymptote suggests limit is",
+      "options": [
+        "one",
+        "infinite/non-existent",
+        "constant",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Try this: lim(x→5)(2x) equals",
+      "options": [
+        "7",
+        "2",
+        "10",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "10."
+    },
+    {
+      "q": "Try this: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Standard limit."
+    }
+  ]
+}

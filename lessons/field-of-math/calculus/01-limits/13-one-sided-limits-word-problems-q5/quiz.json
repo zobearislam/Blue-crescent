@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits Word problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Review: lim(x→4) √x equals",
+      "options": [
+        "16",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Review: A continuous function has no",
+      "options": [
+        "graphs",
+        "breaks/jumps/holes in its domain context",
+        "derivatives ever",
+        "values"
+      ],
+      "answer": 1,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Review: lim(x→0) 5 equals",
+      "options": [
+        "∞",
+        "5",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: lim(x→2)(x+3) equals",
+      "options": [
+        "3",
+        "6",
+        "5",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Substitute: 5."
+    }
+  ]
+}

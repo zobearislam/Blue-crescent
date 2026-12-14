@@ -1,0 +1,60 @@
+{
+  "title": "Limits by substitution Daily drill — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→4) √x equals",
+      "options": [
+        "16",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Practice: A continuous function has no",
+      "options": [
+        "breaks/jumps/holes in its domain context",
+        "graphs",
+        "values",
+        "derivatives ever"
+      ],
+      "answer": 0,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Practice: lim(x→0) 5 equals",
+      "options": [
+        "5",
+        "1",
+        "∞",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: lim(x→2)(x+3) equals",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Practice: lim(x→0)(sin x/x) equals",
+      "options": [
+        "0",
+        "1",
+        "∞",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Fundamental trig limit."
+    }
+  ]
+}

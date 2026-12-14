@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits Word problems — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→1)(x²+x) equals",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "undefined",
+        "0",
+        "2",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "A limit exists if left and right limits are",
+      "options": [
+        "infinite",
+        "different",
+        "equal",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Must match."
+    },
+    {
+      "q": "Continuity at a requires limit equals",
+      "options": [
+        "1",
+        "0",
+        "f'(a)",
+        "f(a)"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "lim(x→0) x² equals",
+      "options": [
+        "-1",
+        "∞",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Spotlight — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: lim(x→0)(sin x/x) equals",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 1,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Quick check: Limit of constant 7 as x→3 is",
+      "options": [
+        "3",
+        "7",
+        "0",
+        "21"
+      ],
+      "answer": 1,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Quick check: lim(x→∞) 1/x equals",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Quick check: lim(x→1)(x²+x) equals",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Quick check: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "0",
+        "undefined",
+        "2",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Spotlight — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→1)(x²+x) equals",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Practice: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "2",
+        "0",
+        "undefined",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Practice: A limit exists if left and right limits are",
+      "options": [
+        "zero",
+        "different",
+        "equal",
+        "infinite"
+      ],
+      "answer": 2,
+      "explain": "Must match."
+    },
+    {
+      "q": "Practice: Continuity at a requires limit equals",
+      "options": [
+        "1",
+        "f'(a)",
+        "0",
+        "f(a)"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Practice: lim(x→0) x² equals",
+      "options": [
+        "1",
+        "-1",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "0."
+    }
+  ]
+}

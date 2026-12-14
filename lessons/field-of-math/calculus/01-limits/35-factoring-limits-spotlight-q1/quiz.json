@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "A continuous function has no",
+      "options": [
+        "breaks/jumps/holes in its domain context",
+        "derivatives ever",
+        "graphs",
+        "values"
+      ],
+      "answer": 0,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "lim(x→0) 5 equals",
+      "options": [
+        "∞",
+        "1",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    },
+    {
+      "q": "lim(x→2)(x+3) equals",
+      "options": [
+        "6",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "lim(x→0)(sin x/x) equals",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Limit of constant 7 as x→3 is",
+      "options": [
+        "7",
+        "3",
+        "0",
+        "21"
+      ],
+      "answer": 0,
+      "explain": "Constant limit."
+    }
+  ]
+}

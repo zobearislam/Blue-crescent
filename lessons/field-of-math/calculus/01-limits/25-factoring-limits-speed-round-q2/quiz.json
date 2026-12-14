@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Speed round — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Vertical asymptote suggests limit is",
+      "options": [
+        "one",
+        "infinite/non-existent",
+        "constant",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Quick check: lim(x→5)(2x) equals",
+      "options": [
+        "2",
+        "5",
+        "10",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "10."
+    },
+    {
+      "q": "Quick check: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "∞",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Quick check: Squeeze theorem uses",
+      "options": [
+        "derivatives",
+        "two bounding functions",
+        "integrals",
+        "matrices"
+      ],
+      "answer": 1,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Quick check: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "their sum",
+        "does not exist",
+        "a",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "No two-sided limit."
+    }
+  ]
+}

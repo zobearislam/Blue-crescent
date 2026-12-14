@@ -1,0 +1,60 @@
+{
+  "title": "Limit notation — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Practice: Squeeze theorem uses",
+      "options": [
+        "integrals",
+        "matrices",
+        "derivatives",
+        "two bounding functions"
+      ],
+      "answer": 3,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Practice: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "a",
+        "zero",
+        "their sum",
+        "does not exist"
+      ],
+      "answer": 3,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Practice: lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Practice: lim(x→4) √x equals",
+      "options": [
+        "4",
+        "1",
+        "16",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    }
+  ]
+}

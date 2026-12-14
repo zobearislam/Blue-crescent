@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws Puzzle set — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→0) x² equals",
+      "options": [
+        "∞",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "0."
+    },
+    {
+      "q": "Review: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Review: A hole means the function value may be",
+      "options": [
+        "infinite",
+        "always equal to limit",
+        "zero",
+        "undefined but limit may exist"
+      ],
+      "answer": 3,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Review: Vertical asymptote suggests limit is",
+      "options": [
+        "infinite/non-existent",
+        "one",
+        "zero",
+        "constant"
+      ],
+      "answer": 0,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Review: lim(x→5)(2x) equals",
+      "options": [
+        "7",
+        "5",
+        "2",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    }
+  ]
+}

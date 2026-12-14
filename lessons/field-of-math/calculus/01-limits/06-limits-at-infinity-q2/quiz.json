@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A continuous function has no",
+      "options": [
+        "derivatives ever",
+        "breaks/jumps/holes in its domain context",
+        "values",
+        "graphs"
+      ],
+      "answer": 1,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Quick check: lim(x→0) 5 equals",
+      "options": [
+        "∞",
+        "5",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: lim(x→2)(x+3) equals",
+      "options": [
+        "3",
+        "6",
+        "5",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Quick check: lim(x→0)(sin x/x) equals",
+      "options": [
+        "0",
+        "1",
+        "∞",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Quick check: Limit of constant 7 as x→3 is",
+      "options": [
+        "21",
+        "7",
+        "0",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Constant limit."
+    }
+  ]
+}

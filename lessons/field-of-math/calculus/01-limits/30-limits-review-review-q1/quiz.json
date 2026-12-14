@@ -1,0 +1,60 @@
+{
+  "title": "Limits review Review — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→∞) 1/x equals",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "lim(x→1)(x²+x) equals",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "0",
+        "2",
+        "undefined",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "A limit exists if left and right limits are",
+      "options": [
+        "equal",
+        "different",
+        "zero",
+        "infinite"
+      ],
+      "answer": 0,
+      "explain": "Must match."
+    },
+    {
+      "q": "Continuity at a requires limit equals",
+      "options": [
+        "f(a)",
+        "1",
+        "0",
+        "f'(a)"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Continuity Mixed review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "does not exist",
+        "a",
+        "their sum",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Quick check: lim(x→−1)(x+1) equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Quick check: lim(x→4) √x equals",
+      "options": [
+        "2",
+        "1",
+        "16",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Quick check: A continuous function has no",
+      "options": [
+        "graphs",
+        "breaks/jumps/holes in its domain context",
+        "values",
+        "derivatives ever"
+      ],
+      "answer": 1,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Quick check: lim(x→0) 5 equals",
+      "options": [
+        "5",
+        "1",
+        "∞",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Squeeze idea — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A continuous function has no",
+      "options": [
+        "derivatives ever",
+        "graphs",
+        "breaks/jumps/holes in its domain context",
+        "values"
+      ],
+      "answer": 2,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Try this: lim(x→0) 5 equals",
+      "options": [
+        "0",
+        "5",
+        "∞",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: lim(x→2)(x+3) equals",
+      "options": [
+        "6",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Try this: lim(x→0)(sin x/x) equals",
+      "options": [
+        "0",
+        "-1",
+        "∞",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Try this: Limit of constant 7 as x→3 is",
+      "options": [
+        "21",
+        "0",
+        "3",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Constant limit."
+    }
+  ]
+}
