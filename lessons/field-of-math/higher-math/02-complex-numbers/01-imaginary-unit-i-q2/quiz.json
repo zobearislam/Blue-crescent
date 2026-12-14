@@ -1,0 +1,60 @@
+{
+  "title": "Imaginary unit i — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (5+2i)-(3+i)",
+      "options": [
+        "2-i",
+        "2+3i",
+        "2+i",
+        "8+3i"
+      ],
+      "answer": 2,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Quick check: Conjugate of 3+4i is",
+      "options": [
+        "4+3i",
+        "-3+4i",
+        "3-4i",
+        "-3-4i"
+      ],
+      "answer": 2,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Quick check: (a+bi)(a-bi) equals",
+      "options": [
+        "2abi",
+        "a²-b²i",
+        "a²-b²",
+        "a²+b²"
+      ],
+      "answer": 3,
+      "explain": "Real result."
+    },
+    {
+      "q": "Quick check: |3+4i| equals",
+      "options": [
+        "1",
+        "5",
+        "7",
+        "25"
+      ],
+      "answer": 1,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Quick check: Real part of 7-2i is",
+      "options": [
+        "7",
+        "2",
+        "-2",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "Real component."
+    }
+  ]
+}

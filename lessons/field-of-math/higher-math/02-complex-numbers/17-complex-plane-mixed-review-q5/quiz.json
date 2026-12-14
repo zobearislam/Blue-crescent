@@ -1,0 +1,60 @@
+{
+  "title": "Complex plane Mixed review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Conjugate of 3+4i is",
+      "options": [
+        "4+3i",
+        "-3+4i",
+        "-3-4i",
+        "3-4i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Review: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²",
+        "2abi",
+        "a²+b²",
+        "a²-b²i"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "Review: |3+4i| equals",
+      "options": [
+        "25",
+        "5",
+        "7",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Review: Real part of 7-2i is",
+      "options": [
+        "5",
+        "7",
+        "2",
+        "-2"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    },
+    {
+      "q": "Review: Imaginary part of 7-2i is",
+      "options": [
+        "-2",
+        "-7",
+        "2",
+        "7"
+      ],
+      "answer": 0,
+      "explain": "Coefficient of i."
+    }
+  ]
+}

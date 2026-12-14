@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Conjugate of 3+4i is",
+      "options": [
+        "-3+4i",
+        "-3-4i",
+        "3-4i",
+        "4+3i"
+      ],
+      "answer": 2,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Quick check: (a+bi)(a-bi) equals",
+      "options": [
+        "2abi",
+        "a²-b²",
+        "a²+b²",
+        "a²-b²i"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "Quick check: |3+4i| equals",
+      "options": [
+        "25",
+        "7",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Quick check: Real part of 7-2i is",
+      "options": [
+        "-2",
+        "5",
+        "2",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Real component."
+    },
+    {
+      "q": "Quick check: Imaginary part of 7-2i is",
+      "options": [
+        "7",
+        "-7",
+        "-2",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Coefficient of i."
+    }
+  ]
+}

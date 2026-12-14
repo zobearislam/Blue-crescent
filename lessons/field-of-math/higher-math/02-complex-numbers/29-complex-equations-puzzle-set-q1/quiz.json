@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations Puzzle set — Quiz 1",
+  "questions": [
+    {
+      "q": "Conjugate of -2+5i is",
+      "options": [
+        "2-5i",
+        "-2-5i",
+        "-2+5i",
+        "2+5i"
+      ],
+      "answer": 1,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "|1+i| equals",
+      "options": [
+        "0",
+        "√2",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "(3i)(2i) equals",
+      "options": [
+        "6",
+        "-6",
+        "-6i",
+        "6i"
+      ],
+      "answer": 1,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Pure imaginary number example",
+      "options": [
+        "5",
+        "0",
+        "5+i? no 5i",
+        "5i"
+      ],
+      "answer": 3,
+      "explain": "No real part."
+    },
+    {
+      "q": "i is defined as",
+      "options": [
+        "-1",
+        "1",
+        "√(-1)",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "i²=-1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Vectors review Final review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Transpose swaps",
+      "options": [
+        "signs",
+        "determinant only",
+        "values randomly",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Try this: Matrix multiplication is usually",
+      "options": [
+        "undefined",
+        "impossible",
+        "commutative",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Try this: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "origin",
+        "y-axis",
+        "positive x-axis"
+      ],
+      "answer": 3,
+      "explain": "X component only."
+    },
+    {
+      "q": "Try this: A 3x3 matrix is",
+      "options": [
+        "a vector",
+        "square",
+        "scalar",
+        "rectangular only"
+      ],
+      "answer": 1,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Try this: det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "6",
+        "5",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "2*3-0."
+    }
+  ]
+}

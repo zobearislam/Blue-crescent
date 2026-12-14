@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations Checkpoint — Quiz 1",
+  "questions": [
+    {
+      "q": "|3+4i| equals",
+      "options": [
+        "1",
+        "7",
+        "5",
+        "25"
+      ],
+      "answer": 2,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Real part of 7-2i is",
+      "options": [
+        "-2",
+        "7",
+        "5",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Real component."
+    },
+    {
+      "q": "Imaginary part of 7-2i is",
+      "options": [
+        "-2",
+        "-7",
+        "7",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "i^4 equals",
+      "options": [
+        "-i",
+        "-1",
+        "1",
+        "i"
+      ],
+      "answer": 2,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "i^3 equals",
+      "options": [
+        "-i",
+        "-1",
+        "1",
+        "i"
+      ],
+      "answer": 0,
+      "explain": "i^2*i."
+    }
+  ]
+}

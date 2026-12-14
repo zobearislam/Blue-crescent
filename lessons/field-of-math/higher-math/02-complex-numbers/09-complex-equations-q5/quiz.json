@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "-7",
+        "7",
+        "-2"
+      ],
+      "answer": 3,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Review: i^4 equals",
+      "options": [
+        "i",
+        "-i",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Review: i^3 equals",
+      "options": [
+        "-1",
+        "i",
+        "1",
+        "-i"
+      ],
+      "answer": 3,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Review: (1+i)(1-i) equals",
+      "options": [
+        "2i",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Review: Complex number form",
+      "options": [
+        "a+bi",
+        "a/b",
+        "ab",
+        "ix"
+      ],
+      "answer": 0,
+      "explain": "Standard."
+    }
+  ]
+}

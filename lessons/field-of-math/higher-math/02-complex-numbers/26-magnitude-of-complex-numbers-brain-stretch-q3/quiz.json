@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude of complex numbers Brain stretch — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: i² equals",
+      "options": [
+        "i",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    },
+    {
+      "q": "Practice: (2+3i)+(1+4i)",
+      "options": [
+        "3+7i",
+        "2+7i",
+        "4+6i",
+        "3+12i"
+      ],
+      "answer": 0,
+      "explain": "Add parts."
+    },
+    {
+      "q": "Practice: (5+2i)-(3+i)",
+      "options": [
+        "8+3i",
+        "2+3i",
+        "2-i",
+        "2+i"
+      ],
+      "answer": 3,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Practice: Conjugate of 3+4i is",
+      "options": [
+        "4+3i",
+        "3-4i",
+        "-3+4i",
+        "-3-4i"
+      ],
+      "answer": 1,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Practice: (a+bi)(a-bi) equals",
+      "options": [
+        "2abi",
+        "a²-b²",
+        "a²-b²i",
+        "a²+b²"
+      ],
+      "answer": 3,
+      "explain": "Real result."
+    }
+  ]
+}

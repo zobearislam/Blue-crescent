@@ -1,0 +1,60 @@
+{
+  "title": "Complex review Mastery — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²i",
+        "2abi",
+        "a²+b²",
+        "a²-b²"
+      ],
+      "answer": 2,
+      "explain": "Real result."
+    },
+    {
+      "q": "Review: |3+4i| equals",
+      "options": [
+        "7",
+        "25",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Review: Real part of 7-2i is",
+      "options": [
+        "2",
+        "-2",
+        "5",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Real component."
+    },
+    {
+      "q": "Review: Imaginary part of 7-2i is",
+      "options": [
+        "-7",
+        "-2",
+        "7",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Review: i^4 equals",
+      "options": [
+        "i",
+        "-i",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Cycle of 4."
+    }
+  ]
+}

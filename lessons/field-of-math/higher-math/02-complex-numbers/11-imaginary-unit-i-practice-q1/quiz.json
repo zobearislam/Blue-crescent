@@ -1,0 +1,60 @@
+{
+  "title": "Imaginary unit i Practice — Quiz 1",
+  "questions": [
+    {
+      "q": "i^3 equals",
+      "options": [
+        "-i",
+        "-1",
+        "i",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "(1+i)(1-i) equals",
+      "options": [
+        "2i",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Complex number form",
+      "options": [
+        "ab",
+        "a+bi",
+        "ix",
+        "a/b"
+      ],
+      "answer": 1,
+      "explain": "Standard."
+    },
+    {
+      "q": "On complex plane, real axis is",
+      "options": [
+        "horizontal",
+        "none",
+        "diagonal",
+        "vertical"
+      ],
+      "answer": 0,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "(2i)^2 equals",
+      "options": [
+        "-2",
+        "-4",
+        "4",
+        "4i"
+      ],
+      "answer": 1,
+      "explain": "4*i^2=-4."
+    }
+  ]
+}

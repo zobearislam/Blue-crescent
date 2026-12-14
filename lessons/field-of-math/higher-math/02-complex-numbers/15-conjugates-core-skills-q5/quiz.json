@@ -1,0 +1,60 @@
+{
+  "title": "Conjugates Core skills — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: i^3 equals",
+      "options": [
+        "i",
+        "-1",
+        "-i",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "i^2*i."
+    },
+    {
+      "q": "Review: (1+i)(1-i) equals",
+      "options": [
+        "0",
+        "2i",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Review: Complex number form",
+      "options": [
+        "ab",
+        "a/b",
+        "ix",
+        "a+bi"
+      ],
+      "answer": 3,
+      "explain": "Standard."
+    },
+    {
+      "q": "Review: On complex plane, real axis is",
+      "options": [
+        "horizontal",
+        "none",
+        "vertical",
+        "diagonal"
+      ],
+      "answer": 0,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Review: (2i)^2 equals",
+      "options": [
+        "4",
+        "-4",
+        "4i",
+        "-2"
+      ],
+      "answer": 1,
+      "explain": "4*i^2=-4."
+    }
+  ]
+}

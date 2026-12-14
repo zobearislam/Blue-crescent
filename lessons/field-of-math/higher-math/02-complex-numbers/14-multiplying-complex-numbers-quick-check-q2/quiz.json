@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (2i)^2 equals",
+      "options": [
+        "-2",
+        "4",
+        "4i",
+        "-4"
+      ],
+      "answer": 3,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Quick check: i^1 equals",
+      "options": [
+        "-1",
+        "-i",
+        "1",
+        "i"
+      ],
+      "answer": 3,
+      "explain": "i."
+    },
+    {
+      "q": "Quick check: Conjugate of -2+5i is",
+      "options": [
+        "2+5i",
+        "-2+5i",
+        "2-5i",
+        "-2-5i"
+      ],
+      "answer": 3,
+      "explain": "Flip imaginary."
+    },
+    {
+      "q": "Quick check: |1+i| equals",
+      "options": [
+        "0",
+        "√2",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "sqrt(1+1)."
+    },
+    {
+      "q": "Quick check: (3i)(2i) equals",
+      "options": [
+        "-6",
+        "6",
+        "-6i",
+        "6i"
+      ],
+      "answer": 0,
+      "explain": "6*i^2=-6."
+    }
+  ]
+}

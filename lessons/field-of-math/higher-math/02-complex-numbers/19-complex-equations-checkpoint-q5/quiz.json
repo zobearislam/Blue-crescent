@@ -1,0 +1,60 @@
+{
+  "title": "Complex equations Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: (3i)(2i) equals",
+      "options": [
+        "6i",
+        "-6i",
+        "-6",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "6*i^2=-6."
+    },
+    {
+      "q": "Review: Pure imaginary number example",
+      "options": [
+        "5",
+        "5i",
+        "5+i? no 5i",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "No real part."
+    },
+    {
+      "q": "Review: i is defined as",
+      "options": [
+        "1",
+        "√(-1)",
+        "-1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "i²=-1."
+    },
+    {
+      "q": "Review: i² equals",
+      "options": [
+        "1",
+        "-1",
+        "i",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: (2+3i)+(1+4i)",
+      "options": [
+        "4+6i",
+        "3+7i",
+        "2+7i",
+        "3+12i"
+      ],
+      "answer": 1,
+      "explain": "Add parts."
+    }
+  ]
+}

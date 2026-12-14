@@ -1,0 +1,60 @@
+{
+  "title": "Conjugates — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (1+i)(1-i) equals",
+      "options": [
+        "2",
+        "0",
+        "2i",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Quick check: Complex number form",
+      "options": [
+        "ab",
+        "ix",
+        "a/b",
+        "a+bi"
+      ],
+      "answer": 3,
+      "explain": "Standard."
+    },
+    {
+      "q": "Quick check: On complex plane, real axis is",
+      "options": [
+        "vertical",
+        "diagonal",
+        "horizontal",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "Quick check: (2i)^2 equals",
+      "options": [
+        "4i",
+        "-4",
+        "-2",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "Quick check: i^1 equals",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "answer": 1,
+      "explain": "i."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Adding complex numbers — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: |3+4i| equals",
+      "options": [
+        "5",
+        "25",
+        "1",
+        "7"
+      ],
+      "answer": 0,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Review: Real part of 7-2i is",
+      "options": [
+        "2",
+        "5",
+        "-2",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Real component."
+    },
+    {
+      "q": "Review: Imaginary part of 7-2i is",
+      "options": [
+        "-2",
+        "2",
+        "7",
+        "-7"
+      ],
+      "answer": 0,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Review: i^4 equals",
+      "options": [
+        "-1",
+        "1",
+        "i",
+        "-i"
+      ],
+      "answer": 1,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Review: i^3 equals",
+      "options": [
+        "-i",
+        "1",
+        "-1",
+        "i"
+      ],
+      "answer": 0,
+      "explain": "i^2*i."
+    }
+  ]
+}

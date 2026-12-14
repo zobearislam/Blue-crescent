@@ -1,0 +1,60 @@
+{
+  "title": "Multiplying complex numbers Quick check — Quiz 1",
+  "questions": [
+    {
+      "q": "(1+i)(1-i) equals",
+      "options": [
+        "2i",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "1 - (-1)=2."
+    },
+    {
+      "q": "Complex number form",
+      "options": [
+        "a/b",
+        "ab",
+        "ix",
+        "a+bi"
+      ],
+      "answer": 3,
+      "explain": "Standard."
+    },
+    {
+      "q": "On complex plane, real axis is",
+      "options": [
+        "diagonal",
+        "none",
+        "horizontal",
+        "vertical"
+      ],
+      "answer": 2,
+      "explain": "Real horizontal."
+    },
+    {
+      "q": "(2i)^2 equals",
+      "options": [
+        "4i",
+        "4",
+        "-4",
+        "-2"
+      ],
+      "answer": 2,
+      "explain": "4*i^2=-4."
+    },
+    {
+      "q": "i^1 equals",
+      "options": [
+        "i",
+        "-1",
+        "1",
+        "-i"
+      ],
+      "answer": 0,
+      "explain": "i."
+    }
+  ]
+}

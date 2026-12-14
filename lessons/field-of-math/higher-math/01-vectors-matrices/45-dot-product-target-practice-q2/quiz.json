@@ -1,0 +1,60 @@
+{
+  "title": "Dot product Target practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Zero vector magnitude is",
+      "options": [
+        "0",
+        "undefined",
+        "-1",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "No length."
+    },
+    {
+      "q": "Quick check: Transpose swaps",
+      "options": [
+        "rows and columns",
+        "signs",
+        "values randomly",
+        "determinant only"
+      ],
+      "answer": 0,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Quick check: Matrix multiplication is usually",
+      "options": [
+        "not commutative",
+        "impossible",
+        "commutative",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Quick check: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "positive x-axis",
+        "origin",
+        "y-axis"
+      ],
+      "answer": 1,
+      "explain": "X component only."
+    },
+    {
+      "q": "Quick check: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "scalar",
+        "a vector",
+        "square"
+      ],
+      "answer": 3,
+      "explain": "Same rows/cols."
+    }
+  ]
+}

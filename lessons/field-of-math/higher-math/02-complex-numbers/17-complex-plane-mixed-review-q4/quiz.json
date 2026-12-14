@@ -1,0 +1,60 @@
+{
+  "title": "Complex plane Mixed review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: i² equals",
+      "options": [
+        "-1",
+        "0",
+        "i",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "Try this: (2+3i)+(1+4i)",
+      "options": [
+        "4+6i",
+        "2+7i",
+        "3+12i",
+        "3+7i"
+      ],
+      "answer": 3,
+      "explain": "Add parts."
+    },
+    {
+      "q": "Try this: (5+2i)-(3+i)",
+      "options": [
+        "8+3i",
+        "2+i",
+        "2+3i",
+        "2-i"
+      ],
+      "answer": 1,
+      "explain": "Subtract."
+    },
+    {
+      "q": "Try this: Conjugate of 3+4i is",
+      "options": [
+        "-3+4i",
+        "3-4i",
+        "-3-4i",
+        "4+3i"
+      ],
+      "answer": 1,
+      "explain": "Flip imaginary sign."
+    },
+    {
+      "q": "Try this: (a+bi)(a-bi) equals",
+      "options": [
+        "a²-b²i",
+        "a²+b²",
+        "2abi",
+        "a²-b²"
+      ],
+      "answer": 1,
+      "explain": "Real result."
+    }
+  ]
+}

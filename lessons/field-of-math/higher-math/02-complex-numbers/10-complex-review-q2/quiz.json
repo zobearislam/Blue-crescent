@@ -1,0 +1,60 @@
+{
+  "title": "Complex review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: |3+4i| equals",
+      "options": [
+        "5",
+        "7",
+        "1",
+        "25"
+      ],
+      "answer": 0,
+      "explain": "sqrt(9+16)."
+    },
+    {
+      "q": "Quick check: Real part of 7-2i is",
+      "options": [
+        "7",
+        "2",
+        "-2",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "Real component."
+    },
+    {
+      "q": "Quick check: Imaginary part of 7-2i is",
+      "options": [
+        "2",
+        "-2",
+        "7",
+        "-7"
+      ],
+      "answer": 1,
+      "explain": "Coefficient of i."
+    },
+    {
+      "q": "Quick check: i^4 equals",
+      "options": [
+        "1",
+        "i",
+        "-i",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Cycle of 4."
+    },
+    {
+      "q": "Quick check: i^3 equals",
+      "options": [
+        "-i",
+        "-1",
+        "1",
+        "i"
+      ],
+      "answer": 0,
+      "explain": "i^2*i."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Dot product Target practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A vector has",
+      "options": [
+        "neither",
+        "only direction",
+        "magnitude and direction",
+        "only magnitude"
+      ],
+      "answer": 2,
+      "explain": "Both."
+    },
+    {
+      "q": "Review: Magnitude of (3,4) is",
+      "options": [
+        "1",
+        "5",
+        "12",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Review: (1,2)+(3,4) equals",
+      "options": [
+        "(4,6)",
+        "(2,2)",
+        "(4,8)",
+        "(3,8)"
+      ],
+      "answer": 0,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Review: 2*(3,1) equals",
+      "options": [
+        "(6,1)",
+        "(6,2)",
+        "(3,2)",
+        "(5,3)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Review: Dot product (1,2)·(3,4) is",
+      "options": [
+        "14",
+        "7",
+        "10",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "3+8=11."
+    }
+  ]
+}
