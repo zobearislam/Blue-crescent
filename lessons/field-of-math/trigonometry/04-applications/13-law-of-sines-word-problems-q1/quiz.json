@@ -1,0 +1,60 @@
+{
+  "title": "Law of Sines Word problems — Quiz 1",
+  "questions": [
+    {
+      "q": "Law of Cosines: c² equals",
+      "options": [
+        "a²+b²+2ab cos(C)",
+        "a²+b²",
+        "2ab sin(C)",
+        "a²+b²−2ab cos(C)"
+      ],
+      "answer": 3,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab sin(C)",
+        "a+b+c",
+        "(1/2)ab cos(C)",
+        "ab sin(C)"
+      ],
+      "answer": 0,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "upward from horizontal",
+        "from vertical",
+        "inside the triangle only"
+      ],
+      "answer": 1,
+      "explain": "Looking up."
+    },
+    {
+      "q": "An angle of depression is measured",
+      "options": [
+        "from vertical only",
+        "downward from horizontal",
+        "at the ground only",
+        "upward from horizontal"
+      ],
+      "answer": 1,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Bearing 090° points",
+      "options": [
+        "North",
+        "West",
+        "East",
+        "South"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Triangles in the wild Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "An angle of depression is measured",
+      "options": [
+        "at the ground only",
+        "upward from horizontal",
+        "downward from horizontal",
+        "from vertical only"
+      ],
+      "answer": 2,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Bearing 090° points",
+      "options": [
+        "South",
+        "East",
+        "North",
+        "West"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Bearing 180° points",
+      "options": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "On the unit circle, x-coordinate is",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "θ"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "On the unit circle, y-coordinate is",
+      "options": [
+        "sin(θ)",
+        "1",
+        "tan(θ)",
+        "cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "y=sin(θ)."
+    }
+  ]
+}

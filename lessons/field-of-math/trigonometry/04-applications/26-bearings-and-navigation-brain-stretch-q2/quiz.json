@@ -1,0 +1,60 @@
+{
+  "title": "Bearings & navigation Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A 30-60-90 triangle has sides in ratio",
+      "options": [
+        "3 : 4 : 5",
+        "1 : 2 : 2",
+        "1 : √3 : 2",
+        "1 : 1 : √2"
+      ],
+      "answer": 2,
+      "explain": "Special triangle."
+    },
+    {
+      "q": "Quick check: To solve SAS triangle, first use",
+      "options": [
+        "Area formula",
+        "Law of Cosines",
+        "Pythagorean theorem only",
+        "Law of Sines"
+      ],
+      "answer": 1,
+      "explain": "SAS needs cosine rule."
+    },
+    {
+      "q": "Quick check: A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "5 m",
+        "10 m",
+        "5√3 m",
+        "10√3 m"
+      ],
+      "answer": 2,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "Quick check: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "48",
+        "12",
+        "10",
+        "14"
+      ],
+      "answer": 2,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Quick check: A triangle with sides 5,12,13 is",
+      "options": [
+        "impossible",
+        "right-angled",
+        "obtuse",
+        "acute"
+      ],
+      "answer": 1,
+      "explain": "5²+12²=13²."
+    }
+  ]
+}

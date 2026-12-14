@@ -1,0 +1,60 @@
+{
+  "title": "Law of Cosines Common mistakes — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: An angle of depression is measured",
+      "options": [
+        "at the ground only",
+        "from vertical only",
+        "downward from horizontal",
+        "upward from horizontal"
+      ],
+      "answer": 2,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Practice: Bearing 090° points",
+      "options": [
+        "East",
+        "South",
+        "North",
+        "West"
+      ],
+      "answer": 0,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: Bearing 180° points",
+      "options": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: On the unit circle, x-coordinate is",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "θ",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Practice: On the unit circle, y-coordinate is",
+      "options": [
+        "sin(θ)",
+        "tan(θ)",
+        "1",
+        "cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "y=sin(θ)."
+    }
+  ]
+}

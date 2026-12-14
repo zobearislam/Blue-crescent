@@ -1,0 +1,60 @@
+{
+  "title": "Bearings & navigation Brain stretch — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: An angle of depression is measured",
+      "options": [
+        "upward from horizontal",
+        "downward from horizontal",
+        "at the ground only",
+        "from vertical only"
+      ],
+      "answer": 1,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Review: Bearing 090° points",
+      "options": [
+        "South",
+        "East",
+        "West",
+        "North"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Review: Bearing 180° points",
+      "options": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Review: On the unit circle, x-coordinate is",
+      "options": [
+        "θ",
+        "sin(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Review: On the unit circle, y-coordinate is",
+      "options": [
+        "1",
+        "sin(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 1,
+      "explain": "y=sin(θ)."
+    }
+  ]
+}

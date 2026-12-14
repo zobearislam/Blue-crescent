@@ -1,0 +1,60 @@
+{
+  "title": "3D trig intro Mixed review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "12",
+        "14",
+        "10",
+        "48"
+      ],
+      "answer": 2,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Try this: A triangle with sides 5,12,13 is",
+      "options": [
+        "right-angled",
+        "impossible",
+        "obtuse",
+        "acute"
+      ],
+      "answer": 0,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Try this: Law of Sines is",
+      "options": [
+        "sin²+cos²=1",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "A=bh/2",
+        "a²=b²+c²"
+      ],
+      "answer": 1,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Try this: Law of Cosines: c² equals",
+      "options": [
+        "2ab sin(C)",
+        "a²+b²+2ab cos(C)",
+        "a²+b²",
+        "a²+b²−2ab cos(C)"
+      ],
+      "answer": 3,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Try this: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab sin(C)",
+        "(1/2)ab cos(C)",
+        "ab sin(C)",
+        "a+b+c"
+      ],
+      "answer": 0,
+      "explain": "Trig area formula."
+    }
+  ]
+}

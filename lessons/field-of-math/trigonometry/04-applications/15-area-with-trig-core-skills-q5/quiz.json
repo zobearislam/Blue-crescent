@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Core skills — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: On the unit circle, x-coordinate is",
+      "options": [
+        "cos(θ)",
+        "θ",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Review: On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "1",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Review: A unit circle has radius",
+      "options": [
+        "0",
+        "π",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Review: Convert 360° to radians",
+      "options": [
+        "π",
+        "4π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Review: sin(30°) is used to find opposite when you know",
+      "options": [
+        "hypotenuse",
+        "perimeter",
+        "area only",
+        "adjacent only"
+      ],
+      "answer": 0,
+      "explain": "sin = opp/hyp."
+    }
+  ]
+}

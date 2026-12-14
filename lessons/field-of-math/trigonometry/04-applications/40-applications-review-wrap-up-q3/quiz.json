@@ -1,0 +1,60 @@
+{
+  "title": "Applications review Wrap-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: To solve SAS triangle, first use",
+      "options": [
+        "Law of Cosines",
+        "Pythagorean theorem only",
+        "Law of Sines",
+        "Area formula"
+      ],
+      "answer": 0,
+      "explain": "SAS needs cosine rule."
+    },
+    {
+      "q": "Practice: A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "10 m",
+        "5 m",
+        "5√3 m",
+        "10√3 m"
+      ],
+      "answer": 2,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "Practice: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "14",
+        "12",
+        "10",
+        "48"
+      ],
+      "answer": 2,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Practice: A triangle with sides 5,12,13 is",
+      "options": [
+        "obtuse",
+        "acute",
+        "impossible",
+        "right-angled"
+      ],
+      "answer": 3,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Practice: Law of Sines is",
+      "options": [
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "a²=b²+c²",
+        "sin²+cos²=1",
+        "A=bh/2"
+      ],
+      "answer": 0,
+      "explain": "Sine rule."
+    }
+  ]
+}

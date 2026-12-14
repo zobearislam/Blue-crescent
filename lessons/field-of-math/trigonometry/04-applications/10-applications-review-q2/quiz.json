@@ -1,0 +1,60 @@
+{
+  "title": "Applications review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "inside the triangle only",
+        "from vertical",
+        "upward from horizontal"
+      ],
+      "answer": 3,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Quick check: An angle of depression is measured",
+      "options": [
+        "from vertical only",
+        "at the ground only",
+        "upward from horizontal",
+        "downward from horizontal"
+      ],
+      "answer": 3,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Quick check: Bearing 090° points",
+      "options": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Quick check: Bearing 180° points",
+      "options": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Quick check: On the unit circle, x-coordinate is",
+      "options": [
+        "tan(θ)",
+        "θ",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    }
+  ]
+}

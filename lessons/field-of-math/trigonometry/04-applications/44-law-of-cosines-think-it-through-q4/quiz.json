@@ -1,0 +1,60 @@
+{
+  "title": "Law of Cosines Think it through — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: On the unit circle, x-coordinate is",
+      "options": [
+        "tan(θ)",
+        "θ",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Try this: On the unit circle, y-coordinate is",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Try this: A unit circle has radius",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Try this: Convert 360° to radians",
+      "options": [
+        "π/2",
+        "2π",
+        "4π",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Try this: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "hypotenuse",
+        "area only",
+        "perimeter"
+      ],
+      "answer": 1,
+      "explain": "sin = opp/hyp."
+    }
+  ]
+}

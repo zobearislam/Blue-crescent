@@ -1,0 +1,60 @@
+{
+  "title": "Law of Sines Word problems — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: On the unit circle, x-coordinate is",
+      "options": [
+        "sin(θ)",
+        "θ",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Practice: On the unit circle, y-coordinate is",
+      "options": [
+        "1",
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Practice: A unit circle has radius",
+      "options": [
+        "π",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Practice: Convert 360° to radians",
+      "options": [
+        "π/2",
+        "π",
+        "4π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Practice: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "hypotenuse",
+        "perimeter",
+        "area only"
+      ],
+      "answer": 1,
+      "explain": "sin = opp/hyp."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Spotlight — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: An angle of depression is measured",
+      "options": [
+        "upward from horizontal",
+        "from vertical only",
+        "downward from horizontal",
+        "at the ground only"
+      ],
+      "answer": 2,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Try this: Bearing 090° points",
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: Bearing 180° points",
+      "options": [
+        "West",
+        "North",
+        "South",
+        "East"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: On the unit circle, x-coordinate is",
+      "options": [
+        "cos(θ)",
+        "θ",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Try this: On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "1",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "y=sin(θ)."
+    }
+  ]
+}

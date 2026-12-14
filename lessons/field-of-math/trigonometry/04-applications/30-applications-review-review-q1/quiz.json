@@ -1,0 +1,60 @@
+{
+  "title": "Applications review Review — Quiz 1",
+  "questions": [
+    {
+      "q": "Law of Sines is",
+      "options": [
+        "A=bh/2",
+        "a²=b²+c²",
+        "sin²+cos²=1",
+        "a/sin(A)=b/sin(B)=c/sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Law of Cosines: c² equals",
+      "options": [
+        "a²+b²+2ab cos(C)",
+        "a²+b²−2ab cos(C)",
+        "a²+b²",
+        "2ab sin(C)"
+      ],
+      "answer": 1,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab sin(C)",
+        "(1/2)ab cos(C)",
+        "a+b+c",
+        "ab sin(C)"
+      ],
+      "answer": 0,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "An angle of elevation is measured",
+      "options": [
+        "inside the triangle only",
+        "from vertical",
+        "downward from horizontal",
+        "upward from horizontal"
+      ],
+      "answer": 3,
+      "explain": "Looking up."
+    },
+    {
+      "q": "An angle of depression is measured",
+      "options": [
+        "downward from horizontal",
+        "upward from horizontal",
+        "at the ground only",
+        "from vertical only"
+      ],
+      "answer": 0,
+      "explain": "Looking down."
+    }
+  ]
+}

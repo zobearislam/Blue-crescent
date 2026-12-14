@@ -1,0 +1,60 @@
+{
+  "title": "3D trig intro Mixed review — Quiz 1",
+  "questions": [
+    {
+      "q": "A unit circle has radius",
+      "options": [
+        "0",
+        "2",
+        "π",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Convert 360° to radians",
+      "options": [
+        "π/2",
+        "π",
+        "4π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "sin(30°) is used to find opposite when you know",
+      "options": [
+        "perimeter",
+        "adjacent only",
+        "hypotenuse",
+        "area only"
+      ],
+      "answer": 2,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "cos(60°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "If shadow length = height, angle of elevation is",
+      "options": [
+        "90°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "answer": 1,
+      "explain": "tan=1 => 45°."
+    }
+  ]
+}

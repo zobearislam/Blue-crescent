@@ -1,0 +1,60 @@
+{
+  "title": "Angles of elevation Practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A triangle with sides 5,12,13 is",
+      "options": [
+        "right-angled",
+        "obtuse",
+        "impossible",
+        "acute"
+      ],
+      "answer": 0,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Review: Law of Sines is",
+      "options": [
+        "sin²+cos²=1",
+        "A=bh/2",
+        "a²=b²+c²",
+        "a/sin(A)=b/sin(B)=c/sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Review: Law of Cosines: c² equals",
+      "options": [
+        "2ab sin(C)",
+        "a²+b²",
+        "a²+b²−2ab cos(C)",
+        "a²+b²+2ab cos(C)"
+      ],
+      "answer": 2,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Review: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab sin(C)",
+        "(1/2)ab cos(C)",
+        "ab sin(C)",
+        "a+b+c"
+      ],
+      "answer": 0,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Review: An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "from vertical",
+        "inside the triangle only",
+        "upward from horizontal"
+      ],
+      "answer": 3,
+      "explain": "Looking up."
+    }
+  ]
+}

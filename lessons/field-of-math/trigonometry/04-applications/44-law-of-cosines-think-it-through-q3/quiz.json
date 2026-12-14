@@ -1,0 +1,60 @@
+{
+  "title": "Law of Cosines Think it through — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: An angle of depression is measured",
+      "options": [
+        "upward from horizontal",
+        "from vertical only",
+        "at the ground only",
+        "downward from horizontal"
+      ],
+      "answer": 3,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Practice: Bearing 090° points",
+      "options": [
+        "West",
+        "East",
+        "South",
+        "North"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: Bearing 180° points",
+      "options": [
+        "West",
+        "North",
+        "East",
+        "South"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: On the unit circle, x-coordinate is",
+      "options": [
+        "sin(θ)",
+        "θ",
+        "tan(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Practice: On the unit circle, y-coordinate is",
+      "options": [
+        "1",
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: An angle of depression is measured",
+      "options": [
+        "downward from horizontal",
+        "at the ground only",
+        "from vertical only",
+        "upward from horizontal"
+      ],
+      "answer": 0,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Try this: Bearing 090° points",
+      "options": [
+        "North",
+        "South",
+        "West",
+        "East"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: Bearing 180° points",
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: On the unit circle, x-coordinate is",
+      "options": [
+        "tan(θ)",
+        "θ",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Try this: On the unit circle, y-coordinate is",
+      "options": [
+        "1",
+        "sin(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 1,
+      "explain": "y=sin(θ)."
+    }
+  ]
+}

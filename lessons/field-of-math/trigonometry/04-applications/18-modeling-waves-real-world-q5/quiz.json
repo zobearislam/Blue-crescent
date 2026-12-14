@@ -1,0 +1,60 @@
+{
+  "title": "Modeling waves Real-world — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: On the unit circle, y-coordinate is",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "1",
+        "cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Review: A unit circle has radius",
+      "options": [
+        "1",
+        "0",
+        "π",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Review: Convert 360° to radians",
+      "options": [
+        "π/2",
+        "2π",
+        "π",
+        "4π"
+      ],
+      "answer": 1,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Review: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "hypotenuse",
+        "perimeter",
+        "area only"
+      ],
+      "answer": 1,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Review: cos(60°) equals",
+      "options": [
+        "0",
+        "√3/2",
+        "1",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "Standard value."
+    }
+  ]
+}

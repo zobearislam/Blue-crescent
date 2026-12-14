@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Speed round — Quiz 1",
+  "questions": [
+    {
+      "q": "Bearing 090° points",
+      "options": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Bearing 180° points",
+      "options": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "On the unit circle, x-coordinate is",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "θ",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "On the unit circle, y-coordinate is",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "tan(θ)",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "A unit circle has radius",
+      "options": [
+        "π",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    }
+  ]
+}

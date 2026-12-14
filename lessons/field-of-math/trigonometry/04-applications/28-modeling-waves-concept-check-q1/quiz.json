@@ -1,0 +1,60 @@
+{
+  "title": "Modeling waves Concept check — Quiz 1",
+  "questions": [
+    {
+      "q": "Bearing 180° points",
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "On the unit circle, x-coordinate is",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "θ",
+        "tan(θ)"
+      ],
+      "answer": 1,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "On the unit circle, y-coordinate is",
+      "options": [
+        "1",
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "A unit circle has radius",
+      "options": [
+        "2",
+        "π",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Convert 360° to radians",
+      "options": [
+        "π",
+        "π/2",
+        "4π",
+        "2π"
+      ],
+      "answer": 3,
+      "explain": "Full circle = 2π."
+    }
+  ]
+}

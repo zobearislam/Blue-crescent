@@ -1,0 +1,60 @@
+{
+  "title": "Angles of elevation Warm-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "upward from horizontal",
+        "from vertical",
+        "inside the triangle only"
+      ],
+      "answer": 1,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Practice: An angle of depression is measured",
+      "options": [
+        "from vertical only",
+        "at the ground only",
+        "downward from horizontal",
+        "upward from horizontal"
+      ],
+      "answer": 2,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Practice: Bearing 090° points",
+      "options": [
+        "West",
+        "North",
+        "East",
+        "South"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: Bearing 180° points",
+      "options": [
+        "South",
+        "East",
+        "West",
+        "North"
+      ],
+      "answer": 0,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: On the unit circle, x-coordinate is",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "tan(θ)",
+        "θ"
+      ],
+      "answer": 1,
+      "explain": "x=cos(θ)."
+    }
+  ]
+}

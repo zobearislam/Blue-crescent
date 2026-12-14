@@ -1,0 +1,60 @@
+{
+  "title": "Modeling waves Milestone — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "48",
+        "12",
+        "14",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Review: A triangle with sides 5,12,13 is",
+      "options": [
+        "obtuse",
+        "impossible",
+        "right-angled",
+        "acute"
+      ],
+      "answer": 2,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Review: Law of Sines is",
+      "options": [
+        "a²=b²+c²",
+        "A=bh/2",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "sin²+cos²=1"
+      ],
+      "answer": 2,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Review: Law of Cosines: c² equals",
+      "options": [
+        "a²+b²−2ab cos(C)",
+        "2ab sin(C)",
+        "a²+b²",
+        "a²+b²+2ab cos(C)"
+      ],
+      "answer": 0,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Review: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab sin(C)",
+        "ab sin(C)",
+        "a+b+c",
+        "(1/2)ab cos(C)"
+      ],
+      "answer": 0,
+      "explain": "Trig area formula."
+    }
+  ]
+}

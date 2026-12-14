@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Spotlight — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "10",
+        "48",
+        "14",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Quick check: A triangle with sides 5,12,13 is",
+      "options": [
+        "right-angled",
+        "acute",
+        "obtuse",
+        "impossible"
+      ],
+      "answer": 0,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Quick check: Law of Sines is",
+      "options": [
+        "a²=b²+c²",
+        "A=bh/2",
+        "sin²+cos²=1",
+        "a/sin(A)=b/sin(B)=c/sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Quick check: Law of Cosines: c² equals",
+      "options": [
+        "a²+b²+2ab cos(C)",
+        "2ab sin(C)",
+        "a²+b²−2ab cos(C)",
+        "a²+b²"
+      ],
+      "answer": 2,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Quick check: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab cos(C)",
+        "(1/2)ab sin(C)",
+        "a+b+c",
+        "ab sin(C)"
+      ],
+      "answer": 1,
+      "explain": "Trig area formula."
+    }
+  ]
+}

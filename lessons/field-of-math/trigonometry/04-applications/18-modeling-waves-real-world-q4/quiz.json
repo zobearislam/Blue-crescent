@@ -1,0 +1,60 @@
+{
+  "title": "Modeling waves Real-world — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Bearing 090° points",
+      "options": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: Bearing 180° points",
+      "options": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "answer": 1,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Try this: On the unit circle, x-coordinate is",
+      "options": [
+        "cos(θ)",
+        "θ",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Try this: On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Try this: A unit circle has radius",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Radius 1."
+    }
+  ]
+}

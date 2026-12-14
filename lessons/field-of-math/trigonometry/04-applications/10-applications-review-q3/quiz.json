@@ -1,0 +1,60 @@
+{
+  "title": "Applications review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Bearing 180° points",
+      "options": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Practice: On the unit circle, x-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "θ",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Practice: On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "tan(θ)",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Practice: A unit circle has radius",
+      "options": [
+        "π",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Practice: Convert 360° to radians",
+      "options": [
+        "2π",
+        "4π",
+        "π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "Full circle = 2π."
+    }
+  ]
+}

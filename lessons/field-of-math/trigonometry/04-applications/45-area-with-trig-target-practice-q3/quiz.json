@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Target practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: sin(30°) is used to find opposite when you know",
+      "options": [
+        "adjacent only",
+        "hypotenuse",
+        "area only",
+        "perimeter"
+      ],
+      "answer": 1,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Practice: cos(60°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: If shadow length = height, angle of elevation is",
+      "options": [
+        "60°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "answer": 2,
+      "explain": "tan=1 => 45°."
+    },
+    {
+      "q": "Practice: A 45-45-90 triangle has legs in ratio",
+      "options": [
+        "3 : 4 : 5",
+        "1 : √3 : 2",
+        "1 : 1 : √2",
+        "1 : 2 : 3"
+      ],
+      "answer": 2,
+      "explain": "Isosceles right triangle."
+    },
+    {
+      "q": "Practice: A 30-60-90 triangle has sides in ratio",
+      "options": [
+        "1 : 2 : 2",
+        "1 : √3 : 2",
+        "1 : 1 : √2",
+        "3 : 4 : 5"
+      ],
+      "answer": 1,
+      "explain": "Special triangle."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Bearings & navigation Build fluency — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: An angle of depression is measured",
+      "options": [
+        "from vertical only",
+        "downward from horizontal",
+        "upward from horizontal",
+        "at the ground only"
+      ],
+      "answer": 1,
+      "explain": "Looking down."
+    },
+    {
+      "q": "Review: Bearing 090° points",
+      "options": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "answer": 2,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Review: Bearing 180° points",
+      "options": [
+        "East",
+        "North",
+        "West",
+        "South"
+      ],
+      "answer": 3,
+      "explain": "Clockwise from North."
+    },
+    {
+      "q": "Review: On the unit circle, x-coordinate is",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "θ"
+      ],
+      "answer": 1,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Review: On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    }
+  ]
+}

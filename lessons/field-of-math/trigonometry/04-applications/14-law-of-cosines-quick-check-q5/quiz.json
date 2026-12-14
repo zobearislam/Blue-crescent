@@ -1,0 +1,60 @@
+{
+  "title": "Law of Cosines Quick check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Law of Sines is",
+      "options": [
+        "sin²+cos²=1",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "A=bh/2",
+        "a²=b²+c²"
+      ],
+      "answer": 1,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Review: Law of Cosines: c² equals",
+      "options": [
+        "2ab sin(C)",
+        "a²+b²−2ab cos(C)",
+        "a²+b²",
+        "a²+b²+2ab cos(C)"
+      ],
+      "answer": 1,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Review: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "(1/2)ab sin(C)",
+        "(1/2)ab cos(C)",
+        "ab sin(C)",
+        "a+b+c"
+      ],
+      "answer": 0,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Review: An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "inside the triangle only",
+        "from vertical",
+        "upward from horizontal"
+      ],
+      "answer": 3,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Review: An angle of depression is measured",
+      "options": [
+        "downward from horizontal",
+        "at the ground only",
+        "upward from horizontal",
+        "from vertical only"
+      ],
+      "answer": 0,
+      "explain": "Looking down."
+    }
+  ]
+}

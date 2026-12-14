@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Speed round — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "10 m",
+        "10√3 m",
+        "5 m",
+        "5√3 m"
+      ],
+      "answer": 3,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "Review: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "12",
+        "10",
+        "14",
+        "48"
+      ],
+      "answer": 1,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Review: A triangle with sides 5,12,13 is",
+      "options": [
+        "right-angled",
+        "obtuse",
+        "acute",
+        "impossible"
+      ],
+      "answer": 0,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Review: Law of Sines is",
+      "options": [
+        "sin²+cos²=1",
+        "A=bh/2",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "a²=b²+c²"
+      ],
+      "answer": 2,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Review: Law of Cosines: c² equals",
+      "options": [
+        "2ab sin(C)",
+        "a²+b²+2ab cos(C)",
+        "a²+b²",
+        "a²+b²−2ab cos(C)"
+      ],
+      "answer": 3,
+      "explain": "Cosine rule."
+    }
+  ]
+}

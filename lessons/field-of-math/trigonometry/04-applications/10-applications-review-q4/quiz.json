@@ -1,0 +1,60 @@
+{
+  "title": "Applications review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A unit circle has radius",
+      "options": [
+        "π",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Try this: Convert 360° to radians",
+      "options": [
+        "π",
+        "4π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Try this: sin(30°) is used to find opposite when you know",
+      "options": [
+        "area only",
+        "adjacent only",
+        "perimeter",
+        "hypotenuse"
+      ],
+      "answer": 3,
+      "explain": "sin = opp/hyp."
+    },
+    {
+      "q": "Try this: cos(60°) equals",
+      "options": [
+        "1/2",
+        "√3/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: If shadow length = height, angle of elevation is",
+      "options": [
+        "45°",
+        "60°",
+        "30°",
+        "90°"
+      ],
+      "answer": 0,
+      "explain": "tan=1 => 45°."
+    }
+  ]
+}

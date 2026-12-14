@@ -1,0 +1,60 @@
+{
+  "title": "Triangles in the wild Skills lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: To solve SAS triangle, first use",
+      "options": [
+        "Law of Sines",
+        "Law of Cosines",
+        "Area formula",
+        "Pythagorean theorem only"
+      ],
+      "answer": 1,
+      "explain": "SAS needs cosine rule."
+    },
+    {
+      "q": "Review: A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "10√3 m",
+        "5 m",
+        "10 m",
+        "5√3 m"
+      ],
+      "answer": 3,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "Review: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "12",
+        "10",
+        "48",
+        "14"
+      ],
+      "answer": 1,
+      "explain": "√(36+64)=10."
+    },
+    {
+      "q": "Review: A triangle with sides 5,12,13 is",
+      "options": [
+        "obtuse",
+        "acute",
+        "impossible",
+        "right-angled"
+      ],
+      "answer": 3,
+      "explain": "5²+12²=13²."
+    },
+    {
+      "q": "Review: Law of Sines is",
+      "options": [
+        "A=bh/2",
+        "a²=b²+c²",
+        "sin²+cos²=1",
+        "a/sin(A)=b/sin(B)=c/sin(C)"
+      ],
+      "answer": 3,
+      "explain": "Sine rule."
+    }
+  ]
+}

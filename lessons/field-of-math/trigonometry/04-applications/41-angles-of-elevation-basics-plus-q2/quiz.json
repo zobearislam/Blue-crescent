@@ -1,0 +1,60 @@
+{
+  "title": "Angles of elevation Basics plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Law of Sines is",
+      "options": [
+        "A=bh/2",
+        "a/sin(A)=b/sin(B)=c/sin(C)",
+        "a²=b²+c²",
+        "sin²+cos²=1"
+      ],
+      "answer": 1,
+      "explain": "Sine rule."
+    },
+    {
+      "q": "Quick check: Law of Cosines: c² equals",
+      "options": [
+        "a²+b²+2ab cos(C)",
+        "a²+b²",
+        "a²+b²−2ab cos(C)",
+        "2ab sin(C)"
+      ],
+      "answer": 2,
+      "explain": "Cosine rule."
+    },
+    {
+      "q": "Quick check: Area of triangle with sides a,b and included angle C is",
+      "options": [
+        "ab sin(C)",
+        "(1/2)ab sin(C)",
+        "(1/2)ab cos(C)",
+        "a+b+c"
+      ],
+      "answer": 1,
+      "explain": "Trig area formula."
+    },
+    {
+      "q": "Quick check: An angle of elevation is measured",
+      "options": [
+        "downward from horizontal",
+        "inside the triangle only",
+        "upward from horizontal",
+        "from vertical"
+      ],
+      "answer": 2,
+      "explain": "Looking up."
+    },
+    {
+      "q": "Quick check: An angle of depression is measured",
+      "options": [
+        "at the ground only",
+        "downward from horizontal",
+        "from vertical only",
+        "upward from horizontal"
+      ],
+      "answer": 1,
+      "explain": "Looking down."
+    }
+  ]
+}

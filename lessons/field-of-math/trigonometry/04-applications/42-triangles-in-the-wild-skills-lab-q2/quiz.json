@@ -1,0 +1,60 @@
+{
+  "title": "Triangles in the wild Skills lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: On the unit circle, x-coordinate is",
+      "options": [
+        "cos(θ)",
+        "θ",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "x=cos(θ)."
+    },
+    {
+      "q": "Quick check: On the unit circle, y-coordinate is",
+      "options": [
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "y=sin(θ)."
+    },
+    {
+      "q": "Quick check: A unit circle has radius",
+      "options": [
+        "2",
+        "1",
+        "π",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Radius 1."
+    },
+    {
+      "q": "Quick check: Convert 360° to radians",
+      "options": [
+        "2π",
+        "4π",
+        "π/2",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "Full circle = 2π."
+    },
+    {
+      "q": "Quick check: sin(30°) is used to find opposite when you know",
+      "options": [
+        "area only",
+        "hypotenuse",
+        "adjacent only",
+        "perimeter"
+      ],
+      "answer": 1,
+      "explain": "sin = opp/hyp."
+    }
+  ]
+}

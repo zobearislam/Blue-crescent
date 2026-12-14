@@ -1,0 +1,60 @@
+{
+  "title": "Area with trig Target practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A 45-45-90 triangle has legs in ratio",
+      "options": [
+        "1 : √3 : 2",
+        "1 : 2 : 3",
+        "1 : 1 : √2",
+        "3 : 4 : 5"
+      ],
+      "answer": 2,
+      "explain": "Isosceles right triangle."
+    },
+    {
+      "q": "Try this: A 30-60-90 triangle has sides in ratio",
+      "options": [
+        "3 : 4 : 5",
+        "1 : 1 : √2",
+        "1 : 2 : 2",
+        "1 : √3 : 2"
+      ],
+      "answer": 3,
+      "explain": "Special triangle."
+    },
+    {
+      "q": "Try this: To solve SAS triangle, first use",
+      "options": [
+        "Area formula",
+        "Law of Sines",
+        "Pythagorean theorem only",
+        "Law of Cosines"
+      ],
+      "answer": 3,
+      "explain": "SAS needs cosine rule."
+    },
+    {
+      "q": "Try this: A 10 m ladder at 60° to the ground reaches height",
+      "options": [
+        "5√3 m",
+        "10√3 m",
+        "10 m",
+        "5 m"
+      ],
+      "answer": 0,
+      "explain": "10*sin(60°)=5√3."
+    },
+    {
+      "q": "Try this: A right triangle has legs 6 and 8. Hypotenuse is",
+      "options": [
+        "48",
+        "12",
+        "14",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "√(36+64)=10."
+    }
+  ]
+}
