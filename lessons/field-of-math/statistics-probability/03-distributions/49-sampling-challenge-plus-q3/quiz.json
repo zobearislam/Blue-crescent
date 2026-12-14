@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Challenge plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Z-score measures",
+      "options": [
+        "raw score only",
+        "range",
+        "standard deviations from mean",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Practice: z=0 means value is",
+      "options": [
+        "at the mean",
+        "missing",
+        "below",
+        "above"
+      ],
+      "answer": 0,
+      "explain": "At center."
+    },
+    {
+      "q": "Practice: 68% within",
+      "options": [
+        "2 SD",
+        "0 SD",
+        "1 SD",
+        "3 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 95% within",
+      "options": [
+        "3 SD",
+        "4 SD",
+        "1 SD",
+        "2 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 99.7% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "2 SD",
+        "4 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    }
+  ]
+}

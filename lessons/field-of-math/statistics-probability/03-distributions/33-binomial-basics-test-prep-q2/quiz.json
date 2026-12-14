@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics Test prep — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Binomial has",
+      "options": [
+        "fixed number of trials",
+        "no trials",
+        "one outcome only",
+        "infinite trials"
+      ],
+      "answer": 0,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Quick check: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "numbers",
+        "letters only",
+        "graphs"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Quick check: Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "max",
+        "expected value",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Quick check: Central limit: sample means become",
+      "options": [
+        "skewed more",
+        "binary",
+        "approximately normal",
+        "uniform only"
+      ],
+      "answer": 2,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Quick check: Variance is",
+      "options": [
+        "mean",
+        "average squared deviation",
+        "median",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    }
+  ]
+}

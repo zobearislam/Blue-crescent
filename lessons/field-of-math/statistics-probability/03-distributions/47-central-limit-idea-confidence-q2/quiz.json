@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Confidence — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: 95% within",
+      "options": [
+        "2 SD",
+        "4 SD",
+        "3 SD",
+        "1 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Quick check: 99.7% within",
+      "options": [
+        "2 SD",
+        "4 SD",
+        "1 SD",
+        "3 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Quick check: Binomial has",
+      "options": [
+        "fixed number of trials",
+        "one outcome only",
+        "no trials",
+        "infinite trials"
+      ],
+      "answer": 0,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Quick check: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "letters only",
+        "graphs",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Quick check: Law of large numbers: averages approach",
+      "options": [
+        "expected value",
+        "zero",
+        "max",
+        "min"
+      ],
+      "answer": 0,
+      "explain": "Converge."
+    }
+  ]
+}

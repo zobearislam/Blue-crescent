@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A distribution can be",
+      "options": [
+        "skewed",
+        "only uniform",
+        "never graphed",
+        "only normal"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Quick check: Z-score formula uses",
+      "options": [
+        "(x-mean)/SD",
+        "x/2",
+        "mean*SD",
+        "x+mean"
+      ],
+      "answer": 0,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Quick check: Normal distribution shape",
+      "options": [
+        "square",
+        "bell curve",
+        "U-shape only",
+        "line"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    },
+    {
+      "q": "Quick check: In normal distribution mean=median=",
+      "options": [
+        "range",
+        "mode",
+        "0 always",
+        "1 always"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Quick check: Z-score measures",
+      "options": [
+        "raw score only",
+        "range",
+        "standard deviations from mean",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Standardized distance."
+    }
+  ]
+}

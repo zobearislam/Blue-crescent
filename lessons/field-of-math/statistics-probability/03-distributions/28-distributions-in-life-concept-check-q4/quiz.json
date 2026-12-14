@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Concept check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A distribution can be",
+      "options": [
+        "never graphed",
+        "only normal",
+        "only uniform",
+        "skewed"
+      ],
+      "answer": 3,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Try this: Z-score formula uses",
+      "options": [
+        "mean*SD",
+        "x+mean",
+        "(x-mean)/SD",
+        "x/2"
+      ],
+      "answer": 2,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Try this: Normal distribution shape",
+      "options": [
+        "square",
+        "bell curve",
+        "U-shape only",
+        "line"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    },
+    {
+      "q": "Try this: In normal distribution mean=median=",
+      "options": [
+        "1 always",
+        "range",
+        "mode",
+        "0 always"
+      ],
+      "answer": 2,
+      "explain": "Center."
+    },
+    {
+      "q": "Try this: Z-score measures",
+      "options": [
+        "standard deviations from mean",
+        "range",
+        "median",
+        "raw score only"
+      ],
+      "answer": 0,
+      "explain": "Standardized distance."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Common mistakes — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "binary",
+        "uniform only",
+        "skewed more"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Try this: Variance is",
+      "options": [
+        "average squared deviation",
+        "mode",
+        "median",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Try this: Total probability in distribution",
+      "options": [
+        "1",
+        "100",
+        "n",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "3",
+        "2",
+        "3.5",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    },
+    {
+      "q": "Try this: Higher SD means",
+      "options": [
+        "no data",
+        "less spread",
+        "same spread",
+        "more spread"
+      ],
+      "answer": 3,
+      "explain": "Wider."
+    }
+  ]
+}

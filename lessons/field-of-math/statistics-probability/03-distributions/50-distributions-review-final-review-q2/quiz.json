@@ -1,0 +1,60 @@
+{
+  "title": "Distributions review Final review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: 99.7% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "2 SD",
+        "4 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Quick check: Binomial has",
+      "options": [
+        "fixed number of trials",
+        "one outcome only",
+        "no trials",
+        "infinite trials"
+      ],
+      "answer": 0,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Quick check: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "numbers",
+        "letters only",
+        "graphs"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Quick check: Law of large numbers: averages approach",
+      "options": [
+        "zero",
+        "expected value",
+        "min",
+        "max"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    },
+    {
+      "q": "Quick check: Central limit: sample means become",
+      "options": [
+        "binary",
+        "skewed more",
+        "uniform only",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    }
+  ]
+}

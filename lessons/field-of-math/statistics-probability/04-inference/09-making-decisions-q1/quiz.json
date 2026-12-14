@@ -1,0 +1,60 @@
+{
+  "title": "Making decisions — Quiz 1",
+  "questions": [
+    {
+      "q": "A survey collects",
+      "options": [
+        "only lab measurements",
+        "proofs",
+        "self-reported data",
+        "no data"
+      ],
+      "answer": 2,
+      "explain": "Responses."
+    },
+    {
+      "q": "Blind study reduces",
+      "options": [
+        "sample size",
+        "math",
+        "truth",
+        "placebo/observer bias"
+      ],
+      "answer": 3,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Double-blind means",
+      "options": [
+        "two samples",
+        "participants and researchers unaware",
+        "two means",
+        "two tests"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "A confounding variable",
+      "options": [
+        "is the answer",
+        "is irrelevant",
+        "is controlled always",
+        "affects both variables"
+      ],
+      "answer": 3,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Confidence interval estimates a",
+      "options": [
+        "graph",
+        "population parameter",
+        "name",
+        "single sample point only"
+      ],
+      "answer": 1,
+      "explain": "Range estimate."
+    }
+  ]
+}

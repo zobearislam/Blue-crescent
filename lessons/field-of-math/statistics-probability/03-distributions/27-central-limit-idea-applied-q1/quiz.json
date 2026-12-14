@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Applied — Quiz 1",
+  "questions": [
+    {
+      "q": "Z-score measures",
+      "options": [
+        "range",
+        "raw score only",
+        "standard deviations from mean",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "z=0 means value is",
+      "options": [
+        "missing",
+        "below",
+        "at the mean",
+        "above"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    },
+    {
+      "q": "68% within",
+      "options": [
+        "1 SD",
+        "0 SD",
+        "3 SD",
+        "2 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "95% within",
+      "options": [
+        "4 SD",
+        "1 SD",
+        "2 SD",
+        "3 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "99.7% within",
+      "options": [
+        "4 SD",
+        "2 SD",
+        "3 SD",
+        "1 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    }
+  ]
+}

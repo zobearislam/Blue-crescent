@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Focus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "numbers",
+        "letters only",
+        "graphs"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Quick check: Law of large numbers: averages approach",
+      "options": [
+        "expected value",
+        "min",
+        "max",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "Converge."
+    },
+    {
+      "q": "Quick check: Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "binary",
+        "skewed more",
+        "uniform only"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Quick check: Variance is",
+      "options": [
+        "mode",
+        "mean",
+        "median",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Quick check: Total probability in distribution",
+      "options": [
+        "0",
+        "100",
+        "1",
+        "n"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    }
+  ]
+}

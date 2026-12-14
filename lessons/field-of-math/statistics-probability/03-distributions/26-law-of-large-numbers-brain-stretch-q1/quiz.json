@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Brain stretch — Quiz 1",
+  "questions": [
+    {
+      "q": "Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "any number only",
+        "none",
+        "success/failure"
+      ],
+      "answer": 3,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "1",
+        "greater than 1",
+        "0",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Probability cannot be",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Min 0."
+    },
+    {
+      "q": "A distribution can be",
+      "options": [
+        "skewed",
+        "only uniform",
+        "only normal",
+        "never graphed"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Z-score formula uses",
+      "options": [
+        "(x-mean)/SD",
+        "x+mean",
+        "mean*SD",
+        "x/2"
+      ],
+      "answer": 0,
+      "explain": "Standardize."
+    }
+  ]
+}

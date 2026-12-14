@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Correlation 0 means no",
+      "options": [
+        "variables",
+        "linear relationship",
+        "data",
+        "any relationship at all"
+      ],
+      "answer": 1,
+      "explain": "Could be nonlinear."
+    },
+    {
+      "q": "Quick check: p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "prove H0",
+        "fail to reject",
+        "no test"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Quick check: Type I error is",
+      "options": [
+        "typo",
+        "bias",
+        "rejecting a true H0",
+        "keeping false H0"
+      ],
+      "answer": 2,
+      "explain": "False positive."
+    },
+    {
+      "q": "Quick check: Type II error is",
+      "options": [
+        "a typo",
+        "failing to reject a false H0",
+        "rejecting true H0",
+        "a bias fix"
+      ],
+      "answer": 1,
+      "explain": "False negative."
+    },
+    {
+      "q": "Quick check: A survey collects",
+      "options": [
+        "only lab measurements",
+        "proofs",
+        "self-reported data",
+        "no data"
+      ],
+      "answer": 2,
+      "explain": "Responses."
+    }
+  ]
+}

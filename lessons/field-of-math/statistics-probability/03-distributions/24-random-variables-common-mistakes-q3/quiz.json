@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Common mistakes — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Binomial has",
+      "options": [
+        "infinite trials",
+        "no trials",
+        "fixed number of trials",
+        "one outcome only"
+      ],
+      "answer": 2,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Practice: Random variable maps outcomes to",
+      "options": [
+        "numbers",
+        "graphs",
+        "colors",
+        "letters only"
+      ],
+      "answer": 0,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Practice: Law of large numbers: averages approach",
+      "options": [
+        "expected value",
+        "max",
+        "min",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "Converge."
+    },
+    {
+      "q": "Practice: Central limit: sample means become",
+      "options": [
+        "skewed more",
+        "approximately normal",
+        "uniform only",
+        "binary"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Practice: Variance is",
+      "options": [
+        "median",
+        "average squared deviation",
+        "mode",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    }
+  ]
+}

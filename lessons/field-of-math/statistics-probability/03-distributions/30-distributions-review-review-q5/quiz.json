@@ -1,0 +1,60 @@
+{
+  "title": "Distributions review Review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "success/failure",
+        "any number only",
+        "none"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "0.5",
+        "1",
+        "0",
+        "greater than 1"
+      ],
+      "answer": 3,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "negative",
+        "0",
+        "1",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Review: A distribution can be",
+      "options": [
+        "only normal",
+        "only uniform",
+        "never graphed",
+        "skewed"
+      ],
+      "answer": 3,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Review: Z-score formula uses",
+      "options": [
+        "mean*SD",
+        "(x-mean)/SD",
+        "x/2",
+        "x+mean"
+      ],
+      "answer": 1,
+      "explain": "Standardize."
+    }
+  ]
+}

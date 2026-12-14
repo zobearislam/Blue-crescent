@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Mini lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "any number only",
+        "continuous",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "0",
+        "greater than 1",
+        "0.5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "1",
+        "0.5",
+        "negative",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Try this: A distribution can be",
+      "options": [
+        "never graphed",
+        "only normal",
+        "only uniform",
+        "skewed"
+      ],
+      "answer": 3,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Try this: Z-score formula uses",
+      "options": [
+        "x/2",
+        "x+mean",
+        "mean*SD",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    }
+  ]
+}

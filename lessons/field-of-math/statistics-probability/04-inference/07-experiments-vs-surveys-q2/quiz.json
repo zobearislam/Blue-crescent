@@ -1,0 +1,60 @@
+{
+  "title": "Experiments vs surveys — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "too random",
+        "not representative",
+        "perfect"
+      ],
+      "answer": 2,
+      "explain": "Skewed sample."
+    },
+    {
+      "q": "Quick check: Experiment uses control to help show",
+      "options": [
+        "correlation only",
+        "causation",
+        "nothing",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "Controlled."
+    },
+    {
+      "q": "Quick check: Margin of error shows",
+      "options": [
+        "range only",
+        "math error",
+        "estimate uncertainty",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Wiggle room."
+    },
+    {
+      "q": "Quick check: Larger sample gives usually",
+      "options": [
+        "smaller margin of error",
+        "more bias",
+        "larger margin",
+        "no effect"
+      ],
+      "answer": 0,
+      "explain": "More precision."
+    },
+    {
+      "q": "Quick check: Statistical significance isn't always",
+      "options": [
+        "reported",
+        "practical importance",
+        "computed",
+        "a number"
+      ],
+      "answer": 1,
+      "explain": "Effect size matters."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Binomial basics Step by step — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: 99.7% within",
+      "options": [
+        "3 SD",
+        "2 SD",
+        "1 SD",
+        "4 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Review: Binomial has",
+      "options": [
+        "infinite trials",
+        "fixed number of trials",
+        "no trials",
+        "one outcome only"
+      ],
+      "answer": 1,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Review: Random variable maps outcomes to",
+      "options": [
+        "numbers",
+        "letters only",
+        "graphs",
+        "colors"
+      ],
+      "answer": 0,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Review: Law of large numbers: averages approach",
+      "options": [
+        "expected value",
+        "zero",
+        "max",
+        "min"
+      ],
+      "answer": 0,
+      "explain": "Converge."
+    },
+    {
+      "q": "Review: Central limit: sample means become",
+      "options": [
+        "skewed more",
+        "approximately normal",
+        "uniform only",
+        "binary"
+      ],
+      "answer": 1,
+      "explain": "As n grows."
+    }
+  ]
+}

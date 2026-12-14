@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Build fluency — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Binomial has",
+      "options": [
+        "fixed number of trials",
+        "infinite trials",
+        "no trials",
+        "one outcome only"
+      ],
+      "answer": 0,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Review: Random variable maps outcomes to",
+      "options": [
+        "numbers",
+        "graphs",
+        "colors",
+        "letters only"
+      ],
+      "answer": 0,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Review: Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "min",
+        "expected value",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Review: Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "binary",
+        "skewed more",
+        "uniform only"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Review: Variance is",
+      "options": [
+        "median",
+        "average squared deviation",
+        "mean",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    }
+  ]
+}

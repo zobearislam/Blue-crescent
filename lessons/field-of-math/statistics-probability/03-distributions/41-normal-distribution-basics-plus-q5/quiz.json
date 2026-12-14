@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Basics plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Total probability in distribution",
+      "options": [
+        "1",
+        "100",
+        "n",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "3.5."
+    },
+    {
+      "q": "Review: Higher SD means",
+      "options": [
+        "same spread",
+        "less spread",
+        "no data",
+        "more spread"
+      ],
+      "answer": 3,
+      "explain": "Wider."
+    },
+    {
+      "q": "Review: Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "success/failure",
+        "none",
+        "any number only"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Review: Probability cannot be",
+      "options": [
+        "1",
+        "0",
+        "greater than 1",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Max 1."
+    }
+  ]
+}

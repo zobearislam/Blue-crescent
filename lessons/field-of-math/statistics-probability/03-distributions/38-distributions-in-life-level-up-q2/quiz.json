@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Level up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Z-score measures",
+      "options": [
+        "median",
+        "standard deviations from mean",
+        "raw score only",
+        "range"
+      ],
+      "answer": 1,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Quick check: z=0 means value is",
+      "options": [
+        "missing",
+        "below",
+        "at the mean",
+        "above"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    },
+    {
+      "q": "Quick check: 68% within",
+      "options": [
+        "3 SD",
+        "1 SD",
+        "2 SD",
+        "0 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Quick check: 95% within",
+      "options": [
+        "1 SD",
+        "2 SD",
+        "4 SD",
+        "3 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Quick check: 99.7% within",
+      "options": [
+        "1 SD",
+        "4 SD",
+        "2 SD",
+        "3 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    }
+  ]
+}

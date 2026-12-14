@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Null hypothesis is",
+      "options": [
+        "always false",
+        "default claim to test",
+        "a graph",
+        "the answer"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Review: Small p-value suggests",
+      "options": [
+        "H0 true",
+        "bias proof",
+        "no data",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Review: Correlation measures",
+      "options": [
+        "causation",
+        "count",
+        "mean",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Review: Regression line is used to",
+      "options": [
+        "hide data",
+        "predict/model",
+        "count bins",
+        "prove causation alone"
+      ],
+      "answer": 1,
+      "explain": "Model relationship."
+    },
+    {
+      "q": "Review: Sampling bias means sample is",
+      "options": [
+        "too large",
+        "not representative",
+        "perfect",
+        "too random"
+      ],
+      "answer": 1,
+      "explain": "Skewed sample."
+    }
+  ]
+}

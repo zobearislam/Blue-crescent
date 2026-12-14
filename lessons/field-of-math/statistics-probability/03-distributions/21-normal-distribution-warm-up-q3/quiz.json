@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Warm-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: 99.7% within",
+      "options": [
+        "3 SD",
+        "2 SD",
+        "1 SD",
+        "4 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: Binomial has",
+      "options": [
+        "fixed number of trials",
+        "no trials",
+        "infinite trials",
+        "one outcome only"
+      ],
+      "answer": 0,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Practice: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "numbers",
+        "letters only",
+        "graphs"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Practice: Law of large numbers: averages approach",
+      "options": [
+        "zero",
+        "expected value",
+        "min",
+        "max"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    },
+    {
+      "q": "Practice: Central limit: sample means become",
+      "options": [
+        "binary",
+        "skewed more",
+        "approximately normal",
+        "uniform only"
+      ],
+      "answer": 2,
+      "explain": "As n grows."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Daily drill — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Higher SD means",
+      "options": [
+        "less spread",
+        "no data",
+        "more spread",
+        "same spread"
+      ],
+      "answer": 2,
+      "explain": "Wider."
+    },
+    {
+      "q": "Quick check: Binomial outcome each trial is",
+      "options": [
+        "any number only",
+        "none",
+        "success/failure",
+        "continuous"
+      ],
+      "answer": 2,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "greater than 1",
+        "1",
+        "0.5",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "0.5",
+        "negative",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Quick check: A distribution can be",
+      "options": [
+        "skewed",
+        "only uniform",
+        "only normal",
+        "never graphed"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    }
+  ]
+}

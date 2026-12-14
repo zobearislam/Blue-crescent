@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Applied — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "numbers",
+        "graphs",
+        "letters only"
+      ],
+      "answer": 1,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Practice: Law of large numbers: averages approach",
+      "options": [
+        "expected value",
+        "max",
+        "zero",
+        "min"
+      ],
+      "answer": 0,
+      "explain": "Converge."
+    },
+    {
+      "q": "Practice: Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "binary",
+        "uniform only",
+        "skewed more"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Practice: Variance is",
+      "options": [
+        "average squared deviation",
+        "mean",
+        "median",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Practice: Total probability in distribution",
+      "options": [
+        "1",
+        "0",
+        "100",
+        "n"
+      ],
+      "answer": 0,
+      "explain": "Sums to 1."
+    }
+  ]
+}

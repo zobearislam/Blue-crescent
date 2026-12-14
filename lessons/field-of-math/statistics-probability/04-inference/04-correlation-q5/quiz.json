@@ -1,0 +1,60 @@
+{
+  "title": "Correlation — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: p=0.03 with alpha 0.05 means",
+      "options": [
+        "reject H0",
+        "no test",
+        "prove H0",
+        "fail to reject"
+      ],
+      "answer": 0,
+      "explain": "p < alpha."
+    },
+    {
+      "q": "Review: Type I error is",
+      "options": [
+        "keeping false H0",
+        "rejecting a true H0",
+        "typo",
+        "bias"
+      ],
+      "answer": 1,
+      "explain": "False positive."
+    },
+    {
+      "q": "Review: Type II error is",
+      "options": [
+        "a bias fix",
+        "a typo",
+        "failing to reject a false H0",
+        "rejecting true H0"
+      ],
+      "answer": 2,
+      "explain": "False negative."
+    },
+    {
+      "q": "Review: A survey collects",
+      "options": [
+        "proofs",
+        "only lab measurements",
+        "self-reported data",
+        "no data"
+      ],
+      "answer": 2,
+      "explain": "Responses."
+    },
+    {
+      "q": "Review: Blind study reduces",
+      "options": [
+        "truth",
+        "placebo/observer bias",
+        "math",
+        "sample size"
+      ],
+      "answer": 1,
+      "explain": "Participants unaware."
+    }
+  ]
+}

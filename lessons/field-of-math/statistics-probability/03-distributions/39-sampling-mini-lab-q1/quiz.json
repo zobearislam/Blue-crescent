@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Mini lab — Quiz 1",
+  "questions": [
+    {
+      "q": "99.7% within",
+      "options": [
+        "4 SD",
+        "2 SD",
+        "1 SD",
+        "3 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Binomial has",
+      "options": [
+        "infinite trials",
+        "one outcome only",
+        "no trials",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "graphs",
+        "numbers",
+        "letters only"
+      ],
+      "answer": 2,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "expected value",
+        "min",
+        "max",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "Converge."
+    },
+    {
+      "q": "Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "binary",
+        "uniform only",
+        "skewed more"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    }
+  ]
+}

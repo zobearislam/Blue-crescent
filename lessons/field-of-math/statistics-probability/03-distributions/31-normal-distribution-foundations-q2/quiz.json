@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Foundations — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A fair die expected value",
+      "options": [
+        "2",
+        "3",
+        "3.5",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    },
+    {
+      "q": "Quick check: Higher SD means",
+      "options": [
+        "same spread",
+        "no data",
+        "more spread",
+        "less spread"
+      ],
+      "answer": 2,
+      "explain": "Wider."
+    },
+    {
+      "q": "Quick check: Binomial outcome each trial is",
+      "options": [
+        "any number only",
+        "success/failure",
+        "none",
+        "continuous"
+      ],
+      "answer": 1,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "1",
+        "0.5",
+        "greater than 1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "0",
+        "negative",
+        "0.5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Min 0."
+    }
+  ]
+}

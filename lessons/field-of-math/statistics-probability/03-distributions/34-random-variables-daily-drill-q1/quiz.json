@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Daily drill — Quiz 1",
+  "questions": [
+    {
+      "q": "Variance is",
+      "options": [
+        "mean",
+        "average squared deviation",
+        "mode",
+        "median"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Total probability in distribution",
+      "options": [
+        "n",
+        "0",
+        "1",
+        "100"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "A fair die expected value",
+      "options": [
+        "2",
+        "4",
+        "3.5",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    },
+    {
+      "q": "Higher SD means",
+      "options": [
+        "more spread",
+        "same spread",
+        "less spread",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Binomial outcome each trial is",
+      "options": [
+        "any number only",
+        "none",
+        "success/failure",
+        "continuous"
+      ],
+      "answer": 2,
+      "explain": "Two outcomes."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores Skill builder — Quiz 1",
+  "questions": [
+    {
+      "q": "Binomial has",
+      "options": [
+        "fixed number of trials",
+        "one outcome only",
+        "infinite trials",
+        "no trials"
+      ],
+      "answer": 0,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "letters only",
+        "numbers",
+        "graphs"
+      ],
+      "answer": 2,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "min",
+        "max",
+        "expected value",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "uniform only",
+        "binary",
+        "skewed more"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Variance is",
+      "options": [
+        "median",
+        "average squared deviation",
+        "mean",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    }
+  ]
+}

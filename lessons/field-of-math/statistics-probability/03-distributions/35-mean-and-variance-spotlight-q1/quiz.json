@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "A distribution can be",
+      "options": [
+        "only normal",
+        "skewed",
+        "never graphed",
+        "only uniform"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Z-score formula uses",
+      "options": [
+        "x/2",
+        "x+mean",
+        "(x-mean)/SD",
+        "mean*SD"
+      ],
+      "answer": 2,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Normal distribution shape",
+      "options": [
+        "square",
+        "U-shape only",
+        "line",
+        "bell curve"
+      ],
+      "answer": 3,
+      "explain": "Bell."
+    },
+    {
+      "q": "In normal distribution mean=median=",
+      "options": [
+        "1 always",
+        "mode",
+        "0 always",
+        "range"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Z-score measures",
+      "options": [
+        "raw score only",
+        "median",
+        "range",
+        "standard deviations from mean"
+      ],
+      "answer": 3,
+      "explain": "Standardized distance."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores Skills lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "0.5",
+        "0",
+        "1",
+        "greater than 1"
+      ],
+      "answer": 3,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "0",
+        "negative",
+        "0.5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Try this: A distribution can be",
+      "options": [
+        "only uniform",
+        "skewed",
+        "only normal",
+        "never graphed"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Try this: Z-score formula uses",
+      "options": [
+        "(x-mean)/SD",
+        "mean*SD",
+        "x/2",
+        "x+mean"
+      ],
+      "answer": 0,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Try this: Normal distribution shape",
+      "options": [
+        "bell curve",
+        "line",
+        "U-shape only",
+        "square"
+      ],
+      "answer": 0,
+      "explain": "Bell."
+    }
+  ]
+}

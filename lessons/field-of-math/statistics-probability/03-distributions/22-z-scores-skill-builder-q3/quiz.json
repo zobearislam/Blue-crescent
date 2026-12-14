@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores Skill builder — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A fair die expected value",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "3.5."
+    },
+    {
+      "q": "Practice: Higher SD means",
+      "options": [
+        "same spread",
+        "less spread",
+        "no data",
+        "more spread"
+      ],
+      "answer": 3,
+      "explain": "Wider."
+    },
+    {
+      "q": "Practice: Binomial outcome each trial is",
+      "options": [
+        "any number only",
+        "none",
+        "continuous",
+        "success/failure"
+      ],
+      "answer": 3,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "1",
+        "0.5",
+        "0",
+        "greater than 1"
+      ],
+      "answer": 3,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Min 0."
+    }
+  ]
+}

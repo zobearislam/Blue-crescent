@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "Binomial has",
+      "options": [
+        "one outcome only",
+        "infinite trials",
+        "no trials",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "numbers",
+        "letters only",
+        "colors",
+        "graphs"
+      ],
+      "answer": 0,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "min",
+        "expected value",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Converge."
+    },
+    {
+      "q": "Central limit: sample means become",
+      "options": [
+        "skewed more",
+        "binary",
+        "uniform only",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Variance is",
+      "options": [
+        "mode",
+        "median",
+        "average squared deviation",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "Spread measure."
+    }
+  ]
+}

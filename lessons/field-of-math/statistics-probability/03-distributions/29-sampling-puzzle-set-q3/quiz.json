@@ -1,0 +1,60 @@
+{
+  "title": "Sampling Puzzle set — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Z-score measures",
+      "options": [
+        "raw score only",
+        "range",
+        "standard deviations from mean",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Practice: z=0 means value is",
+      "options": [
+        "below",
+        "above",
+        "at the mean",
+        "missing"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    },
+    {
+      "q": "Practice: 68% within",
+      "options": [
+        "0 SD",
+        "3 SD",
+        "2 SD",
+        "1 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 95% within",
+      "options": [
+        "4 SD",
+        "2 SD",
+        "3 SD",
+        "1 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 99.7% within",
+      "options": [
+        "3 SD",
+        "4 SD",
+        "1 SD",
+        "2 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    }
+  ]
+}

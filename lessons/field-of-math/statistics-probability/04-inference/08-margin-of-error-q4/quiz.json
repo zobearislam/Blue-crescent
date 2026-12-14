@@ -1,0 +1,60 @@
+{
+  "title": "Margin of error — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Double-blind means",
+      "options": [
+        "two means",
+        "two tests",
+        "two samples",
+        "participants and researchers unaware"
+      ],
+      "answer": 3,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Try this: A confounding variable",
+      "options": [
+        "is the answer",
+        "is controlled always",
+        "affects both variables",
+        "is irrelevant"
+      ],
+      "answer": 2,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Try this: Confidence interval estimates a",
+      "options": [
+        "graph",
+        "name",
+        "population parameter",
+        "single sample point only"
+      ],
+      "answer": 2,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Try this: Null hypothesis is",
+      "options": [
+        "the answer",
+        "default claim to test",
+        "always false",
+        "a graph"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Try this: Small p-value suggests",
+      "options": [
+        "no data",
+        "bias proof",
+        "H0 true",
+        "evidence against H0"
+      ],
+      "answer": 3,
+      "explain": "Unusual under H0."
+    }
+  ]
+}

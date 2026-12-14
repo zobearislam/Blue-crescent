@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Foundations — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Z-score measures",
+      "options": [
+        "raw score only",
+        "standard deviations from mean",
+        "range",
+        "median"
+      ],
+      "answer": 1,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Review: z=0 means value is",
+      "options": [
+        "missing",
+        "below",
+        "above",
+        "at the mean"
+      ],
+      "answer": 3,
+      "explain": "At center."
+    },
+    {
+      "q": "Review: 68% within",
+      "options": [
+        "0 SD",
+        "1 SD",
+        "2 SD",
+        "3 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Review: 95% within",
+      "options": [
+        "4 SD",
+        "1 SD",
+        "2 SD",
+        "3 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Review: 99.7% within",
+      "options": [
+        "1 SD",
+        "2 SD",
+        "4 SD",
+        "3 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    }
+  ]
+}

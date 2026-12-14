@@ -1,0 +1,60 @@
+{
+  "title": "Regression line — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Blind study reduces",
+      "options": [
+        "truth",
+        "sample size",
+        "placebo/observer bias",
+        "math"
+      ],
+      "answer": 2,
+      "explain": "Participants unaware."
+    },
+    {
+      "q": "Try this: Double-blind means",
+      "options": [
+        "two tests",
+        "participants and researchers unaware",
+        "two means",
+        "two samples"
+      ],
+      "answer": 1,
+      "explain": "Both blinded."
+    },
+    {
+      "q": "Try this: A confounding variable",
+      "options": [
+        "affects both variables",
+        "is controlled always",
+        "is the answer",
+        "is irrelevant"
+      ],
+      "answer": 0,
+      "explain": "Confuses cause."
+    },
+    {
+      "q": "Try this: Confidence interval estimates a",
+      "options": [
+        "population parameter",
+        "single sample point only",
+        "name",
+        "graph"
+      ],
+      "answer": 0,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Try this: Null hypothesis is",
+      "options": [
+        "always false",
+        "the answer",
+        "a graph",
+        "default claim to test"
+      ],
+      "answer": 3,
+      "explain": "H0."
+    }
+  ]
+}

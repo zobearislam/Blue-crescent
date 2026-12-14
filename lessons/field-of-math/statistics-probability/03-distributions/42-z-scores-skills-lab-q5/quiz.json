@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores Skills lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "(x-mean)/SD",
+        "x/2",
+        "mean*SD"
+      ],
+      "answer": 1,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Review: Normal distribution shape",
+      "options": [
+        "line",
+        "square",
+        "bell curve",
+        "U-shape only"
+      ],
+      "answer": 2,
+      "explain": "Bell."
+    },
+    {
+      "q": "Review: In normal distribution mean=median=",
+      "options": [
+        "0 always",
+        "mode",
+        "1 always",
+        "range"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Review: Z-score measures",
+      "options": [
+        "range",
+        "standard deviations from mean",
+        "median",
+        "raw score only"
+      ],
+      "answer": 1,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Review: z=0 means value is",
+      "options": [
+        "below",
+        "above",
+        "at the mean",
+        "missing"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    }
+  ]
+}

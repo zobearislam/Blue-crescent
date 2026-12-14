@@ -1,0 +1,60 @@
+{
+  "title": "Distributions review Review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Total probability in distribution",
+      "options": [
+        "n",
+        "1",
+        "0",
+        "100"
+      ],
+      "answer": 1,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "2",
+        "3",
+        "3.5",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    },
+    {
+      "q": "Try this: Higher SD means",
+      "options": [
+        "no data",
+        "more spread",
+        "same spread",
+        "less spread"
+      ],
+      "answer": 1,
+      "explain": "Wider."
+    },
+    {
+      "q": "Try this: Binomial outcome each trial is",
+      "options": [
+        "any number only",
+        "none",
+        "continuous",
+        "success/failure"
+      ],
+      "answer": 3,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "1",
+        "0",
+        "0.5",
+        "greater than 1"
+      ],
+      "answer": 3,
+      "explain": "Max 1."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Focus — Quiz 1",
+  "questions": [
+    {
+      "q": "95% within",
+      "options": [
+        "3 SD",
+        "4 SD",
+        "2 SD",
+        "1 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "99.7% within",
+      "options": [
+        "2 SD",
+        "1 SD",
+        "4 SD",
+        "3 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Binomial has",
+      "options": [
+        "no trials",
+        "one outcome only",
+        "infinite trials",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Random variable maps outcomes to",
+      "options": [
+        "graphs",
+        "letters only",
+        "colors",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Law of large numbers: averages approach",
+      "options": [
+        "max",
+        "expected value",
+        "min",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    }
+  ]
+}

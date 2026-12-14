@@ -1,0 +1,60 @@
+{
+  "title": "Distributions review Review — Quiz 1",
+  "questions": [
+    {
+      "q": "z=0 means value is",
+      "options": [
+        "above",
+        "below",
+        "missing",
+        "at the mean"
+      ],
+      "answer": 3,
+      "explain": "At center."
+    },
+    {
+      "q": "68% within",
+      "options": [
+        "0 SD",
+        "2 SD",
+        "1 SD",
+        "3 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "95% within",
+      "options": [
+        "2 SD",
+        "4 SD",
+        "1 SD",
+        "3 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "99.7% within",
+      "options": [
+        "2 SD",
+        "3 SD",
+        "1 SD",
+        "4 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Binomial has",
+      "options": [
+        "no trials",
+        "infinite trials",
+        "fixed number of trials",
+        "one outcome only"
+      ],
+      "answer": 2,
+      "explain": "Fixed n."
+    }
+  ]
+}

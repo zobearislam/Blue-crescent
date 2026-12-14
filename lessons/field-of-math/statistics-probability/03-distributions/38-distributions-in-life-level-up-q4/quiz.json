@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Level up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "letters only",
+        "graphs",
+        "numbers"
+      ],
+      "answer": 3,
+      "explain": "Numeric."
+    },
+    {
+      "q": "Try this: Law of large numbers: averages approach",
+      "options": [
+        "zero",
+        "expected value",
+        "max",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    },
+    {
+      "q": "Try this: Central limit: sample means become",
+      "options": [
+        "binary",
+        "skewed more",
+        "approximately normal",
+        "uniform only"
+      ],
+      "answer": 2,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Try this: Variance is",
+      "options": [
+        "mean",
+        "mode",
+        "median",
+        "average squared deviation"
+      ],
+      "answer": 3,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Try this: Total probability in distribution",
+      "options": [
+        "100",
+        "n",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Sums to 1."
+    }
+  ]
+}

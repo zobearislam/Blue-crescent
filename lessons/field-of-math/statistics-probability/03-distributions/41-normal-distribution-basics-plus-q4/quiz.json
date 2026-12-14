@@ -1,0 +1,60 @@
+{
+  "title": "Normal distribution Basics plus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Law of large numbers: averages approach",
+      "options": [
+        "zero",
+        "expected value",
+        "max",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "Converge."
+    },
+    {
+      "q": "Try this: Central limit: sample means become",
+      "options": [
+        "binary",
+        "skewed more",
+        "uniform only",
+        "approximately normal"
+      ],
+      "answer": 3,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Try this: Variance is",
+      "options": [
+        "mean",
+        "median",
+        "average squared deviation",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Try this: Total probability in distribution",
+      "options": [
+        "0",
+        "1",
+        "100",
+        "n"
+      ],
+      "answer": 1,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "3.5",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "3.5."
+    }
+  ]
+}

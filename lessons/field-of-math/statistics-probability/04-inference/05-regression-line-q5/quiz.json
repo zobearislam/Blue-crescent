@@ -1,0 +1,60 @@
+{
+  "title": "Regression line — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Confidence interval estimates a",
+      "options": [
+        "name",
+        "population parameter",
+        "graph",
+        "single sample point only"
+      ],
+      "answer": 1,
+      "explain": "Range estimate."
+    },
+    {
+      "q": "Review: Null hypothesis is",
+      "options": [
+        "always false",
+        "default claim to test",
+        "a graph",
+        "the answer"
+      ],
+      "answer": 1,
+      "explain": "H0."
+    },
+    {
+      "q": "Review: Small p-value suggests",
+      "options": [
+        "H0 true",
+        "evidence against H0",
+        "bias proof",
+        "no data"
+      ],
+      "answer": 1,
+      "explain": "Unusual under H0."
+    },
+    {
+      "q": "Review: Correlation measures",
+      "options": [
+        "causation",
+        "mean",
+        "count",
+        "linear relationship"
+      ],
+      "answer": 3,
+      "explain": "Not causation."
+    },
+    {
+      "q": "Review: Regression line is used to",
+      "options": [
+        "prove causation alone",
+        "hide data",
+        "predict/model",
+        "count bins"
+      ],
+      "answer": 2,
+      "explain": "Model relationship."
+    }
+  ]
+}

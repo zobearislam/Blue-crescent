@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Confidence — Quiz 1",
+  "questions": [
+    {
+      "q": "Z-score measures",
+      "options": [
+        "median",
+        "range",
+        "raw score only",
+        "standard deviations from mean"
+      ],
+      "answer": 3,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "z=0 means value is",
+      "options": [
+        "above",
+        "missing",
+        "below",
+        "at the mean"
+      ],
+      "answer": 3,
+      "explain": "At center."
+    },
+    {
+      "q": "68% within",
+      "options": [
+        "2 SD",
+        "3 SD",
+        "1 SD",
+        "0 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "95% within",
+      "options": [
+        "1 SD",
+        "4 SD",
+        "3 SD",
+        "2 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "99.7% within",
+      "options": [
+        "1 SD",
+        "2 SD",
+        "3 SD",
+        "4 SD"
+      ],
+      "answer": 2,
+      "explain": "Empirical rule."
+    }
+  ]
+}

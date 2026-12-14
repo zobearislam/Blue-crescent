@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Build fluency — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: In normal distribution mean=median=",
+      "options": [
+        "0 always",
+        "range",
+        "mode",
+        "1 always"
+      ],
+      "answer": 2,
+      "explain": "Center."
+    },
+    {
+      "q": "Practice: Z-score measures",
+      "options": [
+        "median",
+        "range",
+        "raw score only",
+        "standard deviations from mean"
+      ],
+      "answer": 3,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Practice: z=0 means value is",
+      "options": [
+        "missing",
+        "below",
+        "at the mean",
+        "above"
+      ],
+      "answer": 2,
+      "explain": "At center."
+    },
+    {
+      "q": "Practice: 68% within",
+      "options": [
+        "1 SD",
+        "3 SD",
+        "0 SD",
+        "2 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 95% within",
+      "options": [
+        "2 SD",
+        "4 SD",
+        "1 SD",
+        "3 SD"
+      ],
+      "answer": 0,
+      "explain": "Empirical rule."
+    }
+  ]
+}

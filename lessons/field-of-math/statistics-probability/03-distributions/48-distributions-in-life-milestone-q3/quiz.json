@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Milestone — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Binomial outcome each trial is",
+      "options": [
+        "success/failure",
+        "continuous",
+        "any number only",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "0",
+        "greater than 1",
+        "1",
+        "0.5"
+      ],
+      "answer": 1,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Practice: Probability cannot be",
+      "options": [
+        "1",
+        "0.5",
+        "negative",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Practice: A distribution can be",
+      "options": [
+        "skewed",
+        "never graphed",
+        "only uniform",
+        "only normal"
+      ],
+      "answer": 0,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Practice: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "x/2",
+        "mean*SD",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    }
+  ]
+}

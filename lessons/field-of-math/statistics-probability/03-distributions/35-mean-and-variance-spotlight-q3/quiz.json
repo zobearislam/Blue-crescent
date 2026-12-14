@@ -1,0 +1,60 @@
+{
+  "title": "Mean & variance Spotlight — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: 68% within",
+      "options": [
+        "0 SD",
+        "3 SD",
+        "2 SD",
+        "1 SD"
+      ],
+      "answer": 3,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 95% within",
+      "options": [
+        "1 SD",
+        "2 SD",
+        "3 SD",
+        "4 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: 99.7% within",
+      "options": [
+        "4 SD",
+        "3 SD",
+        "1 SD",
+        "2 SD"
+      ],
+      "answer": 1,
+      "explain": "Empirical rule."
+    },
+    {
+      "q": "Practice: Binomial has",
+      "options": [
+        "no trials",
+        "infinite trials",
+        "one outcome only",
+        "fixed number of trials"
+      ],
+      "answer": 3,
+      "explain": "Fixed n."
+    },
+    {
+      "q": "Practice: Random variable maps outcomes to",
+      "options": [
+        "colors",
+        "graphs",
+        "numbers",
+        "letters only"
+      ],
+      "answer": 2,
+      "explain": "Numeric."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Random variables Think it through — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Central limit: sample means become",
+      "options": [
+        "approximately normal",
+        "binary",
+        "skewed more",
+        "uniform only"
+      ],
+      "answer": 0,
+      "explain": "As n grows."
+    },
+    {
+      "q": "Try this: Variance is",
+      "options": [
+        "mode",
+        "average squared deviation",
+        "mean",
+        "median"
+      ],
+      "answer": 1,
+      "explain": "Spread measure."
+    },
+    {
+      "q": "Try this: Total probability in distribution",
+      "options": [
+        "n",
+        "0",
+        "100",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Sums to 1."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "2",
+        "4",
+        "3.5",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "3.5."
+    },
+    {
+      "q": "Try this: Higher SD means",
+      "options": [
+        "less spread",
+        "same spread",
+        "no data",
+        "more spread"
+      ],
+      "answer": 3,
+      "explain": "Wider."
+    }
+  ]
+}

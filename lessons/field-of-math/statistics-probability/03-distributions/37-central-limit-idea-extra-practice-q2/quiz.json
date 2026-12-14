@@ -1,0 +1,60 @@
+{
+  "title": "Central limit idea Extra practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Binomial outcome each trial is",
+      "options": [
+        "any number only",
+        "none",
+        "continuous",
+        "success/failure"
+      ],
+      "answer": 3,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "greater than 1",
+        "0.5",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Quick check: Probability cannot be",
+      "options": [
+        "0",
+        "0.5",
+        "negative",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Quick check: A distribution can be",
+      "options": [
+        "only normal",
+        "skewed",
+        "never graphed",
+        "only uniform"
+      ],
+      "answer": 1,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Quick check: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "(x-mean)/SD",
+        "x/2",
+        "mean*SD"
+      ],
+      "answer": 1,
+      "explain": "Standardize."
+    }
+  ]
+}

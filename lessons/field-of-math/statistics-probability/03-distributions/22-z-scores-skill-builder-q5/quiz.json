@@ -1,0 +1,60 @@
+{
+  "title": "Z-scores Skill builder — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Z-score formula uses",
+      "options": [
+        "x/2",
+        "mean*SD",
+        "x+mean",
+        "(x-mean)/SD"
+      ],
+      "answer": 3,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Review: Normal distribution shape",
+      "options": [
+        "square",
+        "bell curve",
+        "U-shape only",
+        "line"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    },
+    {
+      "q": "Review: In normal distribution mean=median=",
+      "options": [
+        "range",
+        "mode",
+        "0 always",
+        "1 always"
+      ],
+      "answer": 1,
+      "explain": "Center."
+    },
+    {
+      "q": "Review: Z-score measures",
+      "options": [
+        "median",
+        "standard deviations from mean",
+        "range",
+        "raw score only"
+      ],
+      "answer": 1,
+      "explain": "Standardized distance."
+    },
+    {
+      "q": "Review: z=0 means value is",
+      "options": [
+        "missing",
+        "above",
+        "below",
+        "at the mean"
+      ],
+      "answer": 3,
+      "explain": "At center."
+    }
+  ]
+}

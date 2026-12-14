@@ -1,0 +1,60 @@
+{
+  "title": "Law of large numbers Focus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Higher SD means",
+      "options": [
+        "more spread",
+        "less spread",
+        "same spread",
+        "no data"
+      ],
+      "answer": 0,
+      "explain": "Wider."
+    },
+    {
+      "q": "Try this: Binomial outcome each trial is",
+      "options": [
+        "continuous",
+        "any number only",
+        "none",
+        "success/failure"
+      ],
+      "answer": 3,
+      "explain": "Two outcomes."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "1",
+        "0",
+        "greater than 1",
+        "0.5"
+      ],
+      "answer": 2,
+      "explain": "Max 1."
+    },
+    {
+      "q": "Try this: Probability cannot be",
+      "options": [
+        "1",
+        "0.5",
+        "negative",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Min 0."
+    },
+    {
+      "q": "Try this: A distribution can be",
+      "options": [
+        "only uniform",
+        "only normal",
+        "skewed",
+        "never graphed"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    }
+  ]
+}

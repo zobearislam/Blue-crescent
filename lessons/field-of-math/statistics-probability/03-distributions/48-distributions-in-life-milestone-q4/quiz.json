@@ -1,0 +1,60 @@
+{
+  "title": "Distributions in life Milestone — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A distribution can be",
+      "options": [
+        "only normal",
+        "only uniform",
+        "skewed",
+        "never graphed"
+      ],
+      "answer": 2,
+      "explain": "Many shapes."
+    },
+    {
+      "q": "Try this: Z-score formula uses",
+      "options": [
+        "x+mean",
+        "(x-mean)/SD",
+        "x/2",
+        "mean*SD"
+      ],
+      "answer": 1,
+      "explain": "Standardize."
+    },
+    {
+      "q": "Try this: Normal distribution shape",
+      "options": [
+        "square",
+        "bell curve",
+        "line",
+        "U-shape only"
+      ],
+      "answer": 1,
+      "explain": "Bell."
+    },
+    {
+      "q": "Try this: In normal distribution mean=median=",
+      "options": [
+        "mode",
+        "0 always",
+        "range",
+        "1 always"
+      ],
+      "answer": 0,
+      "explain": "Center."
+    },
+    {
+      "q": "Try this: Z-score measures",
+      "options": [
+        "raw score only",
+        "range",
+        "median",
+        "standard deviations from mean"
+      ],
+      "answer": 3,
+      "explain": "Standardized distance."
+    }
+  ]
+}
