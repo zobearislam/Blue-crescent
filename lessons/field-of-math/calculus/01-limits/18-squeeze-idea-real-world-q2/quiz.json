@@ -1,0 +1,60 @@
+{
+  "title": "Squeeze idea Real-world — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Limit of constant 7 as x→3 is",
+      "options": [
+        "3",
+        "21",
+        "0",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Quick check: lim(x→∞) 1/x equals",
+      "options": [
+        "∞",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Quick check: lim(x→1)(x²+x) equals",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Quick check: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "4",
+        "2",
+        "0",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Quick check: A limit exists if left and right limits are",
+      "options": [
+        "infinite",
+        "different",
+        "equal",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Must match."
+    }
+  ]
+}

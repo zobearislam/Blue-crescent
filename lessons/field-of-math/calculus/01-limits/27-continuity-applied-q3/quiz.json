@@ -1,0 +1,60 @@
+{
+  "title": "Continuity Applied — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→0) x² equals",
+      "options": [
+        "∞",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "0."
+    },
+    {
+      "q": "Practice: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "∞",
+        "0",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Practice: A hole means the function value may be",
+      "options": [
+        "zero",
+        "undefined but limit may exist",
+        "infinite",
+        "always equal to limit"
+      ],
+      "answer": 1,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Practice: Vertical asymptote suggests limit is",
+      "options": [
+        "constant",
+        "infinite/non-existent",
+        "one",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Practice: lim(x→5)(2x) equals",
+      "options": [
+        "2",
+        "7",
+        "10",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "10."
+    }
+  ]
+}

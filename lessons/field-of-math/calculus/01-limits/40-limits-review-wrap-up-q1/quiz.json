@@ -1,0 +1,60 @@
+{
+  "title": "Limits review Wrap-up — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "∞",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Squeeze theorem uses",
+      "options": [
+        "derivatives",
+        "two bounding functions",
+        "matrices",
+        "integrals"
+      ],
+      "answer": 1,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "does not exist",
+        "a",
+        "their sum",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "lim(x→4) √x equals",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "16"
+      ],
+      "answer": 0,
+      "explain": "√4=2."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Continuity Applied — Quiz 1",
+  "questions": [
+    {
+      "q": "Limit of constant 7 as x→3 is",
+      "options": [
+        "3",
+        "21",
+        "0",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "lim(x→∞) 1/x equals",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "lim(x→1)(x²+x) equals",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "4",
+        "undefined",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "A limit exists if left and right limits are",
+      "options": [
+        "different",
+        "infinite",
+        "equal",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Must match."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Continuity at a requires limit equals",
+      "options": [
+        "0",
+        "f(a)",
+        "f'(a)",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: lim(x→0) x² equals",
+      "options": [
+        "0",
+        "1",
+        "∞",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "0."
+    },
+    {
+      "q": "Review: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "∞"
+      ],
+      "answer": 1,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Review: A hole means the function value may be",
+      "options": [
+        "infinite",
+        "zero",
+        "always equal to limit",
+        "undefined but limit may exist"
+      ],
+      "answer": 3,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Review: Vertical asymptote suggests limit is",
+      "options": [
+        "constant",
+        "one",
+        "infinite/non-existent",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Blows up."
+    }
+  ]
+}

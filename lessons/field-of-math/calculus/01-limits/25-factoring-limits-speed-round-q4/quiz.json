@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Speed round — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→4) √x equals",
+      "options": [
+        "4",
+        "16",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Try this: A continuous function has no",
+      "options": [
+        "derivatives ever",
+        "graphs",
+        "values",
+        "breaks/jumps/holes in its domain context"
+      ],
+      "answer": 3,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Try this: lim(x→0) 5 equals",
+      "options": [
+        "∞",
+        "5",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: lim(x→2)(x+3) equals",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Try this: lim(x→0)(sin x/x) equals",
+      "options": [
+        "1",
+        "∞",
+        "-1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Fundamental trig limit."
+    }
+  ]
+}

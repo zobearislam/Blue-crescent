@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Speed round — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Squeeze theorem uses",
+      "options": [
+        "matrices",
+        "derivatives",
+        "integrals",
+        "two bounding functions"
+      ],
+      "answer": 3,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Practice: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "does not exist",
+        "their sum",
+        "a",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Practice: lim(x→−1)(x+1) equals",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Practice: lim(x→4) √x equals",
+      "options": [
+        "2",
+        "16",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Practice: A continuous function has no",
+      "options": [
+        "graphs",
+        "derivatives ever",
+        "breaks/jumps/holes in its domain context",
+        "values"
+      ],
+      "answer": 2,
+      "explain": "Continuous means unbroken."
+    }
+  ]
+}

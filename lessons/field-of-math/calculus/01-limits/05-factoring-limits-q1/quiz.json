@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→0) x² equals",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "0."
+    },
+    {
+      "q": "lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "A hole means the function value may be",
+      "options": [
+        "zero",
+        "always equal to limit",
+        "infinite",
+        "undefined but limit may exist"
+      ],
+      "answer": 3,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Vertical asymptote suggests limit is",
+      "options": [
+        "one",
+        "zero",
+        "infinite/non-existent",
+        "constant"
+      ],
+      "answer": 2,
+      "explain": "Blows up."
+    },
+    {
+      "q": "lim(x→5)(2x) equals",
+      "options": [
+        "5",
+        "7",
+        "10",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "10."
+    }
+  ]
+}

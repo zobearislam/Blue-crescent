@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A continuous function has no",
+      "options": [
+        "breaks/jumps/holes in its domain context",
+        "graphs",
+        "values",
+        "derivatives ever"
+      ],
+      "answer": 0,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Quick check: lim(x→0) 5 equals",
+      "options": [
+        "∞",
+        "0",
+        "1",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Quick check: lim(x→2)(x+3) equals",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Quick check: lim(x→0)(sin x/x) equals",
+      "options": [
+        "0",
+        "∞",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Quick check: Limit of constant 7 as x→3 is",
+      "options": [
+        "21",
+        "0",
+        "7",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Constant limit."
+    }
+  ]
+}

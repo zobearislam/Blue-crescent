@@ -1,0 +1,60 @@
+{
+  "title": "Limits by substitution Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Squeeze theorem uses",
+      "options": [
+        "matrices",
+        "derivatives",
+        "integrals",
+        "two bounding functions"
+      ],
+      "answer": 3,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Quick check: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "does not exist",
+        "a",
+        "their sum",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Quick check: lim(x→−1)(x+1) equals",
+      "options": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Quick check: lim(x→4) √x equals",
+      "options": [
+        "16",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Quick check: A continuous function has no",
+      "options": [
+        "derivatives ever",
+        "breaks/jumps/holes in its domain context",
+        "graphs",
+        "values"
+      ],
+      "answer": 1,
+      "explain": "Continuous means unbroken."
+    }
+  ]
+}

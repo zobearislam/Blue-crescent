@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits Step by step — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→∞) 1/x equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Try this: lim(x→1)(x²+x) equals",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Try this: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "0",
+        "undefined",
+        "2",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Try this: A limit exists if left and right limits are",
+      "options": [
+        "different",
+        "equal",
+        "infinite",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Must match."
+    },
+    {
+      "q": "Try this: Continuity at a requires limit equals",
+      "options": [
+        "1",
+        "f(a)",
+        "f'(a)",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Definition."
+    }
+  ]
+}

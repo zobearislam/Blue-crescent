@@ -1,0 +1,60 @@
+{
+  "title": "Limit notation Skill builder — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→0) 5 equals",
+      "options": [
+        "5",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: lim(x→2)(x+3) equals",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Review: lim(x→0)(sin x/x) equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Review: Limit of constant 7 as x→3 is",
+      "options": [
+        "0",
+        "7",
+        "21",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Review: lim(x→∞) 1/x equals",
+      "options": [
+        "-1",
+        "∞",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Goes to 0."
+    }
+  ]
+}

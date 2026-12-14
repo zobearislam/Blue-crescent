@@ -1,0 +1,60 @@
+{
+  "title": "Limits by substitution Daily drill — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→2)(x+3) equals",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Try this: lim(x→0)(sin x/x) equals",
+      "options": [
+        "∞",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Try this: Limit of constant 7 as x→3 is",
+      "options": [
+        "3",
+        "0",
+        "21",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Try this: lim(x→∞) 1/x equals",
+      "options": [
+        "-1",
+        "1",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Try this: lim(x→1)(x²+x) equals",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "1+1=2."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity — Quiz 1",
+  "questions": [
+    {
+      "q": "If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "does not exist",
+        "zero",
+        "their sum",
+        "a"
+      ],
+      "answer": 0,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "lim(x→−1)(x+1) equals",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "lim(x→4) √x equals",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "16"
+      ],
+      "answer": 1,
+      "explain": "√4=2."
+    },
+    {
+      "q": "A continuous function has no",
+      "options": [
+        "derivatives ever",
+        "values",
+        "breaks/jumps/holes in its domain context",
+        "graphs"
+      ],
+      "answer": 2,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "lim(x→0) 5 equals",
+      "options": [
+        "5",
+        "∞",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "One-sided limits Test prep — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Try this: Squeeze theorem uses",
+      "options": [
+        "derivatives",
+        "matrices",
+        "integrals",
+        "two bounding functions"
+      ],
+      "answer": 3,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Try this: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "their sum",
+        "does not exist",
+        "a",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Try this: lim(x→−1)(x+1) equals",
+      "options": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Try this: lim(x→4) √x equals",
+      "options": [
+        "1",
+        "4",
+        "16",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    }
+  ]
+}

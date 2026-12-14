@@ -1,0 +1,60 @@
+{
+  "title": "Limits by substitution Quick check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→4) √x equals",
+      "options": [
+        "16",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Practice: A continuous function has no",
+      "options": [
+        "values",
+        "derivatives ever",
+        "breaks/jumps/holes in its domain context",
+        "graphs"
+      ],
+      "answer": 2,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Practice: lim(x→0) 5 equals",
+      "options": [
+        "∞",
+        "5",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: lim(x→2)(x+3) equals",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Practice: lim(x→0)(sin x/x) equals",
+      "options": [
+        "∞",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Fundamental trig limit."
+    }
+  ]
+}

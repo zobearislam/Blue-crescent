@@ -1,0 +1,60 @@
+{
+  "title": "Limits by substitution Quick check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→∞) 1/x equals",
+      "options": [
+        "∞",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Review: lim(x→1)(x²+x) equals",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Review: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "2",
+        "0",
+        "4",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Review: A limit exists if left and right limits are",
+      "options": [
+        "infinite",
+        "zero",
+        "equal",
+        "different"
+      ],
+      "answer": 2,
+      "explain": "Must match."
+    },
+    {
+      "q": "Review: Continuity at a requires limit equals",
+      "options": [
+        "0",
+        "1",
+        "f'(a)",
+        "f(a)"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    }
+  ]
+}

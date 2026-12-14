@@ -1,0 +1,60 @@
+{
+  "title": "Continuity Applied — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Vertical asymptote suggests limit is",
+      "options": [
+        "zero",
+        "infinite/non-existent",
+        "one",
+        "constant"
+      ],
+      "answer": 1,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Try this: lim(x→5)(2x) equals",
+      "options": [
+        "10",
+        "7",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "10."
+    },
+    {
+      "q": "Try this: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Try this: Squeeze theorem uses",
+      "options": [
+        "derivatives",
+        "matrices",
+        "integrals",
+        "two bounding functions"
+      ],
+      "answer": 3,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Try this: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "does not exist",
+        "zero",
+        "their sum",
+        "a"
+      ],
+      "answer": 0,
+      "explain": "No two-sided limit."
+    }
+  ]
+}

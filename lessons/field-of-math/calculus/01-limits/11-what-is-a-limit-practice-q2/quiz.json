@@ -1,0 +1,60 @@
+{
+  "title": "What is a limit? Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "2",
+        "∞",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Quick check: Squeeze theorem uses",
+      "options": [
+        "derivatives",
+        "two bounding functions",
+        "matrices",
+        "integrals"
+      ],
+      "answer": 1,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Quick check: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "a",
+        "zero",
+        "does not exist",
+        "their sum"
+      ],
+      "answer": 2,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Quick check: lim(x→−1)(x+1) equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Quick check: lim(x→4) √x equals",
+      "options": [
+        "2",
+        "16",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "√4=2."
+    }
+  ]
+}

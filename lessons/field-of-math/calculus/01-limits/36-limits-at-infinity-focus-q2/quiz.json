@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity Focus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: lim(x→0) x² equals",
+      "options": [
+        "0",
+        "1",
+        "∞",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "0."
+    },
+    {
+      "q": "Quick check: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "∞",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Quick check: A hole means the function value may be",
+      "options": [
+        "zero",
+        "undefined but limit may exist",
+        "always equal to limit",
+        "infinite"
+      ],
+      "answer": 1,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Quick check: Vertical asymptote suggests limit is",
+      "options": [
+        "constant",
+        "infinite/non-existent",
+        "one",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Quick check: lim(x→5)(2x) equals",
+      "options": [
+        "5",
+        "2",
+        "7",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    }
+  ]
+}

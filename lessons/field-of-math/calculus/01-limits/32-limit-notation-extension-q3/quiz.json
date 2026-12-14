@@ -1,0 +1,60 @@
+{
+  "title": "Limit notation Extension — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→∞) 1/x equals",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Practice: lim(x→1)(x²+x) equals",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Practice: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "undefined",
+        "0",
+        "2",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Practice: A limit exists if left and right limits are",
+      "options": [
+        "infinite",
+        "zero",
+        "equal",
+        "different"
+      ],
+      "answer": 2,
+      "explain": "Must match."
+    },
+    {
+      "q": "Practice: Continuity at a requires limit equals",
+      "options": [
+        "1",
+        "0",
+        "f(a)",
+        "f'(a)"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Squeeze idea Real-world — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Vertical asymptote suggests limit is",
+      "options": [
+        "one",
+        "constant",
+        "infinite/non-existent",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Review: lim(x→5)(2x) equals",
+      "options": [
+        "2",
+        "5",
+        "10",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "10."
+    },
+    {
+      "q": "Review: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "2",
+        "1",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Review: Squeeze theorem uses",
+      "options": [
+        "two bounding functions",
+        "matrices",
+        "integrals",
+        "derivatives"
+      ],
+      "answer": 0,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Review: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "a",
+        "does not exist",
+        "their sum",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "No two-sided limit."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "What is a limit? Foundations — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Limit of constant 7 as x→3 is",
+      "options": [
+        "0",
+        "7",
+        "21",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Review: lim(x→∞) 1/x equals",
+      "options": [
+        "1",
+        "∞",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Review: lim(x→1)(x²+x) equals",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Review: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "2",
+        "undefined",
+        "0",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Review: A limit exists if left and right limits are",
+      "options": [
+        "infinite",
+        "zero",
+        "different",
+        "equal"
+      ],
+      "answer": 3,
+      "explain": "Must match."
+    }
+  ]
+}

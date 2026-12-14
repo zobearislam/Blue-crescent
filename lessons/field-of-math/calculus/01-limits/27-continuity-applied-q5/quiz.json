@@ -1,0 +1,60 @@
+{
+  "title": "Continuity Applied — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Squeeze theorem uses",
+      "options": [
+        "matrices",
+        "derivatives",
+        "two bounding functions",
+        "integrals"
+      ],
+      "answer": 2,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Review: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "a",
+        "does not exist",
+        "their sum",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Review: lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Review: lim(x→4) √x equals",
+      "options": [
+        "1",
+        "16",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Review: A continuous function has no",
+      "options": [
+        "values",
+        "derivatives ever",
+        "graphs",
+        "breaks/jumps/holes in its domain context"
+      ],
+      "answer": 3,
+      "explain": "Continuous means unbroken."
+    }
+  ]
+}

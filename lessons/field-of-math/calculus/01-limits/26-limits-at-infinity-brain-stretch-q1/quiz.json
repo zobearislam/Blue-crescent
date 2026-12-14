@@ -1,0 +1,60 @@
+{
+  "title": "Limits at infinity Brain stretch — Quiz 1",
+  "questions": [
+    {
+      "q": "If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "zero",
+        "does not exist",
+        "a",
+        "their sum"
+      ],
+      "answer": 1,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "lim(x→−1)(x+1) equals",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "lim(x→4) √x equals",
+      "options": [
+        "2",
+        "16",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "√4=2."
+    },
+    {
+      "q": "A continuous function has no",
+      "options": [
+        "breaks/jumps/holes in its domain context",
+        "derivatives ever",
+        "values",
+        "graphs"
+      ],
+      "answer": 0,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "lim(x→0) 5 equals",
+      "options": [
+        "0",
+        "5",
+        "∞",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    }
+  ]
+}

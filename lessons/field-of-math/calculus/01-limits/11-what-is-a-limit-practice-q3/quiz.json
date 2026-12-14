@@ -1,0 +1,60 @@
+{
+  "title": "What is a limit? Practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "-1+1=0."
+    },
+    {
+      "q": "Practice: lim(x→4) √x equals",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "16"
+      ],
+      "answer": 1,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Practice: A continuous function has no",
+      "options": [
+        "values",
+        "breaks/jumps/holes in its domain context",
+        "derivatives ever",
+        "graphs"
+      ],
+      "answer": 1,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Practice: lim(x→0) 5 equals",
+      "options": [
+        "5",
+        "1",
+        "∞",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: lim(x→2)(x+3) equals",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Substitute: 5."
+    }
+  ]
+}

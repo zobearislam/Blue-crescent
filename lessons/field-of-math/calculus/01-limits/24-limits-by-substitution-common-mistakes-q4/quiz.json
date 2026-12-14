@@ -1,0 +1,60 @@
+{
+  "title": "Limits by substitution Common mistakes — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A hole means the function value may be",
+      "options": [
+        "infinite",
+        "always equal to limit",
+        "undefined but limit may exist",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Try this: Vertical asymptote suggests limit is",
+      "options": [
+        "constant",
+        "zero",
+        "one",
+        "infinite/non-existent"
+      ],
+      "answer": 3,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Try this: lim(x→5)(2x) equals",
+      "options": [
+        "7",
+        "10",
+        "2",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "10."
+    },
+    {
+      "q": "Try this: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "0",
+        "∞",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Try this: Squeeze theorem uses",
+      "options": [
+        "derivatives",
+        "matrices",
+        "two bounding functions",
+        "integrals"
+      ],
+      "answer": 2,
+      "explain": "Squeeze between bounds."
+    }
+  ]
+}

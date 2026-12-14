@@ -1,0 +1,60 @@
+{
+  "title": "Limit notation Extension — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Review: A hole means the function value may be",
+      "options": [
+        "infinite",
+        "zero",
+        "always equal to limit",
+        "undefined but limit may exist"
+      ],
+      "answer": 3,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Review: Vertical asymptote suggests limit is",
+      "options": [
+        "constant",
+        "one",
+        "infinite/non-existent",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Review: lim(x→5)(2x) equals",
+      "options": [
+        "10",
+        "7",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "10."
+    },
+    {
+      "q": "Review: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Standard limit."
+    }
+  ]
+}

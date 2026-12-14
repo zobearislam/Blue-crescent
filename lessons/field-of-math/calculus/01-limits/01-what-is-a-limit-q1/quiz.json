@@ -1,0 +1,60 @@
+{
+  "title": "What is a limit? — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→2)(x+3) equals",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "lim(x→0)(sin x/x) equals",
+      "options": [
+        "-1",
+        "1",
+        "∞",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Limit of constant 7 as x→3 is",
+      "options": [
+        "7",
+        "21",
+        "3",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "lim(x→∞) 1/x equals",
+      "options": [
+        "∞",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "lim(x→1)(x²+x) equals",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "1+1=2."
+    }
+  ]
+}

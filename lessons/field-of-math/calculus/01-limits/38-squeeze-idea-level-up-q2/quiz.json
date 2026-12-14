@@ -1,0 +1,60 @@
+{
+  "title": "Squeeze idea Level up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Limit of constant 7 as x→3 is",
+      "options": [
+        "3",
+        "0",
+        "7",
+        "21"
+      ],
+      "answer": 2,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Quick check: lim(x→∞) 1/x equals",
+      "options": [
+        "∞",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Quick check: lim(x→1)(x²+x) equals",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "1+1=2."
+    },
+    {
+      "q": "Quick check: lim(x→2)(x²−4)/(x−2) equals",
+      "options": [
+        "0",
+        "4",
+        "2",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "Factor to x+2 → 4."
+    },
+    {
+      "q": "Quick check: A limit exists if left and right limits are",
+      "options": [
+        "zero",
+        "equal",
+        "infinite",
+        "different"
+      ],
+      "answer": 1,
+      "explain": "Must match."
+    }
+  ]
+}

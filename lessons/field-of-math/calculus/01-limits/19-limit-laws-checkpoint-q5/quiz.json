@@ -1,0 +1,60 @@
+{
+  "title": "Limit laws Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A continuous function has no",
+      "options": [
+        "derivatives ever",
+        "graphs",
+        "values",
+        "breaks/jumps/holes in its domain context"
+      ],
+      "answer": 3,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Review: lim(x→0) 5 equals",
+      "options": [
+        "0",
+        "5",
+        "1",
+        "∞"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: lim(x→2)(x+3) equals",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Review: lim(x→0)(sin x/x) equals",
+      "options": [
+        "∞",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Review: Limit of constant 7 as x→3 is",
+      "options": [
+        "7",
+        "3",
+        "0",
+        "21"
+      ],
+      "answer": 0,
+      "explain": "Constant limit."
+    }
+  ]
+}
