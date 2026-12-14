@@ -1,0 +1,60 @@
+{
+  "title": "Graphs review Mastery — Quiz 1",
+  "questions": [
+    {
+      "q": "arctan(1) is",
+      "options": [
+        "π/4",
+        "1",
+        "π",
+        "π/2"
+      ],
+      "answer": 0,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "The midline of y=sin(x)+2 is",
+      "options": [
+        "y=0",
+        "y=2",
+        "y=1",
+        "y=3"
+      ],
+      "answer": 1,
+      "explain": "Shifted up 2."
+    },
+    {
+      "q": "y=sin(x−π/2) shifts the graph",
+      "options": [
+        "right by π/2",
+        "down by π/2",
+        "up by π/2",
+        "left by π/2"
+      ],
+      "answer": 0,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "sin(x)=2 has how many real solutions?",
+      "options": [
+        "Two",
+        "None",
+        "One",
+        "Infinite"
+      ],
+      "answer": 1,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Convert 180° to radians",
+      "options": [
+        "π/2",
+        "π",
+        "360",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    }
+  ]
+}

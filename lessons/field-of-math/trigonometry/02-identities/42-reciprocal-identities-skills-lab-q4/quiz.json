@@ -1,0 +1,60 @@
+{
+  "title": "Reciprocal identities Skills lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Which equals csc²(θ)−1?",
+      "options": [
+        "tan²(θ)",
+        "sec²(θ)",
+        "sin²(θ)",
+        "cot²(θ)"
+      ],
+      "answer": 3,
+      "explain": "From 1+cot²=csc²."
+    },
+    {
+      "q": "Try this: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "cos²(θ)",
+        "1",
+        "0",
+        "sin²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "Try this: tan(45°) equals",
+      "options": [
+        "undefined",
+        "0",
+        "√3",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: sin(0°) equals",
+      "options": [
+        "1",
+        "1/2",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "Pythagorean identity."
+    }
+  ]
+}

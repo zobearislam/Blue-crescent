@@ -1,0 +1,60 @@
+{
+  "title": "Double-angle basics Build fluency — Quiz 1",
+  "questions": [
+    {
+      "q": "Which equals sec²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "tan²(θ)",
+        "cos²(θ)",
+        "cot²(θ)"
+      ],
+      "answer": 1,
+      "explain": "From 1+tan²=sec²."
+    },
+    {
+      "q": "Which equals csc²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "tan²(θ)",
+        "cot²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 2,
+      "explain": "From 1+cot²=csc²."
+    },
+    {
+      "q": "(1−sin θ)(1+sin θ) equals",
+      "options": [
+        "1",
+        "0",
+        "cos²(θ)",
+        "sin²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "tan(45°) equals",
+      "options": [
+        "undefined",
+        "√3",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Standard value."
+    },
+    {
+      "q": "sin(0°) equals",
+      "options": [
+        "1/2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    }
+  ]
+}

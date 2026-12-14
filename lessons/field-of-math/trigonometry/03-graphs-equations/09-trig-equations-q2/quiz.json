@@ -1,0 +1,60 @@
+{
+  "title": "Trig equations — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Convert π/2 to degrees",
+      "options": [
+        "45°",
+        "60°",
+        "180°",
+        "90°"
+      ],
+      "answer": 3,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Quick check: The period of sin(x) is",
+      "options": [
+        "π",
+        "π/2",
+        "2π",
+        "4π"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of cos(x) is",
+      "options": [
+        "π/2",
+        "4π",
+        "2π",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Quick check: The period of tan(x) is",
+      "options": [
+        "π/2",
+        "3π",
+        "2π",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Quick check: The amplitude of y=3sin(x) is",
+      "options": [
+        "6",
+        "1",
+        "π",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |3|."
+    }
+  ]
+}

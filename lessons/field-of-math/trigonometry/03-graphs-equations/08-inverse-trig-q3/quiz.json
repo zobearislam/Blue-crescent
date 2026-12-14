@@ -1,0 +1,60 @@
+{
+  "title": "Inverse trig — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "left by π/2",
+        "down by π/2",
+        "up by π/2",
+        "right by π/2"
+      ],
+      "answer": 3,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Practice: sin(x)=2 has how many real solutions?",
+      "options": [
+        "One",
+        "Infinite",
+        "None",
+        "Two"
+      ],
+      "answer": 2,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Practice: Convert 180° to radians",
+      "options": [
+        "360",
+        "π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 1,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Practice: Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "30°",
+        "90°",
+        "45°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Practice: Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "60°",
+        "180°",
+        "45°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    }
+  ]
+}

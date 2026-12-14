@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities Number sense — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "sin²(θ)",
+        "1",
+        "cos²(θ)",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "Quick check: tan(45°) equals",
+      "options": [
+        "√3",
+        "1",
+        "0",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin(0°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Quick check: 1+tan²(θ) equals",
+      "options": [
+        "1",
+        "cos²(θ)",
+        "sec²(θ)",
+        "csc²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    }
+  ]
+}

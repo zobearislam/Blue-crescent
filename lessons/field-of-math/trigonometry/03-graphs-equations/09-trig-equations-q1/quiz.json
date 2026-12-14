@@ -1,0 +1,60 @@
+{
+  "title": "Trig equations — Quiz 1",
+  "questions": [
+    {
+      "q": "sin(x)=2 has how many real solutions?",
+      "options": [
+        "One",
+        "Two",
+        "None",
+        "Infinite"
+      ],
+      "answer": 2,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Convert 180° to radians",
+      "options": [
+        "π",
+        "360",
+        "π/2",
+        "2π"
+      ],
+      "answer": 0,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Convert π/6 to degrees",
+      "options": [
+        "90°",
+        "30°",
+        "60°",
+        "45°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Convert π/2 to degrees",
+      "options": [
+        "45°",
+        "90°",
+        "180°",
+        "60°"
+      ],
+      "answer": 1,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "The period of sin(x) is",
+      "options": [
+        "π",
+        "2π",
+        "π/2",
+        "4π"
+      ],
+      "answer": 1,
+      "explain": "Sine repeats every 2π."
+    }
+  ]
+}

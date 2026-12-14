@@ -1,0 +1,60 @@
+{
+  "title": "Sine graph Word problems — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Min value of cos(x) is",
+      "options": [
+        "−2",
+        "−1",
+        "0",
+        "−π"
+      ],
+      "answer": 1,
+      "explain": "Minimum is -1."
+    },
+    {
+      "q": "Practice: arcsin(1) (principal) is",
+      "options": [
+        "π/2",
+        "1",
+        "0",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "sin(π/2)=1."
+    },
+    {
+      "q": "Practice: arccos(0) is",
+      "options": [
+        "π/2",
+        "1",
+        "π",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "cos(π/2)=0."
+    },
+    {
+      "q": "Practice: arctan(1) is",
+      "options": [
+        "π",
+        "π/2",
+        "π/4",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "tan(π/4)=1."
+    },
+    {
+      "q": "Practice: The midline of y=sin(x)+2 is",
+      "options": [
+        "y=3",
+        "y=0",
+        "y=1",
+        "y=2"
+      ],
+      "answer": 3,
+      "explain": "Shifted up 2."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities Number sense — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Practice: 1+tan²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "1",
+        "csc²(θ)",
+        "cos²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: 1+cot²(θ) equals",
+      "options": [
+        "csc²(θ)",
+        "1",
+        "sec²(θ)",
+        "sin²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: sin(−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "Practice: cos(−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "−cos(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cosine is even."
+    }
+  ]
+}

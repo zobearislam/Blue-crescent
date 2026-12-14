@@ -1,0 +1,60 @@
+{
+  "title": "Sum & difference Extra practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: tan(45°) equals",
+      "options": [
+        "undefined",
+        "1",
+        "√3",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: sin(0°) equals",
+      "options": [
+        "-1",
+        "1/2",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Practice: 1+tan²(θ) equals",
+      "options": [
+        "csc²(θ)",
+        "cos²(θ)",
+        "1",
+        "sec²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: 1+cot²(θ) equals",
+      "options": [
+        "1",
+        "sec²(θ)",
+        "sin²(θ)",
+        "csc²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    }
+  ]
+}

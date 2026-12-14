@@ -1,0 +1,60 @@
+{
+  "title": "Identities review Final review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: sec(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Try this: csc(θ) equals",
+      "options": [
+        "cos(θ)/sin(θ)",
+        "1/cos(θ)",
+        "1/sin(θ)",
+        "sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Try this: Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "1+tan²(θ)",
+        "sec(θ)",
+        "1",
+        "tan²(θ)"
+      ],
+      "answer": 0,
+      "explain": "First two sum to 1."
+    },
+    {
+      "q": "Try this: Which equals sec²(θ)−1?",
+      "options": [
+        "cot²(θ)",
+        "sin²(θ)",
+        "tan²(θ)",
+        "cos²(θ)"
+      ],
+      "answer": 2,
+      "explain": "From 1+tan²=sec²."
+    },
+    {
+      "q": "Try this: Which equals csc²(θ)−1?",
+      "options": [
+        "sec²(θ)",
+        "sin²(θ)",
+        "cot²(θ)",
+        "tan²(θ)"
+      ],
+      "answer": 2,
+      "explain": "From 1+cot²=csc²."
+    }
+  ]
+}

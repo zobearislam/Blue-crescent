@@ -1,0 +1,60 @@
+{
+  "title": "Cosine graph — Quiz 1",
+  "questions": [
+    {
+      "q": "The period of cos(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "π",
+        "4π"
+      ],
+      "answer": 0,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "The period of tan(x) is",
+      "options": [
+        "3π",
+        "π/2",
+        "π",
+        "2π"
+      ],
+      "answer": 2,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "The amplitude of y=3sin(x) is",
+      "options": [
+        "1",
+        "π",
+        "6",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "The amplitude of y=−2cos(x) is",
+      "options": [
+        "−2",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Range of sin(x) is",
+      "options": [
+        "[−1, 1]",
+        "(−∞,∞)",
+        "[−2,2]",
+        "[0,1]"
+      ],
+      "answer": 0,
+      "explain": "Sine stays between -1 and 1."
+    }
+  ]
+}

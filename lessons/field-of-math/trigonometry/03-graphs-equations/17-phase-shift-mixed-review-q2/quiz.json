@@ -1,0 +1,60 @@
+{
+  "title": "Phase shift Mixed review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: y=sin(x−π/2) shifts the graph",
+      "options": [
+        "down by π/2",
+        "left by π/2",
+        "up by π/2",
+        "right by π/2"
+      ],
+      "answer": 3,
+      "explain": "Minus inside means right."
+    },
+    {
+      "q": "Quick check: sin(x)=2 has how many real solutions?",
+      "options": [
+        "Two",
+        "None",
+        "Infinite",
+        "One"
+      ],
+      "answer": 1,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Quick check: Convert 180° to radians",
+      "options": [
+        "360",
+        "2π",
+        "π/2",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Quick check: Convert π/6 to degrees",
+      "options": [
+        "90°",
+        "30°",
+        "45°",
+        "60°"
+      ],
+      "answer": 1,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Quick check: Convert π/2 to degrees",
+      "options": [
+        "45°",
+        "60°",
+        "180°",
+        "90°"
+      ],
+      "answer": 3,
+      "explain": "π/2=90°."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Double-angle basics Focus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "sec(θ)",
+        "1+tan²(θ)",
+        "tan²(θ)",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "First two sum to 1."
+    },
+    {
+      "q": "Try this: Which equals sec²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "tan²(θ)",
+        "cos²(θ)",
+        "cot²(θ)"
+      ],
+      "answer": 1,
+      "explain": "From 1+tan²=sec²."
+    },
+    {
+      "q": "Try this: Which equals csc²(θ)−1?",
+      "options": [
+        "tan²(θ)",
+        "sin²(θ)",
+        "sec²(θ)",
+        "cot²(θ)"
+      ],
+      "answer": 3,
+      "explain": "From 1+cot²=csc²."
+    },
+    {
+      "q": "Try this: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "0",
+        "1",
+        "sin²(θ)",
+        "cos²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "Try this: tan(45°) equals",
+      "options": [
+        "√3",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Cofunction identities Think it through — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "4/5",
+        "3/4",
+        "1/5",
+        "5/3"
+      ],
+      "answer": 0,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Try this: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "5/12",
+        "1/13",
+        "13/12",
+        "12/13"
+      ],
+      "answer": 3,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "Try this: sec(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "1/sin(θ)",
+        "cos(θ)",
+        "sin(θ)/cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Try this: csc(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "cos(θ)/sin(θ)",
+        "sin(θ)",
+        "1/sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Try this: Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "tan²(θ)",
+        "1",
+        "1+tan²(θ)",
+        "sec(θ)"
+      ],
+      "answer": 2,
+      "explain": "First two sum to 1."
+    }
+  ]
+}

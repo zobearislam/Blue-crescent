@@ -1,0 +1,60 @@
+{
+  "title": "Phase shift Mixed review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: The period of cos(x) is",
+      "options": [
+        "4π",
+        "2π",
+        "π/2",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Try this: The period of tan(x) is",
+      "options": [
+        "3π",
+        "π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "Try this: The amplitude of y=3sin(x) is",
+      "options": [
+        "1",
+        "π",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Amplitude is |3|."
+    },
+    {
+      "q": "Try this: The amplitude of y=−2cos(x) is",
+      "options": [
+        "1",
+        "−2",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "Amplitude is |−2|."
+    },
+    {
+      "q": "Try this: Range of sin(x) is",
+      "options": [
+        "(−∞,∞)",
+        "[−1, 1]",
+        "[0,1]",
+        "[−2,2]"
+      ],
+      "answer": 1,
+      "explain": "Sine stays between -1 and 1."
+    }
+  ]
+}

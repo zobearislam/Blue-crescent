@@ -1,0 +1,60 @@
+{
+  "title": "Simplifying expressions Milestone — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: tan(45°) equals",
+      "options": [
+        "0",
+        "1",
+        "√3",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: sin(0°) equals",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "1/2"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Try this: 1+tan²(θ) equals",
+      "options": [
+        "1",
+        "sec²(θ)",
+        "csc²(θ)",
+        "cos²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: 1+cot²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "csc²(θ)",
+        "sin²(θ)",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    }
+  ]
+}

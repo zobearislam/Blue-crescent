@@ -1,0 +1,60 @@
+{
+  "title": "Negative angles Spotlight — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: cos(2θ) equals",
+      "options": [
+        "cos²(θ)−sin²(θ)",
+        "1+sin²(θ)",
+        "2sin(θ)cos(θ)",
+        "2cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Try this: sin(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "−cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Try this: cos(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "cot(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Try this: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "1/5",
+        "5/3",
+        "3/4",
+        "4/5"
+      ],
+      "answer": 3,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Try this: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "12/13",
+        "13/12",
+        "5/12",
+        "1/13"
+      ],
+      "answer": 0,
+      "explain": "sin²=144/169."
+    }
+  ]
+}

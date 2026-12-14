@@ -1,0 +1,60 @@
+{
+  "title": "Cofunction identities Think it through — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: csc(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "cos(θ)/sin(θ)",
+        "sin(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Review: Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "1+tan²(θ)",
+        "tan²(θ)",
+        "sec(θ)",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "First two sum to 1."
+    },
+    {
+      "q": "Review: Which equals sec²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "cos²(θ)",
+        "tan²(θ)",
+        "cot²(θ)"
+      ],
+      "answer": 2,
+      "explain": "From 1+tan²=sec²."
+    },
+    {
+      "q": "Review: Which equals csc²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "cot²(θ)",
+        "tan²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 1,
+      "explain": "From 1+cot²=csc²."
+    },
+    {
+      "q": "Review: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "cos²(θ)",
+        "sin²(θ)",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Difference of squares = 1-sin²."
+    }
+  ]
+}

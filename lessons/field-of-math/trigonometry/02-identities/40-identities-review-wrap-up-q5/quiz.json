@@ -1,0 +1,60 @@
+{
+  "title": "Identities review Wrap-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: tan(θ) equals",
+      "options": [
+        "cos(θ)/sin(θ)",
+        "1/cos(θ)",
+        "sin(θ)/cos(θ)",
+        "1/sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Quotient identity."
+    },
+    {
+      "q": "Review: sin(2θ) equals",
+      "options": [
+        "2sin(θ)cos(θ)",
+        "2sin(θ)",
+        "2cos(θ)",
+        "sin²(θ)−cos²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Review: cos(2θ) equals",
+      "options": [
+        "2sin(θ)cos(θ)",
+        "2cos(θ)",
+        "1+sin²(θ)",
+        "cos²(θ)−sin²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Review: sin(90°−θ) equals",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Review: cos(90°−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "cot(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cofunction."
+    }
+  ]
+}

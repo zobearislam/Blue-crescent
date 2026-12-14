@@ -1,0 +1,60 @@
+{
+  "title": "Sum & difference Confidence — Quiz 1",
+  "questions": [
+    {
+      "q": "1+cot²(θ) equals",
+      "options": [
+        "sin²(θ)",
+        "sec²(θ)",
+        "csc²(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "sin(−θ) equals",
+      "options": [
+        "cos(θ)",
+        "−sin(θ)",
+        "−cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "cos(−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cosine is even."
+    },
+    {
+      "q": "tan(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "1/cos(θ)",
+        "cos(θ)/sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Quotient identity."
+    },
+    {
+      "q": "sin(2θ) equals",
+      "options": [
+        "sin²(θ)−cos²(θ)",
+        "2cos(θ)",
+        "2sin(θ)cos(θ)",
+        "2sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Double-angle."
+    }
+  ]
+}

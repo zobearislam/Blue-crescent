@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities Number sense — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: sin(2θ) equals",
+      "options": [
+        "2cos(θ)",
+        "2sin(θ)cos(θ)",
+        "sin²(θ)−cos²(θ)",
+        "2sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Review: cos(2θ) equals",
+      "options": [
+        "1+sin²(θ)",
+        "cos²(θ)−sin²(θ)",
+        "2sin(θ)cos(θ)",
+        "2cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Review: sin(90°−θ) equals",
+      "options": [
+        "tan(θ)",
+        "−cos(θ)",
+        "sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Review: cos(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "cot(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Review: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "3/4",
+        "4/5",
+        "1/5",
+        "5/3"
+      ],
+      "answer": 1,
+      "explain": "cos²=16/25."
+    }
+  ]
+}

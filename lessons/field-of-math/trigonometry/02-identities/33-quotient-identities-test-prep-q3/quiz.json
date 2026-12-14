@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities Test prep — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "5/3",
+        "4/5",
+        "3/4",
+        "1/5"
+      ],
+      "answer": 1,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Practice: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "5/12",
+        "1/13",
+        "12/13",
+        "13/12"
+      ],
+      "answer": 2,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "Practice: sec(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "cos(θ)",
+        "1/cos(θ)",
+        "sin(θ)/cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Practice: csc(θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)/sin(θ)",
+        "1/cos(θ)",
+        "1/sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Practice: Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "tan²(θ)",
+        "1+tan²(θ)",
+        "1",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "First two sum to 1."
+    }
+  ]
+}

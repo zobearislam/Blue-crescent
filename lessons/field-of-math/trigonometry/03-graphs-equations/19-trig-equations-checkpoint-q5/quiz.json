@@ -1,0 +1,60 @@
+{
+  "title": "Trig equations Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "45°",
+        "30°",
+        "90°"
+      ],
+      "answer": 2,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Review: Convert π/2 to degrees",
+      "options": [
+        "60°",
+        "90°",
+        "180°",
+        "45°"
+      ],
+      "answer": 1,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Review: The period of sin(x) is",
+      "options": [
+        "π/2",
+        "2π",
+        "π",
+        "4π"
+      ],
+      "answer": 1,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of cos(x) is",
+      "options": [
+        "4π",
+        "π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Review: The period of tan(x) is",
+      "options": [
+        "3π",
+        "π",
+        "π/2",
+        "2π"
+      ],
+      "answer": 1,
+      "explain": "Tangent repeats every π."
+    }
+  ]
+}

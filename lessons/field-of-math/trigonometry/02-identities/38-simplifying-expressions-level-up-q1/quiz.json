@@ -1,0 +1,60 @@
+{
+  "title": "Simplifying expressions Level up — Quiz 1",
+  "questions": [
+    {
+      "q": "sin(0°) equals",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "1/2"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    },
+    {
+      "q": "sin²(θ)+cos²(θ) equals",
+      "options": [
+        "0",
+        "1",
+        "sin(θ)",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "1+tan²(θ) equals",
+      "options": [
+        "cos²(θ)",
+        "sec²(θ)",
+        "1",
+        "csc²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "1+cot²(θ) equals",
+      "options": [
+        "1",
+        "sin²(θ)",
+        "csc²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "sin(−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "sin(θ)",
+        "−cos(θ)",
+        "cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Sine is odd."
+    }
+  ]
+}

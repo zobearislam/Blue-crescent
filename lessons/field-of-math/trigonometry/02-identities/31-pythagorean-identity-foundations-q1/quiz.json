@@ -1,0 +1,60 @@
+{
+  "title": "Pythagorean identity Foundations — Quiz 1",
+  "questions": [
+    {
+      "q": "If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "1/5",
+        "5/3",
+        "4/5",
+        "3/4"
+      ],
+      "answer": 2,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "1/13",
+        "12/13",
+        "13/12",
+        "5/12"
+      ],
+      "answer": 1,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "sec(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "cos(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "csc(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "1/cos(θ)",
+        "sin(θ)",
+        "cos(θ)/sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Simplify sin²(θ)+cos²(θ)+tan²(θ)",
+      "options": [
+        "sec(θ)",
+        "1",
+        "tan²(θ)",
+        "1+tan²(θ)"
+      ],
+      "answer": 3,
+      "explain": "First two sum to 1."
+    }
+  ]
+}

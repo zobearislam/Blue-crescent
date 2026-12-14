@@ -1,0 +1,60 @@
+{
+  "title": "Identities review Wrap-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: sin(0°) equals",
+      "options": [
+        "0",
+        "1/2",
+        "-1",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "1",
+        "0",
+        "sin(θ)",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Practice: 1+tan²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "csc²(θ)",
+        "cos²(θ)",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: 1+cot²(θ) equals",
+      "options": [
+        "csc²(θ)",
+        "sec²(θ)",
+        "1",
+        "sin²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: sin(−θ) equals",
+      "options": [
+        "sin(θ)",
+        "−cos(θ)",
+        "cos(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Sine is odd."
+    }
+  ]
+}

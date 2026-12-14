@@ -1,0 +1,60 @@
+{
+  "title": "Simplifying expressions Milestone — Quiz 1",
+  "questions": [
+    {
+      "q": "cos(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cot(θ)",
+        "cos(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "1/5",
+        "4/5",
+        "3/4",
+        "5/3"
+      ],
+      "answer": 1,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "1/13",
+        "12/13",
+        "13/12",
+        "5/12"
+      ],
+      "answer": 1,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "sec(θ) equals",
+      "options": [
+        "cos(θ)",
+        "sin(θ)/cos(θ)",
+        "1/sin(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "csc(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "cos(θ)/sin(θ)",
+        "sin(θ)",
+        "1/sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    }
+  ]
+}

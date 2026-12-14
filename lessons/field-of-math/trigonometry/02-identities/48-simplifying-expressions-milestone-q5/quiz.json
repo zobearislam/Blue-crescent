@@ -1,0 +1,60 @@
+{
+  "title": "Simplifying expressions Milestone — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: 1+tan²(θ) equals",
+      "options": [
+        "cos²(θ)",
+        "csc²(θ)",
+        "sec²(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: 1+cot²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "sin²(θ)",
+        "csc²(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: sin(−θ) equals",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "−sin(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "Review: cos(−θ) equals",
+      "options": [
+        "sin(θ)",
+        "−cos(θ)",
+        "cos(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cosine is even."
+    },
+    {
+      "q": "Review: tan(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "cos(θ)/sin(θ)",
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Quotient identity."
+    }
+  ]
+}

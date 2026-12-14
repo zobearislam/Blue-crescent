@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities Test prep — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Which equals csc²(θ)−1?",
+      "options": [
+        "tan²(θ)",
+        "cot²(θ)",
+        "sin²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 1,
+      "explain": "From 1+cot²=csc²."
+    },
+    {
+      "q": "Review: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "0",
+        "cos²(θ)",
+        "1",
+        "sin²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "Review: tan(45°) equals",
+      "options": [
+        "√3",
+        "1",
+        "0",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Review: sin(0°) equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "1/2"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Review: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    }
+  ]
+}

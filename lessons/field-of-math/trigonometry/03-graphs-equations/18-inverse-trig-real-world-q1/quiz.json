@@ -1,0 +1,60 @@
+{
+  "title": "Inverse trig Real-world — Quiz 1",
+  "questions": [
+    {
+      "q": "Convert π/2 to degrees",
+      "options": [
+        "60°",
+        "90°",
+        "45°",
+        "180°"
+      ],
+      "answer": 1,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "The period of sin(x) is",
+      "options": [
+        "4π",
+        "π/2",
+        "2π",
+        "π"
+      ],
+      "answer": 2,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "The period of cos(x) is",
+      "options": [
+        "4π",
+        "π",
+        "2π",
+        "π/2"
+      ],
+      "answer": 2,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "The period of tan(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "3π",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "Tangent repeats every π."
+    },
+    {
+      "q": "The amplitude of y=3sin(x) is",
+      "options": [
+        "3",
+        "1",
+        "π",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Amplitude is |3|."
+    }
+  ]
+}

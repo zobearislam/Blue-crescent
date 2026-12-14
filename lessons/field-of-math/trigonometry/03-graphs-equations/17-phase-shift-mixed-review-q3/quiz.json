@@ -1,0 +1,60 @@
+{
+  "title": "Phase shift Mixed review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "90°",
+        "45°",
+        "30°"
+      ],
+      "answer": 3,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Practice: Convert π/2 to degrees",
+      "options": [
+        "90°",
+        "180°",
+        "60°",
+        "45°"
+      ],
+      "answer": 0,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Practice: The period of sin(x) is",
+      "options": [
+        "2π",
+        "π/2",
+        "4π",
+        "π"
+      ],
+      "answer": 0,
+      "explain": "Sine repeats every 2π."
+    },
+    {
+      "q": "Practice: The period of cos(x) is",
+      "options": [
+        "π/2",
+        "2π",
+        "π",
+        "4π"
+      ],
+      "answer": 1,
+      "explain": "Cosine repeats every 2π."
+    },
+    {
+      "q": "Practice: The period of tan(x) is",
+      "options": [
+        "π/2",
+        "2π",
+        "3π",
+        "π"
+      ],
+      "answer": 3,
+      "explain": "Tangent repeats every π."
+    }
+  ]
+}

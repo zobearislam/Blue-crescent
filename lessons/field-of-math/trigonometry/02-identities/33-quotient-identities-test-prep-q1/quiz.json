@@ -1,0 +1,60 @@
+{
+  "title": "Quotient identities Test prep — Quiz 1",
+  "questions": [
+    {
+      "q": "cos(−θ) equals",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "−cos(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cosine is even."
+    },
+    {
+      "q": "tan(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "1/cos(θ)",
+        "cos(θ)/sin(θ)",
+        "sin(θ)/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Quotient identity."
+    },
+    {
+      "q": "sin(2θ) equals",
+      "options": [
+        "2cos(θ)",
+        "2sin(θ)cos(θ)",
+        "2sin(θ)",
+        "sin²(θ)−cos²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "cos(2θ) equals",
+      "options": [
+        "2sin(θ)cos(θ)",
+        "cos²(θ)−sin²(θ)",
+        "1+sin²(θ)",
+        "2cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "sin(90°−θ) equals",
+      "options": [
+        "tan(θ)",
+        "cos(θ)",
+        "−cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cofunction."
+    }
+  ]
+}

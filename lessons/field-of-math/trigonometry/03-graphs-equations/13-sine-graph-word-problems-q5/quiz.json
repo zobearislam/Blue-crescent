@@ -1,0 +1,60 @@
+{
+  "title": "Sine graph Word problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: sin(x)=2 has how many real solutions?",
+      "options": [
+        "Infinite",
+        "None",
+        "Two",
+        "One"
+      ],
+      "answer": 1,
+      "explain": "Sine cannot exceed 1."
+    },
+    {
+      "q": "Review: Convert 180° to radians",
+      "options": [
+        "π/2",
+        "2π",
+        "π",
+        "360"
+      ],
+      "answer": 2,
+      "explain": "180°=π."
+    },
+    {
+      "q": "Review: Convert π/6 to degrees",
+      "options": [
+        "60°",
+        "45°",
+        "90°",
+        "30°"
+      ],
+      "answer": 3,
+      "explain": "π/6=30°."
+    },
+    {
+      "q": "Review: Convert π/2 to degrees",
+      "options": [
+        "60°",
+        "45°",
+        "90°",
+        "180°"
+      ],
+      "answer": 2,
+      "explain": "π/2=90°."
+    },
+    {
+      "q": "Review: The period of sin(x) is",
+      "options": [
+        "π/2",
+        "2π",
+        "4π",
+        "π"
+      ],
+      "answer": 1,
+      "explain": "Sine repeats every 2π."
+    }
+  ]
+}

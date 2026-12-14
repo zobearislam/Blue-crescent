@@ -1,0 +1,60 @@
+{
+  "title": "Double-angle basics Focus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: sin(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "tan(θ)",
+        "cos(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Quick check: cos(90°−θ) equals",
+      "options": [
+        "cos(θ)",
+        "cot(θ)",
+        "sin(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Quick check: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "3/4",
+        "4/5",
+        "1/5",
+        "5/3"
+      ],
+      "answer": 1,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Quick check: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "12/13",
+        "1/13",
+        "13/12",
+        "5/12"
+      ],
+      "answer": 0,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "Quick check: sec(θ) equals",
+      "options": [
+        "sin(θ)/cos(θ)",
+        "1/sin(θ)",
+        "cos(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    }
+  ]
+}
