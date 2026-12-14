@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Quick check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: P∧Q is true when",
+      "options": [
+        "P is false",
+        "both P and Q are true",
+        "either is true",
+        "Q is false"
+      ],
+      "answer": 1,
+      "explain": "AND."
+    },
+    {
+      "q": "Practice: P∨Q (inclusive) is false when",
+      "options": [
+        "one is true",
+        "both are false",
+        "both true",
+        "P true"
+      ],
+      "answer": 1,
+      "explain": "OR."
+    },
+    {
+      "q": "Practice: Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "some cats sleep",
+        "all cats wake",
+        "no cats sleep"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Practice: A set is a collection of",
+      "options": [
+        "distinct objects",
+        "graphs",
+        "numbers only",
+        "repeats only"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    },
+    {
+      "q": "Practice: A ∪ B contains elements in",
+      "options": [
+        "A or B or both",
+        "A only",
+        "both only",
+        "neither"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    }
+  ]
+}

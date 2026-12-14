@@ -1,0 +1,60 @@
+{
+  "title": "Logic review Wrap-up — Quiz 1",
+  "questions": [
+    {
+      "q": "{1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,4}",
+        "{2,3}",
+        "{1,2,3,4}",
+        "∅"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "A tautology is",
+      "options": [
+        "always false",
+        "unknown",
+        "always true",
+        "sometimes true"
+      ],
+      "answer": 2,
+      "explain": "Always true."
+    },
+    {
+      "q": "An axiom is",
+      "options": [
+        "a counterexample",
+        "a theorem",
+        "proven false",
+        "accepted without proof"
+      ],
+      "answer": 3,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "a subset of B",
+        "disjoint from B",
+        "equal to B",
+        "empty"
+      ],
+      "answer": 0,
+      "explain": "All A in B."
+    },
+    {
+      "q": "P∧Q is true when",
+      "options": [
+        "P is false",
+        "Q is false",
+        "either is true",
+        "both P and Q are true"
+      ],
+      "answer": 3,
+      "explain": "AND."
+    }
+  ]
+}

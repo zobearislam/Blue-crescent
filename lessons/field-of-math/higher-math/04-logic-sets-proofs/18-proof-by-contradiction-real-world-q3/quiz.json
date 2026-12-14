@@ -1,0 +1,60 @@
+{
+  "title": "Proof by contradiction Real-world — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Proof by contradiction assumes",
+      "options": [
+        "nothing",
+        "proof done",
+        "statement is true",
+        "statement is false"
+      ],
+      "answer": 3,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Practice: A counterexample can",
+      "options": [
+        "disprove a universal claim",
+        "prove it",
+        "ignore it",
+        "define it"
+      ],
+      "answer": 0,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Practice: Contrapositive of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "Q→P",
+        "P∧Q"
+      ],
+      "answer": 0,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Practice: Converse of P→Q is",
+      "options": [
+        "Q→P",
+        "P→Q",
+        "¬P→¬Q",
+        "¬Q→¬P"
+      ],
+      "answer": 0,
+      "explain": "Swap."
+    },
+    {
+      "q": "Practice: A theorem is",
+      "options": [
+        "a guess",
+        "an axiom only",
+        "a proven statement",
+        "a counterexample"
+      ],
+      "answer": 2,
+      "explain": "Proved."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Implication Build fluency — Quiz 1",
+  "questions": [
+    {
+      "q": "An axiom is",
+      "options": [
+        "a counterexample",
+        "proven false",
+        "a theorem",
+        "accepted without proof"
+      ],
+      "answer": 3,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "equal to B",
+        "disjoint from B",
+        "empty",
+        "a subset of B"
+      ],
+      "answer": 3,
+      "explain": "All A in B."
+    },
+    {
+      "q": "P∧Q is true when",
+      "options": [
+        "both P and Q are true",
+        "P is false",
+        "Q is false",
+        "either is true"
+      ],
+      "answer": 0,
+      "explain": "AND."
+    },
+    {
+      "q": "P∨Q (inclusive) is false when",
+      "options": [
+        "both are false",
+        "P true",
+        "both true",
+        "one is true"
+      ],
+      "answer": 0,
+      "explain": "OR."
+    },
+    {
+      "q": "Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "all cats wake",
+        "no cats sleep",
+        "some cats sleep"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    }
+  ]
+}

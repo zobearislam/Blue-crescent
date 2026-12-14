@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Applied — Quiz 1",
+  "questions": [
+    {
+      "q": "A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "both A and B",
+        "neither",
+        "A or B"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Empty set symbol",
+      "options": [
+        "∅",
+        "{0}",
+        "E",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    },
+    {
+      "q": "Subset A ⊆ B means",
+      "options": [
+        "every element of A is in B",
+        "no elements",
+        "A equals B only",
+        "A is bigger"
+      ],
+      "answer": 0,
+      "explain": "Subset."
+    },
+    {
+      "q": "Proof by contradiction assumes",
+      "options": [
+        "proof done",
+        "statement is false",
+        "nothing",
+        "statement is true"
+      ],
+      "answer": 1,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "A counterexample can",
+      "options": [
+        "ignore it",
+        "disprove a universal claim",
+        "define it",
+        "prove it"
+      ],
+      "answer": 1,
+      "explain": "One example breaks it."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Subsets Word problems — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Contrapositive of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "Q→P",
+        "¬P→¬Q",
+        "P∧Q"
+      ],
+      "answer": 0,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Quick check: Converse of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "P→Q",
+        "¬P→¬Q",
+        "Q→P"
+      ],
+      "answer": 3,
+      "explain": "Swap."
+    },
+    {
+      "q": "Quick check: A theorem is",
+      "options": [
+        "a proven statement",
+        "a guess",
+        "an axiom only",
+        "a counterexample"
+      ],
+      "answer": 0,
+      "explain": "Proved."
+    },
+    {
+      "q": "Quick check: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∨(¬B)",
+        "A∧B",
+        "(¬A)∧(¬B)",
+        "A∨B"
+      ],
+      "answer": 0,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Quick check: |{1,2,3}| equals",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Cardinality."
+    }
+  ]
+}

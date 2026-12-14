@@ -1,0 +1,60 @@
+{
+  "title": "Union & intersection Challenge — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A counterexample can",
+      "options": [
+        "ignore it",
+        "prove it",
+        "define it",
+        "disprove a universal claim"
+      ],
+      "answer": 3,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Try this: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "P∧Q"
+      ],
+      "answer": 2,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Try this: Converse of P→Q is",
+      "options": [
+        "Q→P",
+        "P→Q",
+        "¬P→¬Q",
+        "¬Q→¬P"
+      ],
+      "answer": 0,
+      "explain": "Swap."
+    },
+    {
+      "q": "Try this: A theorem is",
+      "options": [
+        "a guess",
+        "an axiom only",
+        "a proven statement",
+        "a counterexample"
+      ],
+      "answer": 2,
+      "explain": "Proved."
+    },
+    {
+      "q": "Try this: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∧(¬B)",
+        "A∨B",
+        "(¬A)∨(¬B)",
+        "A∧B"
+      ],
+      "answer": 2,
+      "explain": "Negate and flip."
+    }
+  ]
+}

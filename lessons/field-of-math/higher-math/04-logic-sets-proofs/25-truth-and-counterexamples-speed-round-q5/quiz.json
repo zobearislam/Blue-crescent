@@ -1,0 +1,60 @@
+{
+  "title": "Truth & counterexamples Speed round — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A set is a collection of",
+      "options": [
+        "numbers only",
+        "repeats only",
+        "graphs",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "Review: A ∪ B contains elements in",
+      "options": [
+        "both only",
+        "A only",
+        "neither",
+        "A or B or both"
+      ],
+      "answer": 3,
+      "explain": "Union."
+    },
+    {
+      "q": "Review: A ∩ B contains elements in",
+      "options": [
+        "neither",
+        "A or B",
+        "A only",
+        "both A and B"
+      ],
+      "answer": 3,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Review: Empty set symbol",
+      "options": [
+        "∅",
+        "{0}",
+        "0",
+        "E"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    },
+    {
+      "q": "Review: Subset A ⊆ B means",
+      "options": [
+        "A is bigger",
+        "every element of A is in B",
+        "no elements",
+        "A equals B only"
+      ],
+      "answer": 1,
+      "explain": "Subset."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Applied — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Converse of P→Q is",
+      "options": [
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "P→Q",
+        "Q→P"
+      ],
+      "answer": 3,
+      "explain": "Swap."
+    },
+    {
+      "q": "Practice: A theorem is",
+      "options": [
+        "a counterexample",
+        "a guess",
+        "an axiom only",
+        "a proven statement"
+      ],
+      "answer": 3,
+      "explain": "Proved."
+    },
+    {
+      "q": "Practice: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "A∧B",
+        "(¬A)∧(¬B)",
+        "A∨B",
+        "(¬A)∨(¬B)"
+      ],
+      "answer": 3,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Practice: |{1,2,3}| equals",
+      "options": [
+        "6",
+        "0",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Cardinality."
+    },
+    {
+      "q": "Practice: {1,2} ∪ {2,3}",
+      "options": [
+        "{1,3}",
+        "{1,2,3}",
+        "{2}",
+        "{}"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    }
+  ]
+}

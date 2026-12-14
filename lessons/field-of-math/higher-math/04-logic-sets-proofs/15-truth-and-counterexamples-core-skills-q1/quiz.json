@@ -1,0 +1,60 @@
+{
+  "title": "Truth & counterexamples Core skills — Quiz 1",
+  "questions": [
+    {
+      "q": "P∨Q (inclusive) is false when",
+      "options": [
+        "both are false",
+        "both true",
+        "one is true",
+        "P true"
+      ],
+      "answer": 0,
+      "explain": "OR."
+    },
+    {
+      "q": "Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "no cats sleep",
+        "all cats wake",
+        "some cats sleep"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "A set is a collection of",
+      "options": [
+        "graphs",
+        "repeats only",
+        "numbers only",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "A ∪ B contains elements in",
+      "options": [
+        "A or B or both",
+        "neither",
+        "both only",
+        "A only"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    },
+    {
+      "q": "A ∩ B contains elements in",
+      "options": [
+        "A or B",
+        "A only",
+        "both A and B",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    }
+  ]
+}

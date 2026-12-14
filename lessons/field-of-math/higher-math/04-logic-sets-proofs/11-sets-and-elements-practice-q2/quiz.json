@@ -1,0 +1,60 @@
+{
+  "title": "Sets & elements Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "∅",
+        "{1,4}",
+        "{2,3}",
+        "{1,2,3,4}"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Quick check: A tautology is",
+      "options": [
+        "sometimes true",
+        "always true",
+        "unknown",
+        "always false"
+      ],
+      "answer": 1,
+      "explain": "Always true."
+    },
+    {
+      "q": "Quick check: An axiom is",
+      "options": [
+        "a counterexample",
+        "a theorem",
+        "accepted without proof",
+        "proven false"
+      ],
+      "answer": 2,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Quick check: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "disjoint from B",
+        "a subset of B",
+        "equal to B",
+        "empty"
+      ],
+      "answer": 1,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Quick check: P∧Q is true when",
+      "options": [
+        "either is true",
+        "Q is false",
+        "both P and Q are true",
+        "P is false"
+      ],
+      "answer": 2,
+      "explain": "AND."
+    }
+  ]
+}

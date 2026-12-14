@@ -1,0 +1,60 @@
+{
+  "title": "Implication Build fluency — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: P∨Q (inclusive) is false when",
+      "options": [
+        "both are false",
+        "both true",
+        "one is true",
+        "P true"
+      ],
+      "answer": 0,
+      "explain": "OR."
+    },
+    {
+      "q": "Quick check: Negation of 'all cats sleep' is",
+      "options": [
+        "all cats wake",
+        "some cats sleep",
+        "no cats sleep",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Quick check: A set is a collection of",
+      "options": [
+        "numbers only",
+        "repeats only",
+        "graphs",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "Quick check: A ∪ B contains elements in",
+      "options": [
+        "both only",
+        "A or B or both",
+        "A only",
+        "neither"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    },
+    {
+      "q": "Quick check: A ∩ B contains elements in",
+      "options": [
+        "A or B",
+        "neither",
+        "both A and B",
+        "A only"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    }
+  ]
+}

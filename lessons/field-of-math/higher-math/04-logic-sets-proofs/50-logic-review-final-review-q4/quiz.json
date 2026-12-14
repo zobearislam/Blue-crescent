@@ -1,0 +1,60 @@
+{
+  "title": "Logic review Final review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: {1,2} ∪ {2,3}",
+      "options": [
+        "{1,2,3}",
+        "{2}",
+        "{}",
+        "{1,3}"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    },
+    {
+      "q": "Try this: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,2,3,4}",
+        "{2,3}",
+        "{1,4}",
+        "∅"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Try this: A tautology is",
+      "options": [
+        "always false",
+        "always true",
+        "unknown",
+        "sometimes true"
+      ],
+      "answer": 1,
+      "explain": "Always true."
+    },
+    {
+      "q": "Try this: An axiom is",
+      "options": [
+        "a theorem",
+        "proven false",
+        "a counterexample",
+        "accepted without proof"
+      ],
+      "answer": 3,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Try this: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "equal to B",
+        "a subset of B",
+        "disjoint from B",
+        "empty"
+      ],
+      "answer": 1,
+      "explain": "All A in B."
+    }
+  ]
+}

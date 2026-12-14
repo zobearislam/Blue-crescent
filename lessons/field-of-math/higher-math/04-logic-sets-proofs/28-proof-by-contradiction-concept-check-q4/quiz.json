@@ -1,0 +1,60 @@
+{
+  "title": "Proof by contradiction Concept check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "one is true",
+        "both true",
+        "both are false"
+      ],
+      "answer": 3,
+      "explain": "OR."
+    },
+    {
+      "q": "Try this: Negation of 'all cats sleep' is",
+      "options": [
+        "some cats sleep",
+        "no cats sleep",
+        "some cat does not sleep",
+        "all cats wake"
+      ],
+      "answer": 2,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Try this: A set is a collection of",
+      "options": [
+        "graphs",
+        "distinct objects",
+        "numbers only",
+        "repeats only"
+      ],
+      "answer": 1,
+      "explain": "Elements."
+    },
+    {
+      "q": "Try this: A ∪ B contains elements in",
+      "options": [
+        "A only",
+        "neither",
+        "A or B or both",
+        "both only"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "Try this: A ∩ B contains elements in",
+      "options": [
+        "neither",
+        "both A and B",
+        "A or B",
+        "A only"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    }
+  ]
+}

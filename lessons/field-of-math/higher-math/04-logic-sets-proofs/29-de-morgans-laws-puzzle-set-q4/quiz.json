@@ -1,0 +1,60 @@
+{
+  "title": "De Morgan's laws Puzzle set — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Proof by contradiction assumes",
+      "options": [
+        "proof done",
+        "statement is true",
+        "statement is false",
+        "nothing"
+      ],
+      "answer": 2,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Try this: A counterexample can",
+      "options": [
+        "ignore it",
+        "disprove a universal claim",
+        "prove it",
+        "define it"
+      ],
+      "answer": 1,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Try this: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "P∧Q"
+      ],
+      "answer": 2,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Try this: Converse of P→Q is",
+      "options": [
+        "P→Q",
+        "¬P→¬Q",
+        "Q→P",
+        "¬Q→¬P"
+      ],
+      "answer": 2,
+      "explain": "Swap."
+    },
+    {
+      "q": "Try this: A theorem is",
+      "options": [
+        "a proven statement",
+        "a guess",
+        "an axiom only",
+        "a counterexample"
+      ],
+      "answer": 0,
+      "explain": "Proved."
+    }
+  ]
+}

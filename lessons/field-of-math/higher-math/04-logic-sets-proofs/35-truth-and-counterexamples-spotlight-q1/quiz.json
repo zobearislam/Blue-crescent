@@ -1,0 +1,60 @@
+{
+  "title": "Truth & counterexamples Spotlight — Quiz 1",
+  "questions": [
+    {
+      "q": "P∨Q (inclusive) is false when",
+      "options": [
+        "one is true",
+        "P true",
+        "both are false",
+        "both true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Negation of 'all cats sleep' is",
+      "options": [
+        "no cats sleep",
+        "all cats wake",
+        "some cats sleep",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "A set is a collection of",
+      "options": [
+        "distinct objects",
+        "numbers only",
+        "graphs",
+        "repeats only"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    },
+    {
+      "q": "A ∪ B contains elements in",
+      "options": [
+        "A only",
+        "both only",
+        "A or B or both",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "A ∩ B contains elements in",
+      "options": [
+        "A or B",
+        "both A and B",
+        "A only",
+        "neither"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    }
+  ]
+}

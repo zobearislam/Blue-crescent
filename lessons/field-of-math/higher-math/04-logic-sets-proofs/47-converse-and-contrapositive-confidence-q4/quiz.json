@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Confidence — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: |{1,2,3}| equals",
+      "options": [
+        "6",
+        "0",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Cardinality."
+    },
+    {
+      "q": "Try this: {1,2} ∪ {2,3}",
+      "options": [
+        "{}",
+        "{2}",
+        "{1,2,3}",
+        "{1,3}"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "Try this: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "∅",
+        "{1,2,3,4}",
+        "{2,3}",
+        "{1,4}"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Try this: A tautology is",
+      "options": [
+        "sometimes true",
+        "always false",
+        "always true",
+        "unknown"
+      ],
+      "answer": 2,
+      "explain": "Always true."
+    },
+    {
+      "q": "Try this: An axiom is",
+      "options": [
+        "a theorem",
+        "accepted without proof",
+        "proven false",
+        "a counterexample"
+      ],
+      "answer": 1,
+      "explain": "Starting assumption."
+    }
+  ]
+}

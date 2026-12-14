@@ -1,0 +1,60 @@
+{
+  "title": "Union & intersection Challenge — Quiz 1",
+  "questions": [
+    {
+      "q": "P∧Q is true when",
+      "options": [
+        "either is true",
+        "both P and Q are true",
+        "P is false",
+        "Q is false"
+      ],
+      "answer": 1,
+      "explain": "AND."
+    },
+    {
+      "q": "P∨Q (inclusive) is false when",
+      "options": [
+        "both are false",
+        "P true",
+        "one is true",
+        "both true"
+      ],
+      "answer": 0,
+      "explain": "OR."
+    },
+    {
+      "q": "Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "no cats sleep",
+        "some cats sleep",
+        "all cats wake"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "A set is a collection of",
+      "options": [
+        "repeats only",
+        "distinct objects",
+        "graphs",
+        "numbers only"
+      ],
+      "answer": 1,
+      "explain": "Elements."
+    },
+    {
+      "q": "A ∪ B contains elements in",
+      "options": [
+        "A only",
+        "A or B or both",
+        "neither",
+        "both only"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    }
+  ]
+}

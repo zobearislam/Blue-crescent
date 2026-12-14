@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Daily drill — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Empty set symbol",
+      "options": [
+        "∅",
+        "E",
+        "0",
+        "{0}"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    },
+    {
+      "q": "Review: Subset A ⊆ B means",
+      "options": [
+        "every element of A is in B",
+        "A equals B only",
+        "A is bigger",
+        "no elements"
+      ],
+      "answer": 0,
+      "explain": "Subset."
+    },
+    {
+      "q": "Review: Proof by contradiction assumes",
+      "options": [
+        "statement is true",
+        "statement is false",
+        "proof done",
+        "nothing"
+      ],
+      "answer": 1,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Review: A counterexample can",
+      "options": [
+        "define it",
+        "disprove a universal claim",
+        "prove it",
+        "ignore it"
+      ],
+      "answer": 1,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Review: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "¬Q→¬P",
+        "P∧Q",
+        "¬P→¬Q"
+      ],
+      "answer": 1,
+      "explain": "Equivalent."
+    }
+  ]
+}

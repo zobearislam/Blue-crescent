@@ -1,0 +1,60 @@
+{
+  "title": "Subsets Test prep — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "a subset of B",
+        "equal to B",
+        "disjoint from B",
+        "empty"
+      ],
+      "answer": 0,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Review: P∧Q is true when",
+      "options": [
+        "P is false",
+        "both P and Q are true",
+        "Q is false",
+        "either is true"
+      ],
+      "answer": 1,
+      "explain": "AND."
+    },
+    {
+      "q": "Review: P∨Q (inclusive) is false when",
+      "options": [
+        "both are false",
+        "both true",
+        "one is true",
+        "P true"
+      ],
+      "answer": 0,
+      "explain": "OR."
+    },
+    {
+      "q": "Review: Negation of 'all cats sleep' is",
+      "options": [
+        "no cats sleep",
+        "all cats wake",
+        "some cats sleep",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Review: A set is a collection of",
+      "options": [
+        "distinct objects",
+        "graphs",
+        "numbers only",
+        "repeats only"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    }
+  ]
+}

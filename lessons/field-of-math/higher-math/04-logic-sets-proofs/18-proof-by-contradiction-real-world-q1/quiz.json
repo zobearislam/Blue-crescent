@@ -1,0 +1,60 @@
+{
+  "title": "Proof by contradiction Real-world — Quiz 1",
+  "questions": [
+    {
+      "q": "Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "no cats sleep",
+        "all cats wake",
+        "some cats sleep"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "A set is a collection of",
+      "options": [
+        "graphs",
+        "repeats only",
+        "numbers only",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "A ∪ B contains elements in",
+      "options": [
+        "A only",
+        "both only",
+        "A or B or both",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "A or B",
+        "both A and B",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Empty set symbol",
+      "options": [
+        "0",
+        "E",
+        "∅",
+        "{0}"
+      ],
+      "answer": 2,
+      "explain": "Empty."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Union & intersection Challenge — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A set is a collection of",
+      "options": [
+        "graphs",
+        "repeats only",
+        "numbers only",
+        "distinct objects"
+      ],
+      "answer": 3,
+      "explain": "Elements."
+    },
+    {
+      "q": "Quick check: A ∪ B contains elements in",
+      "options": [
+        "neither",
+        "A or B or both",
+        "both only",
+        "A only"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    },
+    {
+      "q": "Quick check: A ∩ B contains elements in",
+      "options": [
+        "both A and B",
+        "A or B",
+        "neither",
+        "A only"
+      ],
+      "answer": 0,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Quick check: Empty set symbol",
+      "options": [
+        "0",
+        "∅",
+        "{0}",
+        "E"
+      ],
+      "answer": 1,
+      "explain": "Empty."
+    },
+    {
+      "q": "Quick check: Subset A ⊆ B means",
+      "options": [
+        "no elements",
+        "every element of A is in B",
+        "A is bigger",
+        "A equals B only"
+      ],
+      "answer": 1,
+      "explain": "Subset."
+    }
+  ]
+}

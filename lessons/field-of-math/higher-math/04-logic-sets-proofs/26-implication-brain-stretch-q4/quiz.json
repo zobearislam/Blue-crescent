@@ -1,0 +1,60 @@
+{
+  "title": "Implication Brain stretch — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Subset A ⊆ B means",
+      "options": [
+        "A equals B only",
+        "no elements",
+        "A is bigger",
+        "every element of A is in B"
+      ],
+      "answer": 3,
+      "explain": "Subset."
+    },
+    {
+      "q": "Try this: Proof by contradiction assumes",
+      "options": [
+        "nothing",
+        "statement is true",
+        "statement is false",
+        "proof done"
+      ],
+      "answer": 2,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Try this: A counterexample can",
+      "options": [
+        "disprove a universal claim",
+        "ignore it",
+        "prove it",
+        "define it"
+      ],
+      "answer": 0,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Try this: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "P∧Q"
+      ],
+      "answer": 2,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Try this: Converse of P→Q is",
+      "options": [
+        "Q→P",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "P→Q"
+      ],
+      "answer": 0,
+      "explain": "Swap."
+    }
+  ]
+}

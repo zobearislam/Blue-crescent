@@ -1,0 +1,60 @@
+{
+  "title": "Truth & counterexamples Target practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: P∧Q is true when",
+      "options": [
+        "either is true",
+        "Q is false",
+        "P is false",
+        "both P and Q are true"
+      ],
+      "answer": 3,
+      "explain": "AND."
+    },
+    {
+      "q": "Try this: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "one is true",
+        "both are false",
+        "both true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Try this: Negation of 'all cats sleep' is",
+      "options": [
+        "all cats wake",
+        "some cat does not sleep",
+        "some cats sleep",
+        "no cats sleep"
+      ],
+      "answer": 1,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Try this: A set is a collection of",
+      "options": [
+        "numbers only",
+        "graphs",
+        "distinct objects",
+        "repeats only"
+      ],
+      "answer": 2,
+      "explain": "Elements."
+    },
+    {
+      "q": "Try this: A ∪ B contains elements in",
+      "options": [
+        "A only",
+        "both only",
+        "A or B or both",
+        "neither"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    }
+  ]
+}

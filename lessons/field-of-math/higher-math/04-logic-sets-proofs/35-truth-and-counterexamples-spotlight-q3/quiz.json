@@ -1,0 +1,60 @@
+{
+  "title": "Truth & counterexamples Spotlight — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Subset A ⊆ B means",
+      "options": [
+        "A is bigger",
+        "A equals B only",
+        "no elements",
+        "every element of A is in B"
+      ],
+      "answer": 3,
+      "explain": "Subset."
+    },
+    {
+      "q": "Practice: Proof by contradiction assumes",
+      "options": [
+        "statement is true",
+        "proof done",
+        "nothing",
+        "statement is false"
+      ],
+      "answer": 3,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Practice: A counterexample can",
+      "options": [
+        "define it",
+        "ignore it",
+        "prove it",
+        "disprove a universal claim"
+      ],
+      "answer": 3,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Practice: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "P∧Q"
+      ],
+      "answer": 2,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Practice: Converse of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "Q→P",
+        "P→Q"
+      ],
+      "answer": 2,
+      "explain": "Swap."
+    }
+  ]
+}

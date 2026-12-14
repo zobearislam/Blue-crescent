@@ -1,0 +1,60 @@
+{
+  "title": "Logic review Wrap-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "A or B",
+        "neither",
+        "both A and B"
+      ],
+      "answer": 3,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Try this: Empty set symbol",
+      "options": [
+        "{0}",
+        "E",
+        "0",
+        "∅"
+      ],
+      "answer": 3,
+      "explain": "Empty."
+    },
+    {
+      "q": "Try this: Subset A ⊆ B means",
+      "options": [
+        "no elements",
+        "A is bigger",
+        "every element of A is in B",
+        "A equals B only"
+      ],
+      "answer": 2,
+      "explain": "Subset."
+    },
+    {
+      "q": "Try this: Proof by contradiction assumes",
+      "options": [
+        "proof done",
+        "nothing",
+        "statement is false",
+        "statement is true"
+      ],
+      "answer": 2,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Try this: A counterexample can",
+      "options": [
+        "prove it",
+        "ignore it",
+        "define it",
+        "disprove a universal claim"
+      ],
+      "answer": 3,
+      "explain": "One example breaks it."
+    }
+  ]
+}

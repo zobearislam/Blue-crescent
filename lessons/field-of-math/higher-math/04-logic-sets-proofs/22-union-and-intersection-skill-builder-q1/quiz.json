@@ -1,0 +1,60 @@
+{
+  "title": "Union & intersection Skill builder — Quiz 1",
+  "questions": [
+    {
+      "q": "Contrapositive of P→Q is",
+      "options": [
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "P∧Q",
+        "Q→P"
+      ],
+      "answer": 1,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Converse of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "P→Q",
+        "Q→P",
+        "¬P→¬Q"
+      ],
+      "answer": 2,
+      "explain": "Swap."
+    },
+    {
+      "q": "A theorem is",
+      "options": [
+        "an axiom only",
+        "a proven statement",
+        "a guess",
+        "a counterexample"
+      ],
+      "answer": 1,
+      "explain": "Proved."
+    },
+    {
+      "q": "De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∧(¬B)",
+        "A∨B",
+        "(¬A)∨(¬B)",
+        "A∧B"
+      ],
+      "answer": 2,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "|{1,2,3}| equals",
+      "options": [
+        "6",
+        "0",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Cardinality."
+    }
+  ]
+}

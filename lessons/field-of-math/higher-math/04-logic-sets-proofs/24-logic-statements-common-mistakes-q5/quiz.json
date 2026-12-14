@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Common mistakes — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "∅",
+        "{1,2,3,4}",
+        "{2,3}",
+        "{1,4}"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Review: A tautology is",
+      "options": [
+        "always false",
+        "unknown",
+        "always true",
+        "sometimes true"
+      ],
+      "answer": 2,
+      "explain": "Always true."
+    },
+    {
+      "q": "Review: An axiom is",
+      "options": [
+        "accepted without proof",
+        "a counterexample",
+        "a theorem",
+        "proven false"
+      ],
+      "answer": 0,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Review: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "empty",
+        "a subset of B",
+        "disjoint from B",
+        "equal to B"
+      ],
+      "answer": 1,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Review: P∧Q is true when",
+      "options": [
+        "either is true",
+        "P is false",
+        "both P and Q are true",
+        "Q is false"
+      ],
+      "answer": 2,
+      "explain": "AND."
+    }
+  ]
+}

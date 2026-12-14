@@ -1,0 +1,60 @@
+{
+  "title": "Sets & elements Basics plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Empty set symbol",
+      "options": [
+        "∅",
+        "{0}",
+        "E",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    },
+    {
+      "q": "Quick check: Subset A ⊆ B means",
+      "options": [
+        "A is bigger",
+        "no elements",
+        "every element of A is in B",
+        "A equals B only"
+      ],
+      "answer": 2,
+      "explain": "Subset."
+    },
+    {
+      "q": "Quick check: Proof by contradiction assumes",
+      "options": [
+        "statement is true",
+        "nothing",
+        "statement is false",
+        "proof done"
+      ],
+      "answer": 2,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Quick check: A counterexample can",
+      "options": [
+        "prove it",
+        "disprove a universal claim",
+        "ignore it",
+        "define it"
+      ],
+      "answer": 1,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Quick check: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "P∧Q"
+      ],
+      "answer": 1,
+      "explain": "Equivalent."
+    }
+  ]
+}

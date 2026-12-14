@@ -1,0 +1,60 @@
+{
+  "title": "Implication Focus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: P∧Q is true when",
+      "options": [
+        "both P and Q are true",
+        "P is false",
+        "either is true",
+        "Q is false"
+      ],
+      "answer": 0,
+      "explain": "AND."
+    },
+    {
+      "q": "Review: P∨Q (inclusive) is false when",
+      "options": [
+        "both true",
+        "P true",
+        "both are false",
+        "one is true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Review: Negation of 'all cats sleep' is",
+      "options": [
+        "no cats sleep",
+        "all cats wake",
+        "some cats sleep",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Review: A set is a collection of",
+      "options": [
+        "repeats only",
+        "distinct objects",
+        "numbers only",
+        "graphs"
+      ],
+      "answer": 1,
+      "explain": "Elements."
+    },
+    {
+      "q": "Review: A ∪ B contains elements in",
+      "options": [
+        "neither",
+        "both only",
+        "A or B or both",
+        "A only"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    }
+  ]
+}

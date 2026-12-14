@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Think it through — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∧(¬B)",
+        "A∧B",
+        "A∨B",
+        "(¬A)∨(¬B)"
+      ],
+      "answer": 3,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Try this: |{1,2,3}| equals",
+      "options": [
+        "6",
+        "3",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Cardinality."
+    },
+    {
+      "q": "Try this: {1,2} ∪ {2,3}",
+      "options": [
+        "{}",
+        "{1,2,3}",
+        "{2}",
+        "{1,3}"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    },
+    {
+      "q": "Try this: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{2,3}",
+        "{1,4}",
+        "{1,2,3,4}",
+        "∅"
+      ],
+      "answer": 0,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Try this: A tautology is",
+      "options": [
+        "sometimes true",
+        "unknown",
+        "always false",
+        "always true"
+      ],
+      "answer": 3,
+      "explain": "Always true."
+    }
+  ]
+}

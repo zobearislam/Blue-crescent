@@ -1,0 +1,60 @@
+{
+  "title": "De Morgan's laws Checkpoint — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: An axiom is",
+      "options": [
+        "a theorem",
+        "proven false",
+        "accepted without proof",
+        "a counterexample"
+      ],
+      "answer": 2,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Try this: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "a subset of B",
+        "equal to B",
+        "empty",
+        "disjoint from B"
+      ],
+      "answer": 0,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Try this: P∧Q is true when",
+      "options": [
+        "P is false",
+        "both P and Q are true",
+        "either is true",
+        "Q is false"
+      ],
+      "answer": 1,
+      "explain": "AND."
+    },
+    {
+      "q": "Try this: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "one is true",
+        "both are false",
+        "both true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Try this: Negation of 'all cats sleep' is",
+      "options": [
+        "all cats wake",
+        "no cats sleep",
+        "some cats sleep",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Proof by contradiction Milestone — Quiz 1",
+  "questions": [
+    {
+      "q": "A theorem is",
+      "options": [
+        "a guess",
+        "a proven statement",
+        "an axiom only",
+        "a counterexample"
+      ],
+      "answer": 1,
+      "explain": "Proved."
+    },
+    {
+      "q": "De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∨(¬B)",
+        "A∧B",
+        "(¬A)∧(¬B)",
+        "A∨B"
+      ],
+      "answer": 0,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "|{1,2,3}| equals",
+      "options": [
+        "6",
+        "0",
+        "1",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Cardinality."
+    },
+    {
+      "q": "{1,2} ∪ {2,3}",
+      "options": [
+        "{2}",
+        "{1,2,3}",
+        "{}",
+        "{1,3}"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    },
+    {
+      "q": "{1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,4}",
+        "∅",
+        "{2,3}",
+        "{1,2,3,4}"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    }
+  ]
+}
