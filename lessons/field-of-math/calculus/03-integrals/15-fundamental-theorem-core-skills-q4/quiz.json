@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: ∫ 1/x dx is",
+      "options": [
+        "ln|x| + C",
+        "-1/x²+C",
+        "x+C",
+        "e^x+C"
+      ],
+      "answer": 0,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Try this: +C represents",
+      "options": [
+        "coefficient",
+        "constant of integration",
+        "complex number",
+        "curve name"
+      ],
+      "answer": 1,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Try this: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a slope",
+        "a number",
+        "a function family"
+      ],
+      "answer": 2,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Try this: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3."
+    },
+    {
+      "q": "Try this: Fundamental Theorem connects",
+      "options": [
+        "algebra and trig only",
+        "sets and logic",
+        "derivatives and integrals",
+        "addition and subtraction"
+      ],
+      "answer": 2,
+      "explain": "Core theorem."
+    }
+  ]
+}

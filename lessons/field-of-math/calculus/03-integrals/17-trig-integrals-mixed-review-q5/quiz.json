@@ -1,0 +1,60 @@
+{
+  "title": "Trig integrals Mixed review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ cos x dx is",
+      "options": [
+        "tan x+C",
+        "sin x + C",
+        "cos x+C",
+        "-sin x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: ∫ sin x dx is",
+      "options": [
+        "sin x+C",
+        "cos x+C",
+        "-cos x + C",
+        "-sin x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: ∫ e^x dx is",
+      "options": [
+        "xe^x+C",
+        "e^x",
+        "e^x + C",
+        "ln x+C"
+      ],
+      "answer": 2,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Review: ∫ 1/x dx is",
+      "options": [
+        "x+C",
+        "-1/x²+C",
+        "ln|x| + C",
+        "e^x+C"
+      ],
+      "answer": 2,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Review: +C represents",
+      "options": [
+        "curve name",
+        "coefficient",
+        "complex number",
+        "constant of integration"
+      ],
+      "answer": 3,
+      "explain": "Family of antiderivatives."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Build fluency — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "position only",
+        "velocity",
+        "time only",
+        "distance only"
+      ],
+      "answer": 1,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Quick check: d/dx(x^5) is",
+      "options": [
+        "4x^5",
+        "5x^5",
+        "5x^4",
+        "x^4"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x² is",
+      "options": [
+        "x",
+        "2",
+        "x²",
+        "2x"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x³ is",
+      "options": [
+        "3x²",
+        "6x",
+        "3x",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of constant c is",
+      "options": [
+        "x",
+        "1",
+        "0",
+        "c"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    }
+  ]
+}

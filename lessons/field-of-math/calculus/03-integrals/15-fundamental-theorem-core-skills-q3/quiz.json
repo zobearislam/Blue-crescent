@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Core skills — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: ∫ cos x dx is",
+      "options": [
+        "-sin x+C",
+        "sin x + C",
+        "cos x+C",
+        "tan x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: ∫ sin x dx is",
+      "options": [
+        "sin x+C",
+        "cos x+C",
+        "-sin x+C",
+        "-cos x + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Practice: ∫ e^x dx is",
+      "options": [
+        "xe^x+C",
+        "e^x",
+        "ln x+C",
+        "e^x + C"
+      ],
+      "answer": 3,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Practice: ∫ 1/x dx is",
+      "options": [
+        "-1/x²+C",
+        "e^x+C",
+        "x+C",
+        "ln|x| + C"
+      ],
+      "answer": 3,
+      "explain": "Log antiderivative."
+    },
+    {
+      "q": "Practice: +C represents",
+      "options": [
+        "constant of integration",
+        "complex number",
+        "coefficient",
+        "curve name"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    }
+  ]
+}

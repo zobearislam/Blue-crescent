@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Challenge plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(x^5) is",
+      "options": [
+        "4x^5",
+        "5x^5",
+        "5x^4",
+        "x^4"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x² is",
+      "options": [
+        "2x",
+        "x",
+        "2",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x³ is",
+      "options": [
+        "3x²",
+        "6x",
+        "3x",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of constant c is",
+      "options": [
+        "1",
+        "c",
+        "x",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Derivative of 5x is",
+      "options": [
+        "x",
+        "0",
+        "5",
+        "5x"
+      ],
+      "answer": 2,
+      "explain": "Linear rule."
+    }
+  ]
+}

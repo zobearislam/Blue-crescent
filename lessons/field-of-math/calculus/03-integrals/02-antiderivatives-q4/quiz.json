@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: ∫ sec²x dx is",
+      "options": [
+        "cos x+C",
+        "sin x+C",
+        "tan x + C",
+        "sec x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: Area below x-axis in integral is counted as",
+      "options": [
+        "positive",
+        "negative",
+        "undefined",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Signed area."
+    },
+    {
+      "q": "Try this: ∫_0^1 x dx equals",
+      "options": [
+        "2",
+        "1",
+        "1/2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Try this: Indefinite integral returns",
+      "options": [
+        "only C",
+        "only a number",
+        "a graph only",
+        "a function + C"
+      ],
+      "answer": 3,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Try this: Integral of 2x dx is",
+      "options": [
+        "x+C",
+        "2+C",
+        "x² + C",
+        "2x²+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    }
+  ]
+}

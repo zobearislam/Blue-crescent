@@ -1,0 +1,60 @@
+{
+  "title": "Antiderivatives Challenge — Quiz 1",
+  "questions": [
+    {
+      "q": "Area below x-axis in integral is counted as",
+      "options": [
+        "undefined",
+        "negative",
+        "zero",
+        "positive"
+      ],
+      "answer": 1,
+      "explain": "Signed area."
+    },
+    {
+      "q": "∫_0^1 x dx equals",
+      "options": [
+        "1/2",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Indefinite integral returns",
+      "options": [
+        "only C",
+        "a function + C",
+        "a graph only",
+        "only a number"
+      ],
+      "answer": 1,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Integral of 2x dx is",
+      "options": [
+        "2+C",
+        "x+C",
+        "2x²+C",
+        "x² + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Integral of 3 dx is",
+      "options": [
+        "3+C",
+        "3x + C",
+        "0",
+        "x+C"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    }
+  ]
+}

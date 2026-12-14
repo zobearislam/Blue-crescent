@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Extension — Quiz 1",
+  "questions": [
+    {
+      "q": "d/dx(√x) is",
+      "options": [
+        "1/x",
+        "1/(2√x)",
+        "√x",
+        "2√x"
+      ],
+      "answer": 1,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "time only",
+        "distance only",
+        "position only",
+        "velocity"
+      ],
+      "answer": 3,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "d/dx(x^5) is",
+      "options": [
+        "5x^4",
+        "5x^5",
+        "4x^5",
+        "x^4"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of x² is",
+      "options": [
+        "2x",
+        "x²",
+        "x",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of x³ is",
+      "options": [
+        "6x",
+        "3x²",
+        "x²",
+        "3x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

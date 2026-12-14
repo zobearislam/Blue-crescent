@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Build fluency — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Derivative of x³ is",
+      "options": [
+        "x²",
+        "6x",
+        "3x",
+        "3x²"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of constant c is",
+      "options": [
+        "1",
+        "x",
+        "c",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Derivative of 5x is",
+      "options": [
+        "5",
+        "5x",
+        "x",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Practice: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "sin x",
+        "-sin x",
+        "-cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(cos x) is",
+      "options": [
+        "-cos x",
+        "sin x",
+        "-sin x",
+        "cos x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    }
+  ]
+}

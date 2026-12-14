@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Focus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(√x) is",
+      "options": [
+        "1/(2√x)",
+        "1/x",
+        "2√x",
+        "√x"
+      ],
+      "answer": 0,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Review: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "position only",
+        "distance only",
+        "time only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Review: d/dx(x^5) is",
+      "options": [
+        "4x^5",
+        "5x^4",
+        "x^4",
+        "5x^5"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x² is",
+      "options": [
+        "x",
+        "x²",
+        "2",
+        "2x"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x³ is",
+      "options": [
+        "6x",
+        "3x",
+        "3x²",
+        "x²"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

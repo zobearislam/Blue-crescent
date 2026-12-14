@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro Think it through — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "sin x",
+        "-sin x",
+        "cos x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "sin x",
+        "-cos x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(e^x) is",
+      "options": [
+        "e",
+        "e^x",
+        "xe^x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Quick check: d/dx(ln x) is",
+      "options": [
+        "x",
+        "e^x",
+        "1/x",
+        "ln x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Quick check: Derivative means",
+      "options": [
+        "constant value",
+        "average only",
+        "instantaneous rate of change",
+        "total area"
+      ],
+      "answer": 2,
+      "explain": "Slope of tangent."
+    }
+  ]
+}

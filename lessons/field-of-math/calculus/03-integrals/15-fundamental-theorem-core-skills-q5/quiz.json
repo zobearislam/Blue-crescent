@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem Core skills — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "6",
+        "5",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    },
+    {
+      "q": "Review: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "addition and subtraction",
+        "algebra and trig only",
+        "sets and logic"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Review: If F'(x)=f(x), F is an",
+      "options": [
+        "antiderivative",
+        "limit",
+        "asymptote",
+        "derivative"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: ∫ 0 dx is",
+      "options": [
+        "0",
+        "C",
+        "x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: ∫ 5x^4 dx is",
+      "options": [
+        "5x^5+C",
+        "20x^3+C",
+        "x^5 + C",
+        "x^4+C"
+      ],
+      "answer": 2,
+      "explain": "Reverse power rule."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review Final review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x",
+        "2x+3",
+        "x+3",
+        "x²"
+      ],
+      "answer": 1,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Practice: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^n",
+        "(n-1)x^n",
+        "n*x^(n-1)",
+        "x^n"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: d/dx(7) is",
+      "options": [
+        "x",
+        "1",
+        "7",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: d/dx(x) is",
+      "options": [
+        "x",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Practice: A horizontal tangent means derivative is",
+      "options": [
+        "infinite",
+        "undefined",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Slope 0."
+    }
+  ]
+}

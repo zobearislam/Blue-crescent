@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Real-world — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Fundamental Theorem connects",
+      "options": [
+        "addition and subtraction",
+        "algebra and trig only",
+        "sets and logic",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Review: If F'(x)=f(x), F is an",
+      "options": [
+        "antiderivative",
+        "limit",
+        "derivative",
+        "asymptote"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "Review: ∫ 0 dx is",
+      "options": [
+        "x",
+        "1",
+        "0",
+        "C"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: ∫ 5x^4 dx is",
+      "options": [
+        "x^4+C",
+        "20x^3+C",
+        "5x^5+C",
+        "x^5 + C"
+      ],
+      "answer": 3,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Review: Riemann sums approximate",
+      "options": [
+        "a slope",
+        "area under a curve",
+        "a root",
+        "a limit only"
+      ],
+      "answer": 1,
+      "explain": "Rectangles."
+    }
+  ]
+}

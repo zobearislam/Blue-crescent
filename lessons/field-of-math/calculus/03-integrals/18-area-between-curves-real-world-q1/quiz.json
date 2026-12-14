@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Real-world — Quiz 1",
+  "questions": [
+    {
+      "q": "Indefinite integral returns",
+      "options": [
+        "a function + C",
+        "only a number",
+        "only C",
+        "a graph only"
+      ],
+      "answer": 0,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Integral of 2x dx is",
+      "options": [
+        "x² + C",
+        "2x²+C",
+        "2+C",
+        "x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Integral of 3 dx is",
+      "options": [
+        "3x + C",
+        "0",
+        "3+C",
+        "x+C"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Integral of x dx is",
+      "options": [
+        "x²+C",
+        "2x+C",
+        "1+C",
+        "x²/2 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Integral of x² dx is",
+      "options": [
+        "2x+C",
+        "x³+C",
+        "x³/3 + C",
+        "3x²+C"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Accumulation Checkpoint — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A definite integral gives",
+      "options": [
+        "a slope",
+        "a matrix",
+        "a number",
+        "a function family"
+      ],
+      "answer": 2,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Quick check: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "6",
+        "5",
+        "3",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "2*3."
+    },
+    {
+      "q": "Quick check: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "sets and logic",
+        "addition and subtraction",
+        "algebra and trig only"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Quick check: If F'(x)=f(x), F is an",
+      "options": [
+        "limit",
+        "asymptote",
+        "antiderivative",
+        "derivative"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: ∫ 0 dx is",
+      "options": [
+        "0",
+        "C",
+        "x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    }
+  ]
+}

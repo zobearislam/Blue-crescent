@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Target practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Derivative means",
+      "options": [
+        "instantaneous rate of change",
+        "average only",
+        "total area",
+        "constant value"
+      ],
+      "answer": 0,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "x+3",
+        "x²",
+        "2x",
+        "2x+3"
+      ],
+      "answer": 3,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Power rule: d/dx x^n is",
+      "options": [
+        "n*x^n",
+        "x^n",
+        "(n-1)x^n",
+        "n*x^(n-1)"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "d/dx(7) is",
+      "options": [
+        "7",
+        "1",
+        "x",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "d/dx(x) is",
+      "options": [
+        "2",
+        "1",
+        "x",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    }
+  ]
+}

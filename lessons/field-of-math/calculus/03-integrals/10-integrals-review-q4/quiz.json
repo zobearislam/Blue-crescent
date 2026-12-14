@@ -1,0 +1,60 @@
+{
+  "title": "Integrals review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "derivative",
+        "limit",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "Try this: ∫ 0 dx is",
+      "options": [
+        "x",
+        "C",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: ∫ 5x^4 dx is",
+      "options": [
+        "x^5 + C",
+        "x^4+C",
+        "20x^3+C",
+        "5x^5+C"
+      ],
+      "answer": 0,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Try this: Riemann sums approximate",
+      "options": [
+        "a limit only",
+        "a root",
+        "area under a curve",
+        "a slope"
+      ],
+      "answer": 2,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Try this: ∫ sec²x dx is",
+      "options": [
+        "tan x + C",
+        "cos x+C",
+        "sin x+C",
+        "sec x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    }
+  ]
+}

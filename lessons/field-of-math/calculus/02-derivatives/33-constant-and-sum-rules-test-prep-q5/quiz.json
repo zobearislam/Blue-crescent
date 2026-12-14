@@ -1,0 +1,60 @@
+{
+  "title": "Constant & sum rules Test prep — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(4x³) is",
+      "options": [
+        "7x²",
+        "4x²",
+        "12x²",
+        "12x³"
+      ],
+      "answer": 2,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Review: d/dx(√x) is",
+      "options": [
+        "1/x",
+        "2√x",
+        "1/(2√x)",
+        "√x"
+      ],
+      "answer": 2,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Review: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "position only",
+        "time only",
+        "velocity",
+        "distance only"
+      ],
+      "answer": 2,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Review: d/dx(x^5) is",
+      "options": [
+        "5x^4",
+        "x^4",
+        "5x^5",
+        "4x^5"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x² is",
+      "options": [
+        "2",
+        "x²",
+        "x",
+        "2x"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    }
+  ]
+}

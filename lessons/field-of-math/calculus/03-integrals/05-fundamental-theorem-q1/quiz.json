@@ -1,0 +1,60 @@
+{
+  "title": "Fundamental theorem — Quiz 1",
+  "questions": [
+    {
+      "q": "+C represents",
+      "options": [
+        "constant of integration",
+        "coefficient",
+        "curve name",
+        "complex number"
+      ],
+      "answer": 0,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "A definite integral gives",
+      "options": [
+        "a matrix",
+        "a function family",
+        "a number",
+        "a slope"
+      ],
+      "answer": 2,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "5",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "2*3."
+    },
+    {
+      "q": "Fundamental Theorem connects",
+      "options": [
+        "sets and logic",
+        "algebra and trig only",
+        "addition and subtraction",
+        "derivatives and integrals"
+      ],
+      "answer": 3,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "If F'(x)=f(x), F is an",
+      "options": [
+        "asymptote",
+        "derivative",
+        "limit",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Foundations — Quiz 1",
+  "questions": [
+    {
+      "q": "Power rule: d/dx x^n is",
+      "options": [
+        "n*x^n",
+        "n*x^(n-1)",
+        "(n-1)x^n",
+        "x^n"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "d/dx(7) is",
+      "options": [
+        "x",
+        "7",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "d/dx(x) is",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "A horizontal tangent means derivative is",
+      "options": [
+        "undefined",
+        "0",
+        "infinite",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Product rule: (fg)' is",
+      "options": [
+        "fg",
+        "f'g'",
+        "f'g + fg'",
+        "f'+g'"
+      ],
+      "answer": 2,
+      "explain": "Product rule."
+    }
+  ]
+}

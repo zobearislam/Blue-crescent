@@ -1,0 +1,60 @@
+{
+  "title": "Area under curves Practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Indefinite integral returns",
+      "options": [
+        "only a number",
+        "a graph only",
+        "a function + C",
+        "only C"
+      ],
+      "answer": 2,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Try this: Integral of 2x dx is",
+      "options": [
+        "2+C",
+        "x² + C",
+        "2x²+C",
+        "x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Try this: Integral of 3 dx is",
+      "options": [
+        "3x + C",
+        "0",
+        "x+C",
+        "3+C"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Try this: Integral of x dx is",
+      "options": [
+        "x²+C",
+        "2x+C",
+        "1+C",
+        "x²/2 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Integral of x² dx is",
+      "options": [
+        "x³+C",
+        "3x²+C",
+        "2x+C",
+        "x³/3 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    }
+  ]
+}

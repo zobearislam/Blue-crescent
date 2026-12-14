@@ -1,0 +1,60 @@
+{
+  "title": "Substitution intro — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: ∫_0^1 x dx equals",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "x²/2 from 0 to 1."
+    },
+    {
+      "q": "Quick check: Indefinite integral returns",
+      "options": [
+        "only a number",
+        "a function + C",
+        "only C",
+        "a graph only"
+      ],
+      "answer": 1,
+      "explain": "General antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 2x dx is",
+      "options": [
+        "2x²+C",
+        "2+C",
+        "x+C",
+        "x² + C"
+      ],
+      "answer": 3,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: Integral of 3 dx is",
+      "options": [
+        "3x + C",
+        "x+C",
+        "3+C",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Integral of x dx is",
+      "options": [
+        "x²/2 + C",
+        "x²+C",
+        "2x+C",
+        "1+C"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    }
+  ]
+}

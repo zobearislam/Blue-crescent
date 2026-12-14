@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Extension — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(e^x) is",
+      "options": [
+        "1",
+        "e^x",
+        "xe^x",
+        "e"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Try this: d/dx(ln x) is",
+      "options": [
+        "1/x",
+        "x",
+        "ln x",
+        "e^x"
+      ],
+      "answer": 0,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Try this: Derivative means",
+      "options": [
+        "constant value",
+        "total area",
+        "instantaneous rate of change",
+        "average only"
+      ],
+      "answer": 2,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Try this: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "x²",
+        "2x+3",
+        "2x",
+        "x+3"
+      ],
+      "answer": 1,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Try this: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^n",
+        "n*x^(n-1)",
+        "(n-1)x^n",
+        "x^n"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

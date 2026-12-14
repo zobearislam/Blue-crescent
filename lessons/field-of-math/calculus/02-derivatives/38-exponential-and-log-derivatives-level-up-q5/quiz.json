@@ -1,0 +1,60 @@
+{
+  "title": "Exponential & log derivatives Level up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(7) is",
+      "options": [
+        "0",
+        "7",
+        "x",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: d/dx(x) is",
+      "options": [
+        "2",
+        "1",
+        "x",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Review: A horizontal tangent means derivative is",
+      "options": [
+        "infinite",
+        "undefined",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Review: Product rule: (fg)' is",
+      "options": [
+        "f'g + fg'",
+        "f'+g'",
+        "fg",
+        "f'g'"
+      ],
+      "answer": 0,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Review: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f(g(x))",
+        "f'+g'",
+        "f'(x)g'(x)",
+        "f'(g(x))*g'(x)"
+      ],
+      "answer": 3,
+      "explain": "Chain rule."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review Final review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(x)g'(x)",
+        "f'+g'",
+        "f(g(x))",
+        "f'(g(x))*g'(x)"
+      ],
+      "answer": 3,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Review: d/dx(4x³) is",
+      "options": [
+        "12x²",
+        "12x³",
+        "4x²",
+        "7x²"
+      ],
+      "answer": 0,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Review: d/dx(√x) is",
+      "options": [
+        "1/x",
+        "1/(2√x)",
+        "√x",
+        "2√x"
+      ],
+      "answer": 1,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Review: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "position only",
+        "distance only",
+        "velocity",
+        "time only"
+      ],
+      "answer": 2,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Review: d/dx(x^5) is",
+      "options": [
+        "5x^4",
+        "x^4",
+        "4x^5",
+        "5x^5"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    }
+  ]
+}

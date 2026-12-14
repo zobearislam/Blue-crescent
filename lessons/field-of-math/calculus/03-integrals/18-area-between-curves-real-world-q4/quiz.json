@@ -1,0 +1,60 @@
+{
+  "title": "Area between curves Real-world — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: +C represents",
+      "options": [
+        "curve name",
+        "coefficient",
+        "constant of integration",
+        "complex number"
+      ],
+      "answer": 2,
+      "explain": "Family of antiderivatives."
+    },
+    {
+      "q": "Try this: A definite integral gives",
+      "options": [
+        "a matrix",
+        "a number",
+        "a function family",
+        "a slope"
+      ],
+      "answer": 1,
+      "explain": "Evaluates to value."
+    },
+    {
+      "q": "Try this: Area under y=2 from x=0 to x=3 is",
+      "options": [
+        "2",
+        "6",
+        "5",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "2*3."
+    },
+    {
+      "q": "Try this: Fundamental Theorem connects",
+      "options": [
+        "derivatives and integrals",
+        "sets and logic",
+        "addition and subtraction",
+        "algebra and trig only"
+      ],
+      "answer": 0,
+      "explain": "Core theorem."
+    },
+    {
+      "q": "Try this: If F'(x)=f(x), F is an",
+      "options": [
+        "limit",
+        "asymptote",
+        "derivative",
+        "antiderivative"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    }
+  ]
+}

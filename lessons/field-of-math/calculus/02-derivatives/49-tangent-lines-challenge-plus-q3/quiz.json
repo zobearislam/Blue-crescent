@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Challenge plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Derivative of constant c is",
+      "options": [
+        "1",
+        "x",
+        "0",
+        "c"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Derivative of 5x is",
+      "options": [
+        "5x",
+        "x",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Practice: d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "-sin x",
+        "cos x",
+        "sin x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(cos x) is",
+      "options": [
+        "sin x",
+        "cos x",
+        "-sin x",
+        "-cos x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(e^x) is",
+      "options": [
+        "1",
+        "xe^x",
+        "e",
+        "e^x"
+      ],
+      "answer": 3,
+      "explain": "Exponential."
+    }
+  ]
+}

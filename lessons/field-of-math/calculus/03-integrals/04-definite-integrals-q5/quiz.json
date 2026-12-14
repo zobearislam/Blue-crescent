@@ -1,0 +1,60 @@
+{
+  "title": "Definite integrals — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: ∫ 0 dx is",
+      "options": [
+        "x",
+        "0",
+        "1",
+        "C"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: ∫ 5x^4 dx is",
+      "options": [
+        "x^4+C",
+        "5x^5+C",
+        "20x^3+C",
+        "x^5 + C"
+      ],
+      "answer": 3,
+      "explain": "Reverse power rule."
+    },
+    {
+      "q": "Review: Riemann sums approximate",
+      "options": [
+        "a slope",
+        "a limit only",
+        "a root",
+        "area under a curve"
+      ],
+      "answer": 3,
+      "explain": "Rectangles."
+    },
+    {
+      "q": "Review: ∫ sec²x dx is",
+      "options": [
+        "tan x + C",
+        "cos x+C",
+        "sec x+C",
+        "sin x+C"
+      ],
+      "answer": 0,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Review: Area below x-axis in integral is counted as",
+      "options": [
+        "positive",
+        "zero",
+        "undefined",
+        "negative"
+      ],
+      "answer": 3,
+      "explain": "Signed area."
+    }
+  ]
+}

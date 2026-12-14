@@ -1,0 +1,60 @@
+{
+  "title": "Area under curves — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Integral of x² dx is",
+      "options": [
+        "3x²+C",
+        "2x+C",
+        "x³+C",
+        "x³/3 + C"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: ∫ cos x dx is",
+      "options": [
+        "tan x+C",
+        "-sin x+C",
+        "sin x + C",
+        "cos x+C"
+      ],
+      "answer": 2,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ sin x dx is",
+      "options": [
+        "sin x+C",
+        "-cos x + C",
+        "-sin x+C",
+        "cos x+C"
+      ],
+      "answer": 1,
+      "explain": "Antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ e^x dx is",
+      "options": [
+        "e^x",
+        "ln x+C",
+        "xe^x+C",
+        "e^x + C"
+      ],
+      "answer": 3,
+      "explain": "Own antiderivative."
+    },
+    {
+      "q": "Quick check: ∫ 1/x dx is",
+      "options": [
+        "e^x+C",
+        "x+C",
+        "ln|x| + C",
+        "-1/x²+C"
+      ],
+      "answer": 2,
+      "explain": "Log antiderivative."
+    }
+  ]
+}

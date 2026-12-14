@@ -1,0 +1,60 @@
+{
+  "title": "Exponential & log derivatives Milestone — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Derivative of x³ is",
+      "options": [
+        "x²",
+        "3x",
+        "3x²",
+        "6x"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of constant c is",
+      "options": [
+        "x",
+        "c",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Derivative of 5x is",
+      "options": [
+        "5",
+        "0",
+        "5x",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Review: d/dx(sin x) is",
+      "options": [
+        "sin x",
+        "-cos x",
+        "-sin x",
+        "cos x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Review: d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "-sin x",
+        "sin x",
+        "-cos x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    }
+  ]
+}

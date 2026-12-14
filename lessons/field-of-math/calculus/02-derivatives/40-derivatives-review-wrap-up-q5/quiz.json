@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review Wrap-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "-cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Review: d/dx(e^x) is",
+      "options": [
+        "e^x",
+        "xe^x",
+        "1",
+        "e"
+      ],
+      "answer": 0,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Review: d/dx(ln x) is",
+      "options": [
+        "1/x",
+        "ln x",
+        "e^x",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Review: Derivative means",
+      "options": [
+        "constant value",
+        "instantaneous rate of change",
+        "average only",
+        "total area"
+      ],
+      "answer": 1,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Review: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "x²",
+        "x+3",
+        "2x",
+        "2x+3"
+      ],
+      "answer": 3,
+      "explain": "Term by term."
+    }
+  ]
+}

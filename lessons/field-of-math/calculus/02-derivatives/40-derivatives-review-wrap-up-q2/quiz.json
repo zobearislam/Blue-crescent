@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review Wrap-up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(4x³) is",
+      "options": [
+        "7x²",
+        "12x²",
+        "12x³",
+        "4x²"
+      ],
+      "answer": 1,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Quick check: d/dx(√x) is",
+      "options": [
+        "√x",
+        "2√x",
+        "1/x",
+        "1/(2√x)"
+      ],
+      "answer": 3,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Quick check: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "position only",
+        "time only",
+        "distance only",
+        "velocity"
+      ],
+      "answer": 3,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Quick check: d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "x^4",
+        "4x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x² is",
+      "options": [
+        "x²",
+        "2",
+        "x",
+        "2x"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    }
+  ]
+}

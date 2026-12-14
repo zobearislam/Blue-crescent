@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "d/dx(ln x) is",
+      "options": [
+        "x",
+        "ln x",
+        "e^x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Derivative means",
+      "options": [
+        "average only",
+        "instantaneous rate of change",
+        "total area",
+        "constant value"
+      ],
+      "answer": 1,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "2x",
+        "x²",
+        "x+3"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Power rule: d/dx x^n is",
+      "options": [
+        "n*x^n",
+        "x^n",
+        "(n-1)x^n",
+        "n*x^(n-1)"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "d/dx(7) is",
+      "options": [
+        "7",
+        "x",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Constant."
+    }
+  ]
+}

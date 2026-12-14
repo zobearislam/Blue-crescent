@@ -1,0 +1,60 @@
+{
+  "title": "Derivatives review Final review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(x) is",
+      "options": [
+        "0",
+        "1",
+        "x",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Try this: A horizontal tangent means derivative is",
+      "options": [
+        "undefined",
+        "infinite",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Try this: Product rule: (fg)' is",
+      "options": [
+        "f'+g'",
+        "f'g + fg'",
+        "fg",
+        "f'g'"
+      ],
+      "answer": 1,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Try this: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'+g'",
+        "f(g(x))",
+        "f'(g(x))*g'(x)",
+        "f'(x)g'(x)"
+      ],
+      "answer": 2,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Try this: d/dx(4x³) is",
+      "options": [
+        "12x³",
+        "4x²",
+        "7x²",
+        "12x²"
+      ],
+      "answer": 3,
+      "explain": "4*3x²."
+    }
+  ]
+}
