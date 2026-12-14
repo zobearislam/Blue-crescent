@@ -1,0 +1,60 @@
+{
+  "title": "Constant & sum rules — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Derivative of 5x is",
+      "options": [
+        "0",
+        "x",
+        "5",
+        "5x"
+      ],
+      "answer": 2,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Try this: d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "sin x",
+        "-sin x",
+        "cos x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(cos x) is",
+      "options": [
+        "-sin x",
+        "sin x",
+        "cos x",
+        "-cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(e^x) is",
+      "options": [
+        "e",
+        "e^x",
+        "xe^x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Try this: d/dx(ln x) is",
+      "options": [
+        "x",
+        "ln x",
+        "1/x",
+        "e^x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    }
+  ]
+}

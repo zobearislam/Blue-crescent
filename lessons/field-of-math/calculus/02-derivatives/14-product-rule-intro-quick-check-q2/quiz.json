@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Product rule: (fg)' is",
+      "options": [
+        "f'+g'",
+        "f'g'",
+        "fg",
+        "f'g + fg'"
+      ],
+      "answer": 3,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Quick check: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f(g(x))",
+        "f'(g(x))*g'(x)",
+        "f'(x)g'(x)",
+        "f'+g'"
+      ],
+      "answer": 1,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Quick check: d/dx(4x³) is",
+      "options": [
+        "12x²",
+        "7x²",
+        "4x²",
+        "12x³"
+      ],
+      "answer": 0,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Quick check: d/dx(√x) is",
+      "options": [
+        "√x",
+        "1/(2√x)",
+        "2√x",
+        "1/x"
+      ],
+      "answer": 1,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Quick check: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "distance only",
+        "time only",
+        "velocity",
+        "position only"
+      ],
+      "answer": 2,
+      "explain": "Second derivative of position."
+    }
+  ]
+}

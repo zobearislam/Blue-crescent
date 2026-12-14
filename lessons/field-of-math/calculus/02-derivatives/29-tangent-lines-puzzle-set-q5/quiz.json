@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Puzzle set — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Derivative means",
+      "options": [
+        "instantaneous rate of change",
+        "total area",
+        "average only",
+        "constant value"
+      ],
+      "answer": 0,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Review: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "2x",
+        "x²",
+        "x+3"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Review: Power rule: d/dx x^n is",
+      "options": [
+        "(n-1)x^n",
+        "x^n",
+        "n*x^n",
+        "n*x^(n-1)"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: d/dx(7) is",
+      "options": [
+        "0",
+        "x",
+        "1",
+        "7"
+      ],
+      "answer": 0,
+      "explain": "Constant."
+    },
+    {
+      "q": "Review: d/dx(x) is",
+      "options": [
+        "x",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Derivative of x."
+    }
+  ]
+}

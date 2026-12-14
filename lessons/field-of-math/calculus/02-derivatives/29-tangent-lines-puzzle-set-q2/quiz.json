@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Puzzle set — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(x^5) is",
+      "options": [
+        "5x^4",
+        "5x^5",
+        "4x^5",
+        "x^4"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x² is",
+      "options": [
+        "x",
+        "2",
+        "x²",
+        "2x"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x³ is",
+      "options": [
+        "x²",
+        "3x",
+        "3x²",
+        "6x"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of constant c is",
+      "options": [
+        "0",
+        "1",
+        "x",
+        "c"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Derivative of 5x is",
+      "options": [
+        "0",
+        "5",
+        "x",
+        "5x"
+      ],
+      "answer": 1,
+      "explain": "Linear rule."
+    }
+  ]
+}

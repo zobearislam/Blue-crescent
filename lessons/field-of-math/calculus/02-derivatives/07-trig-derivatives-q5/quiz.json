@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Product rule: (fg)' is",
+      "options": [
+        "f'g'",
+        "f'+g'",
+        "f'g + fg'",
+        "fg"
+      ],
+      "answer": 2,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Review: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(x)g'(x)",
+        "f'+g'",
+        "f'(g(x))*g'(x)",
+        "f(g(x))"
+      ],
+      "answer": 2,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Review: d/dx(4x³) is",
+      "options": [
+        "12x³",
+        "7x²",
+        "12x²",
+        "4x²"
+      ],
+      "answer": 2,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Review: d/dx(√x) is",
+      "options": [
+        "1/(2√x)",
+        "2√x",
+        "√x",
+        "1/x"
+      ],
+      "answer": 0,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Review: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "time only",
+        "distance only",
+        "velocity",
+        "position only"
+      ],
+      "answer": 2,
+      "explain": "Second derivative of position."
+    }
+  ]
+}

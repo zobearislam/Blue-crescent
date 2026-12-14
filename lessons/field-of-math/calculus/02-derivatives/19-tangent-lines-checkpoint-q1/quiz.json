@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Checkpoint — Quiz 1",
+  "questions": [
+    {
+      "q": "d/dx(e^x) is",
+      "options": [
+        "1",
+        "xe^x",
+        "e^x",
+        "e"
+      ],
+      "answer": 2,
+      "explain": "Exponential."
+    },
+    {
+      "q": "d/dx(ln x) is",
+      "options": [
+        "ln x",
+        "e^x",
+        "x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Derivative means",
+      "options": [
+        "constant value",
+        "average only",
+        "instantaneous rate of change",
+        "total area"
+      ],
+      "answer": 2,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "x+3",
+        "2x",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Power rule: d/dx x^n is",
+      "options": [
+        "x^n",
+        "n*x^n",
+        "n*x^(n-1)",
+        "(n-1)x^n"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

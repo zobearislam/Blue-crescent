@@ -1,0 +1,60 @@
+{
+  "title": "Squeeze idea Milestone — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: lim(x→5)(2x) equals",
+      "options": [
+        "7",
+        "5",
+        "2",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "Quick check: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Quick check: Squeeze theorem uses",
+      "options": [
+        "matrices",
+        "two bounding functions",
+        "integrals",
+        "derivatives"
+      ],
+      "answer": 1,
+      "explain": "Squeeze between bounds."
+    },
+    {
+      "q": "Quick check: If lim(x→a−)≠lim(x→a+), limit is",
+      "options": [
+        "does not exist",
+        "a",
+        "their sum",
+        "zero"
+      ],
+      "answer": 0,
+      "explain": "No two-sided limit."
+    },
+    {
+      "q": "Quick check: lim(x→−1)(x+1) equals",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "-1+1=0."
+    }
+  ]
+}

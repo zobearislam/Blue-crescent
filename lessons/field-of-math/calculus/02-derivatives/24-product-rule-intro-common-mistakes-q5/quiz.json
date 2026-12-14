@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro Common mistakes — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A horizontal tangent means derivative is",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "infinite"
+      ],
+      "answer": 1,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Review: Product rule: (fg)' is",
+      "options": [
+        "f'g + fg'",
+        "f'+g'",
+        "f'g'",
+        "fg"
+      ],
+      "answer": 0,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Review: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(g(x))*g'(x)",
+        "f'+g'",
+        "f(g(x))",
+        "f'(x)g'(x)"
+      ],
+      "answer": 0,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Review: d/dx(4x³) is",
+      "options": [
+        "4x²",
+        "7x²",
+        "12x³",
+        "12x²"
+      ],
+      "answer": 3,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Review: d/dx(√x) is",
+      "options": [
+        "√x",
+        "2√x",
+        "1/x",
+        "1/(2√x)"
+      ],
+      "answer": 3,
+      "explain": "x^(1/2) derivative."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Derivative of constant c is",
+      "options": [
+        "1",
+        "0",
+        "c",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Derivative of 5x is",
+      "options": [
+        "5",
+        "5x",
+        "0",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Review: d/dx(sin x) is",
+      "options": [
+        "sin x",
+        "-cos x",
+        "-sin x",
+        "cos x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Review: d/dx(cos x) is",
+      "options": [
+        "-cos x",
+        "sin x",
+        "cos x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Review: d/dx(e^x) is",
+      "options": [
+        "xe^x",
+        "e^x",
+        "1",
+        "e"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    }
+  ]
+}

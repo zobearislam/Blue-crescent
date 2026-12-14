@@ -1,0 +1,60 @@
+{
+  "title": "Power rule — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: d/dx(x^5) is",
+      "options": [
+        "4x^5",
+        "5x^4",
+        "5x^5",
+        "x^4"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x² is",
+      "options": [
+        "x",
+        "x²",
+        "2x",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of x³ is",
+      "options": [
+        "x²",
+        "6x",
+        "3x²",
+        "3x"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Review: Derivative of constant c is",
+      "options": [
+        "0",
+        "c",
+        "1",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Review: Derivative of 5x is",
+      "options": [
+        "5",
+        "x",
+        "0",
+        "5x"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    }
+  ]
+}

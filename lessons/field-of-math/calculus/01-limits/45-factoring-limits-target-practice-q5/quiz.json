@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Target practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: lim(x→2)(x+3) equals",
+      "options": [
+        "5",
+        "6",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Review: lim(x→0)(sin x/x) equals",
+      "options": [
+        "-1",
+        "∞",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Fundamental trig limit."
+    },
+    {
+      "q": "Review: Limit of constant 7 as x→3 is",
+      "options": [
+        "3",
+        "7",
+        "0",
+        "21"
+      ],
+      "answer": 1,
+      "explain": "Constant limit."
+    },
+    {
+      "q": "Review: lim(x→∞) 1/x equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Goes to 0."
+    },
+    {
+      "q": "Review: lim(x→1)(x²+x) equals",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1+1=2."
+    }
+  ]
+}

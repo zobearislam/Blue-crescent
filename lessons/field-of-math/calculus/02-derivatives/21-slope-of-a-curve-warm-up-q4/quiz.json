@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Warm-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x",
+        "x²",
+        "2x+3",
+        "x+3"
+      ],
+      "answer": 2,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Try this: Power rule: d/dx x^n is",
+      "options": [
+        "x^n",
+        "n*x^n",
+        "n*x^(n-1)",
+        "(n-1)x^n"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: d/dx(7) is",
+      "options": [
+        "7",
+        "1",
+        "x",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: d/dx(x) is",
+      "options": [
+        "0",
+        "2",
+        "x",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Try this: A horizontal tangent means derivative is",
+      "options": [
+        "1",
+        "infinite",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Slope 0."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives Mixed review — Quiz 1",
+  "questions": [
+    {
+      "q": "d/dx(x) is",
+      "options": [
+        "x",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "A horizontal tangent means derivative is",
+      "options": [
+        "1",
+        "infinite",
+        "undefined",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Product rule: (fg)' is",
+      "options": [
+        "f'g'",
+        "f'g + fg'",
+        "fg",
+        "f'+g'"
+      ],
+      "answer": 1,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'+g'",
+        "f'(x)g'(x)",
+        "f(g(x))",
+        "f'(g(x))*g'(x)"
+      ],
+      "answer": 3,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "d/dx(4x³) is",
+      "options": [
+        "12x²",
+        "12x³",
+        "7x²",
+        "4x²"
+      ],
+      "answer": 0,
+      "explain": "4*3x²."
+    }
+  ]
+}

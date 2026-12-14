@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "sin x",
+        "-sin x",
+        "-cos x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(e^x) is",
+      "options": [
+        "xe^x",
+        "e^x",
+        "e",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Try this: d/dx(ln x) is",
+      "options": [
+        "ln x",
+        "x",
+        "1/x",
+        "e^x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Try this: Derivative means",
+      "options": [
+        "average only",
+        "constant value",
+        "instantaneous rate of change",
+        "total area"
+      ],
+      "answer": 2,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Try this: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "2x",
+        "x+3",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    }
+  ]
+}

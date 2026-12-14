@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A horizontal tangent means derivative is",
+      "options": [
+        "0",
+        "undefined",
+        "infinite",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Quick check: Product rule: (fg)' is",
+      "options": [
+        "fg",
+        "f'+g'",
+        "f'g + fg'",
+        "f'g'"
+      ],
+      "answer": 2,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Quick check: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'+g'",
+        "f(g(x))",
+        "f'(g(x))*g'(x)",
+        "f'(x)g'(x)"
+      ],
+      "answer": 2,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Quick check: d/dx(4x³) is",
+      "options": [
+        "4x²",
+        "12x²",
+        "7x²",
+        "12x³"
+      ],
+      "answer": 1,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Quick check: d/dx(√x) is",
+      "options": [
+        "1/x",
+        "1/(2√x)",
+        "√x",
+        "2√x"
+      ],
+      "answer": 1,
+      "explain": "x^(1/2) derivative."
+    }
+  ]
+}

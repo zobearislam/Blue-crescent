@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro Common mistakes — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(cos x) is",
+      "options": [
+        "sin x",
+        "cos x",
+        "-sin x",
+        "-cos x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(e^x) is",
+      "options": [
+        "e",
+        "1",
+        "e^x",
+        "xe^x"
+      ],
+      "answer": 2,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Quick check: d/dx(ln x) is",
+      "options": [
+        "x",
+        "ln x",
+        "e^x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Quick check: Derivative means",
+      "options": [
+        "constant value",
+        "average only",
+        "total area",
+        "instantaneous rate of change"
+      ],
+      "answer": 3,
+      "explain": "Slope of tangent."
+    }
+  ]
+}

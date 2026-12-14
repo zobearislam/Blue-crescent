@@ -1,0 +1,60 @@
+{
+  "title": "Exponential & log derivatives — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(x) is",
+      "options": [
+        "x",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Quick check: A horizontal tangent means derivative is",
+      "options": [
+        "undefined",
+        "infinite",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Quick check: Product rule: (fg)' is",
+      "options": [
+        "f'g + fg'",
+        "f'+g'",
+        "f'g'",
+        "fg"
+      ],
+      "answer": 0,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Quick check: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'+g'",
+        "f(g(x))",
+        "f'(g(x))*g'(x)",
+        "f'(x)g'(x)"
+      ],
+      "answer": 2,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Quick check: d/dx(4x³) is",
+      "options": [
+        "12x²",
+        "7x²",
+        "12x³",
+        "4x²"
+      ],
+      "answer": 0,
+      "explain": "4*3x²."
+    }
+  ]
+}

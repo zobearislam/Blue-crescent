@@ -1,0 +1,60 @@
+{
+  "title": "Limits review Final review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A limit exists if left and right limits are",
+      "options": [
+        "infinite",
+        "zero",
+        "equal",
+        "different"
+      ],
+      "answer": 2,
+      "explain": "Must match."
+    },
+    {
+      "q": "Quick check: Continuity at a requires limit equals",
+      "options": [
+        "f'(a)",
+        "1",
+        "f(a)",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Definition."
+    },
+    {
+      "q": "Quick check: lim(x→0) x² equals",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "0."
+    },
+    {
+      "q": "Quick check: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "3",
+        "∞",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Quick check: A hole means the function value may be",
+      "options": [
+        "undefined but limit may exist",
+        "zero",
+        "always equal to limit",
+        "infinite"
+      ],
+      "answer": 0,
+      "explain": "Hole is removable."
+    }
+  ]
+}

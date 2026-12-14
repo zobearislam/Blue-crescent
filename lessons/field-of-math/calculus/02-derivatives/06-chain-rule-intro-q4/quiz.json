@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(sin x) is",
+      "options": [
+        "-sin x",
+        "-cos x",
+        "cos x",
+        "sin x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(cos x) is",
+      "options": [
+        "-sin x",
+        "cos x",
+        "-cos x",
+        "sin x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(e^x) is",
+      "options": [
+        "1",
+        "e",
+        "xe^x",
+        "e^x"
+      ],
+      "answer": 3,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Try this: d/dx(ln x) is",
+      "options": [
+        "e^x",
+        "x",
+        "1/x",
+        "ln x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Try this: Derivative means",
+      "options": [
+        "average only",
+        "total area",
+        "constant value",
+        "instantaneous rate of change"
+      ],
+      "answer": 3,
+      "explain": "Slope of tangent."
+    }
+  ]
+}

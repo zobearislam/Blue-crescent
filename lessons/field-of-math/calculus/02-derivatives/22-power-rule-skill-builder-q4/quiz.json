@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Skill builder — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(4x³) is",
+      "options": [
+        "12x³",
+        "7x²",
+        "4x²",
+        "12x²"
+      ],
+      "answer": 3,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Try this: d/dx(√x) is",
+      "options": [
+        "2√x",
+        "√x",
+        "1/(2√x)",
+        "1/x"
+      ],
+      "answer": 2,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Try this: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "position only",
+        "velocity",
+        "time only",
+        "distance only"
+      ],
+      "answer": 1,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Try this: d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "x^4",
+        "4x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x² is",
+      "options": [
+        "2",
+        "2x",
+        "x",
+        "x²"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

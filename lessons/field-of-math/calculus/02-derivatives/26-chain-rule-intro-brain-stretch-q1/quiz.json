@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Brain stretch — Quiz 1",
+  "questions": [
+    {
+      "q": "Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(x)g'(x)",
+        "f'+g'",
+        "f'(g(x))*g'(x)",
+        "f(g(x))"
+      ],
+      "answer": 2,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "d/dx(4x³) is",
+      "options": [
+        "4x²",
+        "12x³",
+        "7x²",
+        "12x²"
+      ],
+      "answer": 3,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "d/dx(√x) is",
+      "options": [
+        "2√x",
+        "√x",
+        "1/(2√x)",
+        "1/x"
+      ],
+      "answer": 2,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "time only",
+        "position only",
+        "velocity",
+        "distance only"
+      ],
+      "answer": 2,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "5x^4",
+        "4x^5",
+        "x^4"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    }
+  ]
+}

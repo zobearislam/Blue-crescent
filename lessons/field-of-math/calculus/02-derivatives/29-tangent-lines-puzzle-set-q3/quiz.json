@@ -1,0 +1,60 @@
+{
+  "title": "Tangent lines Puzzle set — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Derivative of constant c is",
+      "options": [
+        "x",
+        "1",
+        "c",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Derivative of 5x is",
+      "options": [
+        "5",
+        "5x",
+        "0",
+        "x"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Practice: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "sin x",
+        "-cos x",
+        "-sin x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(cos x) is",
+      "options": [
+        "sin x",
+        "-cos x",
+        "cos x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(e^x) is",
+      "options": [
+        "e^x",
+        "1",
+        "e",
+        "xe^x"
+      ],
+      "answer": 0,
+      "explain": "Exponential."
+    }
+  ]
+}
