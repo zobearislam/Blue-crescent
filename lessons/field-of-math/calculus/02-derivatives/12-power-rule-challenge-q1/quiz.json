@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Challenge — Quiz 1",
+  "questions": [
+    {
+      "q": "d/dx(√x) is",
+      "options": [
+        "2√x",
+        "1/(2√x)",
+        "1/x",
+        "√x"
+      ],
+      "answer": 1,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "distance only",
+        "velocity",
+        "time only",
+        "position only"
+      ],
+      "answer": 1,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "x^4",
+        "4x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of x² is",
+      "options": [
+        "x",
+        "x²",
+        "2x",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of x³ is",
+      "options": [
+        "3x",
+        "6x",
+        "3x²",
+        "x²"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

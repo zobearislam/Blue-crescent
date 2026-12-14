@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Skill builder — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A horizontal tangent means derivative is",
+      "options": [
+        "1",
+        "infinite",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Practice: Product rule: (fg)' is",
+      "options": [
+        "f'g + fg'",
+        "f'g'",
+        "f'+g'",
+        "fg"
+      ],
+      "answer": 0,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Practice: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f(g(x))",
+        "f'(x)g'(x)",
+        "f'(g(x))*g'(x)",
+        "f'+g'"
+      ],
+      "answer": 2,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Practice: d/dx(4x³) is",
+      "options": [
+        "12x³",
+        "12x²",
+        "4x²",
+        "7x²"
+      ],
+      "answer": 1,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Practice: d/dx(√x) is",
+      "options": [
+        "1/(2√x)",
+        "2√x",
+        "1/x",
+        "√x"
+      ],
+      "answer": 0,
+      "explain": "x^(1/2) derivative."
+    }
+  ]
+}

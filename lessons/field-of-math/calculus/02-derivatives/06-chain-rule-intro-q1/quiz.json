@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro — Quiz 1",
+  "questions": [
+    {
+      "q": "Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(x)g'(x)",
+        "f'+g'",
+        "f(g(x))",
+        "f'(g(x))*g'(x)"
+      ],
+      "answer": 3,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "d/dx(4x³) is",
+      "options": [
+        "12x³",
+        "7x²",
+        "4x²",
+        "12x²"
+      ],
+      "answer": 3,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "d/dx(√x) is",
+      "options": [
+        "√x",
+        "1/(2√x)",
+        "1/x",
+        "2√x"
+      ],
+      "answer": 1,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "position only",
+        "time only",
+        "distance only",
+        "velocity"
+      ],
+      "answer": 3,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "x^4",
+        "4x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    }
+  ]
+}

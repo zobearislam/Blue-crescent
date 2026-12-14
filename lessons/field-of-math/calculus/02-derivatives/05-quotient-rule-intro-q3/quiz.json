@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Product rule: (fg)' is",
+      "options": [
+        "f'+g'",
+        "fg",
+        "f'g'",
+        "f'g + fg'"
+      ],
+      "answer": 3,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Practice: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(g(x))*g'(x)",
+        "f'+g'",
+        "f(g(x))",
+        "f'(x)g'(x)"
+      ],
+      "answer": 0,
+      "explain": "Chain rule."
+    },
+    {
+      "q": "Practice: d/dx(4x³) is",
+      "options": [
+        "12x²",
+        "12x³",
+        "4x²",
+        "7x²"
+      ],
+      "answer": 0,
+      "explain": "4*3x²."
+    },
+    {
+      "q": "Practice: d/dx(√x) is",
+      "options": [
+        "1/x",
+        "2√x",
+        "√x",
+        "1/(2√x)"
+      ],
+      "answer": 3,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Practice: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "position only",
+        "velocity",
+        "time only",
+        "distance only"
+      ],
+      "answer": 1,
+      "explain": "Second derivative of position."
+    }
+  ]
+}

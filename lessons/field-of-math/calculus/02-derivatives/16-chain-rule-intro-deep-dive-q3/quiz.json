@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Deep dive — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(7) is",
+      "options": [
+        "7",
+        "0",
+        "x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Practice: d/dx(x) is",
+      "options": [
+        "1",
+        "x",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Derivative of x."
+    },
+    {
+      "q": "Practice: A horizontal tangent means derivative is",
+      "options": [
+        "1",
+        "undefined",
+        "0",
+        "infinite"
+      ],
+      "answer": 2,
+      "explain": "Slope 0."
+    },
+    {
+      "q": "Practice: Product rule: (fg)' is",
+      "options": [
+        "f'g'",
+        "f'g + fg'",
+        "fg",
+        "f'+g'"
+      ],
+      "answer": 1,
+      "explain": "Product rule."
+    },
+    {
+      "q": "Practice: Chain rule: (f(g(x)))' is",
+      "options": [
+        "f'(x)g'(x)",
+        "f(g(x))",
+        "f'+g'",
+        "f'(g(x))*g'(x)"
+      ],
+      "answer": 3,
+      "explain": "Chain rule."
+    }
+  ]
+}

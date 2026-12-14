@@ -1,0 +1,60 @@
+{
+  "title": "Factoring limits Target practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: lim(x→4) √x equals",
+      "options": [
+        "16",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "√4=2."
+    },
+    {
+      "q": "Try this: A continuous function has no",
+      "options": [
+        "breaks/jumps/holes in its domain context",
+        "graphs",
+        "values",
+        "derivatives ever"
+      ],
+      "answer": 0,
+      "explain": "Continuous means unbroken."
+    },
+    {
+      "q": "Try this: lim(x→0) 5 equals",
+      "options": [
+        "0",
+        "5",
+        "∞",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant."
+    },
+    {
+      "q": "Try this: lim(x→2)(x+3) equals",
+      "options": [
+        "6",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Substitute: 5."
+    },
+    {
+      "q": "Try this: lim(x→0)(sin x/x) equals",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 1,
+      "explain": "Fundamental trig limit."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Core skills — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Derivative of x³ is",
+      "options": [
+        "3x",
+        "x²",
+        "6x",
+        "3x²"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of constant c is",
+      "options": [
+        "c",
+        "0",
+        "1",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Derivative of 5x is",
+      "options": [
+        "0",
+        "5",
+        "x",
+        "5x"
+      ],
+      "answer": 1,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Quick check: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "-cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(cos x) is",
+      "options": [
+        "sin x",
+        "cos x",
+        "-sin x",
+        "-cos x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Derivative of x³ is",
+      "options": [
+        "x²",
+        "6x",
+        "3x²",
+        "3x"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of constant c is",
+      "options": [
+        "c",
+        "0",
+        "x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Derivative of 5x is",
+      "options": [
+        "5",
+        "x",
+        "0",
+        "5x"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Practice: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "-cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(cos x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    }
+  ]
+}

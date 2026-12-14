@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro Quick check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Derivative of 5x is",
+      "options": [
+        "x",
+        "0",
+        "5x",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Review: d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Review: d/dx(cos x) is",
+      "options": [
+        "sin x",
+        "-cos x",
+        "cos x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Review: d/dx(e^x) is",
+      "options": [
+        "xe^x",
+        "e^x",
+        "1",
+        "e"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Review: d/dx(ln x) is",
+      "options": [
+        "ln x",
+        "e^x",
+        "x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    }
+  ]
+}

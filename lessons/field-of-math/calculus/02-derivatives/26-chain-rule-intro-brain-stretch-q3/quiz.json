@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Brain stretch — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Derivative of x³ is",
+      "options": [
+        "6x",
+        "3x²",
+        "x²",
+        "3x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of constant c is",
+      "options": [
+        "0",
+        "x",
+        "1",
+        "c"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Derivative of 5x is",
+      "options": [
+        "0",
+        "5x",
+        "5",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Practice: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "-cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "sin x",
+        "-sin x",
+        "-cos x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    }
+  ]
+}

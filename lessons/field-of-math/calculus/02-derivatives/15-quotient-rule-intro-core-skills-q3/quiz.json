@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Core skills — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(sin x) is",
+      "options": [
+        "sin x",
+        "-sin x",
+        "cos x",
+        "-cos x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(cos x) is",
+      "options": [
+        "-sin x",
+        "cos x",
+        "sin x",
+        "-cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Practice: d/dx(e^x) is",
+      "options": [
+        "e",
+        "1",
+        "e^x",
+        "xe^x"
+      ],
+      "answer": 2,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Practice: d/dx(ln x) is",
+      "options": [
+        "x",
+        "ln x",
+        "e^x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Practice: Derivative means",
+      "options": [
+        "total area",
+        "constant value",
+        "instantaneous rate of change",
+        "average only"
+      ],
+      "answer": 2,
+      "explain": "Slope of tangent."
+    }
+  ]
+}

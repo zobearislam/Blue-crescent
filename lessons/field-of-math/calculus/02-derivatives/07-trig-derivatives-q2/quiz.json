@@ -1,0 +1,60 @@
+{
+  "title": "Trig derivatives — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: d/dx(cos x) is",
+      "options": [
+        "-sin x",
+        "sin x",
+        "-cos x",
+        "cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Quick check: d/dx(e^x) is",
+      "options": [
+        "e",
+        "xe^x",
+        "1",
+        "e^x"
+      ],
+      "answer": 3,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Quick check: d/dx(ln x) is",
+      "options": [
+        "e^x",
+        "x",
+        "ln x",
+        "1/x"
+      ],
+      "answer": 3,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Quick check: Derivative means",
+      "options": [
+        "average only",
+        "instantaneous rate of change",
+        "constant value",
+        "total area"
+      ],
+      "answer": 1,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Quick check: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x+3",
+        "2x",
+        "x+3",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Term by term."
+    }
+  ]
+}

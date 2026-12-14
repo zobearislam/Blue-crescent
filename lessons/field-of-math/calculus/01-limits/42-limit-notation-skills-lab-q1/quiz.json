@@ -1,0 +1,60 @@
+{
+  "title": "Limit notation Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "Continuity at a requires limit equals",
+      "options": [
+        "f'(a)",
+        "1",
+        "0",
+        "f(a)"
+      ],
+      "answer": 3,
+      "explain": "Definition."
+    },
+    {
+      "q": "lim(x→0) x² equals",
+      "options": [
+        "∞",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "0."
+    },
+    {
+      "q": "lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "A hole means the function value may be",
+      "options": [
+        "infinite",
+        "always equal to limit",
+        "undefined but limit may exist",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Vertical asymptote suggests limit is",
+      "options": [
+        "one",
+        "zero",
+        "constant",
+        "infinite/non-existent"
+      ],
+      "answer": 3,
+      "explain": "Blows up."
+    }
+  ]
+}

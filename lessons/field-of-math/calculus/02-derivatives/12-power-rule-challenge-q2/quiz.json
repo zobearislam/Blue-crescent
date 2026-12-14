@@ -1,0 +1,60 @@
+{
+  "title": "Power rule Challenge — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Derivative of x² is",
+      "options": [
+        "x²",
+        "x",
+        "2",
+        "2x"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of x³ is",
+      "options": [
+        "3x",
+        "6x",
+        "x²",
+        "3x²"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Quick check: Derivative of constant c is",
+      "options": [
+        "c",
+        "0",
+        "x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Quick check: Derivative of 5x is",
+      "options": [
+        "5x",
+        "5",
+        "0",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Quick check: d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    }
+  ]
+}

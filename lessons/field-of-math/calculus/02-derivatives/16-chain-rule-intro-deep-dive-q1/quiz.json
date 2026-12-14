@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Deep dive — Quiz 1",
+  "questions": [
+    {
+      "q": "d/dx(cos x) is",
+      "options": [
+        "-sin x",
+        "sin x",
+        "-cos x",
+        "cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "d/dx(e^x) is",
+      "options": [
+        "e^x",
+        "xe^x",
+        "1",
+        "e"
+      ],
+      "answer": 0,
+      "explain": "Exponential."
+    },
+    {
+      "q": "d/dx(ln x) is",
+      "options": [
+        "x",
+        "1/x",
+        "ln x",
+        "e^x"
+      ],
+      "answer": 1,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Derivative means",
+      "options": [
+        "average only",
+        "constant value",
+        "total area",
+        "instantaneous rate of change"
+      ],
+      "answer": 3,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x",
+        "x²",
+        "x+3",
+        "2x+3"
+      ],
+      "answer": 3,
+      "explain": "Term by term."
+    }
+  ]
+}

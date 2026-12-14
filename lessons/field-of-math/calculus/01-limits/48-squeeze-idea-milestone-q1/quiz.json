@@ -1,0 +1,60 @@
+{
+  "title": "Squeeze idea Milestone — Quiz 1",
+  "questions": [
+    {
+      "q": "lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "1",
+        "∞",
+        "3",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "A hole means the function value may be",
+      "options": [
+        "zero",
+        "always equal to limit",
+        "infinite",
+        "undefined but limit may exist"
+      ],
+      "answer": 3,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Vertical asymptote suggests limit is",
+      "options": [
+        "constant",
+        "zero",
+        "one",
+        "infinite/non-existent"
+      ],
+      "answer": 3,
+      "explain": "Blows up."
+    },
+    {
+      "q": "lim(x→5)(2x) equals",
+      "options": [
+        "5",
+        "2",
+        "10",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "10."
+    },
+    {
+      "q": "lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "2",
+        "∞",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Standard limit."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Speed round — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(√x) is",
+      "options": [
+        "1/(2√x)",
+        "2√x",
+        "1/x",
+        "√x"
+      ],
+      "answer": 0,
+      "explain": "x^(1/2) derivative."
+    },
+    {
+      "q": "Try this: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "distance only",
+        "time only",
+        "position only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Try this: d/dx(x^5) is",
+      "options": [
+        "x^4",
+        "5x^5",
+        "4x^5",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x² is",
+      "options": [
+        "2x",
+        "x",
+        "2",
+        "x²"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x³ is",
+      "options": [
+        "3x²",
+        "6x",
+        "x²",
+        "3x"
+      ],
+      "answer": 0,
+      "explain": "Power rule."
+    }
+  ]
+}

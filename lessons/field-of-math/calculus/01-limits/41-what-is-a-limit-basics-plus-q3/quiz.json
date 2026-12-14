@@ -1,0 +1,60 @@
+{
+  "title": "What is a limit? Basics plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A limit exists if left and right limits are",
+      "options": [
+        "different",
+        "infinite",
+        "zero",
+        "equal"
+      ],
+      "answer": 3,
+      "explain": "Must match."
+    },
+    {
+      "q": "Practice: Continuity at a requires limit equals",
+      "options": [
+        "f(a)",
+        "0",
+        "1",
+        "f'(a)"
+      ],
+      "answer": 0,
+      "explain": "Definition."
+    },
+    {
+      "q": "Practice: lim(x→0) x² equals",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "∞"
+      ],
+      "answer": 1,
+      "explain": "0."
+    },
+    {
+      "q": "Practice: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "3",
+        "∞",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Practice: A hole means the function value may be",
+      "options": [
+        "always equal to limit",
+        "zero",
+        "infinite",
+        "undefined but limit may exist"
+      ],
+      "answer": 3,
+      "explain": "Hole is removable."
+    }
+  ]
+}

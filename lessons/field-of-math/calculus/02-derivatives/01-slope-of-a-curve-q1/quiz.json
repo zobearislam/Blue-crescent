@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve — Quiz 1",
+  "questions": [
+    {
+      "q": "Derivative of x² is",
+      "options": [
+        "x",
+        "x²",
+        "2x",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of x³ is",
+      "options": [
+        "6x",
+        "3x",
+        "x²",
+        "3x²"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of constant c is",
+      "options": [
+        "c",
+        "x",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Derivative of 5x is",
+      "options": [
+        "0",
+        "5",
+        "x",
+        "5x"
+      ],
+      "answer": 1,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "d/dx(sin x) is",
+      "options": [
+        "-cos x",
+        "cos x",
+        "-sin x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explain": "Trig derivative."
+    }
+  ]
+}

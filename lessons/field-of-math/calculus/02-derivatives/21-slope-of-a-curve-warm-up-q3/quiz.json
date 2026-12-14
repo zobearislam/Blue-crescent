@@ -1,0 +1,60 @@
+{
+  "title": "Slope of a curve Warm-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: d/dx(e^x) is",
+      "options": [
+        "e",
+        "e^x",
+        "1",
+        "xe^x"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Practice: d/dx(ln x) is",
+      "options": [
+        "e^x",
+        "x",
+        "1/x",
+        "ln x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Practice: Derivative means",
+      "options": [
+        "constant value",
+        "instantaneous rate of change",
+        "total area",
+        "average only"
+      ],
+      "answer": 1,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Practice: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "2x",
+        "2x+3",
+        "x+3",
+        "x²"
+      ],
+      "answer": 1,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Practice: Power rule: d/dx x^n is",
+      "options": [
+        "n*x^n",
+        "x^n",
+        "n*x^(n-1)",
+        "(n-1)x^n"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    }
+  ]
+}

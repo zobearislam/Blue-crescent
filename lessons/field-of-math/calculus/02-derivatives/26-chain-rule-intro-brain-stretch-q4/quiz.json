@@ -1,0 +1,60 @@
+{
+  "title": "Chain rule intro Brain stretch — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(sin x) is",
+      "options": [
+        "-sin x",
+        "sin x",
+        "cos x",
+        "-cos x"
+      ],
+      "answer": 2,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(cos x) is",
+      "options": [
+        "-sin x",
+        "sin x",
+        "-cos x",
+        "cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "Try this: d/dx(e^x) is",
+      "options": [
+        "1",
+        "e^x",
+        "xe^x",
+        "e"
+      ],
+      "answer": 1,
+      "explain": "Exponential."
+    },
+    {
+      "q": "Try this: d/dx(ln x) is",
+      "options": [
+        "1/x",
+        "e^x",
+        "x",
+        "ln x"
+      ],
+      "answer": 0,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Try this: Derivative means",
+      "options": [
+        "total area",
+        "average only",
+        "constant value",
+        "instantaneous rate of change"
+      ],
+      "answer": 3,
+      "explain": "Slope of tangent."
+    }
+  ]
+}

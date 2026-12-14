@@ -1,0 +1,60 @@
+{
+  "title": "Exponential & log derivatives Concept check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If velocity is derivative of position, acceleration is derivative of",
+      "options": [
+        "velocity",
+        "position only",
+        "time only",
+        "distance only"
+      ],
+      "answer": 0,
+      "explain": "Second derivative of position."
+    },
+    {
+      "q": "Try this: d/dx(x^5) is",
+      "options": [
+        "5x^5",
+        "4x^5",
+        "x^4",
+        "5x^4"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x² is",
+      "options": [
+        "x",
+        "2x",
+        "2",
+        "x²"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of x³ is",
+      "options": [
+        "6x",
+        "3x²",
+        "x²",
+        "3x"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: Derivative of constant c is",
+      "options": [
+        "1",
+        "0",
+        "x",
+        "c"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    }
+  ]
+}

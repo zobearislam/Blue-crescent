@@ -1,0 +1,60 @@
+{
+  "title": "Product rule intro — Quiz 1",
+  "questions": [
+    {
+      "q": "Derivative of x³ is",
+      "options": [
+        "6x",
+        "3x",
+        "3x²",
+        "x²"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Derivative of constant c is",
+      "options": [
+        "0",
+        "1",
+        "x",
+        "c"
+      ],
+      "answer": 0,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Derivative of 5x is",
+      "options": [
+        "x",
+        "5x",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "-cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    },
+    {
+      "q": "d/dx(cos x) is",
+      "options": [
+        "cos x",
+        "sin x",
+        "-cos x",
+        "-sin x"
+      ],
+      "answer": 3,
+      "explain": "Trig derivative."
+    }
+  ]
+}

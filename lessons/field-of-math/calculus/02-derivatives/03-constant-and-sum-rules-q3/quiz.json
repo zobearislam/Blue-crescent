@@ -1,0 +1,60 @@
+{
+  "title": "Constant & sum rules — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Derivative of x² is",
+      "options": [
+        "x²",
+        "2",
+        "2x",
+        "x"
+      ],
+      "answer": 2,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of x³ is",
+      "options": [
+        "x²",
+        "6x",
+        "3x",
+        "3x²"
+      ],
+      "answer": 3,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Practice: Derivative of constant c is",
+      "options": [
+        "c",
+        "0",
+        "1",
+        "x"
+      ],
+      "answer": 1,
+      "explain": "Constant rule."
+    },
+    {
+      "q": "Practice: Derivative of 5x is",
+      "options": [
+        "5",
+        "x",
+        "5x",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Linear rule."
+    },
+    {
+      "q": "Practice: d/dx(sin x) is",
+      "options": [
+        "cos x",
+        "sin x",
+        "-sin x",
+        "-cos x"
+      ],
+      "answer": 0,
+      "explain": "Trig derivative."
+    }
+  ]
+}

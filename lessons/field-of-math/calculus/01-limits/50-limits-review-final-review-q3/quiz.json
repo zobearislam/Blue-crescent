@@ -1,0 +1,60 @@
+{
+  "title": "Limits review Final review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: lim(x→∞)(3x+1)/x equals",
+      "options": [
+        "∞",
+        "0",
+        "1",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Approaches 3."
+    },
+    {
+      "q": "Practice: A hole means the function value may be",
+      "options": [
+        "always equal to limit",
+        "undefined but limit may exist",
+        "infinite",
+        "zero"
+      ],
+      "answer": 1,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Practice: Vertical asymptote suggests limit is",
+      "options": [
+        "one",
+        "constant",
+        "infinite/non-existent",
+        "zero"
+      ],
+      "answer": 2,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Practice: lim(x→5)(2x) equals",
+      "options": [
+        "5",
+        "2",
+        "7",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "Practice: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "∞",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Standard limit."
+    }
+  ]
+}

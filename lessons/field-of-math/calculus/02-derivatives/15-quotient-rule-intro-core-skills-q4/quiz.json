@@ -1,0 +1,60 @@
+{
+  "title": "Quotient rule intro Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: d/dx(ln x) is",
+      "options": [
+        "e^x",
+        "x",
+        "1/x",
+        "ln x"
+      ],
+      "answer": 2,
+      "explain": "Log derivative."
+    },
+    {
+      "q": "Try this: Derivative means",
+      "options": [
+        "instantaneous rate of change",
+        "constant value",
+        "total area",
+        "average only"
+      ],
+      "answer": 0,
+      "explain": "Slope of tangent."
+    },
+    {
+      "q": "Try this: If f(x)=x²+3x, f'(x) is",
+      "options": [
+        "x+3",
+        "x²",
+        "2x+3",
+        "2x"
+      ],
+      "answer": 2,
+      "explain": "Term by term."
+    },
+    {
+      "q": "Try this: Power rule: d/dx x^n is",
+      "options": [
+        "(n-1)x^n",
+        "n*x^(n-1)",
+        "x^n",
+        "n*x^n"
+      ],
+      "answer": 1,
+      "explain": "Power rule."
+    },
+    {
+      "q": "Try this: d/dx(7) is",
+      "options": [
+        "x",
+        "7",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Constant."
+    }
+  ]
+}

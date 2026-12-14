@@ -1,0 +1,60 @@
+{
+  "title": "Limit notation Skills lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A hole means the function value may be",
+      "options": [
+        "undefined but limit may exist",
+        "zero",
+        "infinite",
+        "always equal to limit"
+      ],
+      "answer": 0,
+      "explain": "Hole is removable."
+    },
+    {
+      "q": "Quick check: Vertical asymptote suggests limit is",
+      "options": [
+        "zero",
+        "constant",
+        "one",
+        "infinite/non-existent"
+      ],
+      "answer": 3,
+      "explain": "Blows up."
+    },
+    {
+      "q": "Quick check: lim(x→5)(2x) equals",
+      "options": [
+        "5",
+        "7",
+        "2",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "Quick check: lim(x→0)(1−cos x)/x equals",
+      "options": [
+        "1",
+        "2",
+        "∞",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Standard limit."
+    },
+    {
+      "q": "Quick check: Squeeze theorem uses",
+      "options": [
+        "integrals",
+        "matrices",
+        "two bounding functions",
+        "derivatives"
+      ],
+      "answer": 2,
+      "explain": "Squeeze between bounds."
+    }
+  ]
+}
