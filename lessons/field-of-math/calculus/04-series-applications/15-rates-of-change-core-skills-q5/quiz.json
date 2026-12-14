@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change Core skills — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Tangent line has same",
+      "options": [
+        "area",
+        "length",
+        "y-intercept always",
+        "slope as curve at point"
+      ],
+      "answer": 3,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Review: Slope of y=x² at x=3 is",
+      "options": [
+        "9",
+        "3",
+        "6",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Review: If velocity is positive, position is",
+      "options": [
+        "increasing",
+        "constant",
+        "negative",
+        "decreasing"
+      ],
+      "answer": 0,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Review: Riemann sum approximates an",
+      "options": [
+        "derivative",
+        "factor",
+        "integral",
+        "matrix"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Review: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "1.5",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1/(1-0.5)=2."
+    }
+  ]
+}

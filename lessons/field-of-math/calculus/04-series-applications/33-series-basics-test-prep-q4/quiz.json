@@ -1,0 +1,60 @@
+{
+  "title": "Series basics Test prep — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "matrix",
+        "integral",
+        "derivative"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Try this: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "2",
+        "∞",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Try this: Common difference of 5,8,11,14 is",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "+3."
+    },
+    {
+      "q": "Try this: Common ratio of 2,6,18,54 is",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "x3."
+    },
+    {
+      "q": "Try this: A divergent series",
+      "options": [
+        "always negative",
+        "equals zero",
+        "does not settle to a finite sum",
+        "is finite always"
+      ],
+      "answer": 2,
+      "explain": "No finite sum."
+    }
+  ]
+}

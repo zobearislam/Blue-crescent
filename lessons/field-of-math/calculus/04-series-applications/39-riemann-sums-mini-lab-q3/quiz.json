@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums Mini lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If velocity is positive, position is",
+      "options": [
+        "decreasing",
+        "constant",
+        "negative",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Practice: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "matrix",
+        "integral",
+        "derivative"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Practice: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "1.5",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Practice: Common difference of 5,8,11,14 is",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "+3."
+    },
+    {
+      "q": "Practice: Common ratio of 2,6,18,54 is",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "x3."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems Extra practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "difference",
+        "sum",
+        "product"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Try this: Geometric sequence has constant",
+      "options": [
+        "difference",
+        "ratio",
+        "slope",
+        "sum"
+      ],
+      "answer": 1,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Try this: Next in 2,4,6,8,... is",
+      "options": [
+        "16",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "+2."
+    },
+    {
+      "q": "Try this: Next in 3,6,12,24,... is",
+      "options": [
+        "48",
+        "30",
+        "36",
+        "27"
+      ],
+      "answer": 0,
+      "explain": "x2."
+    },
+    {
+      "q": "Try this: A series is the",
+      "options": [
+        "difference of terms",
+        "product of terms",
+        "sum of terms",
+        "list of terms"
+      ],
+      "answer": 2,
+      "explain": "Add terms."
+    }
+  ]
+}

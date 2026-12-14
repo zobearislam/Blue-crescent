@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Geometric series converges when |r|",
+      "options": [
+        "= 1",
+        "> 1",
+        "= 2",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Try this: Derivative gives velocity when position depends on",
+      "options": [
+        "time",
+        "color",
+        "volume",
+        "mass"
+      ],
+      "answer": 0,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Try this: Optimization finds",
+      "options": [
+        "only areas",
+        "max/min values",
+        "only slopes",
+        "random values"
+      ],
+      "answer": 1,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Try this: Tangent line has same",
+      "options": [
+        "length",
+        "area",
+        "slope as curve at point",
+        "y-intercept always"
+      ],
+      "answer": 2,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Try this: Slope of y=x² at x=3 is",
+      "options": [
+        "12",
+        "9",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "2x=6."
+    }
+  ]
+}

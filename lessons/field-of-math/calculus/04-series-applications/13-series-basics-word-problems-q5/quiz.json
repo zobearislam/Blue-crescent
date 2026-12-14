@@ -1,0 +1,60 @@
+{
+  "title": "Series basics Word problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Common ratio of 2,6,18,54 is",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "x3."
+    },
+    {
+      "q": "Review: A divergent series",
+      "options": [
+        "does not settle to a finite sum",
+        "always negative",
+        "is finite always",
+        "equals zero"
+      ],
+      "answer": 0,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Review: Second derivative can indicate",
+      "options": [
+        "color",
+        "mode",
+        "median",
+        "concavity"
+      ],
+      "answer": 3,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Review: Critical points occur where f'(x) is",
+      "options": [
+        "0 or undefined",
+        "always positive",
+        "1 only",
+        "never zero"
+      ],
+      "answer": 0,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Review: A sequence is an",
+      "options": [
+        "single number",
+        "unordered set",
+        "ordered list of numbers",
+        "equation only"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    }
+  ]
+}

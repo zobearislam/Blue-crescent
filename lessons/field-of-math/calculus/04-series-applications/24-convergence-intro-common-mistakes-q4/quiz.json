@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Common mistakes — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Tangent line has same",
+      "options": [
+        "y-intercept always",
+        "area",
+        "length",
+        "slope as curve at point"
+      ],
+      "answer": 3,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Try this: Slope of y=x² at x=3 is",
+      "options": [
+        "12",
+        "9",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Try this: If velocity is positive, position is",
+      "options": [
+        "increasing",
+        "negative",
+        "constant",
+        "decreasing"
+      ],
+      "answer": 0,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Try this: Riemann sum approximates an",
+      "options": [
+        "matrix",
+        "factor",
+        "integral",
+        "derivative"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Try this: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "2",
+        "1.5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "1/(1-0.5)=2."
+    }
+  ]
+}

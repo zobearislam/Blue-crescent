@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review Mastery — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "slope",
+        "sum",
+        "difference"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Try this: Next in 2,4,6,8,... is",
+      "options": [
+        "12",
+        "10",
+        "16",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "+2."
+    },
+    {
+      "q": "Try this: Next in 3,6,12,24,... is",
+      "options": [
+        "30",
+        "48",
+        "36",
+        "27"
+      ],
+      "answer": 1,
+      "explain": "x2."
+    },
+    {
+      "q": "Try this: A series is the",
+      "options": [
+        "difference of terms",
+        "sum of terms",
+        "list of terms",
+        "product of terms"
+      ],
+      "answer": 1,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Try this: Sum 1+2+3+4 is",
+      "options": [
+        "12",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    }
+  ]
+}

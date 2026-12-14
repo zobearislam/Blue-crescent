@@ -1,0 +1,60 @@
+{
+  "title": "Series basics Test prep — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Common ratio of 2,6,18,54 is",
+      "options": [
+        "2",
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "x3."
+    },
+    {
+      "q": "Review: A divergent series",
+      "options": [
+        "always negative",
+        "is finite always",
+        "equals zero",
+        "does not settle to a finite sum"
+      ],
+      "answer": 3,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Review: Second derivative can indicate",
+      "options": [
+        "color",
+        "median",
+        "mode",
+        "concavity"
+      ],
+      "answer": 3,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Review: Critical points occur where f'(x) is",
+      "options": [
+        "never zero",
+        "always positive",
+        "0 or undefined",
+        "1 only"
+      ],
+      "answer": 2,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Review: A sequence is an",
+      "options": [
+        "single number",
+        "unordered set",
+        "equation only",
+        "ordered list of numbers"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    }
+  ]
+}

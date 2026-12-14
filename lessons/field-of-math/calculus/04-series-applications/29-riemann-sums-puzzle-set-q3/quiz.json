@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums Puzzle set — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "slope",
+        "difference",
+        "sum"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Practice: Next in 2,4,6,8,... is",
+      "options": [
+        "12",
+        "16",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "+2."
+    },
+    {
+      "q": "Practice: Next in 3,6,12,24,... is",
+      "options": [
+        "30",
+        "36",
+        "48",
+        "27"
+      ],
+      "answer": 2,
+      "explain": "x2."
+    },
+    {
+      "q": "Practice: A series is the",
+      "options": [
+        "sum of terms",
+        "difference of terms",
+        "list of terms",
+        "product of terms"
+      ],
+      "answer": 0,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Practice: Sum 1+2+3+4 is",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 2,
+      "explain": "10."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Basics plus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Optimization finds",
+      "options": [
+        "random values",
+        "only slopes",
+        "only areas",
+        "max/min values"
+      ],
+      "answer": 3,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Try this: Tangent line has same",
+      "options": [
+        "area",
+        "y-intercept always",
+        "length",
+        "slope as curve at point"
+      ],
+      "answer": 3,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Try this: Slope of y=x² at x=3 is",
+      "options": [
+        "9",
+        "12",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Try this: If velocity is positive, position is",
+      "options": [
+        "decreasing",
+        "negative",
+        "increasing",
+        "constant"
+      ],
+      "answer": 2,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Try this: Riemann sum approximates an",
+      "options": [
+        "integral",
+        "derivative",
+        "matrix",
+        "factor"
+      ],
+      "answer": 0,
+      "explain": "Area approximation."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric Skill builder — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Common ratio of 2,6,18,54 is",
+      "options": [
+        "2",
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "x3."
+    },
+    {
+      "q": "Try this: A divergent series",
+      "options": [
+        "equals zero",
+        "always negative",
+        "does not settle to a finite sum",
+        "is finite always"
+      ],
+      "answer": 2,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Try this: Second derivative can indicate",
+      "options": [
+        "median",
+        "color",
+        "concavity",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Try this: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "0 or undefined",
+        "never zero",
+        "always positive"
+      ],
+      "answer": 1,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Try this: A sequence is an",
+      "options": [
+        "ordered list of numbers",
+        "single number",
+        "unordered set",
+        "equation only"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    }
+  ]
+}

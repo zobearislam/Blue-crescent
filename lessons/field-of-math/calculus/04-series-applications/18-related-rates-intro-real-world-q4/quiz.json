@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro Real-world — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Derivative gives velocity when position depends on",
+      "options": [
+        "volume",
+        "mass",
+        "time",
+        "color"
+      ],
+      "answer": 2,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Try this: Optimization finds",
+      "options": [
+        "random values",
+        "only areas",
+        "only slopes",
+        "max/min values"
+      ],
+      "answer": 3,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Try this: Tangent line has same",
+      "options": [
+        "slope as curve at point",
+        "y-intercept always",
+        "length",
+        "area"
+      ],
+      "answer": 0,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Try this: Slope of y=x² at x=3 is",
+      "options": [
+        "6",
+        "9",
+        "3",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Try this: If velocity is positive, position is",
+      "options": [
+        "constant",
+        "decreasing",
+        "negative",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    }
+  ]
+}

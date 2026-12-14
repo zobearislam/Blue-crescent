@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change Spotlight — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Tangent line has same",
+      "options": [
+        "area",
+        "y-intercept always",
+        "length",
+        "slope as curve at point"
+      ],
+      "answer": 3,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Review: Slope of y=x² at x=3 is",
+      "options": [
+        "12",
+        "9",
+        "3",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Review: If velocity is positive, position is",
+      "options": [
+        "negative",
+        "decreasing",
+        "constant",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Review: Riemann sum approximates an",
+      "options": [
+        "integral",
+        "factor",
+        "derivative",
+        "matrix"
+      ],
+      "answer": 0,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Review: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "1",
+        "∞",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1/(1-0.5)=2."
+    }
+  ]
+}

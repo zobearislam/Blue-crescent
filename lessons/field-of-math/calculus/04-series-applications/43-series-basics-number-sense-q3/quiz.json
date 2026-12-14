@@ -1,0 +1,60 @@
+{
+  "title": "Series basics Number sense — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A sequence is an",
+      "options": [
+        "unordered set",
+        "ordered list of numbers",
+        "single number",
+        "equation only"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Practice: Arithmetic sequence has constant",
+      "options": [
+        "sum",
+        "difference",
+        "product",
+        "ratio"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Practice: Geometric sequence has constant",
+      "options": [
+        "slope",
+        "difference",
+        "sum",
+        "ratio"
+      ],
+      "answer": 3,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Practice: Next in 2,4,6,8,... is",
+      "options": [
+        "16",
+        "12",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "+2."
+    },
+    {
+      "q": "Practice: Next in 3,6,12,24,... is",
+      "options": [
+        "48",
+        "27",
+        "30",
+        "36"
+      ],
+      "answer": 0,
+      "explain": "x2."
+    }
+  ]
+}

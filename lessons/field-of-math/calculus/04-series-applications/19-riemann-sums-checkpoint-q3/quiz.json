@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums Checkpoint — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If velocity is positive, position is",
+      "options": [
+        "increasing",
+        "constant",
+        "negative",
+        "decreasing"
+      ],
+      "answer": 0,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Practice: Riemann sum approximates an",
+      "options": [
+        "derivative",
+        "factor",
+        "integral",
+        "matrix"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Practice: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1",
+        "1.5",
+        "2",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Practice: Common difference of 5,8,11,14 is",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "+3."
+    },
+    {
+      "q": "Practice: Common ratio of 2,6,18,54 is",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "x3."
+    }
+  ]
+}

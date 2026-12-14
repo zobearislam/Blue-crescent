@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric Skills lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Critical points occur where f'(x) is",
+      "options": [
+        "always positive",
+        "1 only",
+        "0 or undefined",
+        "never zero"
+      ],
+      "answer": 2,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Review: A sequence is an",
+      "options": [
+        "single number",
+        "ordered list of numbers",
+        "equation only",
+        "unordered set"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Review: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "difference",
+        "product",
+        "sum"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Review: Geometric sequence has constant",
+      "options": [
+        "difference",
+        "sum",
+        "ratio",
+        "slope"
+      ],
+      "answer": 2,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Review: Next in 2,4,6,8,... is",
+      "options": [
+        "16",
+        "9",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "+2."
+    }
+  ]
+}

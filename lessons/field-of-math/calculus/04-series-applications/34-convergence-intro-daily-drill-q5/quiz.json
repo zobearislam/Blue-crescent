@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Daily drill — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Next in 2,4,6,8,... is",
+      "options": [
+        "10",
+        "9",
+        "12",
+        "16"
+      ],
+      "answer": 0,
+      "explain": "+2."
+    },
+    {
+      "q": "Review: Next in 3,6,12,24,... is",
+      "options": [
+        "30",
+        "27",
+        "48",
+        "36"
+      ],
+      "answer": 2,
+      "explain": "x2."
+    },
+    {
+      "q": "Review: A series is the",
+      "options": [
+        "difference of terms",
+        "product of terms",
+        "sum of terms",
+        "list of terms"
+      ],
+      "answer": 2,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Review: Sum 1+2+3+4 is",
+      "options": [
+        "8",
+        "10",
+        "9",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "10."
+    },
+    {
+      "q": "Review: Geometric series converges when |r|",
+      "options": [
+        "< 1",
+        "> 1",
+        "= 1",
+        "= 2"
+      ],
+      "answer": 0,
+      "explain": "Shrinks enough."
+    }
+  ]
+}

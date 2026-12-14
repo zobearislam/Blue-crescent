@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro Concept check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Arithmetic sequence has constant",
+      "options": [
+        "product",
+        "difference",
+        "ratio",
+        "sum"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Review: Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "difference",
+        "sum",
+        "slope"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Review: Next in 2,4,6,8,... is",
+      "options": [
+        "12",
+        "16",
+        "9",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "+2."
+    },
+    {
+      "q": "Review: Next in 3,6,12,24,... is",
+      "options": [
+        "36",
+        "30",
+        "48",
+        "27"
+      ],
+      "answer": 2,
+      "explain": "x2."
+    },
+    {
+      "q": "Review: A series is the",
+      "options": [
+        "sum of terms",
+        "difference of terms",
+        "product of terms",
+        "list of terms"
+      ],
+      "answer": 0,
+      "explain": "Add terms."
+    }
+  ]
+}

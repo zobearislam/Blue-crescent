@@ -1,0 +1,60 @@
+{
+  "title": "Optimization Deep dive — Quiz 1",
+  "questions": [
+    {
+      "q": "A series is the",
+      "options": [
+        "difference of terms",
+        "list of terms",
+        "sum of terms",
+        "product of terms"
+      ],
+      "answer": 2,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Sum 1+2+3+4 is",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "10."
+    },
+    {
+      "q": "Geometric series converges when |r|",
+      "options": [
+        "= 2",
+        "= 1",
+        "> 1",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Derivative gives velocity when position depends on",
+      "options": [
+        "time",
+        "volume",
+        "color",
+        "mass"
+      ],
+      "answer": 0,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Optimization finds",
+      "options": [
+        "random values",
+        "only areas",
+        "only slopes",
+        "max/min values"
+      ],
+      "answer": 3,
+      "explain": "Use derivative=0."
+    }
+  ]
+}

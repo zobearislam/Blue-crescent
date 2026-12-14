@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review Mastery — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Common ratio of 2,6,18,54 is",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "x3."
+    },
+    {
+      "q": "Quick check: A divergent series",
+      "options": [
+        "equals zero",
+        "is finite always",
+        "does not settle to a finite sum",
+        "always negative"
+      ],
+      "answer": 2,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Quick check: Second derivative can indicate",
+      "options": [
+        "median",
+        "concavity",
+        "mode",
+        "color"
+      ],
+      "answer": 1,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Quick check: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "0 or undefined",
+        "always positive",
+        "never zero"
+      ],
+      "answer": 1,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Quick check: A sequence is an",
+      "options": [
+        "equation only",
+        "ordered list of numbers",
+        "unordered set",
+        "single number"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    }
+  ]
+}

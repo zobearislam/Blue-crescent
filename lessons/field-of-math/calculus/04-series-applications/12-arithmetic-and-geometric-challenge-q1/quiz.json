@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric Challenge — Quiz 1",
+  "questions": [
+    {
+      "q": "A divergent series",
+      "options": [
+        "does not settle to a finite sum",
+        "is finite always",
+        "always negative",
+        "equals zero"
+      ],
+      "answer": 0,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Second derivative can indicate",
+      "options": [
+        "mode",
+        "concavity",
+        "median",
+        "color"
+      ],
+      "answer": 1,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Critical points occur where f'(x) is",
+      "options": [
+        "never zero",
+        "always positive",
+        "1 only",
+        "0 or undefined"
+      ],
+      "answer": 3,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "A sequence is an",
+      "options": [
+        "equation only",
+        "single number",
+        "ordered list of numbers",
+        "unordered set"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Arithmetic sequence has constant",
+      "options": [
+        "difference",
+        "ratio",
+        "sum",
+        "product"
+      ],
+      "answer": 0,
+      "explain": "Add same amount."
+    }
+  ]
+}

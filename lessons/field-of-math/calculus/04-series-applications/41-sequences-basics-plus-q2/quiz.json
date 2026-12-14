@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Basics plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Next in 2,4,6,8,... is",
+      "options": [
+        "10",
+        "16",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explain": "+2."
+    },
+    {
+      "q": "Quick check: Next in 3,6,12,24,... is",
+      "options": [
+        "30",
+        "48",
+        "27",
+        "36"
+      ],
+      "answer": 1,
+      "explain": "x2."
+    },
+    {
+      "q": "Quick check: A series is the",
+      "options": [
+        "difference of terms",
+        "product of terms",
+        "list of terms",
+        "sum of terms"
+      ],
+      "answer": 3,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Quick check: Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "10."
+    },
+    {
+      "q": "Quick check: Geometric series converges when |r|",
+      "options": [
+        "> 1",
+        "= 1",
+        "= 2",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    }
+  ]
+}

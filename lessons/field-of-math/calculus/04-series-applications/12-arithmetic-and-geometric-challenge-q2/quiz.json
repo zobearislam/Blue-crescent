@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric Challenge — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A sequence is an",
+      "options": [
+        "unordered set",
+        "ordered list of numbers",
+        "single number",
+        "equation only"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Arithmetic sequence has constant",
+      "options": [
+        "sum",
+        "difference",
+        "ratio",
+        "product"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Quick check: Geometric sequence has constant",
+      "options": [
+        "slope",
+        "ratio",
+        "sum",
+        "difference"
+      ],
+      "answer": 1,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Quick check: Next in 2,4,6,8,... is",
+      "options": [
+        "12",
+        "10",
+        "9",
+        "16"
+      ],
+      "answer": 1,
+      "explain": "+2."
+    },
+    {
+      "q": "Quick check: Next in 3,6,12,24,... is",
+      "options": [
+        "48",
+        "36",
+        "27",
+        "30"
+      ],
+      "answer": 0,
+      "explain": "x2."
+    }
+  ]
+}

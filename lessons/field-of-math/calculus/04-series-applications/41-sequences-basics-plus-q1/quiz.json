@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Basics plus — Quiz 1",
+  "questions": [
+    {
+      "q": "A sequence is an",
+      "options": [
+        "unordered set",
+        "single number",
+        "ordered list of numbers",
+        "equation only"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "difference",
+        "product",
+        "sum"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "slope",
+        "difference",
+        "sum"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Next in 2,4,6,8,... is",
+      "options": [
+        "16",
+        "12",
+        "9",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "+2."
+    },
+    {
+      "q": "Next in 3,6,12,24,... is",
+      "options": [
+        "30",
+        "36",
+        "48",
+        "27"
+      ],
+      "answer": 2,
+      "explain": "x2."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change Spotlight — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Geometric series converges when |r|",
+      "options": [
+        "= 1",
+        "= 2",
+        "> 1",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Try this: Derivative gives velocity when position depends on",
+      "options": [
+        "volume",
+        "color",
+        "mass",
+        "time"
+      ],
+      "answer": 3,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Try this: Optimization finds",
+      "options": [
+        "max/min values",
+        "only areas",
+        "random values",
+        "only slopes"
+      ],
+      "answer": 0,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Try this: Tangent line has same",
+      "options": [
+        "y-intercept always",
+        "slope as curve at point",
+        "length",
+        "area"
+      ],
+      "answer": 1,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Try this: Slope of y=x² at x=3 is",
+      "options": [
+        "6",
+        "3",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "2x=6."
+    }
+  ]
+}

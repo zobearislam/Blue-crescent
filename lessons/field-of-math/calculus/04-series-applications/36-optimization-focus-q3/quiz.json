@@ -1,0 +1,60 @@
+{
+  "title": "Optimization Focus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Slope of y=x² at x=3 is",
+      "options": [
+        "12",
+        "6",
+        "9",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Practice: If velocity is positive, position is",
+      "options": [
+        "increasing",
+        "negative",
+        "decreasing",
+        "constant"
+      ],
+      "answer": 0,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Practice: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "integral",
+        "matrix",
+        "derivative"
+      ],
+      "answer": 1,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Practice: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "1",
+        "2",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Practice: Common difference of 5,8,11,14 is",
+      "options": [
+        "2",
+        "5",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "+3."
+    }
+  ]
+}

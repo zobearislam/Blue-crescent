@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric Skill builder — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Tangent line has same",
+      "options": [
+        "length",
+        "y-intercept always",
+        "area",
+        "slope as curve at point"
+      ],
+      "answer": 3,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Quick check: Slope of y=x² at x=3 is",
+      "options": [
+        "3",
+        "9",
+        "6",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Quick check: If velocity is positive, position is",
+      "options": [
+        "constant",
+        "decreasing",
+        "negative",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Quick check: Riemann sum approximates an",
+      "options": [
+        "matrix",
+        "integral",
+        "factor",
+        "derivative"
+      ],
+      "answer": 1,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Quick check: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "1",
+        "1.5",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1/(1-0.5)=2."
+    }
+  ]
+}

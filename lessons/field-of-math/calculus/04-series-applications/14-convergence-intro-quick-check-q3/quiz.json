@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Quick check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A divergent series",
+      "options": [
+        "is finite always",
+        "always negative",
+        "equals zero",
+        "does not settle to a finite sum"
+      ],
+      "answer": 3,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Practice: Second derivative can indicate",
+      "options": [
+        "mode",
+        "median",
+        "concavity",
+        "color"
+      ],
+      "answer": 2,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Practice: Critical points occur where f'(x) is",
+      "options": [
+        "always positive",
+        "1 only",
+        "0 or undefined",
+        "never zero"
+      ],
+      "answer": 2,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Practice: A sequence is an",
+      "options": [
+        "single number",
+        "ordered list of numbers",
+        "equation only",
+        "unordered set"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Practice: Arithmetic sequence has constant",
+      "options": [
+        "sum",
+        "difference",
+        "ratio",
+        "product"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    }
+  ]
+}

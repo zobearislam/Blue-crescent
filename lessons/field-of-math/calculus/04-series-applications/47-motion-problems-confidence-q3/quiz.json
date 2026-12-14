@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems Confidence — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Derivative gives velocity when position depends on",
+      "options": [
+        "color",
+        "time",
+        "volume",
+        "mass"
+      ],
+      "answer": 1,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Practice: Optimization finds",
+      "options": [
+        "only areas",
+        "only slopes",
+        "max/min values",
+        "random values"
+      ],
+      "answer": 2,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Practice: Tangent line has same",
+      "options": [
+        "slope as curve at point",
+        "length",
+        "area",
+        "y-intercept always"
+      ],
+      "answer": 0,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Practice: Slope of y=x² at x=3 is",
+      "options": [
+        "12",
+        "3",
+        "9",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Practice: If velocity is positive, position is",
+      "options": [
+        "decreasing",
+        "constant",
+        "negative",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    }
+  ]
+}

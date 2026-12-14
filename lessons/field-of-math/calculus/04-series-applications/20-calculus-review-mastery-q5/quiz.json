@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review Mastery — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A series is the",
+      "options": [
+        "difference of terms",
+        "product of terms",
+        "list of terms",
+        "sum of terms"
+      ],
+      "answer": 3,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Review: Sum 1+2+3+4 is",
+      "options": [
+        "12",
+        "10",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "10."
+    },
+    {
+      "q": "Review: Geometric series converges when |r|",
+      "options": [
+        "< 1",
+        "= 2",
+        "= 1",
+        "> 1"
+      ],
+      "answer": 0,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Review: Derivative gives velocity when position depends on",
+      "options": [
+        "volume",
+        "time",
+        "color",
+        "mass"
+      ],
+      "answer": 1,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Review: Optimization finds",
+      "options": [
+        "only slopes",
+        "random values",
+        "max/min values",
+        "only areas"
+      ],
+      "answer": 2,
+      "explain": "Use derivative=0."
+    }
+  ]
+}
