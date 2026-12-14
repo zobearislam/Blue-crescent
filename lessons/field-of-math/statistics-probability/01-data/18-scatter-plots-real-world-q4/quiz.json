@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Real-world — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Standard deviation measures",
+      "options": [
+        "center only",
+        "spread",
+        "count",
+        "max"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Try this: If all values equal, range is",
+      "options": [
+        "mean",
+        "undefined",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No spread."
+    },
+    {
+      "q": "Try this: Mean is sensitive to",
+      "options": [
+        "bin width",
+        "none",
+        "alphabet",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Try this: Q1 is the",
+      "options": [
+        "50th",
+        "25th percentile",
+        "75th",
+        "100th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Try this: Q2 is the",
+      "options": [
+        "mode",
+        "min",
+        "mean",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    }
+  ]
+}

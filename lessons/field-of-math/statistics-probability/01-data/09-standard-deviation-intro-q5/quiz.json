@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Standard deviation measures",
+      "options": [
+        "center only",
+        "spread",
+        "max",
+        "count"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Review: If all values equal, range is",
+      "options": [
+        "undefined",
+        "mean",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "No spread."
+    },
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "none",
+        "alphabet",
+        "bin width",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "75th",
+        "50th",
+        "25th percentile",
+        "100th"
+      ],
+      "answer": 2,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Review: Q2 is the",
+      "options": [
+        "median",
+        "min",
+        "mode",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "50th percentile."
+    }
+  ]
+}

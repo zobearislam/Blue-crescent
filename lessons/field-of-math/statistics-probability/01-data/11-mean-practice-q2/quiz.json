@@ -1,0 +1,60 @@
+{
+  "title": "Mean Practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Scatter plot shows",
+      "options": [
+        "one value",
+        "a pie",
+        "a definition",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Quick check: Larger SD means data is",
+      "options": [
+        "smaller",
+        "more uniform",
+        "more spread out",
+        "all same"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Quick check: IQR is",
+      "options": [
+        "mean-median",
+        "Q1+Q3",
+        "Q3-Q1",
+        "max-min"
+      ],
+      "answer": 2,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Quick check: A sample is",
+      "options": [
+        "an error",
+        "a subset of a population",
+        "the whole population",
+        "a graph"
+      ],
+      "answer": 1,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Quick check: Population is",
+      "options": [
+        "the whole group of interest",
+        "a statistic",
+        "a chart",
+        "a sample"
+      ],
+      "answer": 0,
+      "explain": "Full group."
+    }
+  ]
+}

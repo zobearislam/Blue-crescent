@@ -1,0 +1,60 @@
+{
+  "title": "Histograms — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Larger SD means data is",
+      "options": [
+        "smaller",
+        "all same",
+        "more spread out",
+        "more uniform"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Review: IQR is",
+      "options": [
+        "Q1+Q3",
+        "max-min",
+        "mean-median",
+        "Q3-Q1"
+      ],
+      "answer": 3,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Review: A sample is",
+      "options": [
+        "a graph",
+        "an error",
+        "the whole population",
+        "a subset of a population"
+      ],
+      "answer": 3,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Review: Population is",
+      "options": [
+        "a sample",
+        "a chart",
+        "a statistic",
+        "the whole group of interest"
+      ],
+      "answer": 3,
+      "explain": "Full group."
+    },
+    {
+      "q": "Review: A bar chart is good for",
+      "options": [
+        "categorical data",
+        "proofs",
+        "derivatives",
+        "continuous only"
+      ],
+      "answer": 0,
+      "explain": "Categories."
+    }
+  ]
+}

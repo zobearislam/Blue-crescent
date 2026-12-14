@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Checkpoint — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If all values equal, range is",
+      "options": [
+        "0",
+        "undefined",
+        "1",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "No spread."
+    },
+    {
+      "q": "Quick check: Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "outliers",
+        "none",
+        "bin width"
+      ],
+      "answer": 1,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Quick check: Q1 is the",
+      "options": [
+        "25th percentile",
+        "75th",
+        "50th",
+        "100th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Quick check: Q2 is the",
+      "options": [
+        "median",
+        "min",
+        "mode",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Quick check: Scatter plot shows",
+      "options": [
+        "one value",
+        "relationship between two variables",
+        "a definition",
+        "a pie"
+      ],
+      "answer": 1,
+      "explain": "Paired data."
+    }
+  ]
+}

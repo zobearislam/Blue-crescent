@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A bar chart is good for",
+      "options": [
+        "continuous only",
+        "proofs",
+        "categorical data",
+        "derivatives"
+      ],
+      "answer": 2,
+      "explain": "Categories."
+    },
+    {
+      "q": "Review: Mean of 10,10,10 is",
+      "options": [
+        "1",
+        "10",
+        "0",
+        "30"
+      ],
+      "answer": 1,
+      "explain": "Same values."
+    },
+    {
+      "q": "Review: Mean of 2,4,6 is",
+      "options": [
+        "6",
+        "12",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Average."
+    },
+    {
+      "q": "Review: Median of 1,3,9 is",
+      "options": [
+        "9",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Middle."
+    },
+    {
+      "q": "Review: Mode is the",
+      "options": [
+        "middle",
+        "range",
+        "most frequent value",
+        "average"
+      ],
+      "answer": 2,
+      "explain": "Most common."
+    }
+  ]
+}

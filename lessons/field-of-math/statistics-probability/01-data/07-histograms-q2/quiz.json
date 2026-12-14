@@ -1,0 +1,60 @@
+{
+  "title": "Histograms — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Median of 2,4,6,8 is",
+      "options": [
+        "5",
+        "6",
+        "20",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Quick check: Histogram shows",
+      "options": [
+        "names only",
+        "a map",
+        "a line equation",
+        "frequency by bins"
+      ],
+      "answer": 3,
+      "explain": "Bins."
+    },
+    {
+      "q": "Quick check: Box plot shows",
+      "options": [
+        "mode only",
+        "mean only",
+        "all names",
+        "five-number summary"
+      ],
+      "answer": 3,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Quick check: Standard deviation measures",
+      "options": [
+        "spread",
+        "center only",
+        "max",
+        "count"
+      ],
+      "answer": 0,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Quick check: If all values equal, range is",
+      "options": [
+        "undefined",
+        "0",
+        "1",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    }
+  ]
+}

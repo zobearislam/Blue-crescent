@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Brain stretch — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Box plot shows",
+      "options": [
+        "five-number summary",
+        "mean only",
+        "mode only",
+        "all names"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Review: Standard deviation measures",
+      "options": [
+        "spread",
+        "center only",
+        "count",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Review: If all values equal, range is",
+      "options": [
+        "0",
+        "mean",
+        "1",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "No spread."
+    },
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "none",
+        "alphabet",
+        "outliers",
+        "bin width"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "50th",
+        "100th",
+        "25th percentile",
+        "75th"
+      ],
+      "answer": 2,
+      "explain": "First quartile."
+    }
+  ]
+}

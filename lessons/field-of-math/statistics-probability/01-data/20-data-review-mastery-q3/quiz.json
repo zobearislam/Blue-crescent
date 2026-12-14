@@ -1,0 +1,60 @@
+{
+  "title": "Data review Mastery — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Mean of 10,10,10 is",
+      "options": [
+        "0",
+        "30",
+        "10",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Same values."
+    },
+    {
+      "q": "Practice: Mean of 2,4,6 is",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "Average."
+    },
+    {
+      "q": "Practice: Median of 1,3,9 is",
+      "options": [
+        "1",
+        "4",
+        "9",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Middle."
+    },
+    {
+      "q": "Practice: Mode is the",
+      "options": [
+        "range",
+        "average",
+        "most frequent value",
+        "middle"
+      ],
+      "answer": 2,
+      "explain": "Most common."
+    },
+    {
+      "q": "Practice: Range of 2,5,10 is",
+      "options": [
+        "3",
+        "10",
+        "8",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    }
+  ]
+}

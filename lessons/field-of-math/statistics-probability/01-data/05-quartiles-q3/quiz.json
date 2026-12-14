@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Larger SD means data is",
+      "options": [
+        "all same",
+        "smaller",
+        "more spread out",
+        "more uniform"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Practice: IQR is",
+      "options": [
+        "Q3-Q1",
+        "max-min",
+        "Q1+Q3",
+        "mean-median"
+      ],
+      "answer": 0,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Practice: A sample is",
+      "options": [
+        "a subset of a population",
+        "an error",
+        "a graph",
+        "the whole population"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Practice: Population is",
+      "options": [
+        "a sample",
+        "a chart",
+        "a statistic",
+        "the whole group of interest"
+      ],
+      "answer": 3,
+      "explain": "Full group."
+    },
+    {
+      "q": "Practice: A bar chart is good for",
+      "options": [
+        "continuous only",
+        "categorical data",
+        "derivatives",
+        "proofs"
+      ],
+      "answer": 1,
+      "explain": "Categories."
+    }
+  ]
+}

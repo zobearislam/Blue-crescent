@@ -1,0 +1,60 @@
+{
+  "title": "Histograms Mixed review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Outlier is",
+      "options": [
+        "the mode",
+        "far from the rest",
+        "the median",
+        "the mean"
+      ],
+      "answer": 1,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Review: Median of 2,4,6,8 is",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "20"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Review: Histogram shows",
+      "options": [
+        "a map",
+        "frequency by bins",
+        "names only",
+        "a line equation"
+      ],
+      "answer": 1,
+      "explain": "Bins."
+    },
+    {
+      "q": "Review: Box plot shows",
+      "options": [
+        "mode only",
+        "mean only",
+        "five-number summary",
+        "all names"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Review: Standard deviation measures",
+      "options": [
+        "max",
+        "center only",
+        "count",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    }
+  ]
+}

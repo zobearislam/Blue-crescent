@@ -1,0 +1,60 @@
+{
+  "title": "Mean — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Q2 is the",
+      "options": [
+        "mode",
+        "mean",
+        "min",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Review: Scatter plot shows",
+      "options": [
+        "a definition",
+        "one value",
+        "a pie",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Review: Larger SD means data is",
+      "options": [
+        "all same",
+        "smaller",
+        "more spread out",
+        "more uniform"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Review: IQR is",
+      "options": [
+        "Q1+Q3",
+        "max-min",
+        "mean-median",
+        "Q3-Q1"
+      ],
+      "answer": 3,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Review: A sample is",
+      "options": [
+        "the whole population",
+        "an error",
+        "a graph",
+        "a subset of a population"
+      ],
+      "answer": 3,
+      "explain": "Part of population."
+    }
+  ]
+}

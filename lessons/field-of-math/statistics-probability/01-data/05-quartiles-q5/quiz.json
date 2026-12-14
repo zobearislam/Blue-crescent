@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Mean of 2,4,6 is",
+      "options": [
+        "6",
+        "3",
+        "12",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Average."
+    },
+    {
+      "q": "Review: Median of 1,3,9 is",
+      "options": [
+        "4",
+        "9",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Middle."
+    },
+    {
+      "q": "Review: Mode is the",
+      "options": [
+        "middle",
+        "most frequent value",
+        "range",
+        "average"
+      ],
+      "answer": 1,
+      "explain": "Most common."
+    },
+    {
+      "q": "Review: Range of 2,5,10 is",
+      "options": [
+        "5",
+        "8",
+        "3",
+        "10"
+      ],
+      "answer": 1,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Review: Outlier is",
+      "options": [
+        "far from the rest",
+        "the mean",
+        "the median",
+        "the mode"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    }
+  ]
+}

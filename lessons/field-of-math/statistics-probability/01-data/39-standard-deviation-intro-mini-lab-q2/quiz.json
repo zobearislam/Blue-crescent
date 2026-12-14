@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Mini lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If all values equal, range is",
+      "options": [
+        "0",
+        "undefined",
+        "mean",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "No spread."
+    },
+    {
+      "q": "Quick check: Mean is sensitive to",
+      "options": [
+        "none",
+        "bin width",
+        "outliers",
+        "alphabet"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Quick check: Q1 is the",
+      "options": [
+        "75th",
+        "50th",
+        "100th",
+        "25th percentile"
+      ],
+      "answer": 3,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Quick check: Q2 is the",
+      "options": [
+        "mode",
+        "median",
+        "min",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Quick check: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "one value",
+        "a definition",
+        "a pie"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    }
+  ]
+}

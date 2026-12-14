@@ -1,0 +1,60 @@
+{
+  "title": "Mode Word problems — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Box plot shows",
+      "options": [
+        "all names",
+        "mean only",
+        "five-number summary",
+        "mode only"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Quick check: Standard deviation measures",
+      "options": [
+        "count",
+        "max",
+        "spread",
+        "center only"
+      ],
+      "answer": 2,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Quick check: If all values equal, range is",
+      "options": [
+        "undefined",
+        "1",
+        "0",
+        "mean"
+      ],
+      "answer": 2,
+      "explain": "No spread."
+    },
+    {
+      "q": "Quick check: Mean is sensitive to",
+      "options": [
+        "outliers",
+        "alphabet",
+        "bin width",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Quick check: Q1 is the",
+      "options": [
+        "100th",
+        "25th percentile",
+        "50th",
+        "75th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    }
+  ]
+}

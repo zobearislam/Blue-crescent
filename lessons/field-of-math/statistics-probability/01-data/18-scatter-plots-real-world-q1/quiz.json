@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Real-world — Quiz 1",
+  "questions": [
+    {
+      "q": "Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "10",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Same values."
+    },
+    {
+      "q": "Mean of 2,4,6 is",
+      "options": [
+        "12",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Average."
+    },
+    {
+      "q": "Median of 1,3,9 is",
+      "options": [
+        "9",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "Middle."
+    },
+    {
+      "q": "Mode is the",
+      "options": [
+        "range",
+        "most frequent value",
+        "average",
+        "middle"
+      ],
+      "answer": 1,
+      "explain": "Most common."
+    },
+    {
+      "q": "Range of 2,5,10 is",
+      "options": [
+        "8",
+        "3",
+        "5",
+        "10"
+      ],
+      "answer": 0,
+      "explain": "Max-min."
+    }
+  ]
+}

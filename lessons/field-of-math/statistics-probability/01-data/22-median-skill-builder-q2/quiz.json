@@ -1,0 +1,60 @@
+{
+  "title": "Median Skill builder — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Mean is sensitive to",
+      "options": [
+        "outliers",
+        "alphabet",
+        "bin width",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Quick check: Q1 is the",
+      "options": [
+        "25th percentile",
+        "75th",
+        "100th",
+        "50th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Quick check: Q2 is the",
+      "options": [
+        "min",
+        "mean",
+        "mode",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Quick check: Scatter plot shows",
+      "options": [
+        "one value",
+        "a pie",
+        "relationship between two variables",
+        "a definition"
+      ],
+      "answer": 2,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Quick check: Larger SD means data is",
+      "options": [
+        "smaller",
+        "more uniform",
+        "all same",
+        "more spread out"
+      ],
+      "answer": 3,
+      "explain": "Wider spread."
+    }
+  ]
+}

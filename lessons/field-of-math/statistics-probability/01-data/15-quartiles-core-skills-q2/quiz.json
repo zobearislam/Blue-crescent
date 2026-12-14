@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Core skills — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Median of 1,3,9 is",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "9"
+      ],
+      "answer": 0,
+      "explain": "Middle."
+    },
+    {
+      "q": "Quick check: Mode is the",
+      "options": [
+        "middle",
+        "average",
+        "range",
+        "most frequent value"
+      ],
+      "answer": 3,
+      "explain": "Most common."
+    },
+    {
+      "q": "Quick check: Range of 2,5,10 is",
+      "options": [
+        "5",
+        "8",
+        "3",
+        "10"
+      ],
+      "answer": 1,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Quick check: Outlier is",
+      "options": [
+        "the median",
+        "far from the rest",
+        "the mean",
+        "the mode"
+      ],
+      "answer": 1,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Quick check: Median of 2,4,6,8 is",
+      "options": [
+        "20",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    }
+  ]
+}

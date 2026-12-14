@@ -1,0 +1,60 @@
+{
+  "title": "Histograms — Quiz 1",
+  "questions": [
+    {
+      "q": "Mode is the",
+      "options": [
+        "range",
+        "average",
+        "middle",
+        "most frequent value"
+      ],
+      "answer": 3,
+      "explain": "Most common."
+    },
+    {
+      "q": "Range of 2,5,10 is",
+      "options": [
+        "5",
+        "8",
+        "10",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Outlier is",
+      "options": [
+        "far from the rest",
+        "the mean",
+        "the median",
+        "the mode"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Median of 2,4,6,8 is",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "20"
+      ],
+      "answer": 2,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Histogram shows",
+      "options": [
+        "a map",
+        "names only",
+        "frequency by bins",
+        "a line equation"
+      ],
+      "answer": 2,
+      "explain": "Bins."
+    }
+  ]
+}

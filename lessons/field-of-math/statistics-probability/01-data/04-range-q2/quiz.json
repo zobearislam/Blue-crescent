@@ -1,0 +1,60 @@
+{
+  "title": "Range — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Outlier is",
+      "options": [
+        "the median",
+        "the mean",
+        "far from the rest",
+        "the mode"
+      ],
+      "answer": 2,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Quick check: Median of 2,4,6,8 is",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "20"
+      ],
+      "answer": 2,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Quick check: Histogram shows",
+      "options": [
+        "a map",
+        "frequency by bins",
+        "names only",
+        "a line equation"
+      ],
+      "answer": 1,
+      "explain": "Bins."
+    },
+    {
+      "q": "Quick check: Box plot shows",
+      "options": [
+        "five-number summary",
+        "all names",
+        "mean only",
+        "mode only"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Quick check: Standard deviation measures",
+      "options": [
+        "max",
+        "center only",
+        "spread",
+        "count"
+      ],
+      "answer": 2,
+      "explain": "Spread around mean."
+    }
+  ]
+}

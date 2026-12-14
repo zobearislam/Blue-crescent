@@ -1,0 +1,60 @@
+{
+  "title": "Mode — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Mean of 2,4,6 is",
+      "options": [
+        "6",
+        "12",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Average."
+    },
+    {
+      "q": "Practice: Median of 1,3,9 is",
+      "options": [
+        "9",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "Middle."
+    },
+    {
+      "q": "Practice: Mode is the",
+      "options": [
+        "range",
+        "middle",
+        "average",
+        "most frequent value"
+      ],
+      "answer": 3,
+      "explain": "Most common."
+    },
+    {
+      "q": "Practice: Range of 2,5,10 is",
+      "options": [
+        "8",
+        "3",
+        "10",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Practice: Outlier is",
+      "options": [
+        "far from the rest",
+        "the mean",
+        "the median",
+        "the mode"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    }
+  ]
+}

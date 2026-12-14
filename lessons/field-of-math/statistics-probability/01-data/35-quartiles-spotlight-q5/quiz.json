@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Spotlight — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "outliers",
+        "none",
+        "bin width"
+      ],
+      "answer": 1,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "25th percentile",
+        "100th",
+        "75th",
+        "50th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Review: Q2 is the",
+      "options": [
+        "median",
+        "mean",
+        "min",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Review: Scatter plot shows",
+      "options": [
+        "one value",
+        "a pie",
+        "a definition",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Review: Larger SD means data is",
+      "options": [
+        "all same",
+        "more uniform",
+        "more spread out",
+        "smaller"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    }
+  ]
+}

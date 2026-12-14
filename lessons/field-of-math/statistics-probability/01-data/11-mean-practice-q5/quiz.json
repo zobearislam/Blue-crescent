@@ -1,0 +1,60 @@
+{
+  "title": "Mean Practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Mode is the",
+      "options": [
+        "range",
+        "average",
+        "middle",
+        "most frequent value"
+      ],
+      "answer": 3,
+      "explain": "Most common."
+    },
+    {
+      "q": "Review: Range of 2,5,10 is",
+      "options": [
+        "5",
+        "10",
+        "3",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Review: Outlier is",
+      "options": [
+        "the median",
+        "the mean",
+        "far from the rest",
+        "the mode"
+      ],
+      "answer": 2,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Review: Median of 2,4,6,8 is",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "20"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Review: Histogram shows",
+      "options": [
+        "a map",
+        "names only",
+        "frequency by bins",
+        "a line equation"
+      ],
+      "answer": 2,
+      "explain": "Bins."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Median — Quiz 1",
+  "questions": [
+    {
+      "q": "Box plot shows",
+      "options": [
+        "five-number summary",
+        "mean only",
+        "mode only",
+        "all names"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Standard deviation measures",
+      "options": [
+        "max",
+        "center only",
+        "count",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "If all values equal, range is",
+      "options": [
+        "1",
+        "0",
+        "mean",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    },
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "outliers",
+        "none",
+        "bin width"
+      ],
+      "answer": 1,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Q1 is the",
+      "options": [
+        "25th percentile",
+        "75th",
+        "100th",
+        "50th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    }
+  ]
+}

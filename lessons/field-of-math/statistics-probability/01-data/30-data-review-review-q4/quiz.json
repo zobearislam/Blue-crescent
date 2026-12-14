@@ -1,0 +1,60 @@
+{
+  "title": "Data review Review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Q2 is the",
+      "options": [
+        "min",
+        "mode",
+        "mean",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Try this: Scatter plot shows",
+      "options": [
+        "a definition",
+        "one value",
+        "a pie",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Try this: Larger SD means data is",
+      "options": [
+        "more uniform",
+        "all same",
+        "more spread out",
+        "smaller"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Try this: IQR is",
+      "options": [
+        "max-min",
+        "Q3-Q1",
+        "mean-median",
+        "Q1+Q3"
+      ],
+      "answer": 1,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Try this: A sample is",
+      "options": [
+        "a graph",
+        "an error",
+        "a subset of a population",
+        "the whole population"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    }
+  ]
+}

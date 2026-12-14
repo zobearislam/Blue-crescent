@@ -1,0 +1,60 @@
+{
+  "title": "Data review Mastery — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Median of 2,4,6,8 is",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "20"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Review: Histogram shows",
+      "options": [
+        "frequency by bins",
+        "names only",
+        "a line equation",
+        "a map"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    },
+    {
+      "q": "Review: Box plot shows",
+      "options": [
+        "mean only",
+        "mode only",
+        "five-number summary",
+        "all names"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Review: Standard deviation measures",
+      "options": [
+        "center only",
+        "max",
+        "count",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Review: If all values equal, range is",
+      "options": [
+        "mean",
+        "0",
+        "undefined",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    }
+  ]
+}

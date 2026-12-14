@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Deep dive — Quiz 1",
+  "questions": [
+    {
+      "q": "Median of 2,4,6,8 is",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "20"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Histogram shows",
+      "options": [
+        "a map",
+        "frequency by bins",
+        "names only",
+        "a line equation"
+      ],
+      "answer": 1,
+      "explain": "Bins."
+    },
+    {
+      "q": "Box plot shows",
+      "options": [
+        "mean only",
+        "all names",
+        "five-number summary",
+        "mode only"
+      ],
+      "answer": 2,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Standard deviation measures",
+      "options": [
+        "max",
+        "center only",
+        "spread",
+        "count"
+      ],
+      "answer": 2,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "If all values equal, range is",
+      "options": [
+        "0",
+        "mean",
+        "1",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "No spread."
+    }
+  ]
+}

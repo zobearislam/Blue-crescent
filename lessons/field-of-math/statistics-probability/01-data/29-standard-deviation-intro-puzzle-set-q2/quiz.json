@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Puzzle set — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Mean of 10,10,10 is",
+      "options": [
+        "0",
+        "30",
+        "1",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Same values."
+    },
+    {
+      "q": "Quick check: Mean of 2,4,6 is",
+      "options": [
+        "12",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Average."
+    },
+    {
+      "q": "Quick check: Median of 1,3,9 is",
+      "options": [
+        "1",
+        "4",
+        "3",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "Middle."
+    },
+    {
+      "q": "Quick check: Mode is the",
+      "options": [
+        "average",
+        "middle",
+        "most frequent value",
+        "range"
+      ],
+      "answer": 2,
+      "explain": "Most common."
+    },
+    {
+      "q": "Quick check: Range of 2,5,10 is",
+      "options": [
+        "5",
+        "10",
+        "8",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    }
+  ]
+}

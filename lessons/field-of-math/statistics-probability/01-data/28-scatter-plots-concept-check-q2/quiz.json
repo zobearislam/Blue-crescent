@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Concept check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Q2 is the",
+      "options": [
+        "mean",
+        "median",
+        "mode",
+        "min"
+      ],
+      "answer": 1,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Quick check: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a pie",
+        "one value",
+        "a definition"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Quick check: Larger SD means data is",
+      "options": [
+        "smaller",
+        "more spread out",
+        "more uniform",
+        "all same"
+      ],
+      "answer": 1,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Quick check: IQR is",
+      "options": [
+        "Q1+Q3",
+        "max-min",
+        "mean-median",
+        "Q3-Q1"
+      ],
+      "answer": 3,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Quick check: A sample is",
+      "options": [
+        "an error",
+        "a subset of a population",
+        "a graph",
+        "the whole population"
+      ],
+      "answer": 1,
+      "explain": "Part of population."
+    }
+  ]
+}

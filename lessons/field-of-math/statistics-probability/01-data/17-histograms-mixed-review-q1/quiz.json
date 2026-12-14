@@ -1,0 +1,60 @@
+{
+  "title": "Histograms Mixed review — Quiz 1",
+  "questions": [
+    {
+      "q": "Q2 is the",
+      "options": [
+        "mean",
+        "mode",
+        "min",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Scatter plot shows",
+      "options": [
+        "a definition",
+        "relationship between two variables",
+        "one value",
+        "a pie"
+      ],
+      "answer": 1,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Larger SD means data is",
+      "options": [
+        "more uniform",
+        "more spread out",
+        "smaller",
+        "all same"
+      ],
+      "answer": 1,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "IQR is",
+      "options": [
+        "mean-median",
+        "max-min",
+        "Q1+Q3",
+        "Q3-Q1"
+      ],
+      "answer": 3,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "A sample is",
+      "options": [
+        "a graph",
+        "the whole population",
+        "an error",
+        "a subset of a population"
+      ],
+      "answer": 3,
+      "explain": "Part of population."
+    }
+  ]
+}

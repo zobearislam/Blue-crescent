@@ -1,0 +1,60 @@
+{
+  "title": "Range Quick check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Larger SD means data is",
+      "options": [
+        "more uniform",
+        "smaller",
+        "more spread out",
+        "all same"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Quick check: IQR is",
+      "options": [
+        "Q1+Q3",
+        "mean-median",
+        "max-min",
+        "Q3-Q1"
+      ],
+      "answer": 3,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Quick check: A sample is",
+      "options": [
+        "an error",
+        "the whole population",
+        "a subset of a population",
+        "a graph"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Quick check: Population is",
+      "options": [
+        "a sample",
+        "the whole group of interest",
+        "a chart",
+        "a statistic"
+      ],
+      "answer": 1,
+      "explain": "Full group."
+    },
+    {
+      "q": "Quick check: A bar chart is good for",
+      "options": [
+        "categorical data",
+        "derivatives",
+        "proofs",
+        "continuous only"
+      ],
+      "answer": 0,
+      "explain": "Categories."
+    }
+  ]
+}

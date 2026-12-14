@@ -1,0 +1,27 @@
+{
+  "name": "Higher Math",
+  "icon": "ℵ",
+  "blurb": "Vectors, complex numbers, polynomials and proof. 4 chapters, 200 lessons, 1000 quizzes.",
+  "chapters": [
+    {
+      "id": "01-vectors-matrices",
+      "name": "Vectors & Matrices",
+      "level": "Beginner"
+    },
+    {
+      "id": "02-complex-numbers",
+      "name": "Complex Numbers",
+      "level": "Intermediate"
+    },
+    {
+      "id": "03-polynomials-series",
+      "name": "Polynomials & Series",
+      "level": "Intermediate"
+    },
+    {
+      "id": "04-logic-sets-proofs",
+      "name": "Logic, Sets & Proofs",
+      "level": "Advanced"
+    }
+  ]
+}

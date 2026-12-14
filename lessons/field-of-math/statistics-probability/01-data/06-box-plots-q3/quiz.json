@@ -1,0 +1,60 @@
+{
+  "title": "Box plots — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Median of 1,3,9 is",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "Middle."
+    },
+    {
+      "q": "Practice: Mode is the",
+      "options": [
+        "range",
+        "average",
+        "middle",
+        "most frequent value"
+      ],
+      "answer": 3,
+      "explain": "Most common."
+    },
+    {
+      "q": "Practice: Range of 2,5,10 is",
+      "options": [
+        "5",
+        "3",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Practice: Outlier is",
+      "options": [
+        "the median",
+        "the mode",
+        "far from the rest",
+        "the mean"
+      ],
+      "answer": 2,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Practice: Median of 2,4,6,8 is",
+      "options": [
+        "4",
+        "20",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Middle two averaged."
+    }
+  ]
+}

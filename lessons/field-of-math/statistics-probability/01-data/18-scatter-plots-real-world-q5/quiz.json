@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Real-world — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "75th",
+        "100th",
+        "25th percentile",
+        "50th"
+      ],
+      "answer": 2,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Review: Q2 is the",
+      "options": [
+        "median",
+        "mean",
+        "mode",
+        "min"
+      ],
+      "answer": 0,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Review: Scatter plot shows",
+      "options": [
+        "one value",
+        "a definition",
+        "a pie",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Review: Larger SD means data is",
+      "options": [
+        "smaller",
+        "more uniform",
+        "more spread out",
+        "all same"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Review: IQR is",
+      "options": [
+        "mean-median",
+        "Q3-Q1",
+        "max-min",
+        "Q1+Q3"
+      ],
+      "answer": 1,
+      "explain": "Interquartile range."
+    }
+  ]
+}

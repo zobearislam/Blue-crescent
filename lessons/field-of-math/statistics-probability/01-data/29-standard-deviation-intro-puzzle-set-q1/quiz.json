@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Puzzle set — Quiz 1",
+  "questions": [
+    {
+      "q": "A sample is",
+      "options": [
+        "the whole population",
+        "a graph",
+        "a subset of a population",
+        "an error"
+      ],
+      "answer": 2,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Population is",
+      "options": [
+        "a sample",
+        "a statistic",
+        "the whole group of interest",
+        "a chart"
+      ],
+      "answer": 2,
+      "explain": "Full group."
+    },
+    {
+      "q": "A bar chart is good for",
+      "options": [
+        "derivatives",
+        "categorical data",
+        "proofs",
+        "continuous only"
+      ],
+      "answer": 1,
+      "explain": "Categories."
+    },
+    {
+      "q": "Mean of 10,10,10 is",
+      "options": [
+        "1",
+        "10",
+        "30",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Same values."
+    },
+    {
+      "q": "Mean of 2,4,6 is",
+      "options": [
+        "4",
+        "6",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Average."
+    }
+  ]
+}

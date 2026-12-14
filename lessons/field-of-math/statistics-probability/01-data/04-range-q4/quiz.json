@@ -1,0 +1,60 @@
+{
+  "title": "Range — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "none",
+        "outliers",
+        "bin width"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Try this: Q1 is the",
+      "options": [
+        "25th percentile",
+        "50th",
+        "100th",
+        "75th"
+      ],
+      "answer": 0,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Try this: Q2 is the",
+      "options": [
+        "median",
+        "mode",
+        "min",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Try this: Scatter plot shows",
+      "options": [
+        "one value",
+        "a definition",
+        "relationship between two variables",
+        "a pie"
+      ],
+      "answer": 2,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Try this: Larger SD means data is",
+      "options": [
+        "more spread out",
+        "smaller",
+        "more uniform",
+        "all same"
+      ],
+      "answer": 0,
+      "explain": "Wider spread."
+    }
+  ]
+}

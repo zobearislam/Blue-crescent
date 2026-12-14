@@ -1,0 +1,60 @@
+{
+  "title": "Mean Warm-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If all values equal, range is",
+      "options": [
+        "1",
+        "undefined",
+        "mean",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No spread."
+    },
+    {
+      "q": "Try this: Mean is sensitive to",
+      "options": [
+        "outliers",
+        "bin width",
+        "none",
+        "alphabet"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Try this: Q1 is the",
+      "options": [
+        "75th",
+        "25th percentile",
+        "100th",
+        "50th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Try this: Q2 is the",
+      "options": [
+        "median",
+        "min",
+        "mode",
+        "mean"
+      ],
+      "answer": 0,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Try this: Scatter plot shows",
+      "options": [
+        "a pie",
+        "one value",
+        "relationship between two variables",
+        "a definition"
+      ],
+      "answer": 2,
+      "explain": "Paired data."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Checkpoint — Quiz 1",
+  "questions": [
+    {
+      "q": "Histogram shows",
+      "options": [
+        "frequency by bins",
+        "a map",
+        "names only",
+        "a line equation"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    },
+    {
+      "q": "Box plot shows",
+      "options": [
+        "mode only",
+        "mean only",
+        "all names",
+        "five-number summary"
+      ],
+      "answer": 3,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Standard deviation measures",
+      "options": [
+        "count",
+        "center only",
+        "spread",
+        "max"
+      ],
+      "answer": 2,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "If all values equal, range is",
+      "options": [
+        "mean",
+        "1",
+        "undefined",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No spread."
+    },
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "outliers",
+        "bin width",
+        "none",
+        "alphabet"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    }
+  ]
+}

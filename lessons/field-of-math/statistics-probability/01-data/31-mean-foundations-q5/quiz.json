@@ -1,0 +1,60 @@
+{
+  "title": "Mean Foundations — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Mode is the",
+      "options": [
+        "range",
+        "average",
+        "most frequent value",
+        "middle"
+      ],
+      "answer": 2,
+      "explain": "Most common."
+    },
+    {
+      "q": "Review: Range of 2,5,10 is",
+      "options": [
+        "3",
+        "10",
+        "8",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Review: Outlier is",
+      "options": [
+        "the mode",
+        "far from the rest",
+        "the median",
+        "the mean"
+      ],
+      "answer": 1,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Review: Median of 2,4,6,8 is",
+      "options": [
+        "20",
+        "6",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Review: Histogram shows",
+      "options": [
+        "frequency by bins",
+        "a map",
+        "a line equation",
+        "names only"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    }
+  ]
+}

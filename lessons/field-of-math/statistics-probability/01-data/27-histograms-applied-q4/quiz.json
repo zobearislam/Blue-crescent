@@ -1,0 +1,60 @@
+{
+  "title": "Histograms Applied — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Q1 is the",
+      "options": [
+        "50th",
+        "75th",
+        "100th",
+        "25th percentile"
+      ],
+      "answer": 3,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Try this: Q2 is the",
+      "options": [
+        "min",
+        "median",
+        "mode",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Try this: Scatter plot shows",
+      "options": [
+        "a pie",
+        "a definition",
+        "one value",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Try this: Larger SD means data is",
+      "options": [
+        "smaller",
+        "all same",
+        "more uniform",
+        "more spread out"
+      ],
+      "answer": 3,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Try this: IQR is",
+      "options": [
+        "Q1+Q3",
+        "max-min",
+        "Q3-Q1",
+        "mean-median"
+      ],
+      "answer": 2,
+      "explain": "Interquartile range."
+    }
+  ]
+}

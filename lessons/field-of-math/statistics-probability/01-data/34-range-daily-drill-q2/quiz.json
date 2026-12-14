@@ -1,0 +1,60 @@
+{
+  "title": "Range Daily drill — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Larger SD means data is",
+      "options": [
+        "more uniform",
+        "smaller",
+        "more spread out",
+        "all same"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    },
+    {
+      "q": "Quick check: IQR is",
+      "options": [
+        "Q1+Q3",
+        "Q3-Q1",
+        "max-min",
+        "mean-median"
+      ],
+      "answer": 1,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "Quick check: A sample is",
+      "options": [
+        "an error",
+        "a graph",
+        "the whole population",
+        "a subset of a population"
+      ],
+      "answer": 3,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Quick check: Population is",
+      "options": [
+        "a chart",
+        "a statistic",
+        "a sample",
+        "the whole group of interest"
+      ],
+      "answer": 3,
+      "explain": "Full group."
+    },
+    {
+      "q": "Quick check: A bar chart is good for",
+      "options": [
+        "continuous only",
+        "categorical data",
+        "proofs",
+        "derivatives"
+      ],
+      "answer": 1,
+      "explain": "Categories."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Median Extension — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If all values equal, range is",
+      "options": [
+        "mean",
+        "undefined",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No spread."
+    },
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "none",
+        "bin width",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Review: Q1 is the",
+      "options": [
+        "75th",
+        "100th",
+        "50th",
+        "25th percentile"
+      ],
+      "answer": 3,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Review: Q2 is the",
+      "options": [
+        "mode",
+        "min",
+        "mean",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Review: Scatter plot shows",
+      "options": [
+        "one value",
+        "a pie",
+        "a definition",
+        "relationship between two variables"
+      ],
+      "answer": 3,
+      "explain": "Paired data."
+    }
+  ]
+}

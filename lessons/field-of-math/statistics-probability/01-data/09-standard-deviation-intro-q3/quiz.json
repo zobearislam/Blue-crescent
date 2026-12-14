@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Mode is the",
+      "options": [
+        "middle",
+        "most frequent value",
+        "range",
+        "average"
+      ],
+      "answer": 1,
+      "explain": "Most common."
+    },
+    {
+      "q": "Practice: Range of 2,5,10 is",
+      "options": [
+        "5",
+        "10",
+        "3",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Practice: Outlier is",
+      "options": [
+        "the median",
+        "the mean",
+        "far from the rest",
+        "the mode"
+      ],
+      "answer": 2,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Practice: Median of 2,4,6,8 is",
+      "options": [
+        "20",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Practice: Histogram shows",
+      "options": [
+        "a line equation",
+        "a map",
+        "frequency by bins",
+        "names only"
+      ],
+      "answer": 2,
+      "explain": "Bins."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Scatter plots Concept check — Quiz 1",
+  "questions": [
+    {
+      "q": "If all values equal, range is",
+      "options": [
+        "undefined",
+        "mean",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No spread."
+    },
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "none",
+        "alphabet",
+        "outliers",
+        "bin width"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Q1 is the",
+      "options": [
+        "50th",
+        "100th",
+        "25th percentile",
+        "75th"
+      ],
+      "answer": 2,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Q2 is the",
+      "options": [
+        "mean",
+        "mode",
+        "min",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a definition",
+        "one value",
+        "a pie"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Mode Test prep — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Mean is sensitive to",
+      "options": [
+        "alphabet",
+        "outliers",
+        "bin width",
+        "none"
+      ],
+      "answer": 1,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Practice: Q1 is the",
+      "options": [
+        "50th",
+        "25th percentile",
+        "75th",
+        "100th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Practice: Q2 is the",
+      "options": [
+        "min",
+        "mean",
+        "mode",
+        "median"
+      ],
+      "answer": 3,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Practice: Scatter plot shows",
+      "options": [
+        "relationship between two variables",
+        "a pie",
+        "one value",
+        "a definition"
+      ],
+      "answer": 0,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Practice: Larger SD means data is",
+      "options": [
+        "all same",
+        "more spread out",
+        "smaller",
+        "more uniform"
+      ],
+      "answer": 1,
+      "explain": "Wider spread."
+    }
+  ]
+}

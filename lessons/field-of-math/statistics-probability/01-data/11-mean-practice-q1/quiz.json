@@ -1,0 +1,60 @@
+{
+  "title": "Mean Practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Mean is sensitive to",
+      "options": [
+        "bin width",
+        "none",
+        "outliers",
+        "alphabet"
+      ],
+      "answer": 2,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Q1 is the",
+      "options": [
+        "50th",
+        "25th percentile",
+        "100th",
+        "75th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Q2 is the",
+      "options": [
+        "mean",
+        "mode",
+        "median",
+        "min"
+      ],
+      "answer": 2,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Scatter plot shows",
+      "options": [
+        "a definition",
+        "one value",
+        "relationship between two variables",
+        "a pie"
+      ],
+      "answer": 2,
+      "explain": "Paired data."
+    },
+    {
+      "q": "Larger SD means data is",
+      "options": [
+        "smaller",
+        "all same",
+        "more spread out",
+        "more uniform"
+      ],
+      "answer": 2,
+      "explain": "Wider spread."
+    }
+  ]
+}

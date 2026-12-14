@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Puzzle set — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Median of 2,4,6,8 is",
+      "options": [
+        "4",
+        "6",
+        "20",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Try this: Histogram shows",
+      "options": [
+        "a map",
+        "frequency by bins",
+        "names only",
+        "a line equation"
+      ],
+      "answer": 1,
+      "explain": "Bins."
+    },
+    {
+      "q": "Try this: Box plot shows",
+      "options": [
+        "five-number summary",
+        "all names",
+        "mean only",
+        "mode only"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Try this: Standard deviation measures",
+      "options": [
+        "spread",
+        "count",
+        "center only",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Try this: If all values equal, range is",
+      "options": [
+        "undefined",
+        "0",
+        "1",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Brain stretch — Quiz 1",
+  "questions": [
+    {
+      "q": "IQR is",
+      "options": [
+        "Q3-Q1",
+        "max-min",
+        "mean-median",
+        "Q1+Q3"
+      ],
+      "answer": 0,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "A sample is",
+      "options": [
+        "a subset of a population",
+        "an error",
+        "the whole population",
+        "a graph"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Population is",
+      "options": [
+        "a sample",
+        "the whole group of interest",
+        "a statistic",
+        "a chart"
+      ],
+      "answer": 1,
+      "explain": "Full group."
+    },
+    {
+      "q": "A bar chart is good for",
+      "options": [
+        "categorical data",
+        "derivatives",
+        "proofs",
+        "continuous only"
+      ],
+      "answer": 0,
+      "explain": "Categories."
+    },
+    {
+      "q": "Mean of 10,10,10 is",
+      "options": [
+        "0",
+        "10",
+        "30",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Same values."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Data review Mastery — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A sample is",
+      "options": [
+        "a subset of a population",
+        "an error",
+        "the whole population",
+        "a graph"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Quick check: Population is",
+      "options": [
+        "a sample",
+        "the whole group of interest",
+        "a chart",
+        "a statistic"
+      ],
+      "answer": 1,
+      "explain": "Full group."
+    },
+    {
+      "q": "Quick check: A bar chart is good for",
+      "options": [
+        "derivatives",
+        "continuous only",
+        "proofs",
+        "categorical data"
+      ],
+      "answer": 3,
+      "explain": "Categories."
+    },
+    {
+      "q": "Quick check: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "0",
+        "1",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Same values."
+    },
+    {
+      "q": "Quick check: Mean of 2,4,6 is",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "Average."
+    }
+  ]
+}
