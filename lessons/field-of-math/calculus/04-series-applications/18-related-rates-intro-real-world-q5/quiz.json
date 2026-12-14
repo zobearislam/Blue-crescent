@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro Real-world — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Slope of y=x² at x=3 is",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Review: If velocity is positive, position is",
+      "options": [
+        "increasing",
+        "decreasing",
+        "negative",
+        "constant"
+      ],
+      "answer": 0,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Review: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "derivative",
+        "integral",
+        "matrix"
+      ],
+      "answer": 2,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Review: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "∞",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Review: Common difference of 5,8,11,14 is",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "+3."
+    }
+  ]
+}

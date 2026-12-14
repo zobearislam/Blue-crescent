@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Foundations — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Critical points occur where f'(x) is",
+      "options": [
+        "0 or undefined",
+        "1 only",
+        "never zero",
+        "always positive"
+      ],
+      "answer": 0,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Try this: A sequence is an",
+      "options": [
+        "unordered set",
+        "single number",
+        "equation only",
+        "ordered list of numbers"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Try this: Arithmetic sequence has constant",
+      "options": [
+        "difference",
+        "product",
+        "sum",
+        "ratio"
+      ],
+      "answer": 0,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Try this: Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "slope",
+        "difference",
+        "sum"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Try this: Next in 2,4,6,8,... is",
+      "options": [
+        "12",
+        "16",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "+2."
+    }
+  ]
+}

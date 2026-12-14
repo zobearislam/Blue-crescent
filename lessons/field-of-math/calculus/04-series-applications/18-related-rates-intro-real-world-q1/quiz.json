@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro Real-world — Quiz 1",
+  "questions": [
+    {
+      "q": "Critical points occur where f'(x) is",
+      "options": [
+        "never zero",
+        "1 only",
+        "0 or undefined",
+        "always positive"
+      ],
+      "answer": 2,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "A sequence is an",
+      "options": [
+        "single number",
+        "unordered set",
+        "ordered list of numbers",
+        "equation only"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Arithmetic sequence has constant",
+      "options": [
+        "difference",
+        "sum",
+        "product",
+        "ratio"
+      ],
+      "answer": 0,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Geometric sequence has constant",
+      "options": [
+        "difference",
+        "ratio",
+        "sum",
+        "slope"
+      ],
+      "answer": 1,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Next in 2,4,6,8,... is",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "explain": "+2."
+    }
+  ]
+}

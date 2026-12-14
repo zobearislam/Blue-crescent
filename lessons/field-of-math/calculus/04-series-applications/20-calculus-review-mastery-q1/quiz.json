@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review Mastery — Quiz 1",
+  "questions": [
+    {
+      "q": "Riemann sum approximates an",
+      "options": [
+        "integral",
+        "derivative",
+        "matrix",
+        "factor"
+      ],
+      "answer": 0,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1",
+        "2",
+        "1.5",
+        "∞"
+      ],
+      "answer": 1,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Common difference of 5,8,11,14 is",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "+3."
+    },
+    {
+      "q": "Common ratio of 2,6,18,54 is",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "x3."
+    },
+    {
+      "q": "A divergent series",
+      "options": [
+        "equals zero",
+        "is finite always",
+        "always negative",
+        "does not settle to a finite sum"
+      ],
+      "answer": 3,
+      "explain": "No finite sum."
+    }
+  ]
+}

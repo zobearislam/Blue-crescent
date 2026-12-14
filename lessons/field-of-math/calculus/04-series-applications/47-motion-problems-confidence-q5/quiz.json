@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems Confidence — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "2",
+        "1",
+        "∞",
+        "1.5"
+      ],
+      "answer": 0,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Review: Common difference of 5,8,11,14 is",
+      "options": [
+        "2",
+        "5",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "+3."
+    },
+    {
+      "q": "Review: Common ratio of 2,6,18,54 is",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "x3."
+    },
+    {
+      "q": "Review: A divergent series",
+      "options": [
+        "always negative",
+        "does not settle to a finite sum",
+        "is finite always",
+        "equals zero"
+      ],
+      "answer": 1,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Review: Second derivative can indicate",
+      "options": [
+        "color",
+        "mode",
+        "median",
+        "concavity"
+      ],
+      "answer": 3,
+      "explain": "Curvature."
+    }
+  ]
+}

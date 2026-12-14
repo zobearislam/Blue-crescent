@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric Skill builder — Quiz 1",
+  "questions": [
+    {
+      "q": "Geometric series converges when |r|",
+      "options": [
+        "= 2",
+        "> 1",
+        "= 1",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Derivative gives velocity when position depends on",
+      "options": [
+        "mass",
+        "time",
+        "volume",
+        "color"
+      ],
+      "answer": 1,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Optimization finds",
+      "options": [
+        "only slopes",
+        "random values",
+        "only areas",
+        "max/min values"
+      ],
+      "answer": 3,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Tangent line has same",
+      "options": [
+        "y-intercept always",
+        "area",
+        "length",
+        "slope as curve at point"
+      ],
+      "answer": 3,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Slope of y=x² at x=3 is",
+      "options": [
+        "12",
+        "3",
+        "6",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "2x=6."
+    }
+  ]
+}

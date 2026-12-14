@@ -1,0 +1,60 @@
+{
+  "title": "Series basics Test prep — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Geometric series converges when |r|",
+      "options": [
+        "< 1",
+        "= 2",
+        "= 1",
+        "> 1"
+      ],
+      "answer": 0,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Quick check: Derivative gives velocity when position depends on",
+      "options": [
+        "color",
+        "time",
+        "volume",
+        "mass"
+      ],
+      "answer": 1,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Quick check: Optimization finds",
+      "options": [
+        "only slopes",
+        "only areas",
+        "max/min values",
+        "random values"
+      ],
+      "answer": 2,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Quick check: Tangent line has same",
+      "options": [
+        "length",
+        "slope as curve at point",
+        "area",
+        "y-intercept always"
+      ],
+      "answer": 1,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Quick check: Slope of y=x² at x=3 is",
+      "options": [
+        "9",
+        "3",
+        "12",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2x=6."
+    }
+  ]
+}

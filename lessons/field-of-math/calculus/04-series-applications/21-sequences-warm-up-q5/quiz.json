@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Warm-up — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If velocity is positive, position is",
+      "options": [
+        "negative",
+        "constant",
+        "decreasing",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Review: Riemann sum approximates an",
+      "options": [
+        "matrix",
+        "integral",
+        "derivative",
+        "factor"
+      ],
+      "answer": 1,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Review: Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "∞",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Review: Common difference of 5,8,11,14 is",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "+3."
+    },
+    {
+      "q": "Review: Common ratio of 2,6,18,54 is",
+      "options": [
+        "6",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "x3."
+    }
+  ]
+}

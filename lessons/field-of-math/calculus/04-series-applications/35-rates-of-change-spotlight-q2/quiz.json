@@ -1,0 +1,60 @@
+{
+  "title": "Rates of change Spotlight — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "product",
+        "sum",
+        "difference"
+      ],
+      "answer": 3,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Quick check: Geometric sequence has constant",
+      "options": [
+        "sum",
+        "difference",
+        "ratio",
+        "slope"
+      ],
+      "answer": 2,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Quick check: Next in 2,4,6,8,... is",
+      "options": [
+        "12",
+        "16",
+        "9",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "+2."
+    },
+    {
+      "q": "Quick check: Next in 3,6,12,24,... is",
+      "options": [
+        "36",
+        "27",
+        "48",
+        "30"
+      ],
+      "answer": 2,
+      "explain": "x2."
+    },
+    {
+      "q": "Quick check: A series is the",
+      "options": [
+        "product of terms",
+        "sum of terms",
+        "difference of terms",
+        "list of terms"
+      ],
+      "answer": 1,
+      "explain": "Add terms."
+    }
+  ]
+}

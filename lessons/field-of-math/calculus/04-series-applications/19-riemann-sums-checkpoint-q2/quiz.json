@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums Checkpoint — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Optimization finds",
+      "options": [
+        "only slopes",
+        "only areas",
+        "max/min values",
+        "random values"
+      ],
+      "answer": 2,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Quick check: Tangent line has same",
+      "options": [
+        "y-intercept always",
+        "length",
+        "area",
+        "slope as curve at point"
+      ],
+      "answer": 3,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Quick check: Slope of y=x² at x=3 is",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Quick check: If velocity is positive, position is",
+      "options": [
+        "constant",
+        "negative",
+        "increasing",
+        "decreasing"
+      ],
+      "answer": 2,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Quick check: Riemann sum approximates an",
+      "options": [
+        "factor",
+        "matrix",
+        "derivative",
+        "integral"
+      ],
+      "answer": 3,
+      "explain": "Area approximation."
+    }
+  ]
+}

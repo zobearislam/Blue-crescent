@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Common mistakes — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Next in 3,6,12,24,... is",
+      "options": [
+        "36",
+        "48",
+        "27",
+        "30"
+      ],
+      "answer": 1,
+      "explain": "x2."
+    },
+    {
+      "q": "Quick check: A series is the",
+      "options": [
+        "list of terms",
+        "difference of terms",
+        "sum of terms",
+        "product of terms"
+      ],
+      "answer": 2,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Quick check: Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "8",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "10."
+    },
+    {
+      "q": "Quick check: Geometric series converges when |r|",
+      "options": [
+        "> 1",
+        "= 1",
+        "< 1",
+        "= 2"
+      ],
+      "answer": 2,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Quick check: Derivative gives velocity when position depends on",
+      "options": [
+        "volume",
+        "time",
+        "mass",
+        "color"
+      ],
+      "answer": 1,
+      "explain": "Rate of change."
+    }
+  ]
+}

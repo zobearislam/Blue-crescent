@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums Challenge plus — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Critical points occur where f'(x) is",
+      "options": [
+        "0 or undefined",
+        "always positive",
+        "1 only",
+        "never zero"
+      ],
+      "answer": 0,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Quick check: A sequence is an",
+      "options": [
+        "ordered list of numbers",
+        "single number",
+        "equation only",
+        "unordered set"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Arithmetic sequence has constant",
+      "options": [
+        "product",
+        "difference",
+        "ratio",
+        "sum"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Quick check: Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "sum",
+        "slope",
+        "difference"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Quick check: Next in 2,4,6,8,... is",
+      "options": [
+        "10",
+        "12",
+        "9",
+        "16"
+      ],
+      "answer": 0,
+      "explain": "+2."
+    }
+  ]
+}

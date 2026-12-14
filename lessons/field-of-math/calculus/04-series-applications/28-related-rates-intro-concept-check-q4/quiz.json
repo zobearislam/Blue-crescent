@@ -1,0 +1,60 @@
+{
+  "title": "Related rates intro Concept check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Second derivative can indicate",
+      "options": [
+        "concavity",
+        "median",
+        "mode",
+        "color"
+      ],
+      "answer": 0,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Try this: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "0 or undefined",
+        "always positive",
+        "never zero"
+      ],
+      "answer": 1,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Try this: A sequence is an",
+      "options": [
+        "equation only",
+        "unordered set",
+        "single number",
+        "ordered list of numbers"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Try this: Arithmetic sequence has constant",
+      "options": [
+        "sum",
+        "difference",
+        "product",
+        "ratio"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Try this: Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "difference",
+        "sum",
+        "slope"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    }
+  ]
+}

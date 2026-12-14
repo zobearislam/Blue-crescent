@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Common mistakes — Quiz 1",
+  "questions": [
+    {
+      "q": "Arithmetic sequence has constant",
+      "options": [
+        "product",
+        "sum",
+        "difference",
+        "ratio"
+      ],
+      "answer": 2,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Geometric sequence has constant",
+      "options": [
+        "sum",
+        "slope",
+        "ratio",
+        "difference"
+      ],
+      "answer": 2,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Next in 2,4,6,8,... is",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "+2."
+    },
+    {
+      "q": "Next in 3,6,12,24,... is",
+      "options": [
+        "27",
+        "48",
+        "36",
+        "30"
+      ],
+      "answer": 1,
+      "explain": "x2."
+    },
+    {
+      "q": "A series is the",
+      "options": [
+        "sum of terms",
+        "list of terms",
+        "difference of terms",
+        "product of terms"
+      ],
+      "answer": 0,
+      "explain": "Add terms."
+    }
+  ]
+}

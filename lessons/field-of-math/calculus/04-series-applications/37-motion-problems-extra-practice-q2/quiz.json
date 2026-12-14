@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems Extra practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Common difference of 5,8,11,14 is",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "+3."
+    },
+    {
+      "q": "Quick check: Common ratio of 2,6,18,54 is",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "x3."
+    },
+    {
+      "q": "Quick check: A divergent series",
+      "options": [
+        "is finite always",
+        "does not settle to a finite sum",
+        "always negative",
+        "equals zero"
+      ],
+      "answer": 1,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Quick check: Second derivative can indicate",
+      "options": [
+        "color",
+        "mode",
+        "median",
+        "concavity"
+      ],
+      "answer": 3,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Quick check: Critical points occur where f'(x) is",
+      "options": [
+        "0 or undefined",
+        "always positive",
+        "1 only",
+        "never zero"
+      ],
+      "answer": 0,
+      "explain": "Candidates for extrema."
+    }
+  ]
+}

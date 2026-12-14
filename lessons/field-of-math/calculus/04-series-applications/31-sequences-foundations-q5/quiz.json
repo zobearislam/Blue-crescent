@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Foundations — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Geometric sequence has constant",
+      "options": [
+        "difference",
+        "sum",
+        "slope",
+        "ratio"
+      ],
+      "answer": 3,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Review: Next in 2,4,6,8,... is",
+      "options": [
+        "12",
+        "9",
+        "16",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "+2."
+    },
+    {
+      "q": "Review: Next in 3,6,12,24,... is",
+      "options": [
+        "36",
+        "27",
+        "48",
+        "30"
+      ],
+      "answer": 2,
+      "explain": "x2."
+    },
+    {
+      "q": "Review: A series is the",
+      "options": [
+        "product of terms",
+        "list of terms",
+        "sum of terms",
+        "difference of terms"
+      ],
+      "answer": 2,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Review: Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explain": "10."
+    }
+  ]
+}

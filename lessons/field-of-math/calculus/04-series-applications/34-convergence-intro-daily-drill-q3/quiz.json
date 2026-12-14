@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Daily drill — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A divergent series",
+      "options": [
+        "equals zero",
+        "always negative",
+        "is finite always",
+        "does not settle to a finite sum"
+      ],
+      "answer": 3,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Practice: Second derivative can indicate",
+      "options": [
+        "color",
+        "concavity",
+        "median",
+        "mode"
+      ],
+      "answer": 1,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Practice: Critical points occur where f'(x) is",
+      "options": [
+        "0 or undefined",
+        "never zero",
+        "1 only",
+        "always positive"
+      ],
+      "answer": 0,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Practice: A sequence is an",
+      "options": [
+        "equation only",
+        "unordered set",
+        "single number",
+        "ordered list of numbers"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Practice: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "product",
+        "difference",
+        "sum"
+      ],
+      "answer": 2,
+      "explain": "Add same amount."
+    }
+  ]
+}

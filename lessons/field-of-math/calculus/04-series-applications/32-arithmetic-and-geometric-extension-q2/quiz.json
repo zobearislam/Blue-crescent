@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric Extension — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A sequence is an",
+      "options": [
+        "equation only",
+        "unordered set",
+        "single number",
+        "ordered list of numbers"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Quick check: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "difference",
+        "product",
+        "sum"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Quick check: Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "slope",
+        "difference",
+        "sum"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Quick check: Next in 2,4,6,8,... is",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "explain": "+2."
+    },
+    {
+      "q": "Quick check: Next in 3,6,12,24,... is",
+      "options": [
+        "48",
+        "30",
+        "36",
+        "27"
+      ],
+      "answer": 0,
+      "explain": "x2."
+    }
+  ]
+}

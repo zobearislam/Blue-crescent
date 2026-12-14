@@ -1,0 +1,60 @@
+{
+  "title": "Convergence intro Common mistakes — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Geometric series converges when |r|",
+      "options": [
+        "= 1",
+        "= 2",
+        "> 1",
+        "< 1"
+      ],
+      "answer": 3,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Practice: Derivative gives velocity when position depends on",
+      "options": [
+        "mass",
+        "time",
+        "color",
+        "volume"
+      ],
+      "answer": 1,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Practice: Optimization finds",
+      "options": [
+        "max/min values",
+        "only slopes",
+        "only areas",
+        "random values"
+      ],
+      "answer": 0,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Practice: Tangent line has same",
+      "options": [
+        "slope as curve at point",
+        "area",
+        "length",
+        "y-intercept always"
+      ],
+      "answer": 0,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Practice: Slope of y=x² at x=3 is",
+      "options": [
+        "12",
+        "3",
+        "9",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2x=6."
+    }
+  ]
+}

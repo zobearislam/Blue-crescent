@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems Mixed review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Next in 3,6,12,24,... is",
+      "options": [
+        "48",
+        "27",
+        "30",
+        "36"
+      ],
+      "answer": 0,
+      "explain": "x2."
+    },
+    {
+      "q": "Review: A series is the",
+      "options": [
+        "sum of terms",
+        "difference of terms",
+        "list of terms",
+        "product of terms"
+      ],
+      "answer": 0,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Review: Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "10."
+    },
+    {
+      "q": "Review: Geometric series converges when |r|",
+      "options": [
+        "> 1",
+        "= 2",
+        "< 1",
+        "= 1"
+      ],
+      "answer": 2,
+      "explain": "Shrinks enough."
+    },
+    {
+      "q": "Review: Derivative gives velocity when position depends on",
+      "options": [
+        "color",
+        "volume",
+        "time",
+        "mass"
+      ],
+      "answer": 2,
+      "explain": "Rate of change."
+    }
+  ]
+}

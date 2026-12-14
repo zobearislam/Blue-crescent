@@ -1,0 +1,60 @@
+{
+  "title": "Sequences Practice — Quiz 1",
+  "questions": [
+    {
+      "q": "Tangent line has same",
+      "options": [
+        "length",
+        "slope as curve at point",
+        "y-intercept always",
+        "area"
+      ],
+      "answer": 1,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Slope of y=x² at x=3 is",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "2x=6."
+    },
+    {
+      "q": "If velocity is positive, position is",
+      "options": [
+        "negative",
+        "constant",
+        "decreasing",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    },
+    {
+      "q": "Riemann sum approximates an",
+      "options": [
+        "matrix",
+        "integral",
+        "derivative",
+        "factor"
+      ],
+      "answer": 1,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "1",
+        "2",
+        "∞",
+        "1.5"
+      ],
+      "answer": 1,
+      "explain": "1/(1-0.5)=2."
+    }
+  ]
+}

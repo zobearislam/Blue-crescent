@@ -1,0 +1,60 @@
+{
+  "title": "Optimization Deep dive — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Derivative gives velocity when position depends on",
+      "options": [
+        "mass",
+        "color",
+        "volume",
+        "time"
+      ],
+      "answer": 3,
+      "explain": "Rate of change."
+    },
+    {
+      "q": "Quick check: Optimization finds",
+      "options": [
+        "only slopes",
+        "only areas",
+        "random values",
+        "max/min values"
+      ],
+      "answer": 3,
+      "explain": "Use derivative=0."
+    },
+    {
+      "q": "Quick check: Tangent line has same",
+      "options": [
+        "area",
+        "length",
+        "y-intercept always",
+        "slope as curve at point"
+      ],
+      "answer": 3,
+      "explain": "Touches with same slope."
+    },
+    {
+      "q": "Quick check: Slope of y=x² at x=3 is",
+      "options": [
+        "9",
+        "6",
+        "3",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "2x=6."
+    },
+    {
+      "q": "Quick check: If velocity is positive, position is",
+      "options": [
+        "decreasing",
+        "constant",
+        "negative",
+        "increasing"
+      ],
+      "answer": 3,
+      "explain": "Moving forward."
+    }
+  ]
+}

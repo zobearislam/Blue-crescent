@@ -1,0 +1,60 @@
+{
+  "title": "Motion problems Mixed review — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "difference",
+        "product",
+        "sum"
+      ],
+      "answer": 1,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Try this: Geometric sequence has constant",
+      "options": [
+        "ratio",
+        "sum",
+        "difference",
+        "slope"
+      ],
+      "answer": 0,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Try this: Next in 2,4,6,8,... is",
+      "options": [
+        "10",
+        "12",
+        "9",
+        "16"
+      ],
+      "answer": 0,
+      "explain": "+2."
+    },
+    {
+      "q": "Try this: Next in 3,6,12,24,... is",
+      "options": [
+        "30",
+        "36",
+        "27",
+        "48"
+      ],
+      "answer": 3,
+      "explain": "x2."
+    },
+    {
+      "q": "Try this: A series is the",
+      "options": [
+        "sum of terms",
+        "difference of terms",
+        "product of terms",
+        "list of terms"
+      ],
+      "answer": 0,
+      "explain": "Add terms."
+    }
+  ]
+}

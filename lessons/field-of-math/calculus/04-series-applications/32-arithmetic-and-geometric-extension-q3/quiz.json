@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic & geometric Extension — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Next in 2,4,6,8,... is",
+      "options": [
+        "9",
+        "16",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "+2."
+    },
+    {
+      "q": "Practice: Next in 3,6,12,24,... is",
+      "options": [
+        "27",
+        "36",
+        "30",
+        "48"
+      ],
+      "answer": 3,
+      "explain": "x2."
+    },
+    {
+      "q": "Practice: A series is the",
+      "options": [
+        "difference of terms",
+        "sum of terms",
+        "list of terms",
+        "product of terms"
+      ],
+      "answer": 1,
+      "explain": "Add terms."
+    },
+    {
+      "q": "Practice: Sum 1+2+3+4 is",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "10."
+    },
+    {
+      "q": "Practice: Geometric series converges when |r|",
+      "options": [
+        "> 1",
+        "= 2",
+        "< 1",
+        "= 1"
+      ],
+      "answer": 2,
+      "explain": "Shrinks enough."
+    }
+  ]
+}

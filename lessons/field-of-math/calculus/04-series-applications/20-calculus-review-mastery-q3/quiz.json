@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review Mastery — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "always positive",
+        "0 or undefined",
+        "never zero"
+      ],
+      "answer": 2,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Practice: A sequence is an",
+      "options": [
+        "equation only",
+        "single number",
+        "unordered set",
+        "ordered list of numbers"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Practice: Arithmetic sequence has constant",
+      "options": [
+        "ratio",
+        "product",
+        "difference",
+        "sum"
+      ],
+      "answer": 2,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Practice: Geometric sequence has constant",
+      "options": [
+        "sum",
+        "slope",
+        "difference",
+        "ratio"
+      ],
+      "answer": 3,
+      "explain": "Multiply by same factor."
+    },
+    {
+      "q": "Practice: Next in 2,4,6,8,... is",
+      "options": [
+        "9",
+        "12",
+        "10",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "+2."
+    }
+  ]
+}

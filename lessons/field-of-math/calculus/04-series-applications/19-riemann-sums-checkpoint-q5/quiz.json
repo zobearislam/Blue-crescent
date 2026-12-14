@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums Checkpoint — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Second derivative can indicate",
+      "options": [
+        "mode",
+        "color",
+        "concavity",
+        "median"
+      ],
+      "answer": 2,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Review: Critical points occur where f'(x) is",
+      "options": [
+        "always positive",
+        "never zero",
+        "1 only",
+        "0 or undefined"
+      ],
+      "answer": 3,
+      "explain": "Candidates for extrema."
+    },
+    {
+      "q": "Review: A sequence is an",
+      "options": [
+        "unordered set",
+        "equation only",
+        "ordered list of numbers",
+        "single number"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Review: Arithmetic sequence has constant",
+      "options": [
+        "product",
+        "sum",
+        "difference",
+        "ratio"
+      ],
+      "answer": 2,
+      "explain": "Add same amount."
+    },
+    {
+      "q": "Review: Geometric sequence has constant",
+      "options": [
+        "difference",
+        "sum",
+        "slope",
+        "ratio"
+      ],
+      "answer": 3,
+      "explain": "Multiply by same factor."
+    }
+  ]
+}

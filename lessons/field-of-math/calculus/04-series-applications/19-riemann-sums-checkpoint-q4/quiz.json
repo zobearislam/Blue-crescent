@@ -1,0 +1,60 @@
+{
+  "title": "Riemann sums Checkpoint — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Common difference of 5,8,11,14 is",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "+3."
+    },
+    {
+      "q": "Try this: Common ratio of 2,6,18,54 is",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "x3."
+    },
+    {
+      "q": "Try this: A divergent series",
+      "options": [
+        "is finite always",
+        "does not settle to a finite sum",
+        "always negative",
+        "equals zero"
+      ],
+      "answer": 1,
+      "explain": "No finite sum."
+    },
+    {
+      "q": "Try this: Second derivative can indicate",
+      "options": [
+        "mode",
+        "median",
+        "concavity",
+        "color"
+      ],
+      "answer": 2,
+      "explain": "Curvature."
+    },
+    {
+      "q": "Try this: Critical points occur where f'(x) is",
+      "options": [
+        "1 only",
+        "never zero",
+        "always positive",
+        "0 or undefined"
+      ],
+      "answer": 3,
+      "explain": "Candidates for extrema."
+    }
+  ]
+}

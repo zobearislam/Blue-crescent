@@ -1,0 +1,60 @@
+{
+  "title": "Calculus review Wrap-up — Quiz 1",
+  "questions": [
+    {
+      "q": "Riemann sum approximates an",
+      "options": [
+        "derivative",
+        "matrix",
+        "factor",
+        "integral"
+      ],
+      "answer": 3,
+      "explain": "Area approximation."
+    },
+    {
+      "q": "Infinite series 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "1",
+        "2",
+        "1.5"
+      ],
+      "answer": 2,
+      "explain": "1/(1-0.5)=2."
+    },
+    {
+      "q": "Common difference of 5,8,11,14 is",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "+3."
+    },
+    {
+      "q": "Common ratio of 2,6,18,54 is",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "x3."
+    },
+    {
+      "q": "A divergent series",
+      "options": [
+        "is finite always",
+        "does not settle to a finite sum",
+        "equals zero",
+        "always negative"
+      ],
+      "answer": 1,
+      "explain": "No finite sum."
+    }
+  ]
+}
