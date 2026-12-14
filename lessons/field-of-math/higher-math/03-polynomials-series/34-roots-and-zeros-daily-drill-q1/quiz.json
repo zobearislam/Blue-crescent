@@ -1,0 +1,60 @@
+{
+  "title": "Roots & zeros Daily drill — Quiz 1",
+  "questions": [
+    {
+      "q": "If (x-2) is a factor, f(2) is",
+      "options": [
+        "2",
+        "-2",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "0! equals",
+      "options": [
+        "undefined",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Convention."
+    },
+    {
+      "q": "Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "∞",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Arithmetic series sum formula uses",
+      "options": [
+        "a1-an",
+        "n(a1+an)/2",
+        "a*r^n",
+        "n!"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Factor x²+5x+6",
+      "options": [
+        "(x+1)(x+6)",
+        "(x-2)(x-3)",
+        "(x+5)(x+1)",
+        "(x+2)(x+3)"
+      ],
+      "answer": 3,
+      "explain": "2+3=5,2*3=6."
+    }
+  ]
+}

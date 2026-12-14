@@ -1,0 +1,60 @@
+{
+  "title": "Factoring Number sense — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A monomial has",
+      "options": [
+        "2 terms",
+        "0 terms",
+        "3 terms",
+        "1 term"
+      ],
+      "answer": 3,
+      "explain": "One."
+    },
+    {
+      "q": "Quick check: If f(x)=x²-4, roots are",
+      "options": [
+        "0 and 4",
+        "4 and -4",
+        "2 only",
+        "2 and -2"
+      ],
+      "answer": 3,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Quick check: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "1",
+        "-5",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "x=0."
+    },
+    {
+      "q": "Quick check: Degree of 4x³+2x−1 is",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Quick check: A polynomial root makes value",
+      "options": [
+        "∞",
+        "0",
+        "x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    }
+  ]
+}

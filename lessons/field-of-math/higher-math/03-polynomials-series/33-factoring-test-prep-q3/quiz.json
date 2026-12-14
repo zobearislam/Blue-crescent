@@ -1,0 +1,60 @@
+{
+  "title": "Factoring Test prep — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A degree 3 polynomial has at most",
+      "options": [
+        "3 roots",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Practice: If (x-2) is a factor, f(2) is",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-2"
+      ],
+      "answer": 1,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Practice: 0! equals",
+      "options": [
+        "-1",
+        "0",
+        "undefined",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Convention."
+    },
+    {
+      "q": "Practice: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "1",
+        "2",
+        "1.5"
+      ],
+      "answer": 2,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Practice: Arithmetic series sum formula uses",
+      "options": [
+        "n(a1+an)/2",
+        "a1-an",
+        "n!",
+        "a*r^n"
+      ],
+      "answer": 0,
+      "explain": "Average times count."
+    }
+  ]
+}

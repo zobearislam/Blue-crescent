@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic series Extra practice — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Factor x²+5x+6",
+      "options": [
+        "(x+1)(x+6)",
+        "(x+5)(x+1)",
+        "(x-2)(x-3)",
+        "(x+2)(x+3)"
+      ],
+      "answer": 3,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Quick check: Expand (x+1)²",
+      "options": [
+        "2x+2",
+        "x²+2x+1",
+        "x²+x+1",
+        "x²+1"
+      ],
+      "answer": 1,
+      "explain": "Square."
+    },
+    {
+      "q": "Quick check: A monomial has",
+      "options": [
+        "3 terms",
+        "1 term",
+        "0 terms",
+        "2 terms"
+      ],
+      "answer": 1,
+      "explain": "One."
+    },
+    {
+      "q": "Quick check: If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "0 and 4",
+        "4 and -4",
+        "2 and -2"
+      ],
+      "answer": 3,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Quick check: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "5",
+        "-5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "x=0."
+    }
+  ]
+}

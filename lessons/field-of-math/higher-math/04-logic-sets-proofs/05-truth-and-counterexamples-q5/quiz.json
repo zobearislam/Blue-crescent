@@ -1,0 +1,60 @@
+{
+  "title": "Truth & counterexamples — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A set is a collection of",
+      "options": [
+        "repeats only",
+        "distinct objects",
+        "graphs",
+        "numbers only"
+      ],
+      "answer": 1,
+      "explain": "Elements."
+    },
+    {
+      "q": "Review: A ∪ B contains elements in",
+      "options": [
+        "neither",
+        "A only",
+        "A or B or both",
+        "both only"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "Review: A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "both A and B",
+        "neither",
+        "A or B"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Review: Empty set symbol",
+      "options": [
+        "∅",
+        "0",
+        "{0}",
+        "E"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    },
+    {
+      "q": "Review: Subset A ⊆ B means",
+      "options": [
+        "A equals B only",
+        "A is bigger",
+        "every element of A is in B",
+        "no elements"
+      ],
+      "answer": 2,
+      "explain": "Subset."
+    }
+  ]
+}

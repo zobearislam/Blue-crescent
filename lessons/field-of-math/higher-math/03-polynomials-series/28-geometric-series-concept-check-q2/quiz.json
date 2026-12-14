@@ -1,0 +1,60 @@
+{
+  "title": "Geometric series Concept check — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: 0! equals",
+      "options": [
+        "1",
+        "undefined",
+        "-1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Convention."
+    },
+    {
+      "q": "Quick check: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "1",
+        "2",
+        "1.5"
+      ],
+      "answer": 2,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Quick check: Arithmetic series sum formula uses",
+      "options": [
+        "a1-an",
+        "n!",
+        "a*r^n",
+        "n(a1+an)/2"
+      ],
+      "answer": 3,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Quick check: Factor x²+5x+6",
+      "options": [
+        "(x+1)(x+6)",
+        "(x-2)(x-3)",
+        "(x+5)(x+1)",
+        "(x+2)(x+3)"
+      ],
+      "answer": 3,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Quick check: Expand (x+1)²",
+      "options": [
+        "x²+2x+1",
+        "x²+1",
+        "x²+x+1",
+        "2x+2"
+      ],
+      "answer": 0,
+      "explain": "Square."
+    }
+  ]
+}

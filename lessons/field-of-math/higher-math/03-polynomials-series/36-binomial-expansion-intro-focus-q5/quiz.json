@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro Focus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A monomial has",
+      "options": [
+        "2 terms",
+        "0 terms",
+        "1 term",
+        "3 terms"
+      ],
+      "answer": 2,
+      "explain": "One."
+    },
+    {
+      "q": "Review: If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "4 and -4",
+        "0 and 4",
+        "2 and -2"
+      ],
+      "answer": 3,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Review: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "1",
+        "-5",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    },
+    {
+      "q": "Review: Degree of 4x³+2x−1 is",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Review: A polynomial root makes value",
+      "options": [
+        "x",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    }
+  ]
+}

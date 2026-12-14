@@ -1,0 +1,60 @@
+{
+  "title": "Remainder theorem Spotlight — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A degree 3 polynomial has at most",
+      "options": [
+        "2",
+        "3 roots",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Review: If (x-2) is a factor, f(2) is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "-2"
+      ],
+      "answer": 0,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Review: 0! equals",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Convention."
+    },
+    {
+      "q": "Review: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "∞",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Review: Arithmetic series sum formula uses",
+      "options": [
+        "n!",
+        "n(a1+an)/2",
+        "a*r^n",
+        "a1-an"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    }
+  ]
+}

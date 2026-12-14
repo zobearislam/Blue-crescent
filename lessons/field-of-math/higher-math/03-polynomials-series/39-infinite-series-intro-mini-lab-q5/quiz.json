@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Mini lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If f(x)=x²-4, roots are",
+      "options": [
+        "0 and 4",
+        "2 only",
+        "4 and -4",
+        "2 and -2"
+      ],
+      "answer": 3,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Review: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "-5",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    },
+    {
+      "q": "Review: Degree of 4x³+2x−1 is",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Review: A polynomial root makes value",
+      "options": [
+        "∞",
+        "x",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Review: x²−1 factors as",
+      "options": [
+        "(x−1)²",
+        "(x−1)(x+1)",
+        "(x+1)²",
+        "x(x-1)"
+      ],
+      "answer": 1,
+      "explain": "Difference of squares."
+    }
+  ]
+}

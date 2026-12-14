@@ -1,0 +1,60 @@
+{
+  "title": "Roots & zeros Common mistakes — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Constant term of 3x²+5 is",
+      "options": [
+        "2",
+        "0",
+        "3",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "No x."
+    },
+    {
+      "q": "Practice: x³*x² equals",
+      "options": [
+        "x⁶",
+        "x⁵",
+        "x^9",
+        "2x⁵"
+      ],
+      "answer": 1,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Practice: (x²)³ equals",
+      "options": [
+        "x⁶",
+        "x^8",
+        "3x²",
+        "x⁵"
+      ],
+      "answer": 0,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Practice: A degree 3 polynomial has at most",
+      "options": [
+        "2",
+        "3 roots",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Practice: If (x-2) is a factor, f(2) is",
+      "options": [
+        "1",
+        "-2",
+        "2",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Factor theorem."
+    }
+  ]
+}

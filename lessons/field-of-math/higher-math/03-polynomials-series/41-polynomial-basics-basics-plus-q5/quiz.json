@@ -1,0 +1,60 @@
+{
+  "title": "Polynomial basics Basics plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: 0! equals",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "Convention."
+    },
+    {
+      "q": "Review: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "2",
+        "∞",
+        "1.5",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Review: Arithmetic series sum formula uses",
+      "options": [
+        "a*r^n",
+        "n(a1+an)/2",
+        "a1-an",
+        "n!"
+      ],
+      "answer": 1,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Review: Factor x²+5x+6",
+      "options": [
+        "(x+2)(x+3)",
+        "(x-2)(x-3)",
+        "(x+5)(x+1)",
+        "(x+1)(x+6)"
+      ],
+      "answer": 0,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Review: Expand (x+1)²",
+      "options": [
+        "2x+2",
+        "x²+x+1",
+        "x²+2x+1",
+        "x²+1"
+      ],
+      "answer": 2,
+      "explain": "Square."
+    }
+  ]
+}

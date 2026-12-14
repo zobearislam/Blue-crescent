@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Mini lab — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: (x²)³ equals",
+      "options": [
+        "x⁶",
+        "x⁵",
+        "x^8",
+        "3x²"
+      ],
+      "answer": 0,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Quick check: A degree 3 polynomial has at most",
+      "options": [
+        "3 roots",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Quick check: If (x-2) is a factor, f(2) is",
+      "options": [
+        "-2",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Quick check: 0! equals",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "Convention."
+    },
+    {
+      "q": "Quick check: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "1",
+        "1.5",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "a/(1-r)."
+    }
+  ]
+}

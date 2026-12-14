@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro Brain stretch — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Constant term of 3x²+5 is",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "No x."
+    },
+    {
+      "q": "Review: x³*x² equals",
+      "options": [
+        "x^9",
+        "x⁶",
+        "x⁵",
+        "2x⁵"
+      ],
+      "answer": 2,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Review: (x²)³ equals",
+      "options": [
+        "3x²",
+        "x⁶",
+        "x⁵",
+        "x^8"
+      ],
+      "answer": 1,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Review: A degree 3 polynomial has at most",
+      "options": [
+        "3 roots",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Review: If (x-2) is a factor, f(2) is",
+      "options": [
+        "-2",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Factor theorem."
+    }
+  ]
+}

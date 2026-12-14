@@ -1,0 +1,60 @@
+{
+  "title": "Remainder theorem Spotlight — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A binomial has",
+      "options": [
+        "2 terms",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Two."
+    },
+    {
+      "q": "Practice: A trinomial has",
+      "options": [
+        "1",
+        "4",
+        "3 terms",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Three."
+    },
+    {
+      "q": "Practice: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "4",
+        "-1",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Practice: Constant term of 3x²+5 is",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "No x."
+    },
+    {
+      "q": "Practice: x³*x² equals",
+      "options": [
+        "x^9",
+        "2x⁵",
+        "x⁶",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    }
+  ]
+}

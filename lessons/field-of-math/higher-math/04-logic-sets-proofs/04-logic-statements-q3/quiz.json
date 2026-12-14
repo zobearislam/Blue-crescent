@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "P∧Q",
+        "¬P→¬Q",
+        "¬Q→¬P"
+      ],
+      "answer": 3,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Practice: Converse of P→Q is",
+      "options": [
+        "¬P→¬Q",
+        "Q→P",
+        "P→Q",
+        "¬Q→¬P"
+      ],
+      "answer": 1,
+      "explain": "Swap."
+    },
+    {
+      "q": "Practice: A theorem is",
+      "options": [
+        "a guess",
+        "a counterexample",
+        "a proven statement",
+        "an axiom only"
+      ],
+      "answer": 2,
+      "explain": "Proved."
+    },
+    {
+      "q": "Practice: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∧(¬B)",
+        "A∨B",
+        "A∧B",
+        "(¬A)∨(¬B)"
+      ],
+      "answer": 3,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Practice: |{1,2,3}| equals",
+      "options": [
+        "0",
+        "6",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Cardinality."
+    }
+  ]
+}
