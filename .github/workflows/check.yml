@@ -1,18 +1,31 @@
 name: Check quizzes
+
 on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+
 permissions:
   contents: write
   pages: write
+
+concurrency:
+  group: lesson-index
+  cancel-in-progress: false
+
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/check.py
-      - if: github.event_name == 'push'
+
+      - name: Validate quizzes and rebuild index
+        run: python3 scripts/check.py
+
+      - name: Commit rebuilt index
+        if: github.event_name == 'push'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

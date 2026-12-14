@@ -8,3 +8,12 @@
 .q-body{animation:bc-in .28s cubic-bezier(.2,.7,.2,1) both}
 .q-bar i{transition:width .45s cubic-bezier(.2,.7,.2,1)}
 @media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
+.quiz{z-index:50}
+.skip{position:absolute;left:16px;top:-64px;z-index:100;background:var(--cream);color:var(--royal);font-weight:900;padding:10px 16px;border:3px solid var(--gold);border-radius:12px;text-decoration:none;box-shadow:0 4px 0 var(--gold-deep);transition:top .15s}
+.skip:focus{top:8px}
+#app:focus{outline:none}
+.site-footer{text-align:center;padding:12px}
+.site-footer a{display:inline-block;background:#fff;color:var(--royal);font-weight:800;padding:4px 10px;border-radius:99px;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.hits a.active,.hits a:hover{background:#fff8e8}
+.q-body h2:focus{outline:none}

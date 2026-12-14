@@ -3,19 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blue Crescent</title>
+<title>Blue Crescent — free lessons and quizzes</title>
 <meta name="description" content="Free lessons and quizzes. Search, or open For You for a short path.">
+<link rel="canonical" href="https://zobearislam.github.io/Blue-crescent/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Blue Crescent">
+<meta property="og:title" content="Blue Crescent — free lessons and quizzes">
+<meta property="og:description" content="Free lessons and quizzes across languages, maths, science and more. Search, or open For You for a short path.">
+<meta property="og:url" content="https://zobearislam.github.io/Blue-crescent/">
+<meta property="og:image" content="https://zobearislam.github.io/Blue-crescent/assets/icon-512.png">
+<meta property="og:image:alt" content="Blue Crescent crescent moon logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Blue Crescent — free lessons and quizzes">
+<meta name="twitter:description" content="Free lessons and quizzes across languages, maths, science and more.">
+<meta name="twitter:image" content="https://zobearislam.github.io/Blue-crescent/assets/icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=11">
-<style>.quiz{z-index:50}</style>
+<link rel="stylesheet" href="css/styles.css?v=12">
 <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#89cff0">
 </head>
 <body>
+<a class="skip" href="#app">Skip to content</a>
 <div class="royal-banner" aria-hidden="true"></div>
 <header class="top">
   <a class="brand" href="#/">
@@ -25,18 +39,20 @@
   <nav id="tabs"></nav><script src="js/nav.js?v=3"></script>
   <form class="search" id="search-form" role="search">
     <label class="sr" for="q">Search lessons</label>
-    <input id="q" type="search" placeholder="Search subjects, sub-subjects, chapters" autocomplete="off" enterkeyhint="search" aria-controls="hits" aria-expanded="false">
-    <div id="hits" class="hits" hidden></div>
+    <input id="q" type="search" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" placeholder="Search subjects, sub-subjects, chapters" autocomplete="off" enterkeyhint="search" aria-controls="hits" aria-expanded="false">
+    <div id="hits" class="hits" role="listbox" aria-label="Search results" hidden></div>
   </form>
   <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
 </header>
-<main id="app"></main>
-<footer style="text-align:center;padding:12px"><a href="privacy.html" style="background:#fff;padding:4px 10px;border-radius:99px">Privacy Policy</a></footer>
-<div id="quiz" class="quiz" hidden></div>
+<main id="app" tabindex="-1"></main>
+<footer class="site-footer"><a href="privacy.html">Privacy Policy</a></footer>
+<div id="quiz" class="quiz" role="dialog" aria-modal="true" aria-label="Quiz" hidden></div>
+<div id="live" class="sr" aria-live="polite" aria-atomic="true"></div>
+<noscript><p style="text-align:center;padding:16px">Blue Crescent needs JavaScript to load lessons. Please enable it and reload.</p></noscript>
 <script src="js/user.js?v=10"></script>
-<script src="js/app.js?v=13"></script>
+<script src="js/app.js?v=14"></script>
 <script src="js/auth.js?v=12"></script>
 <script src="js/music.js"></script>
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
+<script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(function(){});});}</script>
 </body>
 </html>
