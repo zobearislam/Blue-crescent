@@ -1,0 +1,60 @@
+{
+  "title": "Reciprocal ratios Build fluency — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: cot(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 3,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Quick check: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/12",
+        "12/13",
+        "13/5",
+        "5/13"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Quick check: In a right triangle, sin(θ) equals",
+      "options": [
+        "adjacent / hypotenuse",
+        "opposite / hypotenuse",
+        "hypotenuse / opposite",
+        "opposite / adjacent"
+      ],
+      "answer": 1,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "Quick check: In a right triangle, cos(θ) equals",
+      "options": [
+        "hypotenuse / adjacent",
+        "opposite / hypotenuse",
+        "adjacent / hypotenuse",
+        "adjacent / opposite"
+      ],
+      "answer": 2,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    },
+    {
+      "q": "Quick check: In a right triangle, tan(θ) equals",
+      "options": [
+        "opposite / hypotenuse",
+        "opposite / adjacent",
+        "hypotenuse / adjacent",
+        "adjacent / opposite"
+      ],
+      "answer": 1,
+      "explain": "TOA: tangent is opposite over adjacent."
+    }
+  ]
+}

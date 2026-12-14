@@ -1,0 +1,60 @@
+{
+  "title": "Double-angle basics — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: tan(45°) equals",
+      "options": [
+        "0",
+        "undefined",
+        "1",
+        "√3"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin(0°) equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "1/2"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Quick check: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Quick check: 1+tan²(θ) equals",
+      "options": [
+        "cos²(θ)",
+        "1",
+        "sec²(θ)",
+        "csc²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: 1+cot²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "csc²(θ)",
+        "1",
+        "sin²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    }
+  ]
+}

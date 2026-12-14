@@ -1,0 +1,60 @@
+{
+  "title": "Identities review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: cos(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "cot(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Practice: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "4/5",
+        "1/5",
+        "3/4",
+        "5/3"
+      ],
+      "answer": 0,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Practice: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "5/12",
+        "1/13",
+        "12/13",
+        "13/12"
+      ],
+      "answer": 2,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "Practice: sec(θ) equals",
+      "options": [
+        "sin(θ)/cos(θ)",
+        "cos(θ)",
+        "1/sin(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal."
+    },
+    {
+      "q": "Practice: csc(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "1/sin(θ)",
+        "cos(θ)/sin(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Reciprocal."
+    }
+  ]
+}

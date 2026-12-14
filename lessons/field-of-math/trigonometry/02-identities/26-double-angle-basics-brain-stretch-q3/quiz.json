@@ -1,0 +1,60 @@
+{
+  "title": "Double-angle basics Brain stretch — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: 1+tan²(θ) equals",
+      "options": [
+        "csc²(θ)",
+        "cos²(θ)",
+        "sec²(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: 1+cot²(θ) equals",
+      "options": [
+        "1",
+        "csc²(θ)",
+        "sec²(θ)",
+        "sin²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: sin(−θ) equals",
+      "options": [
+        "−cos(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "Practice: cos(−θ) equals",
+      "options": [
+        "−cos(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cosine is even."
+    },
+    {
+      "q": "Practice: tan(θ) equals",
+      "options": [
+        "cos(θ)/sin(θ)",
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "1/cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Quotient identity."
+    }
+  ]
+}

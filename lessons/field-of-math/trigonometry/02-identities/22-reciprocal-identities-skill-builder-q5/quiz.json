@@ -1,0 +1,60 @@
+{
+  "title": "Reciprocal identities Skill builder — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: sin(0°) equals",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "1/2"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Review: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "2",
+        "0",
+        "sin(θ)",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Review: 1+tan²(θ) equals",
+      "options": [
+        "cos²(θ)",
+        "csc²(θ)",
+        "1",
+        "sec²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: 1+cot²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "sin²(θ)",
+        "1",
+        "csc²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: sin(−θ) equals",
+      "options": [
+        "−cos(θ)",
+        "−sin(θ)",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Sine is odd."
+    }
+  ]
+}

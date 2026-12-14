@@ -1,0 +1,60 @@
+{
+  "title": "Mixed ratio practice Challenge plus — Quiz 1",
+  "questions": [
+    {
+      "q": "csc(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "sec(θ) is the reciprocal of",
+      "options": [
+        "sin(θ)",
+        "cot(θ)",
+        "cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 2,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "cot(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "sin(θ)",
+        "tan(θ)",
+        "cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "5/13",
+        "13/5",
+        "13/12",
+        "12/13"
+      ],
+      "answer": 1,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "In a right triangle, sin(θ) equals",
+      "options": [
+        "hypotenuse / opposite",
+        "opposite / hypotenuse",
+        "opposite / adjacent",
+        "adjacent / hypotenuse"
+      ],
+      "answer": 1,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    }
+  ]
+}

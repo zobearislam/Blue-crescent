@@ -1,0 +1,60 @@
+{
+  "title": "Simplifying expressions Real-world — Quiz 1",
+  "questions": [
+    {
+      "q": "sin(0°) equals",
+      "options": [
+        "1",
+        "1/2",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "sin²(θ)+cos²(θ) equals",
+      "options": [
+        "0",
+        "2",
+        "sin(θ)",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "1+tan²(θ) equals",
+      "options": [
+        "cos²(θ)",
+        "csc²(θ)",
+        "sec²(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "1+cot²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "csc²(θ)",
+        "sin²(θ)",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "sin(−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "−cos(θ)",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 0,
+      "explain": "Sine is odd."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Reciprocal identities — Quiz 1",
+  "questions": [
+    {
+      "q": "cos(2θ) equals",
+      "options": [
+        "2cos(θ)",
+        "2sin(θ)cos(θ)",
+        "1+sin²(θ)",
+        "cos²(θ)−sin²(θ)"
+      ],
+      "answer": 3,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "sin(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "tan(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "cos(90°−θ) equals",
+      "options": [
+        "cot(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "1/5",
+        "5/3",
+        "3/4",
+        "4/5"
+      ],
+      "answer": 3,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "5/12",
+        "1/13",
+        "13/12",
+        "12/13"
+      ],
+      "answer": 3,
+      "explain": "sin²=144/169."
+    }
+  ]
+}

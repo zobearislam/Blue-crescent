@@ -1,0 +1,60 @@
+{
+  "title": "Identities review Mastery — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: sin(0°) equals",
+      "options": [
+        "1/2",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "0",
+        "1",
+        "sin(θ)",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Practice: 1+tan²(θ) equals",
+      "options": [
+        "1",
+        "cos²(θ)",
+        "sec²(θ)",
+        "csc²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: 1+cot²(θ) equals",
+      "options": [
+        "sin²(θ)",
+        "sec²(θ)",
+        "csc²(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: sin(−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Sine is odd."
+    }
+  ]
+}

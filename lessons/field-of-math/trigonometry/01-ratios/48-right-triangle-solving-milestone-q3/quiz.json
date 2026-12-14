@@ -1,0 +1,60 @@
+{
+  "title": "Right triangle solving Milestone — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: The hypotenuse is the side",
+      "options": [
+        "any side",
+        "adjacent to the right angle",
+        "opposite the right angle",
+        "shortest side"
+      ],
+      "answer": 2,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Practice: csc(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "csc=1/sin."
+    },
+    {
+      "q": "Practice: sec(θ) is the reciprocal of",
+      "options": [
+        "cot(θ)",
+        "cos(θ)",
+        "tan(θ)",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "sec=1/cos."
+    },
+    {
+      "q": "Practice: cot(θ) is the reciprocal of",
+      "options": [
+        "sec(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 3,
+      "explain": "cot=1/tan."
+    },
+    {
+      "q": "Practice: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/12",
+        "12/13",
+        "5/13",
+        "13/5"
+      ],
+      "answer": 3,
+      "explain": "Reciprocal of 5/13."
+    }
+  ]
+}

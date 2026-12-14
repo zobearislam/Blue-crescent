@@ -1,0 +1,60 @@
+{
+  "title": "Opposite & adjacent Skills lab — Quiz 1",
+  "questions": [
+    {
+      "q": "cos(0°) equals",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "1/2"
+      ],
+      "answer": 0,
+      "explain": "cos(0°)=1."
+    },
+    {
+      "q": "sin(45°) equals",
+      "options": [
+        "1",
+        "1/2",
+        "√3/2",
+        "√2/2"
+      ],
+      "answer": 3,
+      "explain": "sin(45°)=√2/2."
+    },
+    {
+      "q": "cos(45°) equals",
+      "options": [
+        "√3/2",
+        "1/2",
+        "√2/2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "cos(45°)=√2/2."
+    },
+    {
+      "q": "tan(30°) equals",
+      "options": [
+        "1",
+        "0",
+        "1/√3",
+        "√3"
+      ],
+      "answer": 2,
+      "explain": "tan(30°)=1/√3."
+    },
+    {
+      "q": "tan(60°) equals",
+      "options": [
+        "√3",
+        "1",
+        "0",
+        "1/√3"
+      ],
+      "answer": 0,
+      "explain": "tan(60°)=√3."
+    }
+  ]
+}

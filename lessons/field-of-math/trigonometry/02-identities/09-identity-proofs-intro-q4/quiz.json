@@ -1,0 +1,60 @@
+{
+  "title": "Identity proofs intro — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: tan(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "cos(θ)/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "1/sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Quotient identity."
+    },
+    {
+      "q": "Try this: sin(2θ) equals",
+      "options": [
+        "sin²(θ)−cos²(θ)",
+        "2cos(θ)",
+        "2sin(θ)cos(θ)",
+        "2sin(θ)"
+      ],
+      "answer": 2,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Try this: cos(2θ) equals",
+      "options": [
+        "2sin(θ)cos(θ)",
+        "1+sin²(θ)",
+        "cos²(θ)−sin²(θ)",
+        "2cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Try this: sin(90°−θ) equals",
+      "options": [
+        "cos(θ)",
+        "−cos(θ)",
+        "sin(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Try this: cos(90°−θ) equals",
+      "options": [
+        "cot(θ)",
+        "−sin(θ)",
+        "cos(θ)",
+        "sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cofunction."
+    }
+  ]
+}

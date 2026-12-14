@@ -1,0 +1,60 @@
+{
+  "title": "Simplifying expressions — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Which equals sec²(θ)−1?",
+      "options": [
+        "sin²(θ)",
+        "cot²(θ)",
+        "tan²(θ)",
+        "cos²(θ)"
+      ],
+      "answer": 2,
+      "explain": "From 1+tan²=sec²."
+    },
+    {
+      "q": "Practice: Which equals csc²(θ)−1?",
+      "options": [
+        "cot²(θ)",
+        "sin²(θ)",
+        "tan²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 0,
+      "explain": "From 1+cot²=csc²."
+    },
+    {
+      "q": "Practice: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "1",
+        "cos²(θ)",
+        "sin²(θ)",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "Practice: tan(45°) equals",
+      "options": [
+        "undefined",
+        "0",
+        "1",
+        "√3"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: sin(0°) equals",
+      "options": [
+        "1/2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    }
+  ]
+}

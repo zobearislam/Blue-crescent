@@ -1,0 +1,60 @@
+{
+  "title": "Reciprocal identities Skill builder — Quiz 1",
+  "questions": [
+    {
+      "q": "cos(2θ) equals",
+      "options": [
+        "cos²(θ)−sin²(θ)",
+        "1+sin²(θ)",
+        "2cos(θ)",
+        "2sin(θ)cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "sin(90°−θ) equals",
+      "options": [
+        "sin(θ)",
+        "−cos(θ)",
+        "tan(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "cos(90°−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "cot(θ)"
+      ],
+      "answer": 2,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "5/3",
+        "1/5",
+        "3/4",
+        "4/5"
+      ],
+      "answer": 3,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "12/13",
+        "13/12",
+        "1/13",
+        "5/12"
+      ],
+      "answer": 0,
+      "explain": "sin²=144/169."
+    }
+  ]
+}

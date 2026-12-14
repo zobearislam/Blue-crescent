@@ -1,0 +1,60 @@
+{
+  "title": "Pythagorean identity — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: sin(−θ) equals",
+      "options": [
+        "−sin(θ)",
+        "cos(θ)",
+        "sin(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "Quick check: cos(−θ) equals",
+      "options": [
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)",
+        "−cos(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cosine is even."
+    },
+    {
+      "q": "Quick check: tan(θ) equals",
+      "options": [
+        "1/sin(θ)",
+        "sin(θ)/cos(θ)",
+        "1/cos(θ)",
+        "cos(θ)/sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Quotient identity."
+    },
+    {
+      "q": "Quick check: sin(2θ) equals",
+      "options": [
+        "sin²(θ)−cos²(θ)",
+        "2sin(θ)cos(θ)",
+        "2cos(θ)",
+        "2sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Double-angle."
+    },
+    {
+      "q": "Quick check: cos(2θ) equals",
+      "options": [
+        "2cos(θ)",
+        "1+sin²(θ)",
+        "cos²(θ)−sin²(θ)",
+        "2sin(θ)cos(θ)"
+      ],
+      "answer": 2,
+      "explain": "Double-angle."
+    }
+  ]
+}

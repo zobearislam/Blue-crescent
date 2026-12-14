@@ -1,0 +1,60 @@
+{
+  "title": "Ratios review Wrap-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If sin(θ)=5/13, csc(θ) is",
+      "options": [
+        "13/12",
+        "12/13",
+        "13/5",
+        "5/13"
+      ],
+      "answer": 2,
+      "explain": "Reciprocal of 5/13."
+    },
+    {
+      "q": "Practice: In a right triangle, sin(θ) equals",
+      "options": [
+        "opposite / adjacent",
+        "adjacent / hypotenuse",
+        "opposite / hypotenuse",
+        "hypotenuse / opposite"
+      ],
+      "answer": 2,
+      "explain": "SOH: sine is opposite over hypotenuse."
+    },
+    {
+      "q": "Practice: In a right triangle, cos(θ) equals",
+      "options": [
+        "hypotenuse / adjacent",
+        "opposite / hypotenuse",
+        "adjacent / hypotenuse",
+        "adjacent / opposite"
+      ],
+      "answer": 2,
+      "explain": "CAH: cosine is adjacent over hypotenuse."
+    },
+    {
+      "q": "Practice: In a right triangle, tan(θ) equals",
+      "options": [
+        "hypotenuse / adjacent",
+        "opposite / hypotenuse",
+        "adjacent / opposite",
+        "opposite / adjacent"
+      ],
+      "answer": 3,
+      "explain": "TOA: tangent is opposite over adjacent."
+    },
+    {
+      "q": "Practice: sin(30°) equals",
+      "options": [
+        "1",
+        "√2/2",
+        "√3/2",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "sin(30°)=1/2."
+    }
+  ]
+}

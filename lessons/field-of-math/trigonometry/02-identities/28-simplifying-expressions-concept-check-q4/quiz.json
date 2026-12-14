@@ -1,0 +1,60 @@
+{
+  "title": "Simplifying expressions Concept check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: tan(45°) equals",
+      "options": [
+        "undefined",
+        "√3",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: sin(0°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Try this: 1+tan²(θ) equals",
+      "options": [
+        "1",
+        "csc²(θ)",
+        "sec²(θ)",
+        "cos²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: 1+cot²(θ) equals",
+      "options": [
+        "1",
+        "sin²(θ)",
+        "csc²(θ)",
+        "sec²(θ)"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    }
+  ]
+}

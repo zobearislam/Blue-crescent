@@ -1,0 +1,60 @@
+{
+  "title": "Cofunction identities Quick check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "cos²(θ)",
+        "sin²(θ)",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "Practice: tan(45°) equals",
+      "options": [
+        "0",
+        "√3",
+        "undefined",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: sin(0°) equals",
+      "options": [
+        "1/2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Practice: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Practice: 1+tan²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "csc²(θ)",
+        "1",
+        "cos²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    }
+  ]
+}

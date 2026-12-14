@@ -1,0 +1,60 @@
+{
+  "title": "Negative angles — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (1−sin θ)(1+sin θ) equals",
+      "options": [
+        "sin²(θ)",
+        "0",
+        "cos²(θ)",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Difference of squares = 1-sin²."
+    },
+    {
+      "q": "Try this: tan(45°) equals",
+      "options": [
+        "undefined",
+        "0",
+        "√3",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: sin(0°) equals",
+      "options": [
+        "0",
+        "1/2",
+        "-1",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Standard value."
+    },
+    {
+      "q": "Try this: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Try this: 1+tan²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "1",
+        "csc²(θ)",
+        "cos²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    }
+  ]
+}

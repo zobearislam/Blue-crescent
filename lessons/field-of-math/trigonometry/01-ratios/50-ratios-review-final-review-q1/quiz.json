@@ -1,0 +1,60 @@
+{
+  "title": "Ratios review Final review — Quiz 1",
+  "questions": [
+    {
+      "q": "sin(30°) equals",
+      "options": [
+        "√3/2",
+        "√2/2",
+        "1",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "sin(30°)=1/2."
+    },
+    {
+      "q": "cos(60°) equals",
+      "options": [
+        "1/2",
+        "0",
+        "√2/2",
+        "√3/2"
+      ],
+      "answer": 0,
+      "explain": "cos(60°)=1/2."
+    },
+    {
+      "q": "tan(45°) equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "√3"
+      ],
+      "answer": 1,
+      "explain": "tan(45°)=1."
+    },
+    {
+      "q": "sin(90°) equals",
+      "options": [
+        "0",
+        "√2/2",
+        "1/2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "sin(90°)=1."
+    },
+    {
+      "q": "cos(0°) equals",
+      "options": [
+        "1/2",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "cos(0°)=1."
+    }
+  ]
+}

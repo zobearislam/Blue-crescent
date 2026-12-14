@@ -1,0 +1,60 @@
+{
+  "title": "Negative angles — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: sin²(θ)+cos²(θ) equals",
+      "options": [
+        "sin(θ)",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Pythagorean identity."
+    },
+    {
+      "q": "Review: 1+tan²(θ) equals",
+      "options": [
+        "sec²(θ)",
+        "1",
+        "csc²(θ)",
+        "cos²(θ)"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: 1+cot²(θ) equals",
+      "options": [
+        "sin²(θ)",
+        "csc²(θ)",
+        "1",
+        "sec²(θ)"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: sin(−θ) equals",
+      "options": [
+        "−cos(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 3,
+      "explain": "Sine is odd."
+    },
+    {
+      "q": "Review: cos(−θ) equals",
+      "options": [
+        "sin(θ)",
+        "−cos(θ)",
+        "−sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 3,
+      "explain": "Cosine is even."
+    }
+  ]
+}

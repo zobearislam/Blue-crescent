@@ -1,0 +1,60 @@
+{
+  "title": "SOH-CAH-TOA basics Basics plus — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: If opposite=3 and hypotenuse=5, sin(θ) is",
+      "options": [
+        "5/3",
+        "4/5",
+        "3/4",
+        "3/5"
+      ],
+      "answer": 3,
+      "explain": "sin = opposite/hypotenuse."
+    },
+    {
+      "q": "Review: If adjacent=4 and hypotenuse=5, cos(θ) is",
+      "options": [
+        "4/3",
+        "5/4",
+        "3/5",
+        "4/5"
+      ],
+      "answer": 3,
+      "explain": "cos = adjacent/hypotenuse."
+    },
+    {
+      "q": "Review: If opposite=3 and adjacent=4, tan(θ) is",
+      "options": [
+        "5/4",
+        "3/5",
+        "4/3",
+        "3/4"
+      ],
+      "answer": 3,
+      "explain": "tan = opposite/adjacent."
+    },
+    {
+      "q": "Review: The hypotenuse is the side",
+      "options": [
+        "shortest side",
+        "adjacent to the right angle",
+        "any side",
+        "opposite the right angle"
+      ],
+      "answer": 3,
+      "explain": "It's the longest side, across from 90°."
+    },
+    {
+      "q": "Review: csc(θ) is the reciprocal of",
+      "options": [
+        "tan(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "sec(θ)"
+      ],
+      "answer": 1,
+      "explain": "csc=1/sin."
+    }
+  ]
+}

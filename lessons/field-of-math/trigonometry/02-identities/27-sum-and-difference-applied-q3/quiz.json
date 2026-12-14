@@ -1,0 +1,60 @@
+{
+  "title": "Sum & difference Applied — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: sin(90°−θ) equals",
+      "options": [
+        "cos(θ)",
+        "sin(θ)",
+        "−cos(θ)",
+        "tan(θ)"
+      ],
+      "answer": 0,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Practice: cos(90°−θ) equals",
+      "options": [
+        "cot(θ)",
+        "sin(θ)",
+        "cos(θ)",
+        "−sin(θ)"
+      ],
+      "answer": 1,
+      "explain": "Cofunction."
+    },
+    {
+      "q": "Practice: If sin(θ)=3/5 (acute), cos(θ) is",
+      "options": [
+        "3/4",
+        "5/3",
+        "4/5",
+        "1/5"
+      ],
+      "answer": 2,
+      "explain": "cos²=16/25."
+    },
+    {
+      "q": "Practice: If cos(θ)=5/13 (acute), sin(θ) is",
+      "options": [
+        "12/13",
+        "13/12",
+        "5/12",
+        "1/13"
+      ],
+      "answer": 0,
+      "explain": "sin²=144/169."
+    },
+    {
+      "q": "Practice: sec(θ) equals",
+      "options": [
+        "1/cos(θ)",
+        "sin(θ)/cos(θ)",
+        "1/sin(θ)",
+        "cos(θ)"
+      ],
+      "answer": 0,
+      "explain": "Reciprocal."
+    }
+  ]
+}
