@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition Level up — Quiz 1",
+  "questions": [
+    {
+      "q": "Scalar means a",
+      "options": [
+        "single number",
+        "vector",
+        "direction only",
+        "matrix"
+      ],
+      "answer": 0,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "A vector has",
+      "options": [
+        "only magnitude",
+        "magnitude and direction",
+        "neither",
+        "only direction"
+      ],
+      "answer": 1,
+      "explain": "Both."
+    },
+    {
+      "q": "Magnitude of (3,4) is",
+      "options": [
+        "12",
+        "1",
+        "7",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "(1,2)+(3,4) equals",
+      "options": [
+        "(4,8)",
+        "(4,6)",
+        "(3,8)",
+        "(2,2)"
+      ],
+      "answer": 1,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "2*(3,1) equals",
+      "options": [
+        "(6,1)",
+        "(6,2)",
+        "(5,3)",
+        "(3,2)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    }
+  ]
+}

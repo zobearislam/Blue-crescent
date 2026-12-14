@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Brain stretch — Quiz 1",
+  "questions": [
+    {
+      "q": "A 3x3 matrix is",
+      "options": [
+        "a vector",
+        "rectangular only",
+        "scalar",
+        "square"
+      ],
+      "answer": 3,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "0",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Vector (0,0) is the",
+      "options": [
+        "basis",
+        "zero vector",
+        "unit vector",
+        "identity"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    },
+    {
+      "q": "(-1,2)+(1,-2) equals",
+      "options": [
+        "(0,0)",
+        "(-2,4)",
+        "(1,1)",
+        "(2,4)"
+      ],
+      "answer": 0,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Scalar means a",
+      "options": [
+        "vector",
+        "single number",
+        "direction only",
+        "matrix"
+      ],
+      "answer": 1,
+      "explain": "Scale factor."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction Quick check — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "basis",
+        "identity",
+        "zero vector"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    },
+    {
+      "q": "Practice: (-1,2)+(1,-2) equals",
+      "options": [
+        "(2,4)",
+        "(-2,4)",
+        "(1,1)",
+        "(0,0)"
+      ],
+      "answer": 3,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Practice: Scalar means a",
+      "options": [
+        "single number",
+        "vector",
+        "matrix",
+        "direction only"
+      ],
+      "answer": 0,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Practice: A vector has",
+      "options": [
+        "neither",
+        "only direction",
+        "only magnitude",
+        "magnitude and direction"
+      ],
+      "answer": 3,
+      "explain": "Both."
+    },
+    {
+      "q": "Practice: Magnitude of (3,4) is",
+      "options": [
+        "7",
+        "12",
+        "1",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "3-4-5."
+    }
+  ]
+}

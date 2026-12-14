@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: det([[1,0],[0,1]]) is",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: A unit vector has magnitude",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Try this: Zero vector magnitude is",
+      "options": [
+        "-1",
+        "undefined",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "No length."
+    },
+    {
+      "q": "Try this: Transpose swaps",
+      "options": [
+        "determinant only",
+        "values randomly",
+        "signs",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Try this: Matrix multiplication is usually",
+      "options": [
+        "undefined",
+        "not commutative",
+        "commutative",
+        "impossible"
+      ],
+      "answer": 1,
+      "explain": "AB != BA."
+    }
+  ]
+}

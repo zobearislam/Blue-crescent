@@ -1,0 +1,27 @@
+{
+  "name": "Calculus",
+  "icon": "∫",
+  "blurb": "Limits, derivatives, integrals and series. 4 chapters, 200 lessons, 1000 quizzes.",
+  "chapters": [
+    {
+      "id": "01-limits",
+      "name": "Limits & Continuity",
+      "level": "Beginner"
+    },
+    {
+      "id": "02-derivatives",
+      "name": "Derivatives",
+      "level": "Intermediate"
+    },
+    {
+      "id": "03-integrals",
+      "name": "Integrals",
+      "level": "Intermediate"
+    },
+    {
+      "id": "04-series-applications",
+      "name": "Series & Applications",
+      "level": "Advanced"
+    }
+  ]
+}

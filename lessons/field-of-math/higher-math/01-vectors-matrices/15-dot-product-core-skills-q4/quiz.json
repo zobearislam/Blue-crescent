@@ -1,0 +1,60 @@
+{
+  "title": "Dot product Core skills — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Identity matrix behaves like",
+      "options": [
+        "zero matrix",
+        "multiplicative 1",
+        "a vector",
+        "additive 0"
+      ],
+      "answer": 1,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Try this: Matrices must match in size for",
+      "options": [
+        "any multiplication",
+        "determinant of any",
+        "none",
+        "addition"
+      ],
+      "answer": 3,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Try this: det([[1,0],[0,1]]) is",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: A unit vector has magnitude",
+      "options": [
+        "0",
+        "2",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Try this: Zero vector magnitude is",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "No length."
+    }
+  ]
+}

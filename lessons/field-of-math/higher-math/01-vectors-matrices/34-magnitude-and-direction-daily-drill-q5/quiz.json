@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction Daily drill — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: 2*(3,1) equals",
+      "options": [
+        "(6,1)",
+        "(6,2)",
+        "(3,2)",
+        "(5,3)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Review: Dot product (1,2)·(3,4) is",
+      "options": [
+        "10",
+        "14",
+        "7",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Review: Perpendicular vectors have dot product",
+      "options": [
+        "-1",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Review: A 2x3 matrix has",
+      "options": [
+        "5 rows",
+        "3 rows, 2 cols",
+        "6 rows",
+        "2 rows, 3 columns"
+      ],
+      "answer": 3,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Review: Identity matrix behaves like",
+      "options": [
+        "multiplicative 1",
+        "additive 0",
+        "zero matrix",
+        "a vector"
+      ],
+      "answer": 0,
+      "explain": "AI=IA=A."
+    }
+  ]
+}

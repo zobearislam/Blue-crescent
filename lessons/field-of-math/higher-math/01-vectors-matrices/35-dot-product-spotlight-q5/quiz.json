@@ -1,0 +1,60 @@
+{
+  "title": "Dot product Spotlight — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A unit vector has magnitude",
+      "options": [
+        "2",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Review: Zero vector magnitude is",
+      "options": [
+        "undefined",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "No length."
+    },
+    {
+      "q": "Review: Transpose swaps",
+      "options": [
+        "determinant only",
+        "values randomly",
+        "signs",
+        "rows and columns"
+      ],
+      "answer": 3,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Review: Matrix multiplication is usually",
+      "options": [
+        "commutative",
+        "not commutative",
+        "undefined",
+        "impossible"
+      ],
+      "answer": 1,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Review: (5,0) points along",
+      "options": [
+        "origin",
+        "negative x-axis",
+        "positive x-axis",
+        "y-axis"
+      ],
+      "answer": 2,
+      "explain": "X component only."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition Challenge — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A 2x3 matrix has",
+      "options": [
+        "2 rows, 3 columns",
+        "3 rows, 2 cols",
+        "6 rows",
+        "5 rows"
+      ],
+      "answer": 0,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Try this: Identity matrix behaves like",
+      "options": [
+        "a vector",
+        "multiplicative 1",
+        "zero matrix",
+        "additive 0"
+      ],
+      "answer": 1,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Try this: Matrices must match in size for",
+      "options": [
+        "none",
+        "determinant of any",
+        "addition",
+        "any multiplication"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Try this: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Try this: A unit vector has magnitude",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    }
+  ]
+}

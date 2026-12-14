@@ -1,0 +1,60 @@
+{
+  "title": "2D vectors Deep dive — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Matrices must match in size for",
+      "options": [
+        "none",
+        "any multiplication",
+        "determinant of any",
+        "addition"
+      ],
+      "answer": 3,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Quick check: det([[1,0],[0,1]]) is",
+      "options": [
+        "1",
+        "-1",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Quick check: A unit vector has magnitude",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Quick check: Zero vector magnitude is",
+      "options": [
+        "undefined",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No length."
+    },
+    {
+      "q": "Quick check: Transpose swaps",
+      "options": [
+        "signs",
+        "determinant only",
+        "rows and columns",
+        "values randomly"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    }
+  ]
+}

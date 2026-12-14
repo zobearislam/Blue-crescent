@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition Extension — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A vector has",
+      "options": [
+        "only direction",
+        "neither",
+        "magnitude and direction",
+        "only magnitude"
+      ],
+      "answer": 2,
+      "explain": "Both."
+    },
+    {
+      "q": "Quick check: Magnitude of (3,4) is",
+      "options": [
+        "7",
+        "5",
+        "1",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Quick check: (1,2)+(3,4) equals",
+      "options": [
+        "(3,8)",
+        "(2,2)",
+        "(4,8)",
+        "(4,6)"
+      ],
+      "answer": 3,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Quick check: 2*(3,1) equals",
+      "options": [
+        "(6,1)",
+        "(6,2)",
+        "(5,3)",
+        "(3,2)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Quick check: Dot product (1,2)·(3,4) is",
+      "options": [
+        "11",
+        "10",
+        "14",
+        "7"
+      ],
+      "answer": 0,
+      "explain": "3+8=11."
+    }
+  ]
+}

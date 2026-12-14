@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Identity matrix behaves like",
+      "options": [
+        "additive 0",
+        "zero matrix",
+        "a vector",
+        "multiplicative 1"
+      ],
+      "answer": 3,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Practice: Matrices must match in size for",
+      "options": [
+        "determinant of any",
+        "none",
+        "addition",
+        "any multiplication"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Practice: det([[1,0],[0,1]]) is",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: A unit vector has magnitude",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Practice: Zero vector magnitude is",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "No length."
+    }
+  ]
+}

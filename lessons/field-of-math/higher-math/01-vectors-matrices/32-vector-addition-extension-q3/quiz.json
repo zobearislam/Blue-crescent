@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition Extension — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: 2*(3,1) equals",
+      "options": [
+        "(5,3)",
+        "(6,1)",
+        "(6,2)",
+        "(3,2)"
+      ],
+      "answer": 2,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Practice: Dot product (1,2)·(3,4) is",
+      "options": [
+        "7",
+        "14",
+        "10",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "3+8=11."
+    },
+    {
+      "q": "Practice: Perpendicular vectors have dot product",
+      "options": [
+        "1",
+        "-1",
+        "2",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Orthogonal."
+    },
+    {
+      "q": "Practice: A 2x3 matrix has",
+      "options": [
+        "6 rows",
+        "5 rows",
+        "2 rows, 3 columns",
+        "3 rows, 2 cols"
+      ],
+      "answer": 2,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Practice: Identity matrix behaves like",
+      "options": [
+        "additive 0",
+        "a vector",
+        "multiplicative 1",
+        "zero matrix"
+      ],
+      "answer": 2,
+      "explain": "AI=IA=A."
+    }
+  ]
+}

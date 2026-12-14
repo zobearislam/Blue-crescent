@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro Applied — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Matrices must match in size for",
+      "options": [
+        "determinant of any",
+        "any multiplication",
+        "addition",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Practice: det([[1,0],[0,1]]) is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Practice: A unit vector has magnitude",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Practice: Zero vector magnitude is",
+      "options": [
+        "0",
+        "undefined",
+        "-1",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "No length."
+    },
+    {
+      "q": "Practice: Transpose swaps",
+      "options": [
+        "values randomly",
+        "rows and columns",
+        "determinant only",
+        "signs"
+      ],
+      "answer": 1,
+      "explain": "Flip over diagonal."
+    }
+  ]
+}

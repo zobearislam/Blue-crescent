@@ -1,0 +1,60 @@
+{
+  "title": "Dot product Speed round — Quiz 1",
+  "questions": [
+    {
+      "q": "Matrices must match in size for",
+      "options": [
+        "determinant of any",
+        "addition",
+        "none",
+        "any multiplication"
+      ],
+      "answer": 1,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "det([[1,0],[0,1]]) is",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "A unit vector has magnitude",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Zero vector magnitude is",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "No length."
+    },
+    {
+      "q": "Transpose swaps",
+      "options": [
+        "values randomly",
+        "rows and columns",
+        "signs",
+        "determinant only"
+      ],
+      "answer": 1,
+      "explain": "Flip over diagonal."
+    }
+  ]
+}

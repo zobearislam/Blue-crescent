@@ -1,0 +1,60 @@
+{
+  "title": "Dot product Core skills — Quiz 1",
+  "questions": [
+    {
+      "q": "(-1,2)+(1,-2) equals",
+      "options": [
+        "(1,1)",
+        "(-2,4)",
+        "(0,0)",
+        "(2,4)"
+      ],
+      "answer": 2,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Scalar means a",
+      "options": [
+        "vector",
+        "direction only",
+        "matrix",
+        "single number"
+      ],
+      "answer": 3,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "A vector has",
+      "options": [
+        "magnitude and direction",
+        "neither",
+        "only magnitude",
+        "only direction"
+      ],
+      "answer": 0,
+      "explain": "Both."
+    },
+    {
+      "q": "Magnitude of (3,4) is",
+      "options": [
+        "12",
+        "1",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "(1,2)+(3,4) equals",
+      "options": [
+        "(3,8)",
+        "(4,8)",
+        "(4,6)",
+        "(2,2)"
+      ],
+      "answer": 2,
+      "explain": "Componentwise."
+    }
+  ]
+}

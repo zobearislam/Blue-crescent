@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition Challenge — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: det([[1,0],[0,1]]) is",
+      "options": [
+        "-1",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: A unit vector has magnitude",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Review: Zero vector magnitude is",
+      "options": [
+        "-1",
+        "1",
+        "undefined",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No length."
+    },
+    {
+      "q": "Review: Transpose swaps",
+      "options": [
+        "values randomly",
+        "signs",
+        "rows and columns",
+        "determinant only"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Review: Matrix multiplication is usually",
+      "options": [
+        "not commutative",
+        "commutative",
+        "impossible",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "AB != BA."
+    }
+  ]
+}

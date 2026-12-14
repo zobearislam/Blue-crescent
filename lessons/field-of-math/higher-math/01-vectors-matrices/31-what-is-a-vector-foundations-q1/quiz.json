@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? Foundations — Quiz 1",
+  "questions": [
+    {
+      "q": "A unit vector has magnitude",
+      "options": [
+        "1",
+        "-1",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Zero vector magnitude is",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 1,
+      "explain": "No length."
+    },
+    {
+      "q": "Transpose swaps",
+      "options": [
+        "signs",
+        "rows and columns",
+        "determinant only",
+        "values randomly"
+      ],
+      "answer": 1,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Matrix multiplication is usually",
+      "options": [
+        "commutative",
+        "undefined",
+        "impossible",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "(5,0) points along",
+      "options": [
+        "y-axis",
+        "positive x-axis",
+        "negative x-axis",
+        "origin"
+      ],
+      "answer": 1,
+      "explain": "X component only."
+    }
+  ]
+}

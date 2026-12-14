@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Vector (0,0) is the",
+      "options": [
+        "identity",
+        "unit vector",
+        "basis",
+        "zero vector"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    },
+    {
+      "q": "Quick check: (-1,2)+(1,-2) equals",
+      "options": [
+        "(1,1)",
+        "(0,0)",
+        "(2,4)",
+        "(-2,4)"
+      ],
+      "answer": 1,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Quick check: Scalar means a",
+      "options": [
+        "matrix",
+        "single number",
+        "direction only",
+        "vector"
+      ],
+      "answer": 1,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Quick check: A vector has",
+      "options": [
+        "neither",
+        "only direction",
+        "only magnitude",
+        "magnitude and direction"
+      ],
+      "answer": 3,
+      "explain": "Both."
+    },
+    {
+      "q": "Quick check: Magnitude of (3,4) is",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "3-4-5."
+    }
+  ]
+}

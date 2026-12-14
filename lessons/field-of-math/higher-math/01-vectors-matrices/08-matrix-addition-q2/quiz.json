@@ -1,0 +1,60 @@
+{
+  "title": "Matrix addition — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Transpose swaps",
+      "options": [
+        "signs",
+        "rows and columns",
+        "values randomly",
+        "determinant only"
+      ],
+      "answer": 1,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Quick check: Matrix multiplication is usually",
+      "options": [
+        "not commutative",
+        "undefined",
+        "impossible",
+        "commutative"
+      ],
+      "answer": 0,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Quick check: (5,0) points along",
+      "options": [
+        "y-axis",
+        "negative x-axis",
+        "positive x-axis",
+        "origin"
+      ],
+      "answer": 2,
+      "explain": "X component only."
+    },
+    {
+      "q": "Quick check: A 3x3 matrix is",
+      "options": [
+        "rectangular only",
+        "square",
+        "scalar",
+        "a vector"
+      ],
+      "answer": 1,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Quick check: det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "5",
+        "0",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "2*3-0."
+    }
+  ]
+}

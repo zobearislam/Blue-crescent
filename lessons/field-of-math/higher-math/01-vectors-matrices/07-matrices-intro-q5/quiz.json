@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: (5,0) points along",
+      "options": [
+        "negative x-axis",
+        "origin",
+        "y-axis",
+        "positive x-axis"
+      ],
+      "answer": 3,
+      "explain": "X component only."
+    },
+    {
+      "q": "Review: A 3x3 matrix is",
+      "options": [
+        "scalar",
+        "rectangular only",
+        "square",
+        "a vector"
+      ],
+      "answer": 2,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Review: det([[2,0],[0,3]]) is",
+      "options": [
+        "6",
+        "1",
+        "5",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Review: Vector (0,0) is the",
+      "options": [
+        "identity",
+        "zero vector",
+        "unit vector",
+        "basis"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    },
+    {
+      "q": "Review: (-1,2)+(1,-2) equals",
+      "options": [
+        "(1,1)",
+        "(0,0)",
+        "(2,4)",
+        "(-2,4)"
+      ],
+      "answer": 1,
+      "explain": "Opposites cancel."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "6",
+        "0",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Try this: Vector (0,0) is the",
+      "options": [
+        "basis",
+        "unit vector",
+        "zero vector",
+        "identity"
+      ],
+      "answer": 2,
+      "explain": "Zero."
+    },
+    {
+      "q": "Try this: (-1,2)+(1,-2) equals",
+      "options": [
+        "(-2,4)",
+        "(0,0)",
+        "(1,1)",
+        "(2,4)"
+      ],
+      "answer": 1,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Try this: Scalar means a",
+      "options": [
+        "matrix",
+        "direction only",
+        "single number",
+        "vector"
+      ],
+      "answer": 2,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Try this: A vector has",
+      "options": [
+        "neither",
+        "only magnitude",
+        "only direction",
+        "magnitude and direction"
+      ],
+      "answer": 3,
+      "explain": "Both."
+    }
+  ]
+}

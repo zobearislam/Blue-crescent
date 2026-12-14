@@ -1,0 +1,60 @@
+{
+  "title": "Vector addition Extension — Quiz 1",
+  "questions": [
+    {
+      "q": "Vector (0,0) is the",
+      "options": [
+        "identity",
+        "zero vector",
+        "unit vector",
+        "basis"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    },
+    {
+      "q": "(-1,2)+(1,-2) equals",
+      "options": [
+        "(-2,4)",
+        "(0,0)",
+        "(2,4)",
+        "(1,1)"
+      ],
+      "answer": 1,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Scalar means a",
+      "options": [
+        "vector",
+        "single number",
+        "direction only",
+        "matrix"
+      ],
+      "answer": 1,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "A vector has",
+      "options": [
+        "only magnitude",
+        "only direction",
+        "neither",
+        "magnitude and direction"
+      ],
+      "answer": 3,
+      "explain": "Both."
+    },
+    {
+      "q": "Magnitude of (3,4) is",
+      "options": [
+        "12",
+        "1",
+        "7",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "3-4-5."
+    }
+  ]
+}

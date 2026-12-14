@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? Foundations — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Matrix multiplication is usually",
+      "options": [
+        "undefined",
+        "impossible",
+        "commutative",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Quick check: (5,0) points along",
+      "options": [
+        "y-axis",
+        "negative x-axis",
+        "positive x-axis",
+        "origin"
+      ],
+      "answer": 2,
+      "explain": "X component only."
+    },
+    {
+      "q": "Quick check: A 3x3 matrix is",
+      "options": [
+        "square",
+        "a vector",
+        "scalar",
+        "rectangular only"
+      ],
+      "answer": 0,
+      "explain": "Same rows/cols."
+    },
+    {
+      "q": "Quick check: det([[2,0],[0,3]]) is",
+      "options": [
+        "1",
+        "5",
+        "6",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Quick check: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "zero vector",
+        "identity",
+        "basis"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    }
+  ]
+}

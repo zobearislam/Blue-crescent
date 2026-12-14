@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A vector has",
+      "options": [
+        "magnitude and direction",
+        "only magnitude",
+        "only direction",
+        "neither"
+      ],
+      "answer": 0,
+      "explain": "Both."
+    },
+    {
+      "q": "Practice: Magnitude of (3,4) is",
+      "options": [
+        "5",
+        "7",
+        "1",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Practice: (1,2)+(3,4) equals",
+      "options": [
+        "(3,8)",
+        "(4,8)",
+        "(4,6)",
+        "(2,2)"
+      ],
+      "answer": 2,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Practice: 2*(3,1) equals",
+      "options": [
+        "(6,1)",
+        "(6,2)",
+        "(5,3)",
+        "(3,2)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    },
+    {
+      "q": "Practice: Dot product (1,2)·(3,4) is",
+      "options": [
+        "14",
+        "10",
+        "7",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "3+8=11."
+    }
+  ]
+}

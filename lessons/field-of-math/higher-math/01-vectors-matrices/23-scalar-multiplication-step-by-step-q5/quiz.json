@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication Step by step — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A 2x3 matrix has",
+      "options": [
+        "6 rows",
+        "5 rows",
+        "2 rows, 3 columns",
+        "3 rows, 2 cols"
+      ],
+      "answer": 2,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Review: Identity matrix behaves like",
+      "options": [
+        "additive 0",
+        "multiplicative 1",
+        "zero matrix",
+        "a vector"
+      ],
+      "answer": 1,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Review: Matrices must match in size for",
+      "options": [
+        "none",
+        "determinant of any",
+        "any multiplication",
+        "addition"
+      ],
+      "answer": 3,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "Review: det([[1,0],[0,1]]) is",
+      "options": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Identity."
+    },
+    {
+      "q": "Review: A unit vector has magnitude",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "explain": "Unit length."
+    }
+  ]
+}

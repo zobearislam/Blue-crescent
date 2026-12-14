@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? Practice — Quiz 1",
+  "questions": [
+    {
+      "q": "A unit vector has magnitude",
+      "options": [
+        "2",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Zero vector magnitude is",
+      "options": [
+        "0",
+        "-1",
+        "undefined",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "No length."
+    },
+    {
+      "q": "Transpose swaps",
+      "options": [
+        "signs",
+        "determinant only",
+        "rows and columns",
+        "values randomly"
+      ],
+      "answer": 2,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Matrix multiplication is usually",
+      "options": [
+        "undefined",
+        "commutative",
+        "impossible",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "(5,0) points along",
+      "options": [
+        "negative x-axis",
+        "positive x-axis",
+        "y-axis",
+        "origin"
+      ],
+      "answer": 1,
+      "explain": "X component only."
+    }
+  ]
+}

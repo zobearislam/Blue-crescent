@@ -1,0 +1,60 @@
+{
+  "title": "Matrix multiplication Mini lab — Quiz 1",
+  "questions": [
+    {
+      "q": "A 2x3 matrix has",
+      "options": [
+        "2 rows, 3 columns",
+        "5 rows",
+        "6 rows",
+        "3 rows, 2 cols"
+      ],
+      "answer": 0,
+      "explain": "Rows x cols."
+    },
+    {
+      "q": "Identity matrix behaves like",
+      "options": [
+        "multiplicative 1",
+        "additive 0",
+        "a vector",
+        "zero matrix"
+      ],
+      "answer": 0,
+      "explain": "AI=IA=A."
+    },
+    {
+      "q": "Matrices must match in size for",
+      "options": [
+        "any multiplication",
+        "none",
+        "addition",
+        "determinant of any"
+      ],
+      "answer": 2,
+      "explain": "Same dimensions."
+    },
+    {
+      "q": "det([[1,0],[0,1]]) is",
+      "options": [
+        "2",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Identity."
+    },
+    {
+      "q": "A unit vector has magnitude",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "-1"
+      ],
+      "answer": 0,
+      "explain": "Unit length."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Magnitude & direction — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A unit vector has magnitude",
+      "options": [
+        "1",
+        "-1",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Unit length."
+    },
+    {
+      "q": "Try this: Zero vector magnitude is",
+      "options": [
+        "1",
+        "-1",
+        "undefined",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No length."
+    },
+    {
+      "q": "Try this: Transpose swaps",
+      "options": [
+        "determinant only",
+        "rows and columns",
+        "values randomly",
+        "signs"
+      ],
+      "answer": 1,
+      "explain": "Flip over diagonal."
+    },
+    {
+      "q": "Try this: Matrix multiplication is usually",
+      "options": [
+        "undefined",
+        "impossible",
+        "commutative",
+        "not commutative"
+      ],
+      "answer": 3,
+      "explain": "AB != BA."
+    },
+    {
+      "q": "Try this: (5,0) points along",
+      "options": [
+        "origin",
+        "negative x-axis",
+        "positive x-axis",
+        "y-axis"
+      ],
+      "answer": 2,
+      "explain": "X component only."
+    }
+  ]
+}

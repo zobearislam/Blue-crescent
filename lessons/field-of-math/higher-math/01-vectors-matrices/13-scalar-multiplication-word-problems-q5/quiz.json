@@ -1,0 +1,60 @@
+{
+  "title": "Scalar multiplication Word problems — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: det([[2,0],[0,3]]) is",
+      "options": [
+        "6",
+        "5",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "2*3-0."
+    },
+    {
+      "q": "Review: Vector (0,0) is the",
+      "options": [
+        "unit vector",
+        "zero vector",
+        "identity",
+        "basis"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    },
+    {
+      "q": "Review: (-1,2)+(1,-2) equals",
+      "options": [
+        "(1,1)",
+        "(2,4)",
+        "(-2,4)",
+        "(0,0)"
+      ],
+      "answer": 3,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Review: Scalar means a",
+      "options": [
+        "matrix",
+        "vector",
+        "direction only",
+        "single number"
+      ],
+      "answer": 3,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Review: A vector has",
+      "options": [
+        "only magnitude",
+        "magnitude and direction",
+        "neither",
+        "only direction"
+      ],
+      "answer": 1,
+      "explain": "Both."
+    }
+  ]
+}

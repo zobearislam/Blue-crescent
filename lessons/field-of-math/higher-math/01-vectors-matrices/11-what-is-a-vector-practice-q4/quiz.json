@@ -1,0 +1,60 @@
+{
+  "title": "What is a vector? Practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Scalar means a",
+      "options": [
+        "vector",
+        "single number",
+        "matrix",
+        "direction only"
+      ],
+      "answer": 1,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Try this: A vector has",
+      "options": [
+        "magnitude and direction",
+        "only magnitude",
+        "only direction",
+        "neither"
+      ],
+      "answer": 0,
+      "explain": "Both."
+    },
+    {
+      "q": "Try this: Magnitude of (3,4) is",
+      "options": [
+        "12",
+        "1",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Try this: (1,2)+(3,4) equals",
+      "options": [
+        "(4,6)",
+        "(2,2)",
+        "(3,8)",
+        "(4,8)"
+      ],
+      "answer": 0,
+      "explain": "Componentwise."
+    },
+    {
+      "q": "Try this: 2*(3,1) equals",
+      "options": [
+        "(5,3)",
+        "(6,2)",
+        "(3,2)",
+        "(6,1)"
+      ],
+      "answer": 1,
+      "explain": "Scale components."
+    }
+  ]
+}

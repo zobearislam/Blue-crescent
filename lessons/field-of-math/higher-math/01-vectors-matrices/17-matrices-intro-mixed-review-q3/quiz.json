@@ -1,0 +1,60 @@
+{
+  "title": "Matrices intro Mixed review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: (-1,2)+(1,-2) equals",
+      "options": [
+        "(0,0)",
+        "(2,4)",
+        "(-2,4)",
+        "(1,1)"
+      ],
+      "answer": 0,
+      "explain": "Opposites cancel."
+    },
+    {
+      "q": "Practice: Scalar means a",
+      "options": [
+        "single number",
+        "vector",
+        "direction only",
+        "matrix"
+      ],
+      "answer": 0,
+      "explain": "Scale factor."
+    },
+    {
+      "q": "Practice: A vector has",
+      "options": [
+        "neither",
+        "magnitude and direction",
+        "only magnitude",
+        "only direction"
+      ],
+      "answer": 1,
+      "explain": "Both."
+    },
+    {
+      "q": "Practice: Magnitude of (3,4) is",
+      "options": [
+        "1",
+        "7",
+        "12",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "3-4-5."
+    },
+    {
+      "q": "Practice: (1,2)+(3,4) equals",
+      "options": [
+        "(4,6)",
+        "(4,8)",
+        "(2,2)",
+        "(3,8)"
+      ],
+      "answer": 0,
+      "explain": "Componentwise."
+    }
+  ]
+}
