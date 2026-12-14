@@ -1,0 +1,60 @@
+{
+  "title": "Logic review Final review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A counterexample can",
+      "options": [
+        "prove it",
+        "disprove a universal claim",
+        "ignore it",
+        "define it"
+      ],
+      "answer": 1,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Quick check: Contrapositive of P→Q is",
+      "options": [
+        "P∧Q",
+        "¬Q→¬P",
+        "Q→P",
+        "¬P→¬Q"
+      ],
+      "answer": 1,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Quick check: Converse of P→Q is",
+      "options": [
+        "P→Q",
+        "¬P→¬Q",
+        "Q→P",
+        "¬Q→¬P"
+      ],
+      "answer": 2,
+      "explain": "Swap."
+    },
+    {
+      "q": "Quick check: A theorem is",
+      "options": [
+        "a guess",
+        "a counterexample",
+        "a proven statement",
+        "an axiom only"
+      ],
+      "answer": 2,
+      "explain": "Proved."
+    },
+    {
+      "q": "Quick check: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∧(¬B)",
+        "A∧B",
+        "A∨B",
+        "(¬A)∨(¬B)"
+      ],
+      "answer": 3,
+      "explain": "Negate and flip."
+    }
+  ]
+}

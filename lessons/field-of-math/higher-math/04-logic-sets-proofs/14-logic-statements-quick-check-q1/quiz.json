@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Quick check — Quiz 1",
+  "questions": [
+    {
+      "q": "|{1,2,3}| equals",
+      "options": [
+        "3",
+        "1",
+        "6",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Cardinality."
+    },
+    {
+      "q": "{1,2} ∪ {2,3}",
+      "options": [
+        "{}",
+        "{1,3}",
+        "{1,2,3}",
+        "{2}"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "{1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,4}",
+        "{1,2,3,4}",
+        "{2,3}",
+        "∅"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "A tautology is",
+      "options": [
+        "always false",
+        "always true",
+        "unknown",
+        "sometimes true"
+      ],
+      "answer": 1,
+      "explain": "Always true."
+    },
+    {
+      "q": "An axiom is",
+      "options": [
+        "a theorem",
+        "accepted without proof",
+        "a counterexample",
+        "proven false"
+      ],
+      "answer": 1,
+      "explain": "Starting assumption."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Think it through — Quiz 1",
+  "questions": [
+    {
+      "q": "A ∪ B contains elements in",
+      "options": [
+        "neither",
+        "A or B or both",
+        "A only",
+        "both only"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    },
+    {
+      "q": "A ∩ B contains elements in",
+      "options": [
+        "A or B",
+        "both A and B",
+        "neither",
+        "A only"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Empty set symbol",
+      "options": [
+        "∅",
+        "E",
+        "{0}",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Empty."
+    },
+    {
+      "q": "Subset A ⊆ B means",
+      "options": [
+        "A is bigger",
+        "every element of A is in B",
+        "no elements",
+        "A equals B only"
+      ],
+      "answer": 1,
+      "explain": "Subset."
+    },
+    {
+      "q": "Proof by contradiction assumes",
+      "options": [
+        "statement is true",
+        "nothing",
+        "statement is false",
+        "proof done"
+      ],
+      "answer": 2,
+      "explain": "Seek contradiction."
+    }
+  ]
+}

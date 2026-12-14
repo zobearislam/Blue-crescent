@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Common mistakes — Quiz 1",
+  "questions": [
+    {
+      "q": "A ∪ B contains elements in",
+      "options": [
+        "A or B or both",
+        "neither",
+        "A only",
+        "both only"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    },
+    {
+      "q": "A ∩ B contains elements in",
+      "options": [
+        "both A and B",
+        "A or B",
+        "neither",
+        "A only"
+      ],
+      "answer": 0,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Empty set symbol",
+      "options": [
+        "0",
+        "∅",
+        "{0}",
+        "E"
+      ],
+      "answer": 1,
+      "explain": "Empty."
+    },
+    {
+      "q": "Subset A ⊆ B means",
+      "options": [
+        "A equals B only",
+        "every element of A is in B",
+        "no elements",
+        "A is bigger"
+      ],
+      "answer": 1,
+      "explain": "Subset."
+    },
+    {
+      "q": "Proof by contradiction assumes",
+      "options": [
+        "statement is false",
+        "proof done",
+        "statement is true",
+        "nothing"
+      ],
+      "answer": 0,
+      "explain": "Seek contradiction."
+    }
+  ]
+}

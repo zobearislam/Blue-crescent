@@ -1,0 +1,60 @@
+{
+  "title": "Sets & elements Practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "a subset of B",
+        "equal to B",
+        "empty",
+        "disjoint from B"
+      ],
+      "answer": 0,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Practice: P∧Q is true when",
+      "options": [
+        "both P and Q are true",
+        "P is false",
+        "either is true",
+        "Q is false"
+      ],
+      "answer": 0,
+      "explain": "AND."
+    },
+    {
+      "q": "Practice: P∨Q (inclusive) is false when",
+      "options": [
+        "both true",
+        "one is true",
+        "both are false",
+        "P true"
+      ],
+      "answer": 2,
+      "explain": "OR."
+    },
+    {
+      "q": "Practice: Negation of 'all cats sleep' is",
+      "options": [
+        "some cats sleep",
+        "some cat does not sleep",
+        "all cats wake",
+        "no cats sleep"
+      ],
+      "answer": 1,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Practice: A set is a collection of",
+      "options": [
+        "distinct objects",
+        "repeats only",
+        "graphs",
+        "numbers only"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "De Morgan's laws Mini lab — Quiz 1",
+  "questions": [
+    {
+      "q": "A counterexample can",
+      "options": [
+        "define it",
+        "disprove a universal claim",
+        "ignore it",
+        "prove it"
+      ],
+      "answer": 1,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "¬P→¬Q",
+        "P∧Q",
+        "¬Q→¬P"
+      ],
+      "answer": 3,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Converse of P→Q is",
+      "options": [
+        "Q→P",
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "P→Q"
+      ],
+      "answer": 0,
+      "explain": "Swap."
+    },
+    {
+      "q": "A theorem is",
+      "options": [
+        "a counterexample",
+        "a guess",
+        "an axiom only",
+        "a proven statement"
+      ],
+      "answer": 3,
+      "explain": "Proved."
+    },
+    {
+      "q": "De Morgan: ¬(A∧B) equals",
+      "options": [
+        "A∧B",
+        "A∨B",
+        "(¬A)∧(¬B)",
+        "(¬A)∨(¬B)"
+      ],
+      "answer": 3,
+      "explain": "Negate and flip."
+    }
+  ]
+}

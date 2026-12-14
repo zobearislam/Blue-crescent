@@ -1,0 +1,60 @@
+{
+  "title": "Logic review Final review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A theorem is",
+      "options": [
+        "an axiom only",
+        "a guess",
+        "a proven statement",
+        "a counterexample"
+      ],
+      "answer": 2,
+      "explain": "Proved."
+    },
+    {
+      "q": "Practice: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∨(¬B)",
+        "A∨B",
+        "A∧B",
+        "(¬A)∧(¬B)"
+      ],
+      "answer": 0,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Practice: |{1,2,3}| equals",
+      "options": [
+        "3",
+        "1",
+        "6",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Cardinality."
+    },
+    {
+      "q": "Practice: {1,2} ∪ {2,3}",
+      "options": [
+        "{2}",
+        "{}",
+        "{1,3}",
+        "{1,2,3}"
+      ],
+      "answer": 3,
+      "explain": "Union."
+    },
+    {
+      "q": "Practice: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,4}",
+        "{2,3}",
+        "∅",
+        "{1,2,3,4}"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    }
+  ]
+}

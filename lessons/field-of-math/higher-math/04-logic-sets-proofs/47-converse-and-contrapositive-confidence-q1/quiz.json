@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Confidence — Quiz 1",
+  "questions": [
+    {
+      "q": "A ∩ B contains elements in",
+      "options": [
+        "both A and B",
+        "A only",
+        "neither",
+        "A or B"
+      ],
+      "answer": 0,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Empty set symbol",
+      "options": [
+        "0",
+        "{0}",
+        "∅",
+        "E"
+      ],
+      "answer": 2,
+      "explain": "Empty."
+    },
+    {
+      "q": "Subset A ⊆ B means",
+      "options": [
+        "every element of A is in B",
+        "A is bigger",
+        "no elements",
+        "A equals B only"
+      ],
+      "answer": 0,
+      "explain": "Subset."
+    },
+    {
+      "q": "Proof by contradiction assumes",
+      "options": [
+        "proof done",
+        "nothing",
+        "statement is true",
+        "statement is false"
+      ],
+      "answer": 3,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "A counterexample can",
+      "options": [
+        "define it",
+        "ignore it",
+        "prove it",
+        "disprove a universal claim"
+      ],
+      "answer": 3,
+      "explain": "One example breaks it."
+    }
+  ]
+}

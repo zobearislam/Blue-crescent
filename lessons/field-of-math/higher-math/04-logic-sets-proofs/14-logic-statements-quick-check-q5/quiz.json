@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Quick check — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Empty set symbol",
+      "options": [
+        "{0}",
+        "E",
+        "∅",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Empty."
+    },
+    {
+      "q": "Review: Subset A ⊆ B means",
+      "options": [
+        "every element of A is in B",
+        "no elements",
+        "A equals B only",
+        "A is bigger"
+      ],
+      "answer": 0,
+      "explain": "Subset."
+    },
+    {
+      "q": "Review: Proof by contradiction assumes",
+      "options": [
+        "statement is true",
+        "nothing",
+        "statement is false",
+        "proof done"
+      ],
+      "answer": 2,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Review: A counterexample can",
+      "options": [
+        "ignore it",
+        "define it",
+        "prove it",
+        "disprove a universal claim"
+      ],
+      "answer": 3,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Review: Contrapositive of P→Q is",
+      "options": [
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "Q→P",
+        "P∧Q"
+      ],
+      "answer": 1,
+      "explain": "Equivalent."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Implication Build fluency — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Contrapositive of P→Q is",
+      "options": [
+        "P∧Q",
+        "¬P→¬Q",
+        "¬Q→¬P",
+        "Q→P"
+      ],
+      "answer": 2,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Review: Converse of P→Q is",
+      "options": [
+        "¬P→¬Q",
+        "P→Q",
+        "¬Q→¬P",
+        "Q→P"
+      ],
+      "answer": 3,
+      "explain": "Swap."
+    },
+    {
+      "q": "Review: A theorem is",
+      "options": [
+        "a counterexample",
+        "a guess",
+        "an axiom only",
+        "a proven statement"
+      ],
+      "answer": 3,
+      "explain": "Proved."
+    },
+    {
+      "q": "Review: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∨(¬B)",
+        "(¬A)∧(¬B)",
+        "A∧B",
+        "A∨B"
+      ],
+      "answer": 0,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Review: |{1,2,3}| equals",
+      "options": [
+        "1",
+        "6",
+        "0",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Cardinality."
+    }
+  ]
+}

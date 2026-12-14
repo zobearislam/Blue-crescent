@@ -1,0 +1,60 @@
+{
+  "title": "Sets & elements Warm-up — Quiz 1",
+  "questions": [
+    {
+      "q": "A set is a collection of",
+      "options": [
+        "graphs",
+        "distinct objects",
+        "numbers only",
+        "repeats only"
+      ],
+      "answer": 1,
+      "explain": "Elements."
+    },
+    {
+      "q": "A ∪ B contains elements in",
+      "options": [
+        "A only",
+        "neither",
+        "A or B or both",
+        "both only"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "A ∩ B contains elements in",
+      "options": [
+        "both A and B",
+        "A only",
+        "neither",
+        "A or B"
+      ],
+      "answer": 0,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Empty set symbol",
+      "options": [
+        "0",
+        "E",
+        "{0}",
+        "∅"
+      ],
+      "answer": 3,
+      "explain": "Empty."
+    },
+    {
+      "q": "Subset A ⊆ B means",
+      "options": [
+        "A is bigger",
+        "every element of A is in B",
+        "no elements",
+        "A equals B only"
+      ],
+      "answer": 1,
+      "explain": "Subset."
+    }
+  ]
+}

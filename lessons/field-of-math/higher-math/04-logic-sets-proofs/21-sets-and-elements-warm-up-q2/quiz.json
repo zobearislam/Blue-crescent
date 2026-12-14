@@ -1,0 +1,60 @@
+{
+  "title": "Sets & elements Warm-up — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Empty set symbol",
+      "options": [
+        "E",
+        "{0}",
+        "0",
+        "∅"
+      ],
+      "answer": 3,
+      "explain": "Empty."
+    },
+    {
+      "q": "Quick check: Subset A ⊆ B means",
+      "options": [
+        "A equals B only",
+        "no elements",
+        "A is bigger",
+        "every element of A is in B"
+      ],
+      "answer": 3,
+      "explain": "Subset."
+    },
+    {
+      "q": "Quick check: Proof by contradiction assumes",
+      "options": [
+        "statement is false",
+        "nothing",
+        "proof done",
+        "statement is true"
+      ],
+      "answer": 0,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Quick check: A counterexample can",
+      "options": [
+        "disprove a universal claim",
+        "define it",
+        "prove it",
+        "ignore it"
+      ],
+      "answer": 0,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Quick check: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "P∧Q",
+        "¬P→¬Q",
+        "¬Q→¬P"
+      ],
+      "answer": 3,
+      "explain": "Equivalent."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Union & intersection Skill builder — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Negation of 'all cats sleep' is",
+      "options": [
+        "some cats sleep",
+        "no cats sleep",
+        "all cats wake",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Review: A set is a collection of",
+      "options": [
+        "distinct objects",
+        "repeats only",
+        "numbers only",
+        "graphs"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    },
+    {
+      "q": "Review: A ∪ B contains elements in",
+      "options": [
+        "both only",
+        "A or B or both",
+        "neither",
+        "A only"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    },
+    {
+      "q": "Review: A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "neither",
+        "A or B",
+        "both A and B"
+      ],
+      "answer": 3,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Review: Empty set symbol",
+      "options": [
+        "{0}",
+        "∅",
+        "0",
+        "E"
+      ],
+      "answer": 1,
+      "explain": "Empty."
+    }
+  ]
+}

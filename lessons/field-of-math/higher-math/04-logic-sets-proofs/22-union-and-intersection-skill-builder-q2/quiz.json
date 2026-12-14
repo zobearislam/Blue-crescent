@@ -1,0 +1,60 @@
+{
+  "title": "Union & intersection Skill builder — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∧(¬B)",
+        "(¬A)∨(¬B)",
+        "A∨B",
+        "A∧B"
+      ],
+      "answer": 1,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Quick check: |{1,2,3}| equals",
+      "options": [
+        "6",
+        "1",
+        "0",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Cardinality."
+    },
+    {
+      "q": "Quick check: {1,2} ∪ {2,3}",
+      "options": [
+        "{1,2,3}",
+        "{1,3}",
+        "{2}",
+        "{}"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    },
+    {
+      "q": "Quick check: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,4}",
+        "{2,3}",
+        "∅",
+        "{1,2,3,4}"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Quick check: A tautology is",
+      "options": [
+        "unknown",
+        "always true",
+        "sometimes true",
+        "always false"
+      ],
+      "answer": 1,
+      "explain": "Always true."
+    }
+  ]
+}

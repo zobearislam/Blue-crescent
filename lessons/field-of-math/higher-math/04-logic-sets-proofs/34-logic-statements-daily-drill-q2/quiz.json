@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Daily drill — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A tautology is",
+      "options": [
+        "always true",
+        "unknown",
+        "sometimes true",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "Always true."
+    },
+    {
+      "q": "Quick check: An axiom is",
+      "options": [
+        "a counterexample",
+        "accepted without proof",
+        "a theorem",
+        "proven false"
+      ],
+      "answer": 1,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Quick check: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "empty",
+        "disjoint from B",
+        "a subset of B",
+        "equal to B"
+      ],
+      "answer": 2,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Quick check: P∧Q is true when",
+      "options": [
+        "Q is false",
+        "either is true",
+        "both P and Q are true",
+        "P is false"
+      ],
+      "answer": 2,
+      "explain": "AND."
+    },
+    {
+      "q": "Quick check: P∨Q (inclusive) is false when",
+      "options": [
+        "both true",
+        "one is true",
+        "P true",
+        "both are false"
+      ],
+      "answer": 3,
+      "explain": "OR."
+    }
+  ]
+}

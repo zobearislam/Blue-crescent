@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Mixed review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: P∨Q (inclusive) is false when",
+      "options": [
+        "both are false",
+        "one is true",
+        "P true",
+        "both true"
+      ],
+      "answer": 0,
+      "explain": "OR."
+    },
+    {
+      "q": "Practice: Negation of 'all cats sleep' is",
+      "options": [
+        "some cats sleep",
+        "no cats sleep",
+        "all cats wake",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Practice: A set is a collection of",
+      "options": [
+        "distinct objects",
+        "graphs",
+        "numbers only",
+        "repeats only"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    },
+    {
+      "q": "Practice: A ∪ B contains elements in",
+      "options": [
+        "A only",
+        "both only",
+        "neither",
+        "A or B or both"
+      ],
+      "answer": 3,
+      "explain": "Union."
+    },
+    {
+      "q": "Practice: A ∩ B contains elements in",
+      "options": [
+        "A or B",
+        "both A and B",
+        "neither",
+        "A only"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    }
+  ]
+}

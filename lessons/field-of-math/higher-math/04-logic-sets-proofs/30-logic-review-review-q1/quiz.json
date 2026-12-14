@@ -1,0 +1,60 @@
+{
+  "title": "Logic review Review — Quiz 1",
+  "questions": [
+    {
+      "q": "Empty set symbol",
+      "options": [
+        "E",
+        "0",
+        "∅",
+        "{0}"
+      ],
+      "answer": 2,
+      "explain": "Empty."
+    },
+    {
+      "q": "Subset A ⊆ B means",
+      "options": [
+        "A is bigger",
+        "A equals B only",
+        "no elements",
+        "every element of A is in B"
+      ],
+      "answer": 3,
+      "explain": "Subset."
+    },
+    {
+      "q": "Proof by contradiction assumes",
+      "options": [
+        "proof done",
+        "statement is false",
+        "statement is true",
+        "nothing"
+      ],
+      "answer": 1,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "A counterexample can",
+      "options": [
+        "prove it",
+        "define it",
+        "disprove a universal claim",
+        "ignore it"
+      ],
+      "answer": 2,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Contrapositive of P→Q is",
+      "options": [
+        "P∧Q",
+        "¬Q→¬P",
+        "Q→P",
+        "¬P→¬Q"
+      ],
+      "answer": 1,
+      "explain": "Equivalent."
+    }
+  ]
+}

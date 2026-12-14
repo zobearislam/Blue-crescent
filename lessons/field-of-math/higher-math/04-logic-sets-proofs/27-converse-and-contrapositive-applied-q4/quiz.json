@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive Applied — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: |{1,2,3}| equals",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Cardinality."
+    },
+    {
+      "q": "Try this: {1,2} ∪ {2,3}",
+      "options": [
+        "{1,3}",
+        "{2}",
+        "{1,2,3}",
+        "{}"
+      ],
+      "answer": 2,
+      "explain": "Union."
+    },
+    {
+      "q": "Try this: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{2,3}",
+        "∅",
+        "{1,4}",
+        "{1,2,3,4}"
+      ],
+      "answer": 0,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Try this: A tautology is",
+      "options": [
+        "always true",
+        "unknown",
+        "always false",
+        "sometimes true"
+      ],
+      "answer": 0,
+      "explain": "Always true."
+    },
+    {
+      "q": "Try this: An axiom is",
+      "options": [
+        "a theorem",
+        "proven false",
+        "a counterexample",
+        "accepted without proof"
+      ],
+      "answer": 3,
+      "explain": "Starting assumption."
+    }
+  ]
+}

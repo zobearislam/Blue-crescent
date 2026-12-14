@@ -1,0 +1,60 @@
+{
+  "title": "Logic review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: An axiom is",
+      "options": [
+        "a counterexample",
+        "proven false",
+        "a theorem",
+        "accepted without proof"
+      ],
+      "answer": 3,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Review: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "disjoint from B",
+        "a subset of B",
+        "equal to B",
+        "empty"
+      ],
+      "answer": 1,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Review: P∧Q is true when",
+      "options": [
+        "Q is false",
+        "P is false",
+        "either is true",
+        "both P and Q are true"
+      ],
+      "answer": 3,
+      "explain": "AND."
+    },
+    {
+      "q": "Review: P∨Q (inclusive) is false when",
+      "options": [
+        "one is true",
+        "both are false",
+        "both true",
+        "P true"
+      ],
+      "answer": 1,
+      "explain": "OR."
+    },
+    {
+      "q": "Review: Negation of 'all cats sleep' is",
+      "options": [
+        "some cats sleep",
+        "all cats wake",
+        "some cat does not sleep",
+        "no cats sleep"
+      ],
+      "answer": 2,
+      "explain": "Negate universal."
+    }
+  ]
+}

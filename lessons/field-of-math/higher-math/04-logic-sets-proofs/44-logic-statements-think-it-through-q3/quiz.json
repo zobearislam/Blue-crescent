@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Think it through — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Contrapositive of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "Q→P",
+        "P∧Q",
+        "¬P→¬Q"
+      ],
+      "answer": 0,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Practice: Converse of P→Q is",
+      "options": [
+        "Q→P",
+        "P→Q",
+        "¬Q→¬P",
+        "¬P→¬Q"
+      ],
+      "answer": 0,
+      "explain": "Swap."
+    },
+    {
+      "q": "Practice: A theorem is",
+      "options": [
+        "an axiom only",
+        "a guess",
+        "a counterexample",
+        "a proven statement"
+      ],
+      "answer": 3,
+      "explain": "Proved."
+    },
+    {
+      "q": "Practice: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "A∨B",
+        "(¬A)∧(¬B)",
+        "A∧B",
+        "(¬A)∨(¬B)"
+      ],
+      "answer": 3,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Practice: |{1,2,3}| equals",
+      "options": [
+        "0",
+        "6",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Cardinality."
+    }
+  ]
+}

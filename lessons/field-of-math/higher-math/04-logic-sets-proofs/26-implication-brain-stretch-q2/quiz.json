@@ -1,0 +1,60 @@
+{
+  "title": "Implication Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "one is true",
+        "both true",
+        "both are false"
+      ],
+      "answer": 3,
+      "explain": "OR."
+    },
+    {
+      "q": "Quick check: Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "some cats sleep",
+        "no cats sleep",
+        "all cats wake"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Quick check: A set is a collection of",
+      "options": [
+        "repeats only",
+        "numbers only",
+        "distinct objects",
+        "graphs"
+      ],
+      "answer": 2,
+      "explain": "Elements."
+    },
+    {
+      "q": "Quick check: A ∪ B contains elements in",
+      "options": [
+        "A or B or both",
+        "neither",
+        "both only",
+        "A only"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    },
+    {
+      "q": "Quick check: A ∩ B contains elements in",
+      "options": [
+        "neither",
+        "A or B",
+        "both A and B",
+        "A only"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    }
+  ]
+}

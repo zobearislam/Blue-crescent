@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Common mistakes — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "P∧Q"
+      ],
+      "answer": 1,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Practice: Converse of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "Q→P",
+        "¬P→¬Q",
+        "P→Q"
+      ],
+      "answer": 1,
+      "explain": "Swap."
+    },
+    {
+      "q": "Practice: A theorem is",
+      "options": [
+        "a counterexample",
+        "an axiom only",
+        "a proven statement",
+        "a guess"
+      ],
+      "answer": 2,
+      "explain": "Proved."
+    },
+    {
+      "q": "Practice: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "(¬A)∧(¬B)",
+        "A∨B",
+        "(¬A)∨(¬B)",
+        "A∧B"
+      ],
+      "answer": 2,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Practice: |{1,2,3}| equals",
+      "options": [
+        "0",
+        "3",
+        "6",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Cardinality."
+    }
+  ]
+}

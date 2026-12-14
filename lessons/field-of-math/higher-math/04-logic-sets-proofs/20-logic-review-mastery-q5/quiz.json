@@ -1,0 +1,60 @@
+{
+  "title": "Logic review Mastery — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Proof by contradiction assumes",
+      "options": [
+        "statement is false",
+        "nothing",
+        "proof done",
+        "statement is true"
+      ],
+      "answer": 0,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Review: A counterexample can",
+      "options": [
+        "disprove a universal claim",
+        "ignore it",
+        "define it",
+        "prove it"
+      ],
+      "answer": 0,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Review: Contrapositive of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "Q→P",
+        "P∧Q"
+      ],
+      "answer": 0,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Review: Converse of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "P→Q",
+        "¬P→¬Q",
+        "Q→P"
+      ],
+      "answer": 3,
+      "explain": "Swap."
+    },
+    {
+      "q": "Review: A theorem is",
+      "options": [
+        "a guess",
+        "an axiom only",
+        "a proven statement",
+        "a counterexample"
+      ],
+      "answer": 2,
+      "explain": "Proved."
+    }
+  ]
+}

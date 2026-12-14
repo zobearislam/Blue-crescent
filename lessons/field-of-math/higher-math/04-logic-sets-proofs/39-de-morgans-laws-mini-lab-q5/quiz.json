@@ -1,0 +1,60 @@
+{
+  "title": "De Morgan's laws Mini lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "both are false",
+        "both true",
+        "one is true"
+      ],
+      "answer": 1,
+      "explain": "OR."
+    },
+    {
+      "q": "Review: Negation of 'all cats sleep' is",
+      "options": [
+        "all cats wake",
+        "some cats sleep",
+        "no cats sleep",
+        "some cat does not sleep"
+      ],
+      "answer": 3,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "Review: A set is a collection of",
+      "options": [
+        "repeats only",
+        "distinct objects",
+        "numbers only",
+        "graphs"
+      ],
+      "answer": 1,
+      "explain": "Elements."
+    },
+    {
+      "q": "Review: A ∪ B contains elements in",
+      "options": [
+        "both only",
+        "A or B or both",
+        "A only",
+        "neither"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    },
+    {
+      "q": "Review: A ∩ B contains elements in",
+      "options": [
+        "neither",
+        "A or B",
+        "A only",
+        "both A and B"
+      ],
+      "answer": 3,
+      "explain": "Intersection."
+    }
+  ]
+}

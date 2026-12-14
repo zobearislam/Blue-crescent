@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements Think it through — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Subset A ⊆ B means",
+      "options": [
+        "A is bigger",
+        "A equals B only",
+        "no elements",
+        "every element of A is in B"
+      ],
+      "answer": 3,
+      "explain": "Subset."
+    },
+    {
+      "q": "Quick check: Proof by contradiction assumes",
+      "options": [
+        "statement is true",
+        "statement is false",
+        "nothing",
+        "proof done"
+      ],
+      "answer": 1,
+      "explain": "Seek contradiction."
+    },
+    {
+      "q": "Quick check: A counterexample can",
+      "options": [
+        "ignore it",
+        "define it",
+        "prove it",
+        "disprove a universal claim"
+      ],
+      "answer": 3,
+      "explain": "One example breaks it."
+    },
+    {
+      "q": "Quick check: Contrapositive of P→Q is",
+      "options": [
+        "¬P→¬Q",
+        "P∧Q",
+        "¬Q→¬P",
+        "Q→P"
+      ],
+      "answer": 2,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Quick check: Converse of P→Q is",
+      "options": [
+        "¬Q→¬P",
+        "P→Q",
+        "Q→P",
+        "¬P→¬Q"
+      ],
+      "answer": 2,
+      "explain": "Swap."
+    }
+  ]
+}
