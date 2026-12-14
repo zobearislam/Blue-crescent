@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic series Applied — Quiz 1",
+  "questions": [
+    {
+      "q": "x²−1 factors as",
+      "options": [
+        "(x−1)(x+1)",
+        "(x−1)²",
+        "x(x-1)",
+        "(x+1)²"
+      ],
+      "answer": 0,
+      "explain": "Difference of squares."
+    },
+    {
+      "q": "(x+2)(x+3) equals",
+      "options": [
+        "2x+5",
+        "x²+5x+6",
+        "x²+6",
+        "x²+6x+5"
+      ],
+      "answer": 1,
+      "explain": "FOIL."
+    },
+    {
+      "q": "A binomial has",
+      "options": [
+        "1",
+        "2 terms",
+        "4",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Two."
+    },
+    {
+      "q": "A trinomial has",
+      "options": [
+        "3 terms",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Three."
+    },
+    {
+      "q": "Leading coefficient of 5x⁴−x is",
+      "options": [
+        "5",
+        "4",
+        "-1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Coeff of highest degree."
+    }
+  ]
+}

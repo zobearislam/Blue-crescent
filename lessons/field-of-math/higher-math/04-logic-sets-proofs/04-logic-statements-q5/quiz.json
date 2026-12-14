@@ -1,0 +1,60 @@
+{
+  "title": "Logic statements — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,4}",
+        "{2,3}",
+        "{1,2,3,4}",
+        "∅"
+      ],
+      "answer": 1,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Review: A tautology is",
+      "options": [
+        "always true",
+        "sometimes true",
+        "unknown",
+        "always false"
+      ],
+      "answer": 0,
+      "explain": "Always true."
+    },
+    {
+      "q": "Review: An axiom is",
+      "options": [
+        "a counterexample",
+        "accepted without proof",
+        "a theorem",
+        "proven false"
+      ],
+      "answer": 1,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Review: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "a subset of B",
+        "disjoint from B",
+        "equal to B",
+        "empty"
+      ],
+      "answer": 0,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Review: P∧Q is true when",
+      "options": [
+        "both P and Q are true",
+        "either is true",
+        "Q is false",
+        "P is false"
+      ],
+      "answer": 0,
+      "explain": "AND."
+    }
+  ]
+}

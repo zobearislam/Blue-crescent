@@ -1,0 +1,60 @@
+{
+  "title": "Converse & contrapositive — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A tautology is",
+      "options": [
+        "unknown",
+        "always true",
+        "always false",
+        "sometimes true"
+      ],
+      "answer": 1,
+      "explain": "Always true."
+    },
+    {
+      "q": "Review: An axiom is",
+      "options": [
+        "a counterexample",
+        "a theorem",
+        "accepted without proof",
+        "proven false"
+      ],
+      "answer": 2,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Review: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "equal to B",
+        "disjoint from B",
+        "a subset of B",
+        "empty"
+      ],
+      "answer": 2,
+      "explain": "All A in B."
+    },
+    {
+      "q": "Review: P∧Q is true when",
+      "options": [
+        "Q is false",
+        "both P and Q are true",
+        "P is false",
+        "either is true"
+      ],
+      "answer": 1,
+      "explain": "AND."
+    },
+    {
+      "q": "Review: P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "both true",
+        "one is true",
+        "both are false"
+      ],
+      "answer": 3,
+      "explain": "OR."
+    }
+  ]
+}

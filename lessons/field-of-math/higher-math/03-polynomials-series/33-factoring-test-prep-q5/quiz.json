@@ -1,0 +1,60 @@
+{
+  "title": "Factoring Test prep — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Expand (x+1)²",
+      "options": [
+        "x²+x+1",
+        "2x+2",
+        "x²+2x+1",
+        "x²+1"
+      ],
+      "answer": 2,
+      "explain": "Square."
+    },
+    {
+      "q": "Review: A monomial has",
+      "options": [
+        "1 term",
+        "0 terms",
+        "3 terms",
+        "2 terms"
+      ],
+      "answer": 0,
+      "explain": "One."
+    },
+    {
+      "q": "Review: If f(x)=x²-4, roots are",
+      "options": [
+        "4 and -4",
+        "2 and -2",
+        "2 only",
+        "0 and 4"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Review: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "-5",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    },
+    {
+      "q": "Review: Degree of 4x³+2x−1 is",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Highest power."
+    }
+  ]
+}

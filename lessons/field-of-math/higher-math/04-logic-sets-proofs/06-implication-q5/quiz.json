@@ -1,0 +1,60 @@
+{
+  "title": "Implication — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Contrapositive of P→Q is",
+      "options": [
+        "Q→P",
+        "P∧Q",
+        "¬P→¬Q",
+        "¬Q→¬P"
+      ],
+      "answer": 3,
+      "explain": "Equivalent."
+    },
+    {
+      "q": "Review: Converse of P→Q is",
+      "options": [
+        "Q→P",
+        "¬Q→¬P",
+        "¬P→¬Q",
+        "P→Q"
+      ],
+      "answer": 0,
+      "explain": "Swap."
+    },
+    {
+      "q": "Review: A theorem is",
+      "options": [
+        "an axiom only",
+        "a guess",
+        "a proven statement",
+        "a counterexample"
+      ],
+      "answer": 2,
+      "explain": "Proved."
+    },
+    {
+      "q": "Review: De Morgan: ¬(A∧B) equals",
+      "options": [
+        "A∨B",
+        "(¬A)∧(¬B)",
+        "A∧B",
+        "(¬A)∨(¬B)"
+      ],
+      "answer": 3,
+      "explain": "Negate and flip."
+    },
+    {
+      "q": "Review: |{1,2,3}| equals",
+      "options": [
+        "0",
+        "3",
+        "6",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Cardinality."
+    }
+  ]
+}

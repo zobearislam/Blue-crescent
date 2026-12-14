@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro Focus — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Arithmetic series sum formula uses",
+      "options": [
+        "a*r^n",
+        "a1-an",
+        "n!",
+        "n(a1+an)/2"
+      ],
+      "answer": 3,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Try this: Factor x²+5x+6",
+      "options": [
+        "(x-2)(x-3)",
+        "(x+1)(x+6)",
+        "(x+2)(x+3)",
+        "(x+5)(x+1)"
+      ],
+      "answer": 2,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Try this: Expand (x+1)²",
+      "options": [
+        "x²+2x+1",
+        "2x+2",
+        "x²+x+1",
+        "x²+1"
+      ],
+      "answer": 0,
+      "explain": "Square."
+    },
+    {
+      "q": "Try this: A monomial has",
+      "options": [
+        "2 terms",
+        "1 term",
+        "0 terms",
+        "3 terms"
+      ],
+      "answer": 1,
+      "explain": "One."
+    },
+    {
+      "q": "Try this: If f(x)=x²-4, roots are",
+      "options": [
+        "4 and -4",
+        "2 and -2",
+        "0 and 4",
+        "2 only"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    }
+  ]
+}

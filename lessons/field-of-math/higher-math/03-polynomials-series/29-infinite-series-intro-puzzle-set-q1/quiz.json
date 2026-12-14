@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Puzzle set — Quiz 1",
+  "questions": [
+    {
+      "q": "Expand (x+1)²",
+      "options": [
+        "x²+x+1",
+        "x²+1",
+        "x²+2x+1",
+        "2x+2"
+      ],
+      "answer": 2,
+      "explain": "Square."
+    },
+    {
+      "q": "A monomial has",
+      "options": [
+        "1 term",
+        "0 terms",
+        "2 terms",
+        "3 terms"
+      ],
+      "answer": 0,
+      "explain": "One."
+    },
+    {
+      "q": "If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "4 and -4",
+        "2 and -2",
+        "0 and 4"
+      ],
+      "answer": 2,
+      "explain": "x²=4."
+    },
+    {
+      "q": "The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "5",
+        "1",
+        "0",
+        "-5"
+      ],
+      "answer": 0,
+      "explain": "x=0."
+    },
+    {
+      "q": "Degree of 4x³+2x−1 is",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Highest power."
+    }
+  ]
+}

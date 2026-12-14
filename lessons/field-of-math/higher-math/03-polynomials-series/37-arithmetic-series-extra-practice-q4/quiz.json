@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic series Extra practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A polynomial root makes value",
+      "options": [
+        "∞",
+        "1",
+        "x",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Zero."
+    },
+    {
+      "q": "Try this: x²−1 factors as",
+      "options": [
+        "(x−1)²",
+        "x(x-1)",
+        "(x−1)(x+1)",
+        "(x+1)²"
+      ],
+      "answer": 2,
+      "explain": "Difference of squares."
+    },
+    {
+      "q": "Try this: (x+2)(x+3) equals",
+      "options": [
+        "x²+6x+5",
+        "x²+5x+6",
+        "x²+6",
+        "2x+5"
+      ],
+      "answer": 1,
+      "explain": "FOIL."
+    },
+    {
+      "q": "Try this: A binomial has",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2 terms"
+      ],
+      "answer": 3,
+      "explain": "Two."
+    },
+    {
+      "q": "Try this: A trinomial has",
+      "options": [
+        "3 terms",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Three."
+    }
+  ]
+}

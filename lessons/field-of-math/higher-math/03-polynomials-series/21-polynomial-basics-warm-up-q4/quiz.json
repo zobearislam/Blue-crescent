@@ -1,0 +1,60 @@
+{
+  "title": "Polynomial basics Warm-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: (x²)³ equals",
+      "options": [
+        "x⁵",
+        "x^8",
+        "x⁶",
+        "3x²"
+      ],
+      "answer": 2,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Try this: A degree 3 polynomial has at most",
+      "options": [
+        "2",
+        "3 roots",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Try this: If (x-2) is a factor, f(2) is",
+      "options": [
+        "-2",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "Try this: 0! equals",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Convention."
+    },
+    {
+      "q": "Try this: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "∞",
+        "2",
+        "1",
+        "1.5"
+      ],
+      "answer": 1,
+      "explain": "a/(1-r)."
+    }
+  ]
+}

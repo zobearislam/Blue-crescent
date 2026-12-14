@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic series Extra practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A binomial has",
+      "options": [
+        "4",
+        "1",
+        "3",
+        "2 terms"
+      ],
+      "answer": 3,
+      "explain": "Two."
+    },
+    {
+      "q": "Review: A trinomial has",
+      "options": [
+        "4",
+        "2",
+        "3 terms",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Three."
+    },
+    {
+      "q": "Review: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "0",
+        "-1",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Review: Constant term of 3x²+5 is",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "No x."
+    },
+    {
+      "q": "Review: x³*x² equals",
+      "options": [
+        "x⁵",
+        "x⁶",
+        "2x⁵",
+        "x^9"
+      ],
+      "answer": 0,
+      "explain": "Add exponents."
+    }
+  ]
+}

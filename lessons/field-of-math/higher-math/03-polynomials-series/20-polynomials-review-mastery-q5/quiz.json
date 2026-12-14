@@ -1,0 +1,60 @@
+{
+  "title": "Polynomials review Mastery — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A trinomial has",
+      "options": [
+        "3 terms",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Three."
+    },
+    {
+      "q": "Review: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "4",
+        "-1",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Review: Constant term of 3x²+5 is",
+      "options": [
+        "5",
+        "2",
+        "0",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "No x."
+    },
+    {
+      "q": "Review: x³*x² equals",
+      "options": [
+        "2x⁵",
+        "x^9",
+        "x⁶",
+        "x⁵"
+      ],
+      "answer": 3,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Review: (x²)³ equals",
+      "options": [
+        "x^8",
+        "x⁵",
+        "3x²",
+        "x⁶"
+      ],
+      "answer": 3,
+      "explain": "Multiply exponents."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "De Morgan's laws — Quiz 1",
+  "questions": [
+    {
+      "q": "If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "empty",
+        "a subset of B",
+        "disjoint from B",
+        "equal to B"
+      ],
+      "answer": 1,
+      "explain": "All A in B."
+    },
+    {
+      "q": "P∧Q is true when",
+      "options": [
+        "either is true",
+        "Q is false",
+        "both P and Q are true",
+        "P is false"
+      ],
+      "answer": 2,
+      "explain": "AND."
+    },
+    {
+      "q": "P∨Q (inclusive) is false when",
+      "options": [
+        "P true",
+        "both true",
+        "one is true",
+        "both are false"
+      ],
+      "answer": 3,
+      "explain": "OR."
+    },
+    {
+      "q": "Negation of 'all cats sleep' is",
+      "options": [
+        "some cat does not sleep",
+        "no cats sleep",
+        "all cats wake",
+        "some cats sleep"
+      ],
+      "answer": 0,
+      "explain": "Negate universal."
+    },
+    {
+      "q": "A set is a collection of",
+      "options": [
+        "distinct objects",
+        "numbers only",
+        "graphs",
+        "repeats only"
+      ],
+      "answer": 0,
+      "explain": "Elements."
+    }
+  ]
+}

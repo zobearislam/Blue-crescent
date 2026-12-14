@@ -1,0 +1,60 @@
+{
+  "title": "Sets & elements — Quiz 1",
+  "questions": [
+    {
+      "q": "A set is a collection of",
+      "options": [
+        "numbers only",
+        "graphs",
+        "distinct objects",
+        "repeats only"
+      ],
+      "answer": 2,
+      "explain": "Elements."
+    },
+    {
+      "q": "A ∪ B contains elements in",
+      "options": [
+        "neither",
+        "A or B or both",
+        "both only",
+        "A only"
+      ],
+      "answer": 1,
+      "explain": "Union."
+    },
+    {
+      "q": "A ∩ B contains elements in",
+      "options": [
+        "A only",
+        "neither",
+        "A or B",
+        "both A and B"
+      ],
+      "answer": 3,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Empty set symbol",
+      "options": [
+        "0",
+        "E",
+        "∅",
+        "{0}"
+      ],
+      "answer": 2,
+      "explain": "Empty."
+    },
+    {
+      "q": "Subset A ⊆ B means",
+      "options": [
+        "A equals B only",
+        "A is bigger",
+        "every element of A is in B",
+        "no elements"
+      ],
+      "answer": 2,
+      "explain": "Subset."
+    }
+  ]
+}

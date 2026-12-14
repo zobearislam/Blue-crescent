@@ -1,0 +1,60 @@
+{
+  "title": "Proof by contradiction — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: {1,2} ∪ {2,3}",
+      "options": [
+        "{1,2,3}",
+        "{2}",
+        "{}",
+        "{1,3}"
+      ],
+      "answer": 0,
+      "explain": "Union."
+    },
+    {
+      "q": "Quick check: {1,2,3} ∩ {2,3,4}",
+      "options": [
+        "{1,2,3,4}",
+        "∅",
+        "{2,3}",
+        "{1,4}"
+      ],
+      "answer": 2,
+      "explain": "Intersection."
+    },
+    {
+      "q": "Quick check: A tautology is",
+      "options": [
+        "sometimes true",
+        "always true",
+        "always false",
+        "unknown"
+      ],
+      "answer": 1,
+      "explain": "Always true."
+    },
+    {
+      "q": "Quick check: An axiom is",
+      "options": [
+        "accepted without proof",
+        "a theorem",
+        "a counterexample",
+        "proven false"
+      ],
+      "answer": 0,
+      "explain": "Starting assumption."
+    },
+    {
+      "q": "Quick check: If A={1,2} and B={1,2,3}, then A is",
+      "options": [
+        "equal to B",
+        "a subset of B",
+        "disjoint from B",
+        "empty"
+      ],
+      "answer": 1,
+      "explain": "All A in B."
+    }
+  ]
+}

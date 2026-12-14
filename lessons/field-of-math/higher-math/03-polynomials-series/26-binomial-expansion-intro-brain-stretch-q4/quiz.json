@@ -1,0 +1,60 @@
+{
+  "title": "Binomial expansion intro Brain stretch — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: A binomial has",
+      "options": [
+        "2 terms",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Two."
+    },
+    {
+      "q": "Try this: A trinomial has",
+      "options": [
+        "4",
+        "2",
+        "3 terms",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Three."
+    },
+    {
+      "q": "Try this: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "-1",
+        "0",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Try this: Constant term of 3x²+5 is",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "No x."
+    },
+    {
+      "q": "Try this: x³*x² equals",
+      "options": [
+        "2x⁵",
+        "x^9",
+        "x⁵",
+        "x⁶"
+      ],
+      "answer": 2,
+      "explain": "Add exponents."
+    }
+  ]
+}

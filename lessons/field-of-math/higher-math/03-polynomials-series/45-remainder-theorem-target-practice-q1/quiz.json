@@ -1,0 +1,60 @@
+{
+  "title": "Remainder theorem Target practice — Quiz 1",
+  "questions": [
+    {
+      "q": "x³*x² equals",
+      "options": [
+        "2x⁵",
+        "x⁵",
+        "x^9",
+        "x⁶"
+      ],
+      "answer": 1,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "(x²)³ equals",
+      "options": [
+        "x⁶",
+        "x⁵",
+        "x^8",
+        "3x²"
+      ],
+      "answer": 0,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "A degree 3 polynomial has at most",
+      "options": [
+        "4",
+        "1",
+        "3 roots",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "If (x-2) is a factor, f(2) is",
+      "options": [
+        "2",
+        "1",
+        "-2",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "0! equals",
+      "options": [
+        "-1",
+        "0",
+        "undefined",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Convention."
+    }
+  ]
+}

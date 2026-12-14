@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Mini lab — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: 0! equals",
+      "options": [
+        "undefined",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Convention."
+    },
+    {
+      "q": "Practice: Geometric sum 1+1/2+1/4+... equals",
+      "options": [
+        "1.5",
+        "1",
+        "2",
+        "∞"
+      ],
+      "answer": 2,
+      "explain": "a/(1-r)."
+    },
+    {
+      "q": "Practice: Arithmetic series sum formula uses",
+      "options": [
+        "n(a1+an)/2",
+        "n!",
+        "a*r^n",
+        "a1-an"
+      ],
+      "answer": 0,
+      "explain": "Average times count."
+    },
+    {
+      "q": "Practice: Factor x²+5x+6",
+      "options": [
+        "(x+5)(x+1)",
+        "(x+1)(x+6)",
+        "(x+2)(x+3)",
+        "(x-2)(x-3)"
+      ],
+      "answer": 2,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Practice: Expand (x+1)²",
+      "options": [
+        "x²+1",
+        "2x+2",
+        "x²+x+1",
+        "x²+2x+1"
+      ],
+      "answer": 3,
+      "explain": "Square."
+    }
+  ]
+}

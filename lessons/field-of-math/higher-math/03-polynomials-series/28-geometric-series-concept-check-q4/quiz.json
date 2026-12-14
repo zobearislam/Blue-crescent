@@ -1,0 +1,60 @@
+{
+  "title": "Geometric series Concept check — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: If f(x)=x²-4, roots are",
+      "options": [
+        "2 and -2",
+        "2 only",
+        "4 and -4",
+        "0 and 4"
+      ],
+      "answer": 0,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Try this: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "-5",
+        "1",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "x=0."
+    },
+    {
+      "q": "Try this: Degree of 4x³+2x−1 is",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Try this: A polynomial root makes value",
+      "options": [
+        "0",
+        "x",
+        "1",
+        "∞"
+      ],
+      "answer": 0,
+      "explain": "Zero."
+    },
+    {
+      "q": "Try this: x²−1 factors as",
+      "options": [
+        "(x−1)²",
+        "(x−1)(x+1)",
+        "(x+1)²",
+        "x(x-1)"
+      ],
+      "answer": 1,
+      "explain": "Difference of squares."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Arithmetic series Applied — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: A trinomial has",
+      "options": [
+        "2",
+        "3 terms",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Three."
+    },
+    {
+      "q": "Quick check: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "5",
+        "-1",
+        "0",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Quick check: Constant term of 3x²+5 is",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "No x."
+    },
+    {
+      "q": "Quick check: x³*x² equals",
+      "options": [
+        "x^9",
+        "2x⁵",
+        "x⁵",
+        "x⁶"
+      ],
+      "answer": 2,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Quick check: (x²)³ equals",
+      "options": [
+        "x^8",
+        "x⁵",
+        "3x²",
+        "x⁶"
+      ],
+      "answer": 3,
+      "explain": "Multiply exponents."
+    }
+  ]
+}

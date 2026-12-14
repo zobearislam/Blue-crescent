@@ -1,0 +1,60 @@
+{
+  "title": "Roots & zeros Daily drill — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A monomial has",
+      "options": [
+        "3 terms",
+        "0 terms",
+        "2 terms",
+        "1 term"
+      ],
+      "answer": 3,
+      "explain": "One."
+    },
+    {
+      "q": "Practice: If f(x)=x²-4, roots are",
+      "options": [
+        "2 and -2",
+        "0 and 4",
+        "4 and -4",
+        "2 only"
+      ],
+      "answer": 0,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Practice: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "1",
+        "-5",
+        "0",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "x=0."
+    },
+    {
+      "q": "Practice: Degree of 4x³+2x−1 is",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "Highest power."
+    },
+    {
+      "q": "Practice: A polynomial root makes value",
+      "options": [
+        "∞",
+        "0",
+        "x",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Zero."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Remainder theorem Speed round — Quiz 1",
+  "questions": [
+    {
+      "q": "x³*x² equals",
+      "options": [
+        "x⁶",
+        "2x⁵",
+        "x⁵",
+        "x^9"
+      ],
+      "answer": 2,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "(x²)³ equals",
+      "options": [
+        "x⁵",
+        "x^8",
+        "3x²",
+        "x⁶"
+      ],
+      "answer": 3,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "A degree 3 polynomial has at most",
+      "options": [
+        "2",
+        "3 roots",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "If (x-2) is a factor, f(2) is",
+      "options": [
+        "-2",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Factor theorem."
+    },
+    {
+      "q": "0! equals",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "Convention."
+    }
+  ]
+}

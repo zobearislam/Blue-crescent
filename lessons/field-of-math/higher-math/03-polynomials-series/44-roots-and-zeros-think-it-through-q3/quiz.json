@@ -1,0 +1,60 @@
+{
+  "title": "Roots & zeros Think it through — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Constant term of 3x²+5 is",
+      "options": [
+        "5",
+        "0",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "No x."
+    },
+    {
+      "q": "Practice: x³*x² equals",
+      "options": [
+        "x⁶",
+        "2x⁵",
+        "x⁵",
+        "x^9"
+      ],
+      "answer": 2,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Practice: (x²)³ equals",
+      "options": [
+        "x⁵",
+        "3x²",
+        "x⁶",
+        "x^8"
+      ],
+      "answer": 2,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Practice: A degree 3 polynomial has at most",
+      "options": [
+        "3 roots",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "Fundamental theorem."
+    },
+    {
+      "q": "Practice: If (x-2) is a factor, f(2) is",
+      "options": [
+        "0",
+        "2",
+        "-2",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Factor theorem."
+    }
+  ]
+}

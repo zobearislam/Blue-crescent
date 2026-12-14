@@ -1,0 +1,60 @@
+{
+  "title": "Polynomial basics Basics plus — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Leading coefficient of 5x⁴−x is",
+      "options": [
+        "-1",
+        "5",
+        "0",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Coeff of highest degree."
+    },
+    {
+      "q": "Practice: Constant term of 3x²+5 is",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "No x."
+    },
+    {
+      "q": "Practice: x³*x² equals",
+      "options": [
+        "2x⁵",
+        "x^9",
+        "x⁵",
+        "x⁶"
+      ],
+      "answer": 2,
+      "explain": "Add exponents."
+    },
+    {
+      "q": "Practice: (x²)³ equals",
+      "options": [
+        "x^8",
+        "x⁶",
+        "x⁵",
+        "3x²"
+      ],
+      "answer": 1,
+      "explain": "Multiply exponents."
+    },
+    {
+      "q": "Practice: A degree 3 polynomial has at most",
+      "options": [
+        "1",
+        "3 roots",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Fundamental theorem."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Infinite series intro Mini lab — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Factor x²+5x+6",
+      "options": [
+        "(x+1)(x+6)",
+        "(x-2)(x-3)",
+        "(x+5)(x+1)",
+        "(x+2)(x+3)"
+      ],
+      "answer": 3,
+      "explain": "2+3=5,2*3=6."
+    },
+    {
+      "q": "Try this: Expand (x+1)²",
+      "options": [
+        "x²+1",
+        "x²+2x+1",
+        "x²+x+1",
+        "2x+2"
+      ],
+      "answer": 1,
+      "explain": "Square."
+    },
+    {
+      "q": "Try this: A monomial has",
+      "options": [
+        "3 terms",
+        "2 terms",
+        "1 term",
+        "0 terms"
+      ],
+      "answer": 2,
+      "explain": "One."
+    },
+    {
+      "q": "Try this: If f(x)=x²-4, roots are",
+      "options": [
+        "2 only",
+        "2 and -2",
+        "0 and 4",
+        "4 and -4"
+      ],
+      "answer": 1,
+      "explain": "x²=4."
+    },
+    {
+      "q": "Try this: The y-intercept of f(x)=x²+5 is",
+      "options": [
+        "0",
+        "-5",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "x=0."
+    }
+  ]
+}
