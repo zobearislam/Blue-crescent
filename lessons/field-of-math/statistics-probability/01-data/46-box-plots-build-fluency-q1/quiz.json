@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Build fluency — Quiz 1",
+  "questions": [
+    {
+      "q": "IQR is",
+      "options": [
+        "Q3-Q1",
+        "max-min",
+        "mean-median",
+        "Q1+Q3"
+      ],
+      "answer": 0,
+      "explain": "Interquartile range."
+    },
+    {
+      "q": "A sample is",
+      "options": [
+        "a subset of a population",
+        "an error",
+        "a graph",
+        "the whole population"
+      ],
+      "answer": 0,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Population is",
+      "options": [
+        "a sample",
+        "a statistic",
+        "the whole group of interest",
+        "a chart"
+      ],
+      "answer": 2,
+      "explain": "Full group."
+    },
+    {
+      "q": "A bar chart is good for",
+      "options": [
+        "derivatives",
+        "categorical data",
+        "continuous only",
+        "proofs"
+      ],
+      "answer": 1,
+      "explain": "Categories."
+    },
+    {
+      "q": "Mean of 10,10,10 is",
+      "options": [
+        "0",
+        "1",
+        "30",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Same values."
+    }
+  ]
+}

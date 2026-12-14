@@ -1,0 +1,60 @@
+{
+  "title": "Median Skills lab — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "1",
+        "0",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Same values."
+    },
+    {
+      "q": "Review: Mean of 2,4,6 is",
+      "options": [
+        "4",
+        "3",
+        "12",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Average."
+    },
+    {
+      "q": "Review: Median of 1,3,9 is",
+      "options": [
+        "9",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Middle."
+    },
+    {
+      "q": "Review: Mode is the",
+      "options": [
+        "middle",
+        "most frequent value",
+        "range",
+        "average"
+      ],
+      "answer": 1,
+      "explain": "Most common."
+    },
+    {
+      "q": "Review: Range of 2,5,10 is",
+      "options": [
+        "5",
+        "3",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    }
+  ]
+}

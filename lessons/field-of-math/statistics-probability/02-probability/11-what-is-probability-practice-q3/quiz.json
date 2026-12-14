@@ -1,0 +1,60 @@
+{
+  "title": "What is probability? Practice — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Complement of heads on a coin",
+      "options": [
+        "edge",
+        "heads",
+        "tails",
+        "none"
+      ],
+      "answer": 2,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Practice: How many outcomes for one die roll?",
+      "options": [
+        "12",
+        "3",
+        "6",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Practice: If P(A)=1, A is",
+      "options": [
+        "random",
+        "certain",
+        "impossible",
+        "unlikely"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Practice: If P(A)=0, A is",
+      "options": [
+        "even",
+        "certain",
+        "impossible",
+        "likely"
+      ],
+      "answer": 2,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Practice: Probability of a certain event",
+      "options": [
+        "2",
+        "0.5",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    }
+  ]
+}

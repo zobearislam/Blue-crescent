@@ -1,0 +1,60 @@
+{
+  "title": "Probability review — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: A fair die expected value",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Review: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "edge",
+        "none",
+        "tails"
+      ],
+      "answer": 3,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Review: How many outcomes for one die roll?",
+      "options": [
+        "1",
+        "6",
+        "3",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Review: If P(A)=1, A is",
+      "options": [
+        "unlikely",
+        "certain",
+        "impossible",
+        "random"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Review: If P(A)=0, A is",
+      "options": [
+        "likely",
+        "impossible",
+        "certain",
+        "even"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    }
+  ]
+}

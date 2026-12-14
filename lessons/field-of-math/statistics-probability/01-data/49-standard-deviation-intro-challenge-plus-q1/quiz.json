@@ -1,0 +1,60 @@
+{
+  "title": "Standard deviation intro Challenge plus — Quiz 1",
+  "questions": [
+    {
+      "q": "A sample is",
+      "options": [
+        "the whole population",
+        "an error",
+        "a graph",
+        "a subset of a population"
+      ],
+      "answer": 3,
+      "explain": "Part of population."
+    },
+    {
+      "q": "Population is",
+      "options": [
+        "a sample",
+        "a statistic",
+        "the whole group of interest",
+        "a chart"
+      ],
+      "answer": 2,
+      "explain": "Full group."
+    },
+    {
+      "q": "A bar chart is good for",
+      "options": [
+        "derivatives",
+        "proofs",
+        "categorical data",
+        "continuous only"
+      ],
+      "answer": 2,
+      "explain": "Categories."
+    },
+    {
+      "q": "Mean of 10,10,10 is",
+      "options": [
+        "0",
+        "1",
+        "10",
+        "30"
+      ],
+      "answer": 2,
+      "explain": "Same values."
+    },
+    {
+      "q": "Mean of 2,4,6 is",
+      "options": [
+        "6",
+        "4",
+        "12",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "Average."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Permutations — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Two coin flips outcomes count",
+      "options": [
+        "8",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Practice: Permutation cares about",
+      "options": [
+        "shape only",
+        "color only",
+        "order",
+        "no order"
+      ],
+      "answer": 2,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Practice: Combination cares about",
+      "options": [
+        "order",
+        "size only",
+        "selection not order",
+        "speed"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Practice: Expected value is",
+      "options": [
+        "long-run average",
+        "mode",
+        "max",
+        "min"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Practice: Probability range",
+      "options": [
+        "0 to 100 only",
+        "0 to 1",
+        "-1 to 1",
+        "1 to 10"
+      ],
+      "answer": 1,
+      "explain": "Between 0 and 1."
+    }
+  ]
+}

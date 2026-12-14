@@ -1,0 +1,60 @@
+{
+  "title": "Data review Final review — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Histogram shows",
+      "options": [
+        "frequency by bins",
+        "a map",
+        "names only",
+        "a line equation"
+      ],
+      "answer": 0,
+      "explain": "Bins."
+    },
+    {
+      "q": "Quick check: Box plot shows",
+      "options": [
+        "five-number summary",
+        "mean only",
+        "all names",
+        "mode only"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Quick check: Standard deviation measures",
+      "options": [
+        "max",
+        "spread",
+        "count",
+        "center only"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Quick check: If all values equal, range is",
+      "options": [
+        "mean",
+        "1",
+        "0",
+        "undefined"
+      ],
+      "answer": 2,
+      "explain": "No spread."
+    },
+    {
+      "q": "Quick check: Mean is sensitive to",
+      "options": [
+        "none",
+        "bin width",
+        "alphabet",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    }
+  ]
+}

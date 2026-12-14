@@ -1,0 +1,60 @@
+{
+  "title": "What is probability? Warm-up — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Permutation cares about",
+      "options": [
+        "order",
+        "shape only",
+        "no order",
+        "color only"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Try this: Combination cares about",
+      "options": [
+        "size only",
+        "speed",
+        "selection not order",
+        "order"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Try this: Expected value is",
+      "options": [
+        "max",
+        "min",
+        "mode",
+        "long-run average"
+      ],
+      "answer": 3,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Try this: Probability range",
+      "options": [
+        "0 to 1",
+        "-1 to 1",
+        "0 to 100 only",
+        "1 to 10"
+      ],
+      "answer": 0,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Try this: P(event)=favorable/total when",
+      "options": [
+        "never",
+        "outcomes equally likely",
+        "only coins",
+        "always even if biased"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    }
+  ]
+}

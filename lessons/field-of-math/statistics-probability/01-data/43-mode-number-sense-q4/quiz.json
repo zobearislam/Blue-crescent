@@ -1,0 +1,60 @@
+{
+  "title": "Mode Number sense — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Range of 2,5,10 is",
+      "options": [
+        "8",
+        "10",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Try this: Outlier is",
+      "options": [
+        "the mode",
+        "the mean",
+        "far from the rest",
+        "the median"
+      ],
+      "answer": 2,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Try this: Median of 2,4,6,8 is",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Try this: Histogram shows",
+      "options": [
+        "names only",
+        "a map",
+        "a line equation",
+        "frequency by bins"
+      ],
+      "answer": 3,
+      "explain": "Bins."
+    },
+    {
+      "q": "Try this: Box plot shows",
+      "options": [
+        "five-number summary",
+        "mean only",
+        "all names",
+        "mode only"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    }
+  ]
+}

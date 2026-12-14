@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Target practice — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Population is",
+      "options": [
+        "a chart",
+        "a statistic",
+        "a sample",
+        "the whole group of interest"
+      ],
+      "answer": 3,
+      "explain": "Full group."
+    },
+    {
+      "q": "Try this: A bar chart is good for",
+      "options": [
+        "continuous only",
+        "categorical data",
+        "derivatives",
+        "proofs"
+      ],
+      "answer": 1,
+      "explain": "Categories."
+    },
+    {
+      "q": "Try this: Mean of 10,10,10 is",
+      "options": [
+        "30",
+        "10",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Same values."
+    },
+    {
+      "q": "Try this: Mean of 2,4,6 is",
+      "options": [
+        "12",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Average."
+    },
+    {
+      "q": "Try this: Median of 1,3,9 is",
+      "options": [
+        "4",
+        "3",
+        "9",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "Middle."
+    }
+  ]
+}

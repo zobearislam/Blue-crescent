@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability Speed round — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Probability of a certain event",
+      "options": [
+        "2",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Review: Probability of impossible event",
+      "options": [
+        "0.5",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Review: Fair coin P(heads)",
+      "options": [
+        "1/4",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "answer": 3,
+      "explain": "Half."
+    },
+    {
+      "q": "Review: Fair die P(3)",
+      "options": [
+        "3/6",
+        "1/2",
+        "1/6",
+        "1/3"
+      ],
+      "answer": 2,
+      "explain": "One of six."
+    },
+    {
+      "q": "Review: Independent P(A and B)",
+      "options": [
+        "P(A)+P(B)",
+        "P(A)",
+        "P(A)-P(B)",
+        "P(A)*P(B)"
+      ],
+      "answer": 3,
+      "explain": "Multiply."
+    }
+  ]
+}

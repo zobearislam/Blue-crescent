@@ -1,0 +1,60 @@
+{
+  "title": "Independent events Word problems — Quiz 1",
+  "questions": [
+    {
+      "q": "Independent P(A and B)",
+      "options": [
+        "P(A)",
+        "P(A)+P(B)",
+        "P(A)*P(B)",
+        "P(A)-P(B)"
+      ],
+      "answer": 2,
+      "explain": "Multiply."
+    },
+    {
+      "q": "Mutually exclusive P(A or B)",
+      "options": [
+        "P(A)*P(B)",
+        "P(A)+P(B)",
+        "P(A)-P(B)",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Add."
+    },
+    {
+      "q": "Sample space is",
+      "options": [
+        "impossible only",
+        "one outcome",
+        "all possible outcomes",
+        "favorable only"
+      ],
+      "answer": 2,
+      "explain": "Everything possible."
+    },
+    {
+      "q": "P(not A) when P(A)=0.3",
+      "options": [
+        "0",
+        "0.7",
+        "1.3",
+        "0.3"
+      ],
+      "answer": 1,
+      "explain": "Complement."
+    },
+    {
+      "q": "Two coin flips outcomes count",
+      "options": [
+        "4",
+        "8",
+        "3",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "HH,HT,TH,TT."
+    }
+  ]
+}

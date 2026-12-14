@@ -1,0 +1,60 @@
+{
+  "title": "Independent events Word problems — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: P(event)=favorable/total when",
+      "options": [
+        "always even if biased",
+        "outcomes equally likely",
+        "only coins",
+        "never"
+      ],
+      "answer": 1,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Try this: With replacement keeps",
+      "options": [
+        "pool smaller",
+        "no pool",
+        "pool the same",
+        "pool larger"
+      ],
+      "answer": 2,
+      "explain": "Item returned."
+    },
+    {
+      "q": "Try this: A fair die expected value",
+      "options": [
+        "3",
+        "3.5",
+        "6",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Try this: Complement of heads on a coin",
+      "options": [
+        "tails",
+        "edge",
+        "none",
+        "heads"
+      ],
+      "answer": 0,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Try this: How many outcomes for one die roll?",
+      "options": [
+        "6",
+        "12",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "Six faces."
+    }
+  ]
+}

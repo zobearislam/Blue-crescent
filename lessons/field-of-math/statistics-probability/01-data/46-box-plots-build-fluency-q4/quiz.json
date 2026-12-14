@@ -1,0 +1,60 @@
+{
+  "title": "Box plots Build fluency — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Outlier is",
+      "options": [
+        "the mode",
+        "the median",
+        "far from the rest",
+        "the mean"
+      ],
+      "answer": 2,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Try this: Median of 2,4,6,8 is",
+      "options": [
+        "20",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "Middle two averaged."
+    },
+    {
+      "q": "Try this: Histogram shows",
+      "options": [
+        "a line equation",
+        "frequency by bins",
+        "names only",
+        "a map"
+      ],
+      "answer": 1,
+      "explain": "Bins."
+    },
+    {
+      "q": "Try this: Box plot shows",
+      "options": [
+        "all names",
+        "mode only",
+        "mean only",
+        "five-number summary"
+      ],
+      "answer": 3,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Try this: Standard deviation measures",
+      "options": [
+        "center only",
+        "spread",
+        "max",
+        "count"
+      ],
+      "answer": 1,
+      "explain": "Spread around mean."
+    }
+  ]
+}

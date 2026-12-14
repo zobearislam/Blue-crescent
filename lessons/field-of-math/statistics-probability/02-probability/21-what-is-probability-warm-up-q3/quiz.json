@@ -1,0 +1,60 @@
+{
+  "title": "What is probability? Warm-up — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: Sample space is",
+      "options": [
+        "favorable only",
+        "impossible only",
+        "all possible outcomes",
+        "one outcome"
+      ],
+      "answer": 2,
+      "explain": "Everything possible."
+    },
+    {
+      "q": "Practice: P(not A) when P(A)=0.3",
+      "options": [
+        "0.7",
+        "1.3",
+        "0",
+        "0.3"
+      ],
+      "answer": 0,
+      "explain": "Complement."
+    },
+    {
+      "q": "Practice: Two coin flips outcomes count",
+      "options": [
+        "8",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Practice: Permutation cares about",
+      "options": [
+        "color only",
+        "no order",
+        "shape only",
+        "order"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Practice: Combination cares about",
+      "options": [
+        "speed",
+        "selection not order",
+        "order",
+        "size only"
+      ],
+      "answer": 1,
+      "explain": "Order doesn't matter."
+    }
+  ]
+}

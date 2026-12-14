@@ -1,0 +1,60 @@
+{
+  "title": "Dependent events — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: P(not A) when P(A)=0.3",
+      "options": [
+        "0.7",
+        "1.3",
+        "0.3",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Complement."
+    },
+    {
+      "q": "Practice: Two coin flips outcomes count",
+      "options": [
+        "4",
+        "8",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Practice: Permutation cares about",
+      "options": [
+        "no order",
+        "order",
+        "shape only",
+        "color only"
+      ],
+      "answer": 1,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Practice: Combination cares about",
+      "options": [
+        "selection not order",
+        "speed",
+        "size only",
+        "order"
+      ],
+      "answer": 0,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Practice: Expected value is",
+      "options": [
+        "long-run average",
+        "min",
+        "mode",
+        "max"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    }
+  ]
+}

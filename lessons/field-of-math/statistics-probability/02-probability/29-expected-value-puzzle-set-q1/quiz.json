@@ -1,0 +1,60 @@
+{
+  "title": "Expected value Puzzle set — Quiz 1",
+  "questions": [
+    {
+      "q": "Complement of heads on a coin",
+      "options": [
+        "none",
+        "tails",
+        "edge",
+        "heads"
+      ],
+      "answer": 1,
+      "explain": "Not heads."
+    },
+    {
+      "q": "How many outcomes for one die roll?",
+      "options": [
+        "3",
+        "12",
+        "6",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Six faces."
+    },
+    {
+      "q": "If P(A)=1, A is",
+      "options": [
+        "unlikely",
+        "random",
+        "certain",
+        "impossible"
+      ],
+      "answer": 2,
+      "explain": "Certain."
+    },
+    {
+      "q": "If P(A)=0, A is",
+      "options": [
+        "even",
+        "likely",
+        "certain",
+        "impossible"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Probability of a certain event",
+      "options": [
+        "0.5",
+        "1",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    }
+  ]
+}

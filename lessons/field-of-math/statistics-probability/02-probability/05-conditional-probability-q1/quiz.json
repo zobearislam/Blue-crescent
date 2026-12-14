@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability — Quiz 1",
+  "questions": [
+    {
+      "q": "Two coin flips outcomes count",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "8"
+      ],
+      "answer": 0,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Permutation cares about",
+      "options": [
+        "order",
+        "shape only",
+        "color only",
+        "no order"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Combination cares about",
+      "options": [
+        "order",
+        "size only",
+        "selection not order",
+        "speed"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Expected value is",
+      "options": [
+        "min",
+        "max",
+        "mode",
+        "long-run average"
+      ],
+      "answer": 3,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Probability range",
+      "options": [
+        "0 to 1",
+        "0 to 100 only",
+        "1 to 10",
+        "-1 to 1"
+      ],
+      "answer": 0,
+      "explain": "Between 0 and 1."
+    }
+  ]
+}

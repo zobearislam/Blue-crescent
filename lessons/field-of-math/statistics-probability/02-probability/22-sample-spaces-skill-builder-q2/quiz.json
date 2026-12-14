@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces Skill builder — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: Combination cares about",
+      "options": [
+        "speed",
+        "order",
+        "size only",
+        "selection not order"
+      ],
+      "answer": 3,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Quick check: Expected value is",
+      "options": [
+        "mode",
+        "max",
+        "min",
+        "long-run average"
+      ],
+      "answer": 3,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Quick check: Probability range",
+      "options": [
+        "0 to 1",
+        "0 to 100 only",
+        "-1 to 1",
+        "1 to 10"
+      ],
+      "answer": 0,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Quick check: P(event)=favorable/total when",
+      "options": [
+        "always even if biased",
+        "only coins",
+        "never",
+        "outcomes equally likely"
+      ],
+      "answer": 3,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Quick check: With replacement keeps",
+      "options": [
+        "no pool",
+        "pool the same",
+        "pool smaller",
+        "pool larger"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces Challenge — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Sample space is",
+      "options": [
+        "favorable only",
+        "one outcome",
+        "all possible outcomes",
+        "impossible only"
+      ],
+      "answer": 2,
+      "explain": "Everything possible."
+    },
+    {
+      "q": "Try this: P(not A) when P(A)=0.3",
+      "options": [
+        "0.3",
+        "0.7",
+        "1.3",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Complement."
+    },
+    {
+      "q": "Try this: Two coin flips outcomes count",
+      "options": [
+        "8",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Try this: Permutation cares about",
+      "options": [
+        "shape only",
+        "no order",
+        "color only",
+        "order"
+      ],
+      "answer": 3,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Try this: Combination cares about",
+      "options": [
+        "size only",
+        "speed",
+        "selection not order",
+        "order"
+      ],
+      "answer": 2,
+      "explain": "Order doesn't matter."
+    }
+  ]
+}

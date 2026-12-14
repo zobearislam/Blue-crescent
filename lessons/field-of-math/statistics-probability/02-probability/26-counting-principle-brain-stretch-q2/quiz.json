@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle Brain stretch — Quiz 2",
+  "questions": [
+    {
+      "q": "Quick check: If P(A)=1, A is",
+      "options": [
+        "impossible",
+        "certain",
+        "random",
+        "unlikely"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Quick check: If P(A)=0, A is",
+      "options": [
+        "certain",
+        "even",
+        "likely",
+        "impossible"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Quick check: Probability of a certain event",
+      "options": [
+        "0.5",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Quick check: Probability of impossible event",
+      "options": [
+        "0.5",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": 1,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Quick check: Fair coin P(heads)",
+      "options": [
+        "1/4",
+        "1",
+        "1/2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Half."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Dependent events — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Combination cares about",
+      "options": [
+        "size only",
+        "speed",
+        "order",
+        "selection not order"
+      ],
+      "answer": 3,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Try this: Expected value is",
+      "options": [
+        "max",
+        "min",
+        "long-run average",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Try this: Probability range",
+      "options": [
+        "-1 to 1",
+        "0 to 100 only",
+        "0 to 1",
+        "1 to 10"
+      ],
+      "answer": 2,
+      "explain": "Between 0 and 1."
+    },
+    {
+      "q": "Try this: P(event)=favorable/total when",
+      "options": [
+        "only coins",
+        "always even if biased",
+        "never",
+        "outcomes equally likely"
+      ],
+      "answer": 3,
+      "explain": "Classical probability."
+    },
+    {
+      "q": "Try this: With replacement keeps",
+      "options": [
+        "no pool",
+        "pool the same",
+        "pool smaller",
+        "pool larger"
+      ],
+      "answer": 1,
+      "explain": "Item returned."
+    }
+  ]
+}

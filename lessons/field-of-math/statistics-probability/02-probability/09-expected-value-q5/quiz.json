@@ -1,0 +1,60 @@
+{
+  "title": "Expected value — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Two coin flips outcomes count",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "8"
+      ],
+      "answer": 0,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Review: Permutation cares about",
+      "options": [
+        "order",
+        "no order",
+        "color only",
+        "shape only"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    },
+    {
+      "q": "Review: Combination cares about",
+      "options": [
+        "speed",
+        "size only",
+        "order",
+        "selection not order"
+      ],
+      "answer": 3,
+      "explain": "Order doesn't matter."
+    },
+    {
+      "q": "Review: Expected value is",
+      "options": [
+        "long-run average",
+        "max",
+        "min",
+        "mode"
+      ],
+      "answer": 0,
+      "explain": "Weighted average."
+    },
+    {
+      "q": "Review: Probability range",
+      "options": [
+        "0 to 100 only",
+        "1 to 10",
+        "-1 to 1",
+        "0 to 1"
+      ],
+      "answer": 3,
+      "explain": "Between 0 and 1."
+    }
+  ]
+}

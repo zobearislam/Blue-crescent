@@ -1,0 +1,60 @@
+{
+  "title": "Data review Final review — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: If all values equal, range is",
+      "options": [
+        "undefined",
+        "mean",
+        "1",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "No spread."
+    },
+    {
+      "q": "Practice: Mean is sensitive to",
+      "options": [
+        "outliers",
+        "none",
+        "alphabet",
+        "bin width"
+      ],
+      "answer": 0,
+      "explain": "Extremes pull mean."
+    },
+    {
+      "q": "Practice: Q1 is the",
+      "options": [
+        "75th",
+        "25th percentile",
+        "100th",
+        "50th"
+      ],
+      "answer": 1,
+      "explain": "First quartile."
+    },
+    {
+      "q": "Practice: Q2 is the",
+      "options": [
+        "mean",
+        "min",
+        "median",
+        "mode"
+      ],
+      "answer": 2,
+      "explain": "50th percentile."
+    },
+    {
+      "q": "Practice: Scatter plot shows",
+      "options": [
+        "a definition",
+        "relationship between two variables",
+        "one value",
+        "a pie"
+      ],
+      "answer": 1,
+      "explain": "Paired data."
+    }
+  ]
+}

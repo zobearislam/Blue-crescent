@@ -1,0 +1,60 @@
+{
+  "title": "Mode Number sense — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Histogram shows",
+      "options": [
+        "a line equation",
+        "frequency by bins",
+        "a map",
+        "names only"
+      ],
+      "answer": 1,
+      "explain": "Bins."
+    },
+    {
+      "q": "Review: Box plot shows",
+      "options": [
+        "five-number summary",
+        "mode only",
+        "all names",
+        "mean only"
+      ],
+      "answer": 0,
+      "explain": "Min,Q1,median,Q3,max."
+    },
+    {
+      "q": "Review: Standard deviation measures",
+      "options": [
+        "max",
+        "count",
+        "center only",
+        "spread"
+      ],
+      "answer": 3,
+      "explain": "Spread around mean."
+    },
+    {
+      "q": "Review: If all values equal, range is",
+      "options": [
+        "1",
+        "0",
+        "undefined",
+        "mean"
+      ],
+      "answer": 1,
+      "explain": "No spread."
+    },
+    {
+      "q": "Review: Mean is sensitive to",
+      "options": [
+        "none",
+        "alphabet",
+        "bin width",
+        "outliers"
+      ],
+      "answer": 3,
+      "explain": "Extremes pull mean."
+    }
+  ]
+}

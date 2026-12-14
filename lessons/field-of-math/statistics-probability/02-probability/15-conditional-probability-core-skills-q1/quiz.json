@@ -1,0 +1,60 @@
+{
+  "title": "Conditional probability Core skills — Quiz 1",
+  "questions": [
+    {
+      "q": "If P(A)=1, A is",
+      "options": [
+        "impossible",
+        "certain",
+        "unlikely",
+        "random"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "If P(A)=0, A is",
+      "options": [
+        "impossible",
+        "likely",
+        "certain",
+        "even"
+      ],
+      "answer": 0,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Probability of a certain event",
+      "options": [
+        "1",
+        "0.5",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Certain."
+    },
+    {
+      "q": "Probability of impossible event",
+      "options": [
+        "0.5",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Fair coin P(heads)",
+      "options": [
+        "1/2",
+        "1/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Half."
+    }
+  ]
+}

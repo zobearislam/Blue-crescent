@@ -1,0 +1,60 @@
+{
+  "title": "Combinations — Quiz 3",
+  "questions": [
+    {
+      "q": "Practice: A fair die expected value",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "3.5"
+      ],
+      "answer": 3,
+      "explain": "Average 1-6."
+    },
+    {
+      "q": "Practice: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "none",
+        "tails",
+        "edge"
+      ],
+      "answer": 2,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Practice: How many outcomes for one die roll?",
+      "options": [
+        "1",
+        "6",
+        "3",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Practice: If P(A)=1, A is",
+      "options": [
+        "unlikely",
+        "impossible",
+        "random",
+        "certain"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    },
+    {
+      "q": "Practice: If P(A)=0, A is",
+      "options": [
+        "likely",
+        "even",
+        "certain",
+        "impossible"
+      ],
+      "answer": 3,
+      "explain": "Impossible."
+    }
+  ]
+}

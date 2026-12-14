@@ -1,0 +1,60 @@
+{
+  "title": "Sample spaces — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Complement of heads on a coin",
+      "options": [
+        "heads",
+        "none",
+        "tails",
+        "edge"
+      ],
+      "answer": 2,
+      "explain": "Not heads."
+    },
+    {
+      "q": "Try this: How many outcomes for one die roll?",
+      "options": [
+        "6",
+        "1",
+        "3",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "Six faces."
+    },
+    {
+      "q": "Try this: If P(A)=1, A is",
+      "options": [
+        "unlikely",
+        "certain",
+        "random",
+        "impossible"
+      ],
+      "answer": 1,
+      "explain": "Certain."
+    },
+    {
+      "q": "Try this: If P(A)=0, A is",
+      "options": [
+        "likely",
+        "certain",
+        "impossible",
+        "even"
+      ],
+      "answer": 2,
+      "explain": "Impossible."
+    },
+    {
+      "q": "Try this: Probability of a certain event",
+      "options": [
+        "0.5",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "Certain."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Mean Basics plus — Quiz 1",
+  "questions": [
+    {
+      "q": "Mean of 2,4,6 is",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "Average."
+    },
+    {
+      "q": "Median of 1,3,9 is",
+      "options": [
+        "9",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "Middle."
+    },
+    {
+      "q": "Mode is the",
+      "options": [
+        "most frequent value",
+        "range",
+        "middle",
+        "average"
+      ],
+      "answer": 0,
+      "explain": "Most common."
+    },
+    {
+      "q": "Range of 2,5,10 is",
+      "options": [
+        "3",
+        "8",
+        "5",
+        "10"
+      ],
+      "answer": 1,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Outlier is",
+      "options": [
+        "far from the rest",
+        "the median",
+        "the mode",
+        "the mean"
+      ],
+      "answer": 0,
+      "explain": "Unusual value."
+    }
+  ]
+}

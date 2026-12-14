@@ -1,0 +1,60 @@
+{
+  "title": "Expected value — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Mutually exclusive P(A or B)",
+      "options": [
+        "P(A)+P(B)",
+        "P(A)*P(B)",
+        "0",
+        "P(A)-P(B)"
+      ],
+      "answer": 0,
+      "explain": "Add."
+    },
+    {
+      "q": "Try this: Sample space is",
+      "options": [
+        "all possible outcomes",
+        "favorable only",
+        "one outcome",
+        "impossible only"
+      ],
+      "answer": 0,
+      "explain": "Everything possible."
+    },
+    {
+      "q": "Try this: P(not A) when P(A)=0.3",
+      "options": [
+        "1.3",
+        "0.3",
+        "0.7",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Complement."
+    },
+    {
+      "q": "Try this: Two coin flips outcomes count",
+      "options": [
+        "8",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "HH,HT,TH,TT."
+    },
+    {
+      "q": "Try this: Permutation cares about",
+      "options": [
+        "order",
+        "color only",
+        "shape only",
+        "no order"
+      ],
+      "answer": 0,
+      "explain": "Order matters."
+    }
+  ]
+}

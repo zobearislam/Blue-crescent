@@ -1,0 +1,60 @@
+{
+  "title": "Quartiles Target practice — Quiz 5",
+  "questions": [
+    {
+      "q": "Review: Mean of 2,4,6 is",
+      "options": [
+        "12",
+        "3",
+        "6",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "Average."
+    },
+    {
+      "q": "Review: Median of 1,3,9 is",
+      "options": [
+        "3",
+        "9",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "Middle."
+    },
+    {
+      "q": "Review: Mode is the",
+      "options": [
+        "average",
+        "most frequent value",
+        "middle",
+        "range"
+      ],
+      "answer": 1,
+      "explain": "Most common."
+    },
+    {
+      "q": "Review: Range of 2,5,10 is",
+      "options": [
+        "8",
+        "5",
+        "3",
+        "10"
+      ],
+      "answer": 0,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Review: Outlier is",
+      "options": [
+        "the mean",
+        "far from the rest",
+        "the median",
+        "the mode"
+      ],
+      "answer": 1,
+      "explain": "Unusual value."
+    }
+  ]
+}

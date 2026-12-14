@@ -1,0 +1,60 @@
+{
+  "title": "Range Think it through — Quiz 1",
+  "questions": [
+    {
+      "q": "Median of 1,3,9 is",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "Middle."
+    },
+    {
+      "q": "Mode is the",
+      "options": [
+        "range",
+        "most frequent value",
+        "middle",
+        "average"
+      ],
+      "answer": 1,
+      "explain": "Most common."
+    },
+    {
+      "q": "Range of 2,5,10 is",
+      "options": [
+        "5",
+        "10",
+        "8",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "Max-min."
+    },
+    {
+      "q": "Outlier is",
+      "options": [
+        "the mean",
+        "far from the rest",
+        "the mode",
+        "the median"
+      ],
+      "answer": 1,
+      "explain": "Unusual value."
+    },
+    {
+      "q": "Median of 2,4,6,8 is",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "20"
+      ],
+      "answer": 2,
+      "explain": "Middle two averaged."
+    }
+  ]
+}

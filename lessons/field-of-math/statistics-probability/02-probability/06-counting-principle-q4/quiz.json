@@ -1,0 +1,60 @@
+{
+  "title": "Counting principle — Quiz 4",
+  "questions": [
+    {
+      "q": "Try this: Independent P(A and B)",
+      "options": [
+        "P(A)+P(B)",
+        "P(A)",
+        "P(A)*P(B)",
+        "P(A)-P(B)"
+      ],
+      "answer": 2,
+      "explain": "Multiply."
+    },
+    {
+      "q": "Try this: Mutually exclusive P(A or B)",
+      "options": [
+        "P(A)+P(B)",
+        "0",
+        "P(A)*P(B)",
+        "P(A)-P(B)"
+      ],
+      "answer": 0,
+      "explain": "Add."
+    },
+    {
+      "q": "Try this: Sample space is",
+      "options": [
+        "impossible only",
+        "favorable only",
+        "all possible outcomes",
+        "one outcome"
+      ],
+      "answer": 2,
+      "explain": "Everything possible."
+    },
+    {
+      "q": "Try this: P(not A) when P(A)=0.3",
+      "options": [
+        "0.7",
+        "0",
+        "1.3",
+        "0.3"
+      ],
+      "answer": 0,
+      "explain": "Complement."
+    },
+    {
+      "q": "Try this: Two coin flips outcomes count",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "explain": "HH,HT,TH,TT."
+    }
+  ]
+}
