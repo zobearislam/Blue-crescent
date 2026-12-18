@@ -1,0 +1,18 @@
+{
+  "title": "Articles and Noun Gender",
+  "info": ["Every German noun has a grammatical gender: masculine, feminine, or neuter.", "The definite articles are der for masculine nouns, die for feminine nouns, and das for neuter nouns in the nominative case."],
+  "questions": [
+    {"q": "Which definite article goes with Tisch (table) in the nominative case?", "options": ["die", "der", "das", "den"], "answer": 1, "explain": "Tisch is masculine, so its nominative article is der."},
+    {"q": "Which definite article goes with Lampe (lamp) in the nominative case?", "options": ["das", "den", "die", "der"], "answer": 2, "explain": "Lampe is feminine, so its nominative article is die."},
+    {"q": "Which definite article goes with Buch (book) in the nominative case?", "options": ["den", "das", "der", "die"], "answer": 1, "explain": "Buch is neuter, so its nominative article is das."},
+    {"q": "Which definite article goes with Hund (dog) in the nominative case?", "options": ["die", "das", "den", "der"], "answer": 3, "explain": "Hund is masculine, so its nominative article is der."},
+    {"q": "Which definite article goes with Schule (school) in the nominative case?", "options": ["der", "die", "das", "den"], "answer": 1, "explain": "Schule is feminine, so its nominative article is die."},
+    {"q": "Which definite article goes with Auto (car) in the nominative case?", "options": ["das", "die", "der", "den"], "answer": 0, "explain": "Auto is neuter, so its nominative article is das."},
+    {"q": "Which definite article goes with Apfel (apple) in the nominative case?", "options": ["den", "die", "der", "das"], "answer": 2, "explain": "Apfel is masculine, so its nominative article is der."},
+    {"q": "Which definite article goes with Blume (flower) in the nominative case?", "options": ["das", "der", "den", "die"], "answer": 3, "explain": "Blume is feminine, so its nominative article is die."},
+    {"q": "Which definite article goes with Fenster (window) in the nominative case?", "options": ["die", "das", "den", "der"], "answer": 1, "explain": "Fenster is neuter, so its nominative article is das."},
+    {"q": "Which definite article goes with Vater (father) in the nominative case?", "options": ["der", "den", "das", "die"], "answer": 0, "explain": "Vater is masculine, so its nominative article is der."},
+    {"q": "Which definite article goes with Zeitung (newspaper) in the nominative case?", "options": ["das", "den", "die", "der"], "answer": 2, "explain": "Zeitung is feminine, so its nominative article is die."},
+    {"q": "Which definite article goes with Mädchen (girl) in the nominative case?", "options": ["den", "der", "die", "das"], "answer": 3, "explain": "Mädchen is neuter, so its nominative article is das."}
+  ]
+}

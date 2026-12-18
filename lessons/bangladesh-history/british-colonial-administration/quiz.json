@@ -1,0 +1,18 @@
+{
+  "title": "British Colonial Administration in Bengal",
+  "info": ["The British East India Company gained the right to collect revenue in Bengal in 1765.", "In 1858, after the Indian Rebellion of 1857, the British Crown took direct control from the Company."],
+  "questions": [
+    {"q": "Which battle in 1757 helped the East India Company gain power in Bengal?", "options": ["Battle of Buxar", "Battle of Plassey", "Battle of Panipat", "Battle of Seringapatam"], "answer": 1, "explain": "The Company’s victory at the Battle of Plassey helped it gain political influence in Bengal."},
+    {"q": "What right did the Company gain in Bengal in 1765?", "options": ["The right to choose the Mughal emperor", "The right to end all local courts", "The right to collect revenue", "The right to move the capital to Delhi"], "answer": 2, "explain": "The Mughal emperor granted the Company the right to collect revenue in Bengal, Bihar, and Orissa."},
+    {"q": "Who became the first Governor-General of Bengal under the Regulating Act of 1773?", "options": ["Warren Hastings", "Lord Curzon", "Lord Cornwallis", "Robert Clive"], "answer": 0, "explain": "Warren Hastings became the first Governor-General of Bengal under the 1773 Act."},
+    {"q": "Which land revenue system was introduced in Bengal in 1793?", "options": ["Ryotwari Settlement", "Mahalwari Settlement", "Dual Government", "Permanent Settlement"], "answer": 3, "explain": "Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793."},
+    {"q": "Under the Permanent Settlement, who was mainly responsible for paying the fixed land revenue to the Company?", "options": ["Village teachers", "Zamindars", "Sepoys", "Merchants"], "answer": 1, "explain": "The Permanent Settlement made zamindars responsible for paying a fixed amount of land revenue."},
+    {"q": "What happened to Company rule in India in 1858?", "options": ["The Company gained control of all princely states", "The Mughal emperor took direct control", "The British Crown took direct control", "Bengal became independent"], "answer": 2, "explain": "The Government of India Act of 1858 transferred rule from the Company to the British Crown."},
+    {"q": "Who ordered the partition of Bengal in 1905?", "options": ["Lord Curzon", "Warren Hastings", "Lord Cornwallis", "Lord Mountbatten"], "answer": 0, "explain": "Viceroy Lord Curzon’s government carried out the partition of Bengal in 1905."},
+    {"q": "What was the name of the new province formed in 1905 from eastern Bengal and Assam?", "options": ["Bengal Presidency", "United Provinces", "East India Province", "Eastern Bengal and Assam"], "answer": 3, "explain": "The 1905 partition created a province called Eastern Bengal and Assam."},
+    {"q": "What was the capital of Eastern Bengal and Assam after the 1905 partition?", "options": ["Calcutta", "Dhaka", "Delhi", "Chittagong"], "answer": 1, "explain": "Dhaka was made the capital of the new province of Eastern Bengal and Assam."},
+    {"q": "In which year was the partition of Bengal annulled?", "options": ["1905", "1909", "1911", "1919"], "answer": 2, "explain": "The British government annulled the partition of Bengal in 1911."},
+    {"q": "In 1911, which city replaced Calcutta as the capital of British India?", "options": ["Delhi", "Dhaka", "Bombay", "Madras"], "answer": 0, "explain": "In 1911, the British announced that the capital of British India would move from Calcutta to Delhi."},
+    {"q": "When did British colonial rule in Bengal end as British India was partitioned?", "options": ["1858", "1905", "1911", "1947"], "answer": 3, "explain": "British rule ended in 1947, when British India was partitioned and Bengal was divided between India and Pakistan."}
+  ]
+}

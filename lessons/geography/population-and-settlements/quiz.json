@@ -1,0 +1,18 @@
+{
+  "title": "Population and Settlements",
+  "info": ["A population is the number of people living in a place. Population density is the number of people living in a unit of area.", "A settlement is a place where people live, such as a village, town, or city."],
+  "questions": [
+    {"q": "What does population density measure?", "options": ["The number of people per unit of area", "The number of houses in a country", "The number of people born each year", "The distance between two cities"], "answer": 0, "explain": "Population density compares the number of people with the area they live in."},
+    {"q": "Which is an example of a settlement?", "options": ["A mountain range", "A village", "A river", "A desert"], "answer": 1, "explain": "A village is a place where people live."},
+    {"q": "What is migration?", "options": ["The growth of a city’s buildings", "The measurement of land area", "The movement of people to live in another place", "The change in weather over a year"], "answer": 2, "explain": "Migration means moving from one place to another to live."},
+    {"q": "Which place is usually described as rural?", "options": ["A busy city centre", "An industrial district", "A large port", "The countryside around a small village"], "answer": 3, "explain": "Rural areas are countryside areas with smaller settlements."},
+    {"q": "What is natural increase in a population?", "options": ["When births outnumber deaths", "When more people move away than move in", "When a town builds new homes", "When people live longer in cities"], "answer": 0, "explain": "Natural increase happens when births exceed deaths."},
+    {"q": "Which is a common reason people settle near a river?", "options": ["Rivers prevent all floods", "Rivers can provide water", "Rivers make the land colder", "Rivers stop transport"], "answer": 1, "explain": "Rivers can provide water for people, farms, and other uses."},
+    {"q": "What is a census?", "options": ["A map showing roads", "A study of a region’s rocks", "An official count of a population", "A plan for building a town"], "answer": 2, "explain": "A census gathers information about the people in a population."},
+    {"q": "Which is most likely to attract people to move to a city?", "options": ["Fewer schools and hospitals", "Less access to transport", "A lack of jobs", "More opportunities for work"], "answer": 3, "explain": "People may move to cities to find work."},
+    {"q": "What does population distribution describe?", "options": ["Where people live across an area", "How many births happen in one year", "The age of every person in a place", "The size of each home"], "answer": 0, "explain": "Population distribution shows how people are spread across a place."},
+    {"q": "Which settlement is generally the largest?", "options": ["A hamlet", "A city", "A single farm", "A small village"], "answer": 1, "explain": "Cities generally have more people and buildings than villages or hamlets."},
+    {"q": "Which can make a steep mountain area harder to settle?", "options": ["A nearby source of water", "A useful transport route", "Difficult building conditions", "A mild climate"], "answer": 2, "explain": "Steep slopes can make building homes and roads more difficult."},
+    {"q": "What is a push factor for migration?", "options": ["A new job in another place", "A good school nearby", "A family home in a safe area", "A lack of work that makes people leave"], "answer": 3, "explain": "A push factor is a problem that encourages people to leave a place."}
+  ]
+}

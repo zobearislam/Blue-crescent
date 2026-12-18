@@ -1,0 +1,18 @@
+{
+  "title": "Songwriting",
+  "info": ["A song often combines a melody, rhythm, and lyrics.", "A chorus is a section that often repeats and carries the main idea of a song."],
+  "questions": [
+    {"q": "What is a melody?", "options": ["A pattern of high and low notes", "A list of song titles", "A type of drum", "A stage costume"], "answer": 0, "explain": "A melody is a pattern of notes that listeners can sing or hum."},
+    {"q": "What are lyrics?", "options": ["The speed of a song", "The words of a song", "The sound of a guitar string", "The spaces between beats"], "answer": 1, "explain": "Lyrics are the words sung or spoken in a song."},
+    {"q": "Which section often repeats and shares a song’s main idea?", "options": ["The tuning", "The sound check", "The chorus", "The instrument case"], "answer": 2, "explain": "A chorus often returns several times and highlights the main idea."},
+    {"q": "What does rhythm describe in music?", "options": ["The words in a song", "The notes’ names only", "The song’s cover art", "The pattern of beats and sounds over time"], "answer": 3, "explain": "Rhythm is the pattern of beats and sounds as they happen over time."},
+    {"q": "What is a verse often used for in a song?", "options": ["Adding details or moving the story forward", "Tuning an instrument", "Naming the song’s key", "Replacing every beat with silence"], "answer": 0, "explain": "Verses often add details or develop the song’s story."},
+    {"q": "What is a rhyme?", "options": ["A kind of microphone", "A repeated drum beat", "A word ending that sounds like another word ending", "A group of instruments"], "answer": 2, "explain": "Words rhyme when their ending sounds are alike."},
+    {"q": "What is a hook in a song?", "options": ["A tool for hanging a coat", "A memorable musical or lyrical idea", "A note that must be sung quietly", "A rule that every song must follow"], "answer": 1, "explain": "A hook is a catchy idea that helps a song stay in a listener’s mind."},
+    {"q": "What does tempo tell you?", "options": ["How many lyrics a song has", "Which instruments are allowed", "Where the song was written", "How fast or slow the music is"], "answer": 3, "explain": "Tempo describes the speed of the music."},
+    {"q": "Which is one way a songwriter can begin a new song?", "options": ["Start with a lyric, melody, or rhythm idea", "Use only the same notes as every other song", "Avoid making any musical choices", "Write the ending before choosing a sound"], "answer": 0, "explain": "A songwriter can begin with many kinds of ideas, including words, notes, or rhythms."},
+    {"q": "What is a bridge often used for in a song?", "options": ["Keeping the song at exactly one note", "Creating a contrasting section before returning to familiar material", "Replacing the lyrics with a song title", "Making every section the same"], "answer": 1, "explain": "A bridge often adds contrast before the song returns to a familiar section."},
+    {"q": "What is a draft of song lyrics?", "options": ["A finished recording that cannot change", "A list of instruments on stage", "An early version that can be revised", "A set of rules for listening"], "answer": 2, "explain": "A draft is an early version that a songwriter can change and improve."},
+    {"q": "Why might a songwriter revise a song?", "options": ["To make sure it has no melody", "To stop the song from having a rhythm", "To make every word rhyme", "To improve how the words and music work together"], "answer": 3, "explain": "Revision can help the lyrics and music fit together more effectively."}
+  ]
+}

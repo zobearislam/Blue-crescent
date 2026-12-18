@@ -1,0 +1,18 @@
+{
+  "title": "Fungi",
+  "info": ["Fungi are living things that absorb nutrients from their surroundings.", "Many fungi make spores, which can grow into new fungi in suitable conditions."],
+  "questions": [
+    {"q": "Which group do mushrooms belong to?", "options": ["Plants", "Animals", "Fungi", "Bacteria"], "answer": 2, "explain": "Mushrooms are fungi, not plants or animals."},
+    {"q": "How do fungi get nutrients?", "options": ["They absorb nutrients from their surroundings", "They make food using sunlight", "They drink only water", "They hunt with teeth"], "answer": 0, "explain": "Fungi absorb nutrients from materials around them."},
+    {"q": "What is a mushroom?", "options": ["A kind of plant leaf", "A fungus's spore-producing structure", "A type of animal nest", "A seed"], "answer": 1, "explain": "Many fungi grow mushrooms to produce and release spores."},
+    {"q": "Which tiny fungus is often used to make bread rise?", "options": ["Mold", "Mushroom", "Moss", "Yeast"], "answer": 3, "explain": "Yeast releases gas as it feeds, helping bread dough rise."},
+    {"q": "What do fungi often release to reproduce?", "options": ["Seeds", "Spores", "Pollen", "Eggs"], "answer": 1, "explain": "Many fungi reproduce by releasing spores."},
+    {"q": "What role do many fungi have in nature?", "options": ["They make sunlight", "They turn rocks into animals", "They break down dead material", "They stop all plants from growing"], "answer": 2, "explain": "Many fungi are decomposers that break down dead material."},
+    {"q": "Do fungi make their own food using sunlight?", "options": ["No, fungi absorb nutrients instead", "Yes, all fungi do", "Only mushrooms do", "Only fungi in forests do"], "answer": 0, "explain": "Fungi do not photosynthesize; they get nutrients from other materials."},
+    {"q": "What is the main body of many fungi made of?", "options": ["Roots", "Feathers", "Scales", "Thin threads called hyphae"], "answer": 3, "explain": "Many fungi are made of tiny threads called hyphae."},
+    {"q": "What is mold?", "options": ["A kind of fungus", "A kind of seed", "A small insect", "A type of rock"], "answer": 0, "explain": "Mold is a type of fungus that often grows on damp materials."},
+    {"q": "What do some fungi do with the roots of plants?", "options": ["They turn the roots into leaves", "They can exchange nutrients with the roots", "They make the roots move", "They stop the roots absorbing water"], "answer": 1, "explain": "Some fungi and plant roots exchange nutrients in a helpful partnership."},
+    {"q": "Which statement about fungi is true?", "options": ["All fungi are mushrooms", "Fungi are a type of plant", "Some fungi are single-celled", "All fungi live in water"], "answer": 2, "explain": "Yeast is an example of a single-celled fungus."},
+    {"q": "What substance is found in the cell walls of fungi?", "options": ["Chlorophyll", "Keratin", "Starch", "Chitin"], "answer": 3, "explain": "Fungal cell walls contain chitin."}
+  ]
+}

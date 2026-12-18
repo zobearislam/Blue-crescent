@@ -1,0 +1,18 @@
+{
+  "title": "Budgeting Basics",
+  "info": ["A budget is a plan for how to use money you receive and money you spend.", "A budget can help you cover needs, save for goals, and choose how much to spend on wants."],
+  "questions": [
+    {"q": "What is a budget?", "options": ["A plan for money coming in and going out", "A type of bank card", "A list of things you want to buy", "A way to earn interest"], "answer": 0, "explain": "A budget is a plan for money you receive and spend."},
+    {"q": "Which is an example of income?", "options": ["The cost of a bus ride", "Money earned from doing a job", "A snack you buy", "A bill you pay"], "answer": 1, "explain": "Income is money you receive, such as money earned from a job."},
+    {"q": "Which is usually a need?", "options": ["A video game", "A movie ticket", "A warm coat in cold weather", "A fancy toy"], "answer": 2, "explain": "A warm coat helps meet a basic need for protection from cold."},
+    {"q": "Which is usually a want?", "options": ["Basic food", "A safe place to live", "Medicine prescribed by a doctor", "A new game when you already have games"], "answer": 3, "explain": "A new game is usually something enjoyable but not necessary for basic needs."},
+    {"q": "What does it mean to save money?", "options": ["Keep some money for later", "Spend all your money at once", "Borrow money from a friend", "Give away every coin"], "answer": 0, "explain": "Saving means keeping money to use in the future."},
+    {"q": "You receive $10 and spend $4. How much is left?", "options": ["$4", "$6", "$10", "$14"], "answer": 1, "explain": "Subtracting $4 from $10 leaves $6."},
+    {"q": "What should you do if your planned spending is more than your income?", "options": ["Ignore the difference", "Borrow without making a plan", "Reduce some spending or find more income", "Spend even more"], "answer": 2, "explain": "Reducing spending or increasing income can help bring a budget into balance."},
+    {"q": "Why might someone track their spending?", "options": ["To make money disappear", "To avoid knowing what things cost", "To guarantee a prize", "To see where their money goes"], "answer": 3, "explain": "Tracking spending shows how money is being used."},
+    {"q": "Which is a good reason to set a savings goal?", "options": ["To plan for something you want to buy later", "To spend more than you have", "To avoid making any choices", "To pay for things you do not need"], "answer": 0, "explain": "A savings goal gives you a clear reason to save money for later."},
+    {"q": "If you save $2 each week for 3 weeks, how much will you save?", "options": ["$5", "$6", "$3", "$8"], "answer": 1, "explain": "Saving $2 for each of 3 weeks adds up to $6."},
+    {"q": "What is a regular expense?", "options": ["Money you find on the ground", "A one-time gift you receive", "A cost you pay again and again, such as a monthly bill", "Money you save for later"], "answer": 2, "explain": "A regular expense happens repeatedly, often on a schedule."},
+    {"q": "What is a sensible first step before buying something that costs a lot?", "options": ["Buy it without checking the price", "Use all your savings right away", "Assume someone else will pay", "Check your budget and compare the cost with your goals"], "answer": 3, "explain": "Checking your budget helps you decide whether the purchase fits your money plan."}
+  ]
+}

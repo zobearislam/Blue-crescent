@@ -1,0 +1,18 @@
+{
+  "title": "Simple Bengali Words",
+  "info": ["Bengali is spoken in Bangladesh and parts of India, and it is written using the Bengali script.", "Many everyday Bengali words name family members, objects, and things in nature."],
+  "questions": [
+    {"q": "What does the Bengali word “জল” mean?", "options": ["Food", "Water", "Book", "Flower"], "answer": 1, "explain": "“জল” means “water” in Bengali."},
+    {"q": "Which Bengali word means “book”?", "options": ["বই", "ঘর", "মা", "চাঁদ"], "answer": 0, "explain": "“বই” is the Bengali word for “book.”"},
+    {"q": "What does “মা” mean in Bengali?", "options": ["Father", "Bird", "Mother", "Sun"], "answer": 2, "explain": "“মা” means “mother” in Bengali."},
+    {"q": "Which Bengali word means “father”?", "options": ["ফুল", "বাবা", "জল", "বই"], "answer": 1, "explain": "“বাবা” is the Bengali word for “father.”"},
+    {"q": "What does “সূর্য” mean?", "options": ["Moon", "House", "Flower", "Sun"], "answer": 3, "explain": "“সূর্য” means “sun” in Bengali."},
+    {"q": "Which Bengali word means “moon”?", "options": ["চাঁদ", "পাখি", "মা", "ঘর"], "answer": 0, "explain": "“চাঁদ” is the Bengali word for “moon.”"},
+    {"q": "What does “ফুল” mean in Bengali?", "options": ["Book", "Flower", "Water", "Father"], "answer": 1, "explain": "“ফুল” means “flower” in Bengali."},
+    {"q": "Which Bengali word means “house” or “home”?", "options": ["সূর্য", "ধন্যবাদ", "ঘর", "পাখি"], "answer": 2, "explain": "“ঘর” means “house” or “home” in Bengali."},
+    {"q": "What does “পাখি” mean?", "options": ["Bird", "Mother", "Moon", "Book"], "answer": 0, "explain": "“পাখি” means “bird” in Bengali."},
+    {"q": "Which Bengali word means “thank you”?", "options": ["নমস্কার", "জল", "ধন্যবাদ", "ফুল"], "answer": 2, "explain": "“ধন্যবাদ” means “thank you” in Bengali."},
+    {"q": "What does “নমস্কার” mean?", "options": ["Goodbye", "Hello or a respectful greeting", "Water", "Sun"], "answer": 1, "explain": "“নমস্কার” is a respectful greeting used like “hello.”"},
+    {"q": "Which Bengali word means “red”?", "options": ["নীল", "সবুজ", "সাদা", "লাল"], "answer": 3, "explain": "“লাল” is the Bengali word for “red.”"}
+  ]
+}

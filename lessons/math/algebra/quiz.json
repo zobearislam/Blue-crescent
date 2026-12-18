@@ -1,0 +1,18 @@
+{
+  "title": "Algebra",
+  "info": ["A variable is a letter that stands for a number.", "To solve an equation, find the value that makes both sides equal."],
+  "questions": [
+    {"q": "Solve: x + 3 = 8", "options": ["x = 11", "x = 5", "x = 4", "x = 3"], "answer": 1, "explain": "Subtracting 3 from both sides gives x = 5."},
+    {"q": "In the expression 4y, what is the coefficient of y?", "options": ["y", "4", "4y", "0"], "answer": 1, "explain": "The coefficient is the number multiplying the variable, so it is 4."},
+    {"q": "Simplify: 2a + 3a", "options": ["6a", "5", "5a", "a"], "answer": 2, "explain": "Adding the coefficients of like terms gives 2a + 3a = 5a."},
+    {"q": "If x = 4, what is the value of 3x − 2?", "options": ["10", "14", "6", "8"], "answer": 0, "explain": "Substituting 4 for x gives 3 × 4 − 2 = 10."},
+    {"q": "Solve: 2x = 14", "options": ["x = 12", "x = 28", "x = 6", "x = 7"], "answer": 3, "explain": "Dividing both sides by 2 gives x = 7."},
+    {"q": "Expand: 3(x + 2)", "options": ["3x + 2", "3x + 6", "x + 6", "5x"], "answer": 1, "explain": "Multiplying both terms inside the brackets by 3 gives 3x + 6."},
+    {"q": "Which of these is an algebraic expression, not an equation?", "options": ["x + 2 = 7", "3y = 12", "4a − 1", "m = 5"], "answer": 2, "explain": "An expression has no equals sign, and 4a − 1 has none."},
+    {"q": "Solve: x − 6 = 9", "options": ["x = 3", "x = 15", "x = 54", "x = 6"], "answer": 1, "explain": "Adding 6 to both sides gives x = 15."},
+    {"q": "Simplify: 7m − 2m + 4", "options": ["5m + 4", "9m + 4", "5m", "9m"], "answer": 0, "explain": "Combining the like terms 7m and −2m gives 5m, so the expression is 5m + 4."},
+    {"q": "Solve: 5 + x = 12", "options": ["x = 17", "x = 2", "x = 7", "x = 60"], "answer": 2, "explain": "Subtracting 5 from both sides gives x = 7."},
+    {"q": "Expand: 2(x − 3)", "options": ["2x − 3", "2x − 6", "2x + 6", "x − 6"], "answer": 1, "explain": "Multiplying both terms inside the brackets by 2 gives 2x − 6."},
+    {"q": "Solve: 4x + 1 = 13", "options": ["x = 4", "x = 12", "x = 3", "x = 14"], "answer": 2, "explain": "Subtracting 1 and then dividing by 4 gives x = 3."}
+  ]
+}

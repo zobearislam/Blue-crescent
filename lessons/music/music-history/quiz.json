@@ -1,0 +1,17 @@
+{
+  "title": "Music History",
+  "info": ["Music has changed over many centuries and across many cultures. Composers, instruments, and musical styles have all helped shape its history."],
+  "questions": [
+    {"q": "What was a common feature of music in the Middle Ages in Europe?", "options": ["Electric guitars", "Gregorian chant", "Jazz improvisation", "Synthesizers"], "answer": 1, "explain": "Gregorian chant was a type of religious singing heard in medieval Europe."},
+    {"q": "Which instrument is strongly associated with the Baroque period?", "options": ["Saxophone", "Electric bass", "Harpsichord", "Drum machine"], "answer": 2, "explain": "The harpsichord was a popular keyboard instrument in the Baroque period."},
+    {"q": "Which composer wrote the opera The Magic Flute?", "options": ["Ludwig van Beethoven", "Johann Sebastian Bach", "Frédéric Chopin", "Wolfgang Amadeus Mozart"], "answer": 3, "explain": "Mozart composed the opera The Magic Flute."},
+    {"q": "Which period came after the Baroque period in European classical music?", "options": ["Classical period", "Medieval period", "Renaissance period", "Ancient period"], "answer": 0, "explain": "The Classical period followed the Baroque period in European music history."},
+    {"q": "Which composer is often linked with the Romantic period and wrote many piano pieces?", "options": ["George Frideric Handel", "Frédéric Chopin", "Claudio Monteverdi", "Antonio Vivaldi"], "answer": 1, "explain": "Chopin was a Romantic-era composer known especially for piano music."},
+    {"q": "Where did jazz develop in the late 19th and early 20th centuries?", "options": ["Vienna, Austria", "Cairo, Egypt", "New Orleans, United States", "Oslo, Norway"], "answer": 2, "explain": "Jazz developed in New Orleans, where African American musical traditions shaped the new style."},
+    {"q": "Which instrument is commonly associated with early blues music?", "options": ["Oboe", "Tuba", "Harpsichord", "Guitar"], "answer": 3, "explain": "The guitar became a common instrument in blues music."},
+    {"q": "What made recorded music easier to share with many people in the 20th century?", "options": ["The development of sound recording", "The invention of the flute", "The use of stone tablets", "The building of concert halls"], "answer": 0, "explain": "Sound recording allowed music to be saved and played for people in many places."},
+    {"q": "Which group became famous during the British Invasion of the 1960s?", "options": ["The Supremes", "The Beatles", "The Andrews Sisters", "The Beach Boys"], "answer": 1, "explain": "The Beatles were among the British bands that became popular in the United States during the 1960s."},
+    {"q": "Which music style grew from hip-hop culture in New York City in the 1970s?", "options": ["Opera", "Bluegrass", "Rap", "Waltz"], "answer": 2, "explain": "Rap grew as part of hip-hop culture in New York City during the 1970s."},
+    {"q": "What is one way people commonly listen to music today?", "options": ["Only on wax cylinders", "Only through live radio broadcasts", "Only on cassette tapes", "Through digital streaming services"], "answer": 3, "explain": "Digital streaming services let people listen to music over the internet."}
+  ]
+}

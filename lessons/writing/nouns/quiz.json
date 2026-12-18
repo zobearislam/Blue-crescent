@@ -1,0 +1,18 @@
+{
+  "title": "Nouns",
+  "info": ["A noun names a person, place, thing, or idea.", "Common nouns name general things, while proper nouns name specific people or places and begin with capital letters."],
+  "questions": [
+    {"q": "Which word is a noun in this sentence: “The rabbit hopped”?", "options": ["hopped", "the", "rabbit", "quickly"], "answer": 2, "explain": "Rabbit names an animal, so it is a noun."},
+    {"q": "Which word is a proper noun?", "options": ["city", "teacher", "river", "London"], "answer": 3, "explain": "London is the name of a specific place, so it is a proper noun."},
+    {"q": "Which word names an idea?", "options": ["honesty", "pencil", "window", "sister"], "answer": 0, "explain": "Honesty names an idea, so it is an abstract noun."},
+    {"q": "Which word is a common noun?", "options": ["Monday", "Maya", "school", "Africa"], "answer": 2, "explain": "School names a general kind of place, so it is a common noun."},
+    {"q": "Which word is a noun in this sentence: “We carried the boxes”?", "options": ["carried", "we", "the", "boxes"], "answer": 3, "explain": "Boxes names things, so it is a noun."},
+    {"q": "Which noun names a person?", "options": ["carpenter", "forest", "music", "bottle"], "answer": 0, "explain": "Carpenter names a person."},
+    {"q": "Which word should begin with a capital letter because it is a proper noun?", "options": ["mountain", "friend", "paris", "holiday"], "answer": 2, "explain": "Paris is the name of a specific city, so it should be capitalized."},
+    {"q": "Which word is a noun in this sentence: “The bright moon appeared”?", "options": ["bright", "appeared", "the", "moon"], "answer": 3, "explain": "Moon names a thing, so it is a noun."},
+    {"q": "Which word names a place?", "options": ["garden", "kindness", "artist", "sandwich"], "answer": 0, "explain": "Garden names a place."},
+    {"q": "Which word is a proper noun?", "options": ["country", "doctor", "Nina", "animal"], "answer": 2, "explain": "Nina names a specific person, so it is a proper noun."},
+    {"q": "Which word names a feeling or quality?", "options": ["basket", "courage", "painter", "beach"], "answer": 1, "explain": "Courage names a quality, so it is an abstract noun."},
+    {"q": "Which word is a noun in this sentence: “Birds sing in the morning”?", "options": ["sing", "in", "the", "birds"], "answer": 3, "explain": "Birds names animals, so it is a noun."}
+  ]
+}

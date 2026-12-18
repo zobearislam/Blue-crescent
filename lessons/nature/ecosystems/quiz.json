@@ -1,0 +1,18 @@
+{
+  "title": "Ecosystems",
+  "info": ["An ecosystem includes living things and the nonliving parts of their environment.", "Plants and some other organisms make food, while decomposers break down dead material."],
+  "questions": [
+    {"q": "What is an ecosystem?", "options": ["A group of animals of one kind", "Living things and the nonliving parts of an area", "A place with only plants", "A single food chain"], "answer": 1, "explain": "An ecosystem includes organisms and nonliving things such as water, soil, and air."},
+    {"q": "Which organism is a producer in a typical garden ecosystem?", "options": ["A rabbit", "A mushroom", "A green plant", "A hawk"], "answer": 2, "explain": "Green plants make their own food, usually using energy from sunlight."},
+    {"q": "What does a decomposer do?", "options": ["Breaks down dead material", "Makes sunlight", "Creates water", "Stops plants from growing"], "answer": 0, "explain": "Decomposers break down dead organisms and waste."},
+    {"q": "In a food chain, what is the usual source of energy for plants?", "options": ["The soil", "The Moon", "Wind", "The Sun"], "answer": 3, "explain": "Plants usually use energy from sunlight to make food."},
+    {"q": "Which is a nonliving part of an ecosystem?", "options": ["A beetle", "A tree", "A rock", "A fungus"], "answer": 2, "explain": "A rock is nonliving, while the other choices are organisms."},
+    {"q": "What is a habitat?", "options": ["A place where an organism lives", "A list of an animal's foods", "A group of the same species", "A kind of weather"], "answer": 0, "explain": "A habitat is the place where an organism lives and finds what it needs."},
+    {"q": "In the food chain grass → rabbit → fox, what does the arrow show?", "options": ["Where each organism sleeps", "The direction energy moves", "Which organism is largest", "The order animals evolved"], "answer": 1, "explain": "The arrow points from the food to the organism that gets energy by eating it."},
+    {"q": "Which example shows a consumer?", "options": ["A patch of sunlight", "A grain of sand", "A green leaf making food", "A caterpillar eating a leaf"], "answer": 3, "explain": "A consumer gets energy by eating plants or other organisms."},
+    {"q": "What may happen if a disease greatly reduces the number of rabbits in an area?", "options": ["Foxes may have less food", "All plants will disappear at once", "The soil will become an animal", "The Sun will provide less energy"], "answer": 0, "explain": "If rabbits are food for foxes, fewer rabbits can mean less food for foxes."},
+    {"q": "Which group contains only living things?", "options": ["Water, air, and soil", "Grass, insects, and birds", "Rocks, trees, and sunlight", "Rain, fish, and sand"], "answer": 1, "explain": "Grass, insects, and birds are all living organisms."},
+    {"q": "What does biodiversity mean?", "options": ["The amount of water in a river", "The temperature of an area", "The variety of living things in a place", "The number of rocks in a field"], "answer": 2, "explain": "Biodiversity is the variety of life in an area."},
+    {"q": "Why are decomposers important in an ecosystem?", "options": ["They turn dead material into smaller substances that can return to the environment", "They make all the food in a food chain", "They stop energy from leaving an ecosystem", "They turn rocks into living animals"], "answer": 0, "explain": "Decomposers break down dead material and return nutrients to the environment."}
+  ]
+}

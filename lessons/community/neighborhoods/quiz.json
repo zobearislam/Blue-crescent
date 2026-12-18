@@ -1,0 +1,18 @@
+{
+  "title": "Neighborhoods",
+  "info": ["A neighborhood is an area where people live near one another.", "Neighbors can help make shared places clean, safe, and welcoming."],
+  "questions": [
+    {"q": "What is a neighborhood?", "options": ["A place where people live near one another", "A kind of weather", "A school subject", "A single person's bedroom"], "answer": 0, "explain": "A neighborhood is an area where people live near one another."},
+    {"q": "Which place is often shared by people in a neighborhood?", "options": ["A private closet", "A kitchen inside one home", "A public park", "A personal backpack"], "answer": 2, "explain": "A public park is a shared outdoor place that people in the neighborhood can use."},
+    {"q": "What is one way to be a considerate neighbor?", "options": ["Leave litter on the sidewalk", "Keep noise at a reasonable level", "Block a shared path", "Damage a public bench"], "answer": 1, "explain": "Keeping noise at a reasonable level helps neighbors enjoy their homes."},
+    {"q": "Who can help fix a broken streetlight?", "options": ["A local government or public works department", "A library book", "A pet at home", "A shop window"], "answer": 0, "explain": "Local government or public works staff often maintain streetlights."},
+    {"q": "Where can people usually borrow books for free?", "options": ["A bus stop", "A grocery cart", "A private garage", "A public library"], "answer": 3, "explain": "Public libraries lend books and offer other services to the community."},
+    {"q": "What should you do before crossing a street?", "options": ["Run without looking", "Look both ways and follow crossing signals", "Close your eyes", "Walk between parked cars without checking"], "answer": 1, "explain": "Looking both ways and following signals helps you cross safely."},
+    {"q": "What is a community garden?", "options": ["A garden shared or cared for by community members", "A room for storing buses", "A private swimming pool", "A store that sells shoes"], "answer": 0, "explain": "Community members work together to grow plants in a community garden."},
+    {"q": "Which person might help put out a fire in a neighborhood?", "options": ["A librarian", "A bus driver", "A firefighter", "A gardener"], "answer": 2, "explain": "Firefighters respond to fires and help protect people."},
+    {"q": "Why do neighborhoods have street signs?", "options": ["To decorate people's homes", "To help people find streets and places", "To tell people what to eat", "To replace traffic lights"], "answer": 1, "explain": "Street signs help people find their way and identify roads."},
+    {"q": "What is one respectful way to use a shared playground?", "options": ["Take turns on popular equipment", "Keep all the equipment for yourself", "Break toys left there", "Push others out of the way"], "answer": 0, "explain": "Taking turns helps everyone have a fair chance to use the playground."},
+    {"q": "Which place is most likely to help someone find a local bus route?", "options": ["A bakery oven", "A playground swing", "A garden fence", "A transit information sign or website"], "answer": 3, "explain": "Transit signs and websites can show routes and schedules for local buses."},
+    {"q": "What can neighbors do together to improve their area?", "options": ["Make sidewalks harder to use", "Leave rubbish in public places", "Join a community clean-up", "Damage shared gardens"], "answer": 2, "explain": "A community clean-up helps keep shared places tidy."}
+  ]
+}

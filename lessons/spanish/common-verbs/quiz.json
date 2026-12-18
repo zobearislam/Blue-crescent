@@ -1,0 +1,18 @@
+{
+  "title": "Common Verbs",
+  "info": ["Spanish verbs often end in -ar, -er, or -ir in their basic form.", "A verb can change its ending to match who is doing the action."],
+  "questions": [
+    {"q": "What does the Spanish verb hablar mean?", "options": ["to eat", "to speak", "to live", "to write"], "answer": 1, "explain": "Hablar means “to speak” or “to talk.”"},
+    {"q": "Which Spanish verb means “to eat”?", "options": ["comer", "beber", "correr", "leer"], "answer": 0, "explain": "Comer means “to eat.”"},
+    {"q": "What does vivir mean?", "options": ["to see", "to come", "to live", "to sleep"], "answer": 2, "explain": "Vivir means “to live.”"},
+    {"q": "Which Spanish verb means “to have”?", "options": ["hacer", "tener", "ir", "decir"], "answer": 1, "explain": "Tener means “to have.”"},
+    {"q": "What does ir mean?", "options": ["to go", "to give", "to know", "to make"], "answer": 0, "explain": "Ir means “to go.”"},
+    {"q": "Which Spanish verb means “to see”?", "options": ["oír", "leer", "ver", "abrir"], "answer": 2, "explain": "Ver means “to see.”"},
+    {"q": "What does escribir mean?", "options": ["to run", "to write", "to drink", "to open"], "answer": 1, "explain": "Escribir means “to write.”"},
+    {"q": "Which Spanish verb means “to do” or “to make”?", "options": ["venir", "querer", "hacer", "salir"], "answer": 2, "explain": "Hacer can mean “to do” or “to make.”"},
+    {"q": "What does beber mean?", "options": ["to drink", "to eat", "to speak", "to sleep"], "answer": 0, "explain": "Beber means “to drink.”"},
+    {"q": "Which Spanish verb means “to read”?", "options": ["correr", "leer", "tener", "poner"], "answer": 1, "explain": "Leer means “to read.”"},
+    {"q": "What does dormir mean?", "options": ["to open", "to come", "to sleep", "to look"], "answer": 2, "explain": "Dormir means “to sleep.”"},
+    {"q": "Which Spanish verb means “to want”?", "options": ["querer", "decir", "salir", "dar"], "answer": 0, "explain": "Querer means “to want.”"}
+  ]
+}

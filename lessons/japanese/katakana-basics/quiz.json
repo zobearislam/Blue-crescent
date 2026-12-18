@@ -1,0 +1,18 @@
+{
+  "title": "Katakana Basics",
+  "info": ["Katakana is one of the Japanese writing systems and is often used for words borrowed from other languages.", "Each basic katakana character represents a sound, usually a syllable such as ka or to."],
+  "questions": [
+    {"q": "Which katakana character represents the sound \"a\"?", "options": ["ア", "イ", "ウ", "エ"], "answer": 0, "explain": "ア represents the sound \"a\"."},
+    {"q": "Which sound does カ represent?", "options": ["ki", "ka", "ku", "ke"], "answer": 1, "explain": "カ represents the sound \"ka\"."},
+    {"q": "Which katakana character represents the sound \"to\"?", "options": ["タ", "チ", "ツ", "ト"], "answer": 3, "explain": "ト represents the sound \"to\"."},
+    {"q": "Which sound does ネ represent?", "options": ["na", "ni", "nu", "ne"], "answer": 3, "explain": "ネ represents the sound \"ne\"."},
+    {"q": "Which katakana character represents the sound \"mi\"?", "options": ["マ", "ミ", "ム", "メ"], "answer": 1, "explain": "ミ represents the sound \"mi\"."},
+    {"q": "Which sound does ロ represent?", "options": ["ra", "ri", "ru", "ro"], "answer": 3, "explain": "ロ represents the sound \"ro\"."},
+    {"q": "Which katakana character represents the sound \"su\"?", "options": ["サ", "シ", "ス", "セ"], "answer": 2, "explain": "ス represents the sound \"su\"."},
+    {"q": "Which sound does ホ represent?", "options": ["ha", "hi", "he", "ho"], "answer": 3, "explain": "ホ represents the sound \"ho\"."},
+    {"q": "Which katakana character represents the sound \"yo\"?", "options": ["ヤ", "ユ", "ヨ", "ワ"], "answer": 2, "explain": "ヨ represents the sound \"yo\"."},
+    {"q": "Which sound does ヌ represent?", "options": ["na", "ni", "nu", "ne"], "answer": 2, "explain": "ヌ represents the sound \"nu\"."},
+    {"q": "Which katakana character represents the sound \"re\"?", "options": ["ラ", "リ", "ル", "レ"], "answer": 3, "explain": "レ represents the sound \"re\"."},
+    {"q": "Which katakana character is commonly used for the first sound in the borrowed word \"coffee,\" written コーヒー?", "options": ["コ", "ヒ", "ー", "ン"], "answer": 0, "explain": "コ represents the first sound, \"ko,\" in コーヒー."}
+  ]
+}

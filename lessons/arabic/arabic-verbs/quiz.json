@@ -1,0 +1,18 @@
+{
+  "title": "Common Verbs",
+  "info": ["Arabic verbs change form to show who is doing the action.", "These examples use the past form for “he.”"],
+  "questions": [
+    {"q": "Which Arabic verb means “he wrote”?", "options": ["ذَهَبَ", "كَتَبَ", "شَرِبَ", "نَامَ"], "answer": 1, "explain": "كَتَبَ means “he wrote.”"},
+    {"q": "What does قَرَأَ mean?", "options": ["He played", "He opened", "He read", "He sat"], "answer": 2, "explain": "قَرَأَ means “he read.”"},
+    {"q": "Which Arabic verb means “he went”?", "options": ["ذَهَبَ", "أَكَلَ", "سَمِعَ", "دَرَسَ"], "answer": 0, "explain": "ذَهَبَ means “he went.”"},
+    {"q": "What does شَرِبَ mean?", "options": ["He slept", "He saw", "He wrote", "He drank"], "answer": 3, "explain": "شَرِبَ means “he drank.”"},
+    {"q": "Which Arabic verb means “he played”?", "options": ["جَلَسَ", "لَعِبَ", "فَتَحَ", "قَرَأَ"], "answer": 1, "explain": "لَعِبَ means “he played.”"},
+    {"q": "What does فَتَحَ mean?", "options": ["He opened", "He studied", "He ate", "He heard"], "answer": 0, "explain": "فَتَحَ means “he opened.”"},
+    {"q": "Which Arabic verb means “he sat”?", "options": ["نَامَ", "ذَهَبَ", "جَلَسَ", "كَتَبَ"], "answer": 2, "explain": "جَلَسَ means “he sat.”"},
+    {"q": "What does دَرَسَ mean?", "options": ["He drank", "He saw", "He played", "He studied"], "answer": 3, "explain": "دَرَسَ means “he studied.”"},
+    {"q": "Which Arabic verb means “he heard”?", "options": ["سَمِعَ", "قَرَأَ", "أَكَلَ", "فَتَحَ"], "answer": 0, "explain": "سَمِعَ means “he heard.”"},
+    {"q": "What does رَأَى mean?", "options": ["He wrote", "He saw", "He slept", "He went"], "answer": 1, "explain": "رَأَى means “he saw.”"},
+    {"q": "Which Arabic verb means “he ate”?", "options": ["لَعِبَ", "دَرَسَ", "أَكَلَ", "جَلَسَ"], "answer": 2, "explain": "أَكَلَ means “he ate.”"},
+    {"q": "What does نَامَ mean?", "options": ["He opened", "He heard", "He read", "He slept"], "answer": 3, "explain": "نَامَ means “he slept.”"}
+  ]
+}

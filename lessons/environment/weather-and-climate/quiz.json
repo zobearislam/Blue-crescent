@@ -1,0 +1,18 @@
+{
+  "title": "Weather and Climate",
+  "info": ["Weather describes conditions in the air at a particular place and time, such as temperature, rain, and wind. Climate is the usual pattern of weather in a region over many years.", "The Sun is the main source of energy that drives Earth's weather and climate. Earth's atmosphere helps keep the planet warm and provides the air we breathe."],
+  "questions": [
+    {"q": "What does weather describe?", "options": ["The usual conditions over many years", "Conditions in the air at a particular place and time", "The movement of Earth's continents", "The amount of water in the oceans"], "answer": 1, "explain": "Weather describes conditions such as temperature and rain at a particular place and time."},
+    {"q": "What does climate describe?", "options": ["The weather during one afternoon", "The wind speed on one day", "The usual weather pattern in a region over many years", "The temperature inside a building"], "answer": 2, "explain": "Climate is based on weather patterns observed over many years."},
+    {"q": "Which is an example of weather?", "options": ["It is raining in town this morning.", "A desert is usually dry.", "A region has warm summers most years.", "A polar region is generally cold."], "answer": 0, "explain": "Rain this morning is a short-term condition, so it is weather."},
+    {"q": "What is the main source of energy that drives Earth's weather?", "options": ["The Moon", "Volcanoes", "Ocean waves", "The Sun"], "answer": 3, "explain": "Energy from the Sun heats Earth's surface and atmosphere."},
+    {"q": "Which instrument measures air temperature?", "options": ["A rain gauge", "A thermometer", "A compass", "A wind vane"], "answer": 1, "explain": "A thermometer measures temperature."},
+    {"q": "What does a rain gauge measure?", "options": ["Wind direction", "Air pressure", "The amount of rainfall", "Air temperature"], "answer": 2, "explain": "A rain gauge collects and measures rainfall."},
+    {"q": "What is wind?", "options": ["Air moving from one place to another", "Water falling from clouds", "The heat stored in soil", "Light reflected by the Moon"], "answer": 0, "explain": "Wind is moving air."},
+    {"q": "Which gas makes up most of Earth's atmosphere?", "options": ["Oxygen", "Carbon dioxide", "Water vapor", "Nitrogen"], "answer": 3, "explain": "Nitrogen makes up about 78 percent of Earth's atmosphere."},
+    {"q": "What is precipitation?", "options": ["Water that evaporates from the ground", "Water that falls from clouds, such as rain or snow", "Air moving across the land", "Heat from the Sun"], "answer": 1, "explain": "Precipitation is water that falls from clouds to Earth's surface."},
+    {"q": "What happens during evaporation?", "options": ["Water vapor turns into liquid droplets", "Rainwater flows into a river", "Liquid water changes into water vapor", "Ice changes directly into rock"], "answer": 2, "explain": "Evaporation changes liquid water into water vapor."},
+    {"q": "Which action can help reduce human-caused climate change?", "options": ["Using less energy when possible", "Leaving lights on in empty rooms", "Burning more coal for electricity", "Driving for every short trip"], "answer": 0, "explain": "Using less energy can reduce the burning of fuels that release heat-trapping gases."},
+    {"q": "Why can coastal areas have milder temperatures than inland areas nearby?", "options": ["The coast receives no sunlight.", "Ocean water changes temperature more slowly than land.", "Coastal areas have no wind.", "The ocean stops all rainfall."], "answer": 1, "explain": "The ocean warms and cools more slowly than land, which can soften temperature changes nearby."}
+  ]
+}

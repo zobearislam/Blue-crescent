@@ -1,0 +1,16 @@
+{
+  "title": "Cause and Effect",
+  "info": ["A cause is an event or action that helps make something happen.", "An effect is what happens as a result of a cause."],
+  "questions": [
+    {"q": "An ice cube is left in a warm room, and it melts. What is the cause?", "options": ["The ice cube melting", "The warm room", "The water from the ice", "The ice cube getting smaller"], "answer": 1, "explain": "The warm room makes the ice cube melt."},
+    {"q": "A student presses a working light switch, completing the circuit, and the lamp turns on. What is the effect?", "options": ["The student’s hand", "The switch", "The lamp turning on", "The circuit"], "answer": 2, "explain": "The lamp turning on happens as a result of the completed circuit."},
+    {"q": "Rain falls on a dry sidewalk, and the sidewalk becomes wet. What is the cause?", "options": ["The wet sidewalk", "The dry sidewalk", "The sidewalk getting darker", "The rain"], "answer": 3, "explain": "The rain makes the sidewalk wet."},
+    {"q": "A plant is not watered for many days, and it wilts. What is the effect?", "options": ["The plant wilting", "The lack of water", "The days passing", "The soil"], "answer": 0, "explain": "The plant wilting is what happens after it does not get water."},
+    {"q": "An alarm is set to ring at 7:00, and it rings when the clock reaches 7:00. What is the effect?", "options": ["The alarm being set", "The clock reaching 7:00", "The alarm ringing", "The time on the clock"], "answer": 2, "explain": "The alarm ringing is the result of the set time being reached."},
+    {"q": "Domino A falls and hits Domino B, making Domino B fall. What caused Domino B to fall?", "options": ["Domino B standing upright", "Domino A hitting Domino B", "The floor being flat", "Domino B being on the floor"], "answer": 1, "explain": "Domino A’s hit makes Domino B fall."},
+    {"q": "In a story, a character opens an umbrella before walking in the rain and stays dry. What helped the character stay dry?", "options": ["The rain falling", "The character walking", "The umbrella being open", "The wet ground"], "answer": 2, "explain": "The open umbrella helps keep the character dry."},
+    {"q": "A child pushes a toy car, and it rolls across the floor. What is the effect?", "options": ["The child’s hands", "The floor", "The push", "The car rolling"], "answer": 3, "explain": "The car rolling happens because the child pushes it."},
+    {"q": "A strong wind blows leaves from a tree onto the ground. What is the cause?", "options": ["The leaves on the ground", "The tree", "The strong wind", "The ground"], "answer": 2, "explain": "The strong wind makes the leaves fall from the tree."},
+    {"q": "A power cut turns off the lights in a room. What is the effect of the power cut?", "options": ["The lights turning off", "The power cut", "The room", "The light switches"], "answer": 0, "explain": "The lights turning off happens as a result of the power cut."}
+  ]
+}

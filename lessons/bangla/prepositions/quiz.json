@@ -1,0 +1,18 @@
+{
+  "title": "Position Words",
+  "info": ["In Bangla, position words tell where a person or thing is. They usually come after the noun they describe.", "For example, “টেবিলের উপর” means “on the table,” and “ঘরের ভিতরে” means “inside the room.”"],
+  "questions": [
+    {"q": "Which Bangla word means “under”?", "options": ["উপরে", "নিচে", "সামনে", "পাশে"], "answer": 1, "explain": "“নিচে” means “under” or “below.”"},
+    {"q": "Which Bangla word means “in front of”?", "options": ["পেছনে", "বাইরে", "মাঝে", "সামনে"], "answer": 3, "explain": "“সামনে” means “in front of.”"},
+    {"q": "Which Bangla word means “inside”?", "options": ["ভিতরে", "দূরে", "বামে", "নিচে"], "answer": 0, "explain": "“ভিতরে” means “inside.”"},
+    {"q": "Which Bangla word means “behind”?", "options": ["কাছে", "উপরে", "পেছনে", "ডানে"], "answer": 2, "explain": "“পেছনে” means “behind.”"},
+    {"q": "Which Bangla word means “beside”?", "options": ["মাঝে", "পাশে", "বাইরে", "সামনে"], "answer": 1, "explain": "“পাশে” means “beside” or “next to.”"},
+    {"q": "Which Bangla word means “outside”?", "options": ["ভিতরে", "নিচে", "কাছে", "বাইরে"], "answer": 3, "explain": "“বাইরে” means “outside.”"},
+    {"q": "Which Bangla word means “between”?", "options": ["মাঝে", "পেছনে", "ডানে", "উপরে"], "answer": 0, "explain": "“মাঝে” means “between” or “in the middle.”"},
+    {"q": "Which Bangla word means “near”?", "options": ["দূরে", "সামনে", "কাছে", "বামে"], "answer": 2, "explain": "“কাছে” means “near.”"},
+    {"q": "Which Bangla word means “far”?", "options": ["পাশে", "দূরে", "ভিতরে", "নিচে"], "answer": 1, "explain": "“দূরে” means “far” or “at a distance.”"},
+    {"q": "Which Bangla word means “to the left”?", "options": ["ডানে", "উপরে", "পেছনে", "বামে"], "answer": 3, "explain": "“বামে” means “to the left.”"},
+    {"q": "Which Bangla word means “to the right”?", "options": ["ডানে", "মাঝে", "বাইরে", "কাছে"], "answer": 0, "explain": "“ডানে” means “to the right.”"},
+    {"q": "Which Bangla word means “above” or “on top”?", "options": ["নিচে", "সামনে", "উপরে", "দূরে"], "answer": 2, "explain": "“উপরে” means “above” or “on top.”"}
+  ]
+}

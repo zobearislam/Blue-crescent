@@ -1,0 +1,18 @@
+{
+  "title": "School and Classroom",
+  "info": ["In French, many school words have a masculine or feminine article: un is masculine, and une is feminine.", "French nouns often use le or la for “the”; l’ is used before a vowel sound. "],
+  "questions": [
+    {"q": "What does école mean?", "options": ["School", "Book", "Desk", "Teacher"], "answer": 0, "explain": "École means “school” in French."},
+    {"q": "Which French word means “book”?", "options": ["une chaise", "un livre", "un crayon", "une porte"], "answer": 1, "explain": "Un livre means “a book.”"},
+    {"q": "What does un professeur mean?", "options": ["A student", "A classroom", "A teacher", "A notebook"], "answer": 2, "explain": "Un professeur means “a teacher.”"},
+    {"q": "Which word means “pencil” in French?", "options": ["la table", "la règle", "le sac", "un crayon"], "answer": 3, "explain": "Un crayon means “a pencil.”"},
+    {"q": "What does une chaise mean?", "options": ["A chair", "A window", "A pen", "A lesson"], "answer": 0, "explain": "Une chaise means “a chair.”"},
+    {"q": "Which French word means “student”?", "options": ["un tableau", "un élève", "un cahier", "un cours"], "answer": 1, "explain": "Un élève means “a student.”"},
+    {"q": "What does un tableau mean in a classroom?", "options": ["A schoolbag", "A chair", "A board", "A ruler"], "answer": 2, "explain": "Un tableau is a classroom board."},
+    {"q": "Which phrase means “I have a notebook”?", "options": ["Je suis un cahier.", "Je lis une école.", "Je vais un cahier.", "J’ai un cahier."], "answer": 3, "explain": "J’ai un cahier means “I have a notebook.”"},
+    {"q": "What does la règle mean?", "options": ["The ruler", "The book", "The desk", "The teacher"], "answer": 0, "explain": "La règle means “the ruler.”"},
+    {"q": "Which French word means “classroom”?", "options": ["la leçon", "la salle de classe", "la trousse", "la feuille"], "answer": 1, "explain": "La salle de classe means “the classroom.”"},
+    {"q": "What does une trousse usually hold?", "options": ["A school", "A teacher", "School supplies", "A classroom"], "answer": 2, "explain": "Une trousse is a pencil case for school supplies."},
+    {"q": "Which phrase means “Open your book”?", "options": ["Ferme ton livre.", "Lis ton cahier.", "Écris ton nom.", "Ouvre ton livre."], "answer": 3, "explain": "Ouvre ton livre means “Open your book.”"}
+  ]
+}

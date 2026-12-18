@@ -1,0 +1,18 @@
+{
+  "title": "Tennis",
+  "info": ["Tennis is played by two players in singles or four players in doubles.", "Players use rackets to hit a ball over a net and into the other side of the court."],
+  "questions": [
+    {"q": "How many players take part in a singles match?", "options": ["Two", "Four", "Six", "Eight"], "answer": 0, "explain": "Singles is played by one player on each side."},
+    {"q": "What do players use to hit the ball?", "options": ["A bat", "A racket", "A stick", "A glove"], "answer": 1, "explain": "Tennis players use rackets to hit the ball."},
+    {"q": "What is the name for a score of zero in tennis?", "options": ["Nil", "Blank", "Love", "None"], "answer": 2, "explain": "In tennis, a score of zero is called love."},
+    {"q": "Where must a serve land to be valid?", "options": ["Anywhere on the court", "Behind the server", "On the net", "In the correct diagonal service box"], "answer": 3, "explain": "A serve must land in the service box diagonally opposite the server."},
+    {"q": "How many chances does a player usually get to make a successful serve?", "options": ["Two", "One", "Three", "Four"], "answer": 0, "explain": "A player usually gets two serves to start a point."},
+    {"q": "What separates the two sides of a tennis court?", "options": ["A wall", "A net", "A rope", "A line of cones"], "answer": 1, "explain": "A net divides the two sides of the tennis court."},
+    {"q": "How many players are on court in a doubles match?", "options": ["Two", "Three", "Four", "Five"], "answer": 2, "explain": "Doubles has two players on each side, making four in total."},
+    {"q": "What score comes after 15 in the usual tennis scoring sequence?", "options": ["20", "25", "35", "30"], "answer": 3, "explain": "The usual point scores go love, 15, 30, then 40."},
+    {"q": "What is the score called when both players have 40 points in a game?", "options": ["Deuce", "Match point", "Set point", "Break"], "answer": 0, "explain": "A score of 40–40 is called deuce."},
+    {"q": "What shape is a tennis court?", "options": ["A circle", "A rectangle", "A triangle", "An oval"], "answer": 1, "explain": "A tennis court is rectangular."},
+    {"q": "What should a player do when the ball lands outside the court lines?", "options": ["Catch it and continue", "Hit it again", "Let the point end", "Move the lines"], "answer": 2, "explain": "A ball that lands outside the court is out, so the point ends."},
+    {"q": "Which piece of equipment is used to play tennis?", "options": ["A shuttlecock", "A puck", "A bowling ball", "A tennis ball"], "answer": 3, "explain": "Tennis is played with a tennis ball."}
+  ]
+}

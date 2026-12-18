@@ -1,0 +1,18 @@
+{
+  "title": "Files and Data",
+  "info": ["A file stores information, such as text, pictures, or sound.", "Folders help organize files, and a file path shows where a file is stored."],
+  "questions": [
+    {"q": "What is a file?", "options": ["A place to store information", "A kind of computer screen", "A command that deletes a folder", "A type of keyboard"], "answer": 0, "explain": "A file stores information that a computer can use."},
+    {"q": "What does a folder help you do?", "options": ["Make a computer run faster", "Organize files", "Change a file into a password", "Connect to the internet"], "answer": 1, "explain": "Folders group files so they are easier to find."},
+    {"q": "What does a file extension such as .png usually tell you?", "options": ["Who made the file", "How old the file is", "What kind of file it may be", "How many folders are on the computer"], "answer": 2, "explain": "A file extension often gives a clue about the file type."},
+    {"q": "What does saving a file do?", "options": ["Prints the file on paper", "Moves the file to the internet", "Turns the file into a folder", "Stores the file's current contents"], "answer": 3, "explain": "Saving stores the file so its contents can be used later."},
+    {"q": "What is a file path used for?", "options": ["Showing where a file is stored", "Measuring how bright a screen is", "Naming a computer program's author", "Counting the words in a file"], "answer": 0, "explain": "A file path describes the file's location in a computer's folders."},
+    {"q": "What does a program do when it reads a file?", "options": ["Erases the file", "Gets information from the file", "Changes the file into a folder", "Sends the file to a printer"], "answer": 1, "explain": "Reading a file means getting its stored information."},
+    {"q": "What does a program usually do when it writes to a file?", "options": ["Looks for the file's folder", "Closes every open program", "Stores or changes information in the file", "Checks the computer's screen size"], "answer": 2, "explain": "Writing to a file stores new information or changes existing information."},
+    {"q": "Which format commonly represents data using rows and columns with values separated by commas?", "options": ["PNG", "MP3", "HTML", "CSV"], "answer": 3, "explain": "CSV is a text format commonly used for table-like data."},
+    {"q": "In JSON, what is a key used for?", "options": ["Naming a value in a data object", "Opening a computer's keyboard", "Deleting a file extension", "Measuring a file's size"], "answer": 0, "explain": "A JSON key names the value it is paired with."},
+    {"q": "What is a backup?", "options": ["A shorter file name", "An extra copy of data kept in case the original is lost", "A folder that cannot contain files", "A program that reads only pictures"], "answer": 1, "explain": "A backup is another copy that can help restore lost data."},
+    {"q": "Which unit is commonly used to measure file size?", "options": ["Liters", "Degrees", "Bytes", "Meters"], "answer": 2, "explain": "Bytes are units used to measure the amount of data in a file."},
+    {"q": "How are pictures stored on a computer?", "options": ["Only as paper pages", "Only as folder names", "As sounds that cannot be read by programs", "As data encoded in a file"], "answer": 3, "explain": "A picture file stores encoded data that software can display as an image."}
+  ]
+}

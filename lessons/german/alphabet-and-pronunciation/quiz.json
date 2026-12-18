@@ -1,0 +1,18 @@
+{
+  "title": "Alphabet and Pronunciation",
+  "info": ["German uses the 26 basic letters of the Latin alphabet, plus the letters ä, ö, and ü and the character ß.", "Some German letter pairs have special sounds, such as ei, which sounds like the English word “eye.”"],
+  "questions": [
+    {"q": "How many letters are in the basic German alphabet?", "options": ["24", "26", "28", "30"], "answer": 1, "explain": "The basic German alphabet has the same 26 letters as the English alphabet."},
+    {"q": "Which character is called Eszett or sharp S?", "options": ["ä", "ö", "ü", "ß"], "answer": 3, "explain": "The character ß is called Eszett or sharp S."},
+    {"q": "How is the German letter W usually pronounced?", "options": ["Like English V", "Like English W", "Like English Y", "Like English F"], "answer": 0, "explain": "German W is usually pronounced like the English letter V."},
+    {"q": "Which German letter is usually pronounced like the Y in “yes”?", "options": ["Z", "J", "W", "V"], "answer": 1, "explain": "German J is usually pronounced like the Y in “yes.”"},
+    {"q": "Which sound does German Z usually make?", "options": ["sh", "th", "ts", "ch"], "answer": 2, "explain": "German Z is usually pronounced like the “ts” sound in “cats.”"},
+    {"q": "Which German letter pair usually sounds like “eye”?", "options": ["ie", "eu", "ei", "au"], "answer": 2, "explain": "The German letter pair ei usually sounds like the English word “eye.”"},
+    {"q": "Which German letter pair usually sounds like “ee” in “see”?", "options": ["ie", "ei", "eu", "au"], "answer": 0, "explain": "The German letter pair ie usually sounds like “ee” in “see.”"},
+    {"q": "Which German letter pair usually sounds like “oy” in “boy”?", "options": ["au", "eu", "ie", "ei"], "answer": 1, "explain": "The German letter pair eu usually sounds like “oy” in “boy.”"},
+    {"q": "Which sound does the German letter pair sch usually make?", "options": ["sh", "ts", "ks", "ch"], "answer": 0, "explain": "German sch is pronounced like the “sh” sound in “ship.”"},
+    {"q": "In many common German words, how is V pronounced?", "options": ["Like English W", "Like English F", "Like English Y", "Like English Z"], "answer": 1, "explain": "In many common German words, V is pronounced like F."},
+    {"q": "What does the pair of dots in ä, ö, and ü show?", "options": ["That the letter is silent", "That the letter is doubled", "That the vowel has a changed sound", "That the word is a name"], "answer": 2, "explain": "The dots are called an umlaut and show that the vowel has a changed sound."},
+    {"q": "Which German vowel has a sound similar to the vowel in English “bed”?", "options": ["ü", "ä", "ö", "u"], "answer": 1, "explain": "German ä has a sound similar to the vowel in English “bed.”"}
+  ]
+}

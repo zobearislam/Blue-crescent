@@ -1,0 +1,18 @@
+{
+  "title": "Getting Around",
+  "info": ["In Spanish, ¿Dónde está...? means “Where is...?” and ¿Cómo llego a...? means “How do I get to...?”.", "Useful direction words include a la derecha for “to the right,” a la izquierda for “to the left,” and todo recto for “straight ahead.”"],
+  "questions": [
+    {"q": "What does a la derecha mean?", "options": ["To the left", "To the right", "Straight ahead", "Behind"], "answer": 1, "explain": "A la derecha means “to the right.”"},
+    {"q": "How do you say “Where is the bus stop?” in Spanish?", "options": ["¿Dónde está la estación de tren?", "¿Dónde está el hotel?", "¿Dónde está la parada de autobús?", "¿Dónde está el aeropuerto?"], "answer": 2, "explain": "¿Dónde está la parada de autobús? means “Where is the bus stop?”"},
+    {"q": "What does cruza la calle mean?", "options": ["Cross the street", "Walk to the station", "Wait for the bus", "Turn right"], "answer": 0, "explain": "Cruza la calle means “Cross the street.”"},
+    {"q": "Which Spanish phrase means “near”?", "options": ["lejos de", "a la izquierda", "todo recto", "cerca de"], "answer": 3, "explain": "Cerca de means “near.”"},
+    {"q": "What does lejos de mean?", "options": ["Across from", "Far from", "Next to", "Between"], "answer": 1, "explain": "Lejos de means “far from.”"},
+    {"q": "What does la estación de tren mean?", "options": ["The bus stop", "The airport", "The train station", "The street"], "answer": 2, "explain": "La estación de tren means “the train station.”"},
+    {"q": "What does toma el autobús mean?", "options": ["Take the bus", "Stop the bus", "Find the bus", "Leave the bus"], "answer": 0, "explain": "Toma el autobús means “Take the bus.”"},
+    {"q": "Which phrase means “straight ahead”?", "options": ["a la derecha", "a la izquierda", "detrás de", "todo recto"], "answer": 3, "explain": "Todo recto means “straight ahead.”"},
+    {"q": "What does ¿A qué hora sale el tren? mean?", "options": ["Where does the train stop?", "What time does the train leave?", "How much is the train ticket?", "How long is the train ride?"], "answer": 1, "explain": "¿A qué hora sale el tren? asks what time the train leaves."},
+    {"q": "What does el mapa mean?", "options": ["The ticket", "The road", "The map", "The station"], "answer": 2, "explain": "El mapa means “the map.”"},
+    {"q": "Which Spanish phrase means “between”?", "options": ["entre", "cerca de", "detrás de", "lejos de"], "answer": 0, "explain": "Entre means “between.”"},
+    {"q": "What does baja en la próxima parada mean?", "options": ["Get on at the next stop", "Wait at the next stop", "Turn at the next stop", "Get off at the next stop"], "answer": 3, "explain": "Baja en la próxima parada means “Get off at the next stop.”"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Making Change",
+  "info": ["To find change, subtract the price from the amount paid.", "One dollar is equal to 100 cents."],
+  "questions": [
+    {"q": "A snack costs 75 cents. You pay $1.00. How much change should you get?", "options": ["15 cents", "25 cents", "35 cents", "75 cents"], "answer": 1, "explain": "Subtracting 75 cents from 100 cents gives 25 cents."},
+    {"q": "A book costs $1.20. You pay $2.00. How much change should you get?", "options": ["60 cents", "70 cents", "90 cents", "80 cents"], "answer": 3, "explain": "Subtracting $1.20 from $2.00 gives 80 cents."},
+    {"q": "A game costs $3.45. You pay $5.00. How much change should you get?", "options": ["$1.55", "$1.45", "$2.55", "$2.45"], "answer": 0, "explain": "Subtracting $3.45 from $5.00 gives $1.55."},
+    {"q": "Two pencils cost 60 cents each. You pay $2.00. How much change should you get?", "options": ["40 cents", "60 cents", "80 cents", "90 cents"], "answer": 2, "explain": "The pencils cost $1.20 in total, so the change is 80 cents."},
+    {"q": "A bag costs $4.70. You pay $10.00. How much change should you get?", "options": ["$4.30", "$5.30", "$5.20", "$6.30"], "answer": 1, "explain": "Subtracting $4.70 from $10.00 gives $5.30."},
+    {"q": "A toy costs $8.25. You pay $10.00. How much change should you get?", "options": ["$1.25", "$1.65", "$1.85", "$1.75"], "answer": 3, "explain": "Subtracting $8.25 from $10.00 gives $1.75."},
+    {"q": "A notebook costs $2.35. You pay $5.00. How much change should you get?", "options": ["$2.35", "$2.55", "$2.65", "$3.65"], "answer": 2, "explain": "Subtracting $2.35 from $5.00 gives $2.65."},
+    {"q": "A drink costs $1.25 and a snack costs 75 cents. You pay $5.00. How much change should you get?", "options": ["$3.00", "$2.00", "$2.50", "$3.50"], "answer": 0, "explain": "The items cost $2.00 altogether, so the change is $3.00."},
+    {"q": "A shirt costs $6.80. You pay $10.00. How much change should you get?", "options": ["$2.20", "$3.80", "$4.20", "$3.20"], "answer": 3, "explain": "Subtracting $6.80 from $10.00 gives $3.20."},
+    {"q": "A ball costs $3.50. You pay $5.00. How much change should you get?", "options": ["$1.25", "$1.50", "$1.75", "$2.50"], "answer": 1, "explain": "Subtracting $3.50 from $5.00 gives $1.50."},
+    {"q": "A backpack costs $12.40. You pay $20.00. How much change should you get?", "options": ["$6.60", "$7.40", "$7.60", "$8.60"], "answer": 2, "explain": "Subtracting $12.40 from $20.00 gives $7.60."},
+    {"q": "A sandwich costs $1.65. You pay $2.00. How much change should you get?", "options": ["35 cents", "25 cents", "45 cents", "65 cents"], "answer": 0, "explain": "Subtracting 165 cents from 200 cents gives 35 cents."}
+  ]
+}

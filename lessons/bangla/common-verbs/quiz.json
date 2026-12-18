@@ -1,0 +1,18 @@
+{
+  "title": "Common Verbs",
+  "info": ["Bangla verbs often end in া or আ, as in করা (to do) and যাওয়া (to go).", "A verb tells what someone does, such as খাওয়া (to eat) or লেখা (to write)."],
+  "questions": [
+    {"q": "What does করা mean?", "options": ["to go", "to do", "to eat", "to sleep"], "answer": 1, "explain": "করা means “to do” or “to make.”"},
+    {"q": "Which Bangla verb means “to go”?", "options": ["আসা", "দেখা", "যাওয়া", "বলা"], "answer": 2, "explain": "যাওয়া means “to go.”"},
+    {"q": "What does আসা mean?", "options": ["to come", "to write", "to learn", "to drink"], "answer": 0, "explain": "আসা means “to come.”"},
+    {"q": "Which Bangla verb means “to eat”?", "options": ["শোনা", "ঘুমানো", "খেলা", "খাওয়া"], "answer": 3, "explain": "খাওয়া means “to eat.”"},
+    {"q": "What does পান করা mean?", "options": ["to speak", "to drink", "to see", "to play"], "answer": 1, "explain": "পান করা means “to drink.”"},
+    {"q": "Which Bangla verb means “to see”?", "options": ["লেখা", "আসা", "দেখা", "করা"], "answer": 2, "explain": "দেখা means “to see.”"},
+    {"q": "What does বলা mean?", "options": ["to say", "to sleep", "to go", "to hear"], "answer": 0, "explain": "বলা means “to say” or “to tell.”"},
+    {"q": "Which Bangla verb means “to write”?", "options": ["খাওয়া", "শেখা", "শোনা", "লেখা"], "answer": 3, "explain": "লেখা means “to write.”"},
+    {"q": "What does শোনা mean?", "options": ["to come", "to hear", "to do", "to learn"], "answer": 1, "explain": "শোনা means “to hear” or “to listen.”"},
+    {"q": "Which Bangla verb means “to sleep”?", "options": ["দেখা", "বলা", "ঘুমানো", "যাওয়া"], "answer": 2, "explain": "ঘুমানো means “to sleep.”"},
+    {"q": "What does খেলা mean?", "options": ["to play", "to drink", "to write", "to come"], "answer": 0, "explain": "খেলা means “to play.”"},
+    {"q": "Which Bangla verb means “to learn”?", "options": ["করা", "খাওয়া", "আসা", "শেখা"], "answer": 3, "explain": "শেখা means “to learn.”"}
+  ]
+}

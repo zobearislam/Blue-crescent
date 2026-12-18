@@ -1,0 +1,18 @@
+{
+  "title": "Weather and Clouds",
+  "info": ["Weather describes the conditions in the air at a particular place and time.", "Clouds form when water vapor cools and changes into tiny water droplets or ice crystals."],
+  "questions": [
+    {"q": "Which tool measures air temperature?", "options": ["A rain gauge", "A thermometer", "A wind vane", "A barometer"], "answer": 1, "explain": "A thermometer measures how hot or cold the air is."},
+    {"q": "What does a rain gauge measure?", "options": ["Rainfall", "Wind speed", "Air pressure", "Temperature"], "answer": 0, "explain": "A rain gauge collects and measures the amount of rain that falls."},
+    {"q": "Which cloud type often looks thin and feathery?", "options": ["Cumulus", "Stratus", "Cirrus", "Nimbostratus"], "answer": 2, "explain": "Cirrus clouds are high, thin clouds that often look feathery."},
+    {"q": "What is wind?", "options": ["Water falling from clouds", "Air moving from place to place", "A layer of ice on the ground", "Heat from the Sun"], "answer": 1, "explain": "Wind is air moving from one place to another."},
+    {"q": "Which instrument shows wind direction?", "options": ["A thermometer", "A rain gauge", "A barometer", "A wind vane"], "answer": 3, "explain": "A wind vane points in the direction the wind is coming from."},
+    {"q": "What usually happens to water vapor as it cools and forms a cloud?", "options": ["It becomes tiny liquid droplets or ice crystals", "It turns into soil", "It becomes warm air", "It disappears completely"], "answer": 0, "explain": "Cooling causes water vapor to condense into tiny droplets or ice crystals."},
+    {"q": "Which clouds often cover much of the sky in a flat, gray layer?", "options": ["Cirrus", "Cumulus", "Stratus", "Lenticular"], "answer": 2, "explain": "Stratus clouds commonly form broad, flat layers."},
+    {"q": "What does a barometer measure?", "options": ["Cloud height", "Air pressure", "Rainfall", "Wind direction"], "answer": 1, "explain": "A barometer measures the pressure of the air."},
+    {"q": "Which cloud type can grow tall and bring thunderstorms?", "options": ["Cirrus", "Stratus", "Fog", "Cumulonimbus"], "answer": 3, "explain": "Cumulonimbus clouds can grow very tall and produce thunderstorms."},
+    {"q": "What is precipitation?", "options": ["Water that falls from clouds as rain, snow, sleet, or hail", "Air moving across the land", "The amount of sunlight in a day", "Water vapor rising from a lake"], "answer": 0, "explain": "Precipitation is water that falls from clouds to the ground in different forms."},
+    {"q": "Why can clouds look white?", "options": ["They are made of white smoke", "They reflect and scatter sunlight", "They contain white sand", "They block all sunlight"], "answer": 1, "explain": "Cloud droplets and ice crystals scatter sunlight, which can make clouds look white."},
+    {"q": "Which statement about weather and climate is correct?", "options": ["Weather and climate mean exactly the same thing", "Climate changes every hour", "Weather is short-term, while climate describes long-term patterns", "Climate describes only wind"], "answer": 2, "explain": "Weather describes conditions over a short time, while climate describes patterns over many years."}
+  ]
+}

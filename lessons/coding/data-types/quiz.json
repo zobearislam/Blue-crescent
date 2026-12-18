@@ -1,0 +1,18 @@
+{
+  "title": "Data Types",
+  "info": ["A data type tells a program what kind of value it is working with, such as a number, text, or true-or-false value.", "Different data types can support different operations, so choosing the right type helps a program work as expected."],
+  "questions": [
+    {"q": "In many programming languages, what type is the value 12?", "options": ["A string", "An integer", "A Boolean", "A list"], "answer": 1, "explain": "12 is a whole number, so it is an integer."},
+    {"q": "Which value is text stored as a string?", "options": ["42", "false", "\"hello\"", "[1, 2]"], "answer": 2, "explain": "Text inside quotation marks is commonly written as a string."},
+    {"q": "Which value is a Boolean?", "options": ["true", "\"true\"", "7.5", "[true]"], "answer": 0, "explain": "A Boolean value is either true or false."},
+    {"q": "Which value is a decimal number?", "options": ["8", "\"8.2\"", "[8, 2]", "8.2"], "answer": 3, "explain": "8.2 is a number with a fractional part."},
+    {"q": "What is the type of [\"red\", \"blue\"] in languages that use square brackets for collections?", "options": ["A Boolean", "A list", "An integer", "A single character"], "answer": 1, "explain": "The square brackets show a collection of values called a list."},
+    {"q": "Why might a program store a person's age as an integer?", "options": ["Because an age is always text", "Because an age is a true-or-false value", "Because ages are commonly represented as whole numbers", "Because an age must be a list"], "answer": 2, "explain": "A whole-number age can be represented with an integer."},
+    {"q": "Which value is a string, even though it contains digits?", "options": ["\"305\"", "305", "30.5", "false"], "answer": 0, "explain": "Quotation marks indicate that \"305\" is text rather than a number."},
+    {"q": "A program checks whether a light is on. Which type best represents the answer?", "options": ["A string", "A decimal number", "A list", "A Boolean"], "answer": 3, "explain": "The light is either on or off, which can be represented with a Boolean."},
+    {"q": "Which value is an integer?", "options": ["4.6", "-3", "\"-3\"", "[3]"], "answer": 1, "explain": "-3 is a whole number, while the other choices are a decimal, text, or list."},
+    {"q": "What kind of value is 2.5 in common programming languages?", "options": ["A Boolean", "A string", "A decimal number", "A list"], "answer": 2, "explain": "2.5 has a fractional part, so it is a decimal number."},
+    {"q": "In a list such as [\"cat\", \"dog\"], what does the list contain?", "options": ["Two strings", "Two Booleans", "One integer", "One decimal number"], "answer": 0, "explain": "Both cat and dog are text values, so the list contains two strings."},
+    {"q": "Which statement about data types is correct?", "options": ["Every value in a program must be text", "A data type tells a program what kind of value it is working with", "A Boolean can only be a number", "A list can contain only one value"], "answer": 1, "explain": "Data types describe the kind of value, such as text, numbers, or true-or-false values."}
+  ]
+}

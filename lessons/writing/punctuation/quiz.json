@@ -1,0 +1,18 @@
+{
+  "title": "Punctuation",
+  "info": ["Punctuation marks help readers understand how a sentence is organized and what the writer means.", "A sentence usually begins with a capital letter and ends with a period, question mark, or exclamation mark."],
+  "questions": [
+    {"q": "Which mark usually ends a direct question?", "options": ["A period (.)", "A comma (,)", "A question mark (?)", "An apostrophe (’)"], "answer": 2, "explain": "A question mark usually ends a sentence that asks a direct question."},
+    {"q": "Which sentence uses a comma correctly in a list?", "options": ["We packed socks, shirts, and hats.", "We packed, socks shirts and hats.", "We packed socks shirts, and hats.", "We packed socks, shirts and, hats."], "answer": 0, "explain": "Commas separate items in a list."},
+    {"q": "Which mark belongs at the end of this sentence: “The sun is bright___”", "options": ["?", "!", "’", "."], "answer": 3, "explain": "A period ends this statement."},
+    {"q": "Which word uses an apostrophe to show that Mia owns the book?", "options": ["Mias book", "Mia’s book", "Mias’ book", "Mia,s book"], "answer": 1, "explain": "An apostrophe plus s can show that one person owns something."},
+    {"q": "Which sentence uses quotation marks to show the exact words someone said?", "options": ["Leo said, I am ready.", "Leo said I am ready.”", "Leo said, “I am ready.”", "“Leo said, I am ready."], "answer": 2, "explain": "Quotation marks go around the exact words spoken."},
+    {"q": "Which mark best completes this excited sentence: “We won the game___”", "options": [".", "?", "’", "!"], "answer": 3, "explain": "An exclamation mark can show strong excitement."},
+    {"q": "Which sentence uses a comma correctly after an opening word?", "options": ["Yes I can help you.", "Yes, I can help you.", "Yes I, can help you.", "Yes; I can, help you."], "answer": 1, "explain": "A comma often follows an opening word such as “Yes.”"},
+    {"q": "Which sentence uses a comma correctly between a city and a state?", "options": ["We drove to Austin Texas.", "We drove to, Austin Texas.", "We drove to Austin, Texas.", "We drove, to Austin, Texas."], "answer": 2, "explain": "A comma separates a city from the state that follows it."},
+    {"q": "Which punctuation mark shows that “cannot” has been shortened to “can’t”?", "options": ["A comma", "A period", "A question mark", "An apostrophe"], "answer": 3, "explain": "An apostrophe marks the missing letters in the contraction “can’t.”"},
+    {"q": "Which sentence uses a colon correctly to introduce a list?", "options": ["Bring these items: a pencil, paper, and a ruler.", "Bring: these items a pencil, paper, and a ruler.", "Bring these items, a pencil: paper and a ruler.", "Bring these items a pencil, paper: and a ruler."], "answer": 0, "explain": "A colon can introduce a list after a complete statement."},
+    {"q": "Which sentence uses a semicolon to join two closely related complete sentences?", "options": ["The rain stopped; and the sun came out.", "The rain stopped; the sun came out.", "The rain; stopped the sun came out.", "The rain stopped the; sun came out."], "answer": 1, "explain": "A semicolon can join two closely related complete sentences."},
+    {"q": "Which sentence uses a hyphen to join two words that work together as one describing phrase?", "options": ["She has a well known singer for a cousin.", "She has a well-known singer for a cousin.", "She has a wellknown-singer for a cousin.", "She has a well-known-singer for a cousin."], "answer": 1, "explain": "A hyphen joins “well” and “known” in the describing phrase “well-known.”"}
+  ]
+}

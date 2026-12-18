@@ -1,0 +1,18 @@
+{
+  "title": "Bengali Consonants",
+  "info": ["Bengali consonant letters include ক, খ, গ, ঘ, and ঙ, which form a traditional group of five.", "A vowel sign can combine with a Bengali consonant letter to change its vowel sound."],
+  "questions": [
+    {"q": "Which Bengali consonant begins the word কলা (banana)?", "options": ["ম", "ক", "ব", "ন"], "answer": 1, "explain": "ক is the first letter in কলা."},
+    {"q": "Which option is the Bengali letter ব?", "options": ["দ", "ল", "ব", "গ"], "answer": 2, "explain": "ব is the Bengali consonant shown in the third option."},
+    {"q": "Which Bengali consonant begins the word মাছ (fish)?", "options": ["ম", "স", "র", "চ"], "answer": 0, "explain": "ম is the first letter in মাছ."},
+    {"q": "Which option is the Bengali letter ন?", "options": ["ণ", "ন", "ম", "ব"], "answer": 1, "explain": "ন is the Bengali consonant shown in the second option."},
+    {"q": "Which Bengali consonant begins the word হাত (hand)?", "options": ["প", "হ", "ত", "ক"], "answer": 1, "explain": "হ is the first letter in হাত."},
+    {"q": "Which option is the Bengali letter গ?", "options": ["ঘ", "চ", "গ", "জ"], "answer": 2, "explain": "গ is the Bengali consonant shown in the third option."},
+    {"q": "Which Bengali consonant begins the word রং (color)?", "options": ["ল", "য", "স", "র"], "answer": 3, "explain": "র is the first letter in রং."},
+    {"q": "Which option is the Bengali letter প?", "options": ["ফ", "প", "ব", "ভ"], "answer": 1, "explain": "প is the Bengali consonant shown in the second option."},
+    {"q": "Which Bengali consonant begins the word চাঁদ (moon)?", "options": ["ছ", "জ", "চ", "ট"], "answer": 2, "explain": "চ is the first letter in চাঁদ."},
+    {"q": "Which option is the Bengali letter ল?", "options": ["ল", "র", "ন", "ম"], "answer": 0, "explain": "ল is the Bengali consonant shown in the first option."},
+    {"q": "Which Bengali consonant begins the word দুধ (milk)?", "options": ["ধ", "থ", "দ", "ড"], "answer": 2, "explain": "দ is the first letter in দুধ."},
+    {"q": "Which option is the Bengali letter শ?", "options": ["স", "ষ", "হ", "শ"], "answer": 3, "explain": "শ is the Bengali consonant shown in the fourth option."}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Adjectives",
+  "info": ["Adjectives describe nouns and pronouns by giving details such as color, size, or feeling.", "Many adjectives can compare things using endings like -er and -est, or words like more and most."],
+  "questions": [
+    {"q": "Which word is the adjective in “The sleepy cat curled up”?", "options": ["cat", "curled", "sleepy", "up"], "answer": 2, "explain": "“Sleepy” describes the cat."},
+    {"q": "Choose the adjective that best completes the sentence: “We saw a ___ rainbow.”", "options": ["bright", "brightly", "brightness", "brighten"], "answer": 0, "explain": "“Bright” describes the rainbow."},
+    {"q": "Which sentence uses an adjective to describe a person?", "options": ["Maya laughed loudly.", "Maya is kind.", "Maya spoke softly.", "Maya ran quickly."], "answer": 1, "explain": "“Kind” describes Maya."},
+    {"q": "Which word is the adjective in “Three small birds sat on the fence”?", "options": ["birds", "sat", "fence", "small"], "answer": 3, "explain": "“Small” describes the birds."},
+    {"q": "Choose the correct comparative adjective: “This path is ___ than the other one.”", "options": ["narrow", "narrowest", "narrower", "narrowly"], "answer": 2, "explain": "“Narrower” compares the width of two paths."},
+    {"q": "Choose the correct adjective: “That was the ___ story in the book.”", "options": ["funny", "funnier", "funniest", "funnily"], "answer": 2, "explain": "“Funniest” compares the story with all the others in the book."},
+    {"q": "Which word is an adjective in “The soup smells delicious”?", "options": ["soup", "smells", "delicious", "the"], "answer": 2, "explain": "“Delicious” describes the soup."},
+    {"q": "Which phrase has the adjectives in the usual order?", "options": ["a wooden old chair", "an old wooden chair", "a chair wooden old", "a old wooden chair"], "answer": 1, "explain": "“Old” usually comes before “wooden” in this phrase."},
+    {"q": "Choose the correct adjective: “The blue whale is ___ than a dolphin.”", "options": ["large", "largest", "larger", "largely"], "answer": 2, "explain": "“Larger” compares the size of the whale and the dolphin."},
+    {"q": "Which sentence uses “light” as an adjective?", "options": ["Please light the candle.", "The box feels light.", "Turn on the light.", "They light a fire."], "answer": 1, "explain": "In this sentence, “light” describes the box."},
+    {"q": "Choose the correct adjective: “Of the three bags, this one is the ___.”", "options": ["heavy", "heavier", "heaviest", "heavily"], "answer": 2, "explain": "“Heaviest” compares this bag with all three bags."}
+  ]
+}

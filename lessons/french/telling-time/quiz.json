@@ -1,0 +1,18 @@
+{
+  "title": "Telling Time",
+  "info": ["In French, use « Il est… » to say what time it is; use « heure » for one o’clock and « heures » for other hours.", "« Et quart » means quarter past, « et demie » means half past, and « moins le quart » means quarter to."],
+  "questions": [
+    {"q": "How do you say “It is two o’clock” in French?", "options": ["Il est trois heures.", "Il est deux heures.", "Il est une heure.", "Il est quatre heures."], "answer": 1, "explain": "« Il est deux heures » means “It is two o’clock.”"},
+    {"q": "What does « Il est trois heures » mean?", "options": ["It is four o’clock.", "It is one o’clock.", "It is three o’clock.", "It is half past three."], "answer": 2, "explain": "« Trois heures » means three o’clock."},
+    {"q": "How do you say “It is quarter past four” in French?", "options": ["Il est quatre heures et quart.", "Il est cinq heures moins le quart.", "Il est quatre heures et demie.", "Il est trois heures et quart."], "answer": 0, "explain": "« Et quart » means quarter past, so four fifteen is « quatre heures et quart »."},
+    {"q": "What time is « Il est cinq heures et demie »?", "options": ["5:15", "4:30", "5:45", "5:30"], "answer": 3, "explain": "« Et demie » means half past, so the time is 5:30."},
+    {"q": "Using « moins le quart », how do you say “It is quarter to seven”?", "options": ["Il est six heures et quart.", "Il est sept heures moins le quart.", "Il est sept heures et quart.", "Il est six heures et demie."], "answer": 1, "explain": "« Sept heures moins le quart » means a quarter before seven."},
+    {"q": "How do you say “It is half past eight” in French?", "options": ["Il est huit heures et quart.", "Il est neuf heures moins le quart.", "Il est huit heures et demie.", "Il est sept heures et demie."], "answer": 2, "explain": "« Huit heures et demie » means half past eight."},
+    {"q": "What time of day is « midi »?", "options": ["Noon", "Midnight", "Morning", "Evening"], "answer": 0, "explain": "« Midi » means noon."},
+    {"q": "How do you say “It is midnight” in French?", "options": ["Il est midi.", "Il est une heure.", "Il est minuit.", "Il est midi et demi."], "answer": 2, "explain": "« Minuit » means midnight."},
+    {"q": "Using « moins le quart », how do you say “It is quarter to eleven”?", "options": ["Il est dix heures et quart.", "Il est onze heures et quart.", "Il est dix heures et demie.", "Il est onze heures moins le quart."], "answer": 3, "explain": "« Onze heures moins le quart » means a quarter before eleven."},
+    {"q": "In a time phrase, what does « et quart » mean?", "options": ["Quarter past", "Half past", "Quarter to", "Exactly on the hour"], "answer": 0, "explain": "« Et quart » means a quarter of an hour past the stated hour."},
+    {"q": "Which French phrase means “It is one o’clock”?", "options": ["Il est une heures.", "Il est un heure.", "Il est deux heures.", "Il est une heure."], "answer": 3, "explain": "« Heure » is singular after « une », so the phrase is « Il est une heure »."},
+    {"q": "Using « moins », how do you say “It is ten to ten” in French?", "options": ["Il est dix heures et dix.", "Il est dix heures moins dix.", "Il est neuf heures moins dix.", "Il est neuf heures et dix."], "answer": 1, "explain": "« Dix heures moins dix » means ten minutes before ten."}
+  ]
+}

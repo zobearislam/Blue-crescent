@@ -1,0 +1,18 @@
+{
+  "title": "Sculpture",
+  "info": ["Sculpture is art made in three dimensions, so it has height, width, and depth.", "Artists can shape, carve, build, or cast sculptures from many materials."],
+  "questions": [
+    {"q": "Which set of measurements describes a three-dimensional sculpture?", "options": ["Height, width, and depth", "Color, sound, and smell", "Light, shadow, and line", "Time, speed, and weight"], "answer": 0, "explain": "A three-dimensional object has height, width, and depth."},
+    {"q": "What does an artist do when carving a sculpture from stone?", "options": ["Adds paint to a flat page", "Removes material to make a shape", "Folds paper into a pattern", "Melts the stone into water"], "answer": 1, "explain": "Carving shapes stone by removing parts of it."},
+    {"q": "Which material is often shaped by adding and pressing pieces together?", "options": ["Glass", "Marble", "Clay", "Granite"], "answer": 2, "explain": "Clay is soft and can be shaped by hand."},
+    {"q": "What is a relief sculpture?", "options": ["A sculpture that moves in the wind", "A sculpture made only of ice", "A sculpture with no solid material", "A sculpture that projects from a flat background"], "answer": 3, "explain": "A relief sculpture sticks out from a background surface."},
+    {"q": "What is a mold used for in casting a sculpture?", "options": ["To give liquid material a shape as it hardens", "To remove color from a sculpture", "To make stone softer for carving", "To measure the sculpture's weight"], "answer": 0, "explain": "A mold holds material in a chosen shape while it hardens."},
+    {"q": "Which material is made from clay that has been heated in a kiln?", "options": ["Paper", "Ceramic", "Wool", "Wax"], "answer": 1, "explain": "Heating clay in a kiln can turn it into ceramic."},
+    {"q": "Which sculpture is designed to move with air currents?", "options": ["Relief", "Bust", "Mobile", "Pedestal"], "answer": 2, "explain": "A mobile has parts that can move in the air."},
+    {"q": "What is a bust sculpture?", "options": ["A sculpture of a building", "A sculpture shaped like a bowl", "A sculpture of a full landscape", "A sculpture of a person's head and upper chest"], "answer": 3, "explain": "A bust usually shows a person's head, neck, and upper chest."},
+    {"q": "Which artist sculpted the marble statue David?", "options": ["Michelangelo", "Claude Monet", "Vincent van Gogh", "Georgia O’Keeffe"], "answer": 0, "explain": "Michelangelo sculpted the marble David in the early 1500s."},
+    {"q": "What is a pedestal often used for?", "options": ["To carve a sculpture", "To support or display a sculpture", "To melt metal", "To paint a background"], "answer": 1, "explain": "A pedestal is a base that can hold a sculpture for display."},
+    {"q": "Which process usually involves building a sculpture by adding material?", "options": ["Carving", "Chiseling", "Modeling", "Sanding"], "answer": 2, "explain": "Modeling builds a form by shaping and adding material."},
+    {"q": "Which material is commonly used to make bronze sculptures?", "options": ["Cotton", "Cardboard", "Chalk", "Metal"], "answer": 3, "explain": "Bronze is a metal alloy used to make sculptures."}
+  ]
+}

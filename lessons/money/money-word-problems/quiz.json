@@ -1,0 +1,16 @@
+{
+  "title": "Money Word Problems",
+  "info": ["To add money, line up the decimal points so dollars and cents stay in the right places.", "To find change, subtract the cost from the amount paid."],
+  "questions": [
+    {"q": "Mia pays $10.00 for a snack that costs $6.35. How much change should she get?", "options": ["$3.65", "$4.35", "$3.55", "$16.35"], "answer": 0, "explain": "Subtracting $6.35 from $10.00 gives $3.65."},
+    {"q": "One apple costs $0.75. How much do 4 apples cost?", "options": ["$2.25", "$3.00", "$3.25", "$4.75"], "answer": 1, "explain": "Four apples cost 4 times $0.75, which is $3.00."},
+    {"q": "A shirt costs $20 and is discounted by $5. What is its sale price?", "options": ["$5", "$15", "$20", "$25"], "answer": 1, "explain": "Subtracting the $5 discount from $20 gives a sale price of $15."},
+    {"q": "Sam has 3 quarters and 2 dimes. How much money does he have?", "options": ["80 cents", "85 cents", "95 cents", "$1.05"], "answer": 2, "explain": "Three quarters are 75 cents and two dimes are 20 cents, for a total of 95 cents."},
+    {"q": "A pack of 6 pencils costs $3. How much does each pencil cost?", "options": ["25 cents", "50 cents", "75 cents", "$2"], "answer": 1, "explain": "Dividing $3 equally among 6 pencils gives 50 cents per pencil."},
+    {"q": "A sandwich costs $4.80 and a drink costs $1.70. What is their total cost?", "options": ["$5.50", "$6.30", "$6.40", "$6.50"], "answer": 3, "explain": "Adding $4.80 and $1.70 gives $6.50."},
+    {"q": "Leo has $12 and spends $7.45. How much money does he have left?", "options": ["$4.45", "$4.55", "$5.55", "$19.45"], "answer": 1, "explain": "Subtracting $7.45 from $12.00 leaves $4.55."},
+    {"q": "Four friends share a $16 bill equally. How much does each friend pay?", "options": ["$2", "$3", "$4", "$8"], "answer": 2, "explain": "Dividing $16 equally among 4 friends gives $4 each."},
+    {"q": "Nina saves $2 each week for 5 weeks. How much does she save?", "options": ["$7", "$10", "$12", "$25"], "answer": 1, "explain": "Saving $2 for 5 weeks gives 5 times $2, or $10."},
+    {"q": "A book costs $9.50. A customer pays with a $10 bill. How much change should they get?", "options": ["25 cents", "50 cents", "75 cents", "$1.50"], "answer": 1, "explain": "Subtracting $9.50 from $10.00 gives 50 cents."}
+  ]
+}

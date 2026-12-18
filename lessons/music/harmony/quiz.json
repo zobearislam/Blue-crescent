@@ -1,0 +1,18 @@
+{
+  "title": "Harmony",
+  "info": ["Harmony happens when different notes sound together. A chord is a group of notes played or sung at the same time.", "A triad has three notes, often built by stacking notes in alternate steps of a scale. Major and minor triads have different sounds and note patterns."],
+  "questions": [
+    {"q": "What is harmony in music?", "options": ["A steady beat", "Different notes sounding together", "A tune played alone", "A change in volume"], "answer": 1, "explain": "Harmony is made when different notes sound together."},
+    {"q": "What is a chord?", "options": ["A single note held for a long time", "A pattern of beats", "A group of notes sounding at the same time", "A melody with no rhythm"], "answer": 2, "explain": "A chord is a group of notes played or sung together."},
+    {"q": "How many notes are in a triad?", "options": ["Three", "Two", "Four", "Five"], "answer": 0, "explain": "The word triad refers to a chord with three notes."},
+    {"q": "Which describes a major triad in root position?", "options": ["Root, fourth, and sixth", "Root, minor third, and fifth", "Root, fourth, and fifth", "Root, major third, and fifth"], "answer": 3, "explain": "A major triad in root position contains its root, major third, and fifth."},
+    {"q": "Which describes a minor triad in root position?", "options": ["Root, major third, and fifth", "Root, minor third, and fifth", "Root, fourth, and fifth", "Root, second, and fifth"], "answer": 1, "explain": "A minor triad in root position contains its root, minor third, and fifth."},
+    {"q": "What is the lowest note of a chord in root position called?", "options": ["The root", "The fifth", "The third", "The melody"], "answer": 0, "explain": "In root position, the root is the lowest note of the chord."},
+    {"q": "What happens when a chord is played in an arpeggio?", "options": ["Its notes are played one at a time", "Its notes are all played at once", "Its notes are made louder", "Its notes are sung as a single note"], "answer": 0, "explain": "An arpeggio plays the notes of a chord one at a time."},
+    {"q": "Which statement about a melody and harmony is correct?", "options": ["They always use the same notes at the same time", "Harmony is the beat beneath a melody", "A melody is a tune, and harmony can accompany it", "A melody can only be played by a piano"], "answer": 2, "explain": "A melody is a tune, while harmony can add notes that accompany it."},
+    {"q": "What is a common effect of changing chords under a melody?", "options": ["It can change the musical mood or color", "It removes the melody's rhythm", "It makes every note the same pitch", "It turns the music into a solo"], "answer": 0, "explain": "Different chords can give the same melody a different mood or color."},
+    {"q": "Which pair names two common types of triad?", "options": ["Fast and slow", "Loud and quiet", "High and low", "Major and minor"], "answer": 3, "explain": "Major and minor are two common types of triad."},
+    {"q": "In a triad, which note is five scale steps above the root when counting the root as step one?", "options": ["The third", "The fifth", "The second", "The fourth"], "answer": 1, "explain": "The fifth is the note five scale steps from the root when the root counts as one."},
+    {"q": "If three different notes are played at the same time, what might they form?", "options": ["A rest", "A beat", "A chord", "A tempo"], "answer": 2, "explain": "Three different notes sounding together can form a chord."}
+  ]
+}

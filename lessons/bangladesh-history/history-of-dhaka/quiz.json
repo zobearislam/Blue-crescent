@@ -1,0 +1,18 @@
+{
+  "title": "The History of Dhaka",
+  "info": ["Dhaka became an important Mughal provincial capital in the early 1600s and was renamed Jahangirnagar.", "Today, Dhaka is the capital of Bangladesh and lies beside the Buriganga River."],
+  "questions": [
+    {"q": "Which empire made Dhaka an important provincial capital in the early 1600s?", "options": ["The Mughal Empire", "The Roman Empire", "The Ottoman Empire", "The British Empire"], "answer": 0, "explain": "The Mughals made Dhaka a provincial capital in the early 1600s."},
+    {"q": "What name was given to Dhaka during Mughal rule?", "options": ["Sonargaon", "Jahangirnagar", "Murshidabad", "Calcutta"], "answer": 1, "explain": "Dhaka was renamed Jahangirnagar during Mughal rule."},
+    {"q": "Which river flows beside Dhaka?", "options": ["The Padma", "The Meghna", "The Buriganga", "The Karnaphuli"], "answer": 2, "explain": "Dhaka lies beside the Buriganga River."},
+    {"q": "Who began building Lalbagh Fort in 1678?", "options": ["Shaista Khan", "Islam Khan", "Prince Muhammad Azam", "Siraj ud-Daulah"], "answer": 2, "explain": "Prince Muhammad Azam began building Lalbagh Fort in 1678."},
+    {"q": "Why was Lalbagh Fort never completed?", "options": ["The builders ran out of stone.", "Construction stopped after Prince Muhammad Azam left Dhaka, and it was not later completed.", "A flood destroyed the whole fort.", "The fort was finished but later taken apart."], "answer": 1, "explain": "Work stopped after Prince Muhammad Azam left Dhaka, and the fort remained unfinished."},
+    {"q": "In which year was the University of Dhaka established?", "options": ["1857", "1905", "1947", "1921"], "answer": 3, "explain": "The University of Dhaka was established in 1921."},
+    {"q": "In which year did the Partition of Bengal make Dhaka the capital of Eastern Bengal and Assam?", "options": ["1905", "1911", "1921", "1947"], "answer": 0, "explain": "The 1905 partition made Dhaka the capital of Eastern Bengal and Assam."},
+    {"q": "What happened to the 1905 Partition of Bengal in 1911?", "options": ["It created Bangladesh.", "It was annulled.", "It made Dhaka the capital of India.", "It moved the University of Dhaka."], "answer": 1, "explain": "The 1905 Partition of Bengal was annulled in 1911."},
+    {"q": "Which movement is remembered in Dhaka on 21 February?", "options": ["The Swadeshi Movement", "The Non-Cooperation Movement", "The Language Movement", "The Khilafat Movement"], "answer": 2, "explain": "People remember the Language Movement and its martyrs on 21 February."},
+    {"q": "In which year did students in Dhaka protest for the recognition of Bangla as a state language?", "options": ["1947", "1948", "1956", "1952"], "answer": 3, "explain": "Students protested for Bangla in Dhaka in 1952."},
+    {"q": "After the 1947 partition of British India, Dhaka became the capital of which region?", "options": ["East Bengal", "West Bengal", "Punjab", "Assam"], "answer": 0, "explain": "After partition in 1947, Dhaka became the capital of East Bengal."},
+    {"q": "What is Dhaka's role in Bangladesh today?", "options": ["It is the country's former capital.", "It is the capital of Bangladesh.", "It is the capital of Nepal.", "It is a city in India."], "answer": 1, "explain": "Dhaka is the capital of Bangladesh today."}
+  ]
+}

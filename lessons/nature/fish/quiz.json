@@ -1,0 +1,18 @@
+{
+  "title": "Fish",
+  "info": ["Fish are vertebrates that live in water and breathe through gills.", "Most fish are cold-blooded, and many use fins to swim and scales for protection."],
+  "questions": [
+    {"q": "Which body part do most fish use to breathe underwater?", "options": ["Lungs", "Gills", "Fins", "Scales"], "answer": 1, "explain": "Most fish take oxygen from water using their gills."},
+    {"q": "What are fins mainly used for?", "options": ["Making food", "Hearing sounds", "Swimming and steering", "Breathing air"], "answer": 2, "explain": "Fins help fish move and steer through water."},
+    {"q": "What does it mean that a fish is a vertebrate?", "options": ["It has a backbone", "It has feathers", "It has six legs", "It lives only in the ocean"], "answer": 0, "explain": "Vertebrates are animals that have a backbone."},
+    {"q": "Where do freshwater fish live?", "options": ["Only in salty seas", "In rivers and lakes", "Only on land", "In deserts"], "answer": 1, "explain": "Rivers and lakes are examples of freshwater habitats."},
+    {"q": "Which animal is a fish?", "options": ["Dolphin", "Frog", "Shark", "Octopus"], "answer": 2, "explain": "A shark is a fish that breathes with gills."},
+    {"q": "What is a fish's skeleton mainly used for?", "options": ["Helping support its body", "Making oxygen", "Changing water into food", "Keeping it warm"], "answer": 0, "explain": "A skeleton supports the fish's body and helps it move."},
+    {"q": "What does cold-blooded mean for most fish?", "options": ["They always live in cold water", "Their body temperature changes with their surroundings", "They cannot move in warm water", "They make their own heat like mammals"], "answer": 1, "explain": "Most fish body temperatures change as the water around them changes."},
+    {"q": "Which feature helps many fish protect their bodies?", "options": ["Fur", "Feathers", "Scales", "Shells"], "answer": 2, "explain": "Scales cover and help protect the bodies of many fish."},
+    {"q": "What do gills take from the water?", "options": ["Oxygen", "Sand", "Sunlight", "Salt"], "answer": 0, "explain": "Gills take oxygen from water so fish can breathe."},
+    {"q": "Which habitat is saltwater?", "options": ["A pond", "A lake", "A river", "An ocean"], "answer": 3, "explain": "Ocean water contains salt, so it is saltwater."},
+    {"q": "What is a group of fish swimming together often called?", "options": ["A flock", "A school", "A herd", "A pack"], "answer": 1, "explain": "A group of fish swimming together is often called a school."},
+    {"q": "How do many fish reproduce?", "options": ["They lay eggs", "They grow from seeds", "They split into two animals", "They hatch from bird eggs"], "answer": 0, "explain": "Many fish reproduce by laying eggs, though some fish give birth to live young."}
+  ]
+}

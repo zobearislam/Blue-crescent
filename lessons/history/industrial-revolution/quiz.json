@@ -1,0 +1,18 @@
+{
+  "title": "The Industrial Revolution",
+  "info": ["The Industrial Revolution began in Britain in the late 18th century and later spread to other countries.", "Machines and factories changed how many goods were made and where people worked."],
+  "questions": [
+    {"q": "Where did the Industrial Revolution begin?", "options": ["France", "Britain", "Spain", "Russia"], "answer": 1, "explain": "It began in Britain in the late 18th century."},
+    {"q": "What was one important change during the Industrial Revolution?", "options": ["People stopped making goods", "Farming disappeared", "Machines made more goods in factories", "Most people moved to the countryside"], "answer": 2, "explain": "Machines helped factories make goods in greater numbers."},
+    {"q": "Which fuel powered many steam engines and factories?", "options": ["Coal", "Wood", "Peat", "Charcoal"], "answer": 0, "explain": "Coal was widely used to heat water and power steam engines."},
+    {"q": "What is a factory?", "options": ["A place where crops are grown", "A building used mainly for teaching", "A shop that sells only food", "A place where goods are made"], "answer": 3, "explain": "Factories bring workers and equipment together to make goods."},
+    {"q": "Why did many people move to industrial towns and cities?", "options": ["To find work in factories", "To avoid using machines", "To live closer to farms", "To build more castles"], "answer": 0, "explain": "Many people moved to towns and cities to look for factory jobs."},
+    {"q": "What did James Watt improve?", "options": ["The spinning jenny", "The steam engine", "The electric light", "The printing press"], "answer": 1, "explain": "James Watt made important improvements to the steam engine."},
+    {"q": "Which material was especially important to Britain's textile industry?", "options": ["Silk", "Wool only", "Cotton", "Rubber"], "answer": 2, "explain": "Cotton was widely spun and woven in Britain's textile factories."},
+    {"q": "What does urbanization mean?", "options": ["The growth of towns and cities", "The spread of forests", "The decline of trade", "The building of canals only"], "answer": 0, "explain": "Urbanization is the growth of towns and cities as more people live in them."},
+    {"q": "What was one problem faced by many factory workers?", "options": ["Too many holidays", "Short working days", "Unsafe conditions and long hours", "A lack of machines"], "answer": 2, "explain": "Many factory workers faced long hours and unsafe working conditions."},
+    {"q": "What did railways make easier to do?", "options": ["Grow cotton without fields", "Move people and goods over land", "Power ships with wind", "Make every job by hand"], "answer": 1, "explain": "Railways helped people and goods travel over land more quickly."},
+    {"q": "Which statement about child labor during the Industrial Revolution is accurate?", "options": ["Children were never allowed near factories", "All children worked as engineers", "Some children worked in factories and mines", "Children worked only in schools"], "answer": 2, "explain": "Some children worked in factories and mines, often in difficult conditions."},
+    {"q": "What happened to the way many goods were made during the Industrial Revolution?", "options": ["More goods were made by machines in factories", "Goods were made only at home", "Machines were banned from workplaces", "People stopped making clothes"], "answer": 0, "explain": "Factory machines allowed many goods to be made in larger quantities."}
+  ]
+}

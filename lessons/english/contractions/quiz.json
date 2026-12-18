@@ -1,0 +1,18 @@
+{
+  "title": "Contractions",
+  "info": ["A contraction joins two words by leaving out one or more letters, usually marked with an apostrophe.", "The apostrophe shows where letters have been left out, as in “do not” becoming “don’t.”"],
+  "questions": [
+    {"q": "Which words make the contraction “I’m”?", "options": ["I am", "I have", "I will", "I had"], "answer": 0, "explain": "“I’m” is short for “I am.”"},
+    {"q": "What does “they’ve” mean?", "options": ["They will", "They are", "They have", "They were"], "answer": 2, "explain": "“They’ve” is short for “they have.”"},
+    {"q": "Which contraction means “she will”?", "options": ["She’s", "She’ll", "She’d", "She’d’ve"], "answer": 1, "explain": "“She’ll” is short for “she will.”"},
+    {"q": "What does “isn’t” mean?", "options": ["is not", "has not", "will not", "did not"], "answer": 0, "explain": "“Isn’t” is short for “is not.”"},
+    {"q": "Which words make the contraction “we’re”?", "options": ["We were", "We will", "We have", "We are"], "answer": 3, "explain": "“We’re” is short for “we are.”"},
+    {"q": "What does “couldn’t” mean?", "options": ["could have", "could not", "should not", "would not"], "answer": 1, "explain": "“Couldn’t” is short for “could not.”"},
+    {"q": "Which contraction means “you have”?", "options": ["You’ll", "You’re", "You’ve", "You’d"], "answer": 2, "explain": "“You’ve” is short for “you have.”"},
+    {"q": "What does “that’s” mean in the sentence “That’s my book”?", "options": ["That has", "That was", "That will", "That is"], "answer": 3, "explain": "In this sentence, “that’s” is short for “that is.”"},
+    {"q": "Which words make the contraction “didn’t”?", "options": ["did not", "does not", "do not", "had not"], "answer": 0, "explain": "“Didn’t” is short for “did not.”"},
+    {"q": "What does “he’d” mean in the sentence “He’d finished his work before lunch”?", "options": ["He will", "He had", "He is", "He has"], "answer": 1, "explain": "Here, “he’d” is short for “he had.”"},
+    {"q": "Which contraction means “will not”?", "options": ["Won’t", "Wouldn’t", "Wasn’t", "Haven’t"], "answer": 0, "explain": "“Won’t” is the contraction for “will not.”"},
+    {"q": "What does “let’s” mean?", "options": ["Let us", "Let is", "Let has", "Let was"], "answer": 0, "explain": "“Let’s” is short for “let us.”"}
+  ]
+}

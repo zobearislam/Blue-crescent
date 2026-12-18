@@ -1,0 +1,18 @@
+{
+  "title": "Common Verbs",
+  "info": ["Many German verbs in their basic form end in -en.", "German verbs change form to match the subject, such as ich or du."],
+  "questions": [
+    {"q": "What does the German verb „gehen“ mean?", "options": ["to go", "to eat", "to drink", "to learn"], "answer": 0, "explain": "„Gehen“ means “to go” or “to walk.”"},
+    {"q": "Complete the sentence: Ich ___ müde. (I am tired.)", "options": ["bist", "bin", "ist", "sind"], "answer": 1, "explain": "The correct form of „sein“ with „ich“ is „bin.“"},
+    {"q": "What does „haben“ mean?", "options": ["to make", "to come", "to have", "to live"], "answer": 2, "explain": "„Haben“ means “to have.”"},
+    {"q": "Complete the sentence: Du ___ nach Hause. (You go home.)", "options": ["gehe", "geht", "gehen", "gehst"], "answer": 3, "explain": "The correct form of „gehen“ with „du“ is „gehst.“"},
+    {"q": "What does „essen“ mean?", "options": ["to eat", "to see", "to speak", "to play"], "answer": 0, "explain": "„Essen“ means “to eat.”"},
+    {"q": "Complete the sentence: Wir ___ Wasser. (We have water.)", "options": ["hast", "haben", "hat", "habt"], "answer": 1, "explain": "The correct form of „haben“ with „wir“ is „haben.“"},
+    {"q": "What does „trinken“ mean?", "options": ["to learn", "to live", "to drink", "to go"], "answer": 2, "explain": "„Trinken“ means “to drink.”"},
+    {"q": "Complete the sentence: Er ___ Fußball. (He plays soccer.)", "options": ["spiele", "spielst", "spielen", "spielt"], "answer": 3, "explain": "The correct form of „spielen“ with „er“ is „spielt.“"},
+    {"q": "What does „sprechen“ mean?", "options": ["to speak", "to eat", "to have", "to make"], "answer": 0, "explain": "„Sprechen“ means “to speak.”"},
+    {"q": "Complete the sentence: Ich ___ Deutsch. (I learn German.)", "options": ["lernst", "lerne", "lernt", "lernen"], "answer": 1, "explain": "The correct form of „lernen“ with „ich“ is „lerne.“"},
+    {"q": "What does „wohnen“ mean?", "options": ["to come", "to see", "to live", "to drink"], "answer": 2, "explain": "„Wohnen“ means “to live” or “to reside.”"},
+    {"q": "Complete the sentence: Ihr ___ aus Berlin. (You all come from Berlin.)", "options": ["komme", "kommst", "kommt", "kommen"], "answer": 2, "explain": "The correct form of „kommen“ with „ihr“ is „kommt.“"}
+  ]
+}

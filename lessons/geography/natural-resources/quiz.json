@@ -1,0 +1,18 @@
+{
+  "title": "Natural Resources",
+  "info": ["Natural resources are materials and sources of energy that people get from nature.", "Some resources, such as sunlight and wind, are renewed naturally, while others, such as coal and oil, take millions of years to form."],
+  "questions": [
+    {"q": "Which of these is a natural resource?", "options": ["Plastic", "Glass", "Sunlight", "Concrete"], "answer": 2, "explain": "Sunlight comes from nature and can be used as an energy source."},
+    {"q": "Which resource is used to make many fuels and takes millions of years to form?", "options": ["Oil", "Fresh water", "Wind", "Wood"], "answer": 0, "explain": "Oil forms underground over millions of years and is used to make fuels."},
+    {"q": "Which natural resource helps plants grow by providing a place for their roots?", "options": ["Soil", "Coal", "Salt", "Natural gas"], "answer": 0, "explain": "Plants grow in soil, which provides support and nutrients."},
+    {"q": "Which resource can generate electricity when moving air turns a turbine?", "options": ["Iron", "Wind", "Clay", "Oil"], "answer": 1, "explain": "Moving air can turn wind turbines to generate electricity."},
+    {"q": "Which of these is a fossil fuel?", "options": ["Sunlight", "Wind", "Coal", "Flowing water"], "answer": 2, "explain": "Coal is a fossil fuel that formed from ancient plant material."},
+    {"q": "What do people get from forests that can be used to make paper?", "options": ["Wood", "Copper", "Sand", "Salt"], "answer": 0, "explain": "Wood from trees is used to make paper."},
+    {"q": "Which resource is needed by people, animals, and plants to live?", "options": ["Gold", "Fresh water", "Coal", "Granite"], "answer": 1, "explain": "People, animals, and plants need fresh water to survive."},
+    {"q": "Which natural resource is a metal found in rocks and used in electrical wires?", "options": ["Copper", "Cotton", "Fresh water", "Wood"], "answer": 0, "explain": "Copper is a metal used in many electrical wires."},
+    {"q": "Which energy source is renewed by the Sun and can be collected with solar panels?", "options": ["Coal", "Oil", "Solar energy", "Natural gas"], "answer": 2, "explain": "Solar panels collect energy from sunlight, which is continually renewed."},
+    {"q": "What is one way to help conserve natural resources?", "options": ["Leave lights on all day", "Waste clean water", "Reuse materials when possible", "Cut down every tree"], "answer": 2, "explain": "Reusing materials can reduce the need to take new resources from nature."},
+    {"q": "Which resource is used to make glass?", "options": ["Sand", "Coal", "Wood", "Copper"], "answer": 0, "explain": "Many kinds of glass are made mainly from sand."},
+    {"q": "Which statement about natural resources is correct?", "options": ["All natural resources are made in factories.", "Some natural resources can run out if people use them faster than they are replaced.", "Coal is renewed as quickly as sunlight.", "Wind can only be found underground."], "answer": 1, "explain": "Resources that are used faster than nature replaces them can become scarce."}
+  ]
+}

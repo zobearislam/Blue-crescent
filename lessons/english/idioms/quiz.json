@@ -1,0 +1,18 @@
+{
+  "title": "Idioms",
+  "info": ["An idiom is a phrase whose meaning is different from the literal meanings of its words.", "Learning common idioms can help you understand everyday English."],
+  "questions": [
+    {"q": "What does “break the ice” mean?", "options": ["To make a cold drink", "To start a friendly conversation", "To end a friendship", "To solve a difficult puzzle"], "answer": 1, "explain": "“Break the ice” means to help people feel comfortable and start talking."},
+    {"q": "If someone says, “It’s raining cats and dogs,” what do they mean?", "options": ["Animals are falling from the sky", "It is raining very heavily", "The weather is sunny", "They hear animals outside"], "answer": 1, "explain": "“Raining cats and dogs” means that it is raining very heavily."},
+    {"q": "What does “a piece of cake” mean?", "options": ["A small dessert", "Something easy to do", "A special birthday treat", "A task that takes a long time"], "answer": 1, "explain": "“A piece of cake” means something is very easy."},
+    {"q": "If you “spill the beans,” what do you do?", "options": ["Make a mess while cooking", "Tell a secret", "Plant a garden", "Forget what you were saying"], "answer": 1, "explain": "“Spill the beans” means to reveal secret information."},
+    {"q": "What does “hit the books” mean?", "options": ["Throw books away", "Study hard", "Buy new books", "Close a book quickly"], "answer": 1, "explain": "“Hit the books” means to start studying."},
+    {"q": "If someone says, “Hold your horses,” what are they asking you to do?", "options": ["Wait and be patient", "Find some horses", "Speak more loudly", "Run faster"], "answer": 0, "explain": "“Hold your horses” means to slow down or wait."},
+    {"q": "What does “under the weather” mean?", "options": ["Outside in the rain", "Feeling a little sick", "Looking at the clouds", "Having a sunny day"], "answer": 1, "explain": "“Under the weather” means feeling unwell."},
+    {"q": "If you “keep an eye on” your little brother, what do you do?", "options": ["Draw a picture of him", "Watch him carefully", "Ask him to close his eyes", "Help him choose glasses"], "answer": 1, "explain": "“Keep an eye on” someone means to watch them carefully."},
+    {"q": "What does “cost an arm and a leg” mean?", "options": ["Be very expensive", "Be easy to carry", "Hurt your arm or leg", "Be offered for free"], "answer": 0, "explain": "“Cost an arm and a leg” means to cost a lot of money."},
+    {"q": "If you “get cold feet” before a performance, how do you feel?", "options": ["Excited to begin", "Nervous and unsure", "Cold because of the weather", "Ready to leave early"], "answer": 1, "explain": "“Get cold feet” means to become nervous about doing something."},
+    {"q": "What does “once in a blue moon” mean?", "options": ["Every night", "Very rarely", "At lunchtime", "Quite often"], "answer": 1, "explain": "“Once in a blue moon” means something happens very rarely."},
+    {"q": "If you “let the cat out of the bag,” what happens?", "options": ["You release a pet outside", "You reveal a secret by mistake", "You pack for a trip", "You hide something carefully"], "answer": 1, "explain": "“Let the cat out of the bag” means to reveal a secret, often by accident."}
+  ]
+}

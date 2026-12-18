@@ -1,0 +1,18 @@
+{
+  "title": "AND, OR, and NOT",
+  "info": ["AND is true only when both statements are true, while OR is true when at least one statement is true.", "NOT changes a statement from true to false, or from false to true."],
+  "questions": [
+    {"q": "If “The door is open” is true and “The light is on” is true, what is the value of “The door is open AND the light is on”?", "options": ["True", "False", "Both true and false", "Not enough information"], "answer": 0, "explain": "AND is true when both statements are true."},
+    {"q": "If “The door is open” is true and “The light is on” is false, what is the value of “The door is open AND the light is on”?", "options": ["True", "Not enough information", "False", "Both true and false"], "answer": 2, "explain": "AND is false if either statement is false."},
+    {"q": "If both “It is sunny” and “It is raining” are false, what is the value of “It is sunny OR it is raining”?", "options": ["True", "False", "Both true and false", "Not enough information"], "answer": 1, "explain": "OR is false when both statements are false."},
+    {"q": "If “Mia is reading” is true and “Mia is drawing” is false, what is the value of “Mia is reading OR Mia is drawing”?", "options": ["False", "Not enough information", "Both true and false", "True"], "answer": 3, "explain": "OR is true when at least one statement is true."},
+    {"q": "If “The cat is asleep” is true, what is the value of NOT “The cat is asleep”?", "options": ["False", "True", "Both true and false", "Not enough information"], "answer": 0, "explain": "NOT changes a true statement to false."},
+    {"q": "If “The bus is late” is false, what is the value of NOT “The bus is late”?", "options": ["False", "Both true and false", "True", "Not enough information"], "answer": 2, "explain": "NOT changes a false statement to true."},
+    {"q": "Let A be true and B be false; what is the value of A AND NOT B?", "options": ["False", "True", "Both true and false", "Not enough information"], "answer": 1, "explain": "NOT B is true, so true AND true is true."},
+    {"q": "Let A be false and B be true; what is the value of A OR NOT B?", "options": ["True", "Both true and false", "Not enough information", "False"], "answer": 3, "explain": "NOT B is false, so false OR false is false."},
+    {"q": "Let A be true and B be false; what is the value of NOT A OR B?", "options": ["False", "True", "Not enough information", "Both true and false"], "answer": 0, "explain": "NOT A is false, so false OR false is false."},
+    {"q": "Let A be true, B be false, and C be true; what is the value of (A OR B) AND C?", "options": ["False", "Not enough information", "True", "Both true and false"], "answer": 2, "explain": "A OR B is true, and true AND C is true."},
+    {"q": "If A and B are both true, what is the value of A OR B?", "options": ["False", "True", "Not enough information", "Both true and false"], "answer": 1, "explain": "OR is true when at least one statement is true, including when both are true."},
+    {"q": "Let A be false and B be true; what is the value of NOT (A AND B)?", "options": ["True", "False", "Both true and false", "Not enough information"], "answer": 0, "explain": "A AND B is false, so NOT (A AND B) is true."}
+  ]
+}

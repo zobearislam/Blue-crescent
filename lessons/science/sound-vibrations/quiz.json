@@ -1,0 +1,18 @@
+{
+  "title": "Vibrations and Sound Waves",
+  "info": ["Sound is made when something vibrates, and it travels through matter such as air, water, or solids.", "A sound wave carries energy from place to place, but it cannot travel through empty space."],
+  "questions": [
+    {"q": "What makes a sound?", "options": ["An object vibrating", "An object changing color", "A shadow moving", "Light reflecting"], "answer": 0, "explain": "Vibrations make the particles around an object move and create sound waves."},
+    {"q": "Which material can sound travel through?", "options": ["A vacuum", "Empty space", "Air", "Nothing at all"], "answer": 2, "explain": "Air has particles that can pass sound vibrations along."},
+    {"q": "What happens to the pitch of a sound when its frequency increases?", "options": ["It gets lower", "It gets higher", "It becomes silent", "It travels more slowly"], "answer": 1, "explain": "A higher frequency means more vibrations each second, which we hear as a higher pitch."},
+    {"q": "What does a sound wave with a larger amplitude usually sound like?", "options": ["Lower in pitch", "Higher in pitch", "Quieter", "Louder"], "answer": 3, "explain": "A larger amplitude carries more energy and is usually heard as a louder sound."},
+    {"q": "How do particles move in a sound wave traveling through air?", "options": ["Back and forth in the same direction the wave travels", "In circles around the wave", "Only upward and downward", "Along with the wave all the way to the listener"], "answer": 0, "explain": "Sound in air is a longitudinal wave, so air particles vibrate back and forth along the wave's direction."},
+    {"q": "Why can sound not travel through a vacuum?", "options": ["A vacuum is too cold", "Sound needs particles to carry its vibrations", "Sound waves only travel downward", "A vacuum absorbs all energy"], "answer": 1, "explain": "A vacuum has no particles to pass sound vibrations from one place to another."},
+    {"q": "Which sound has the highest pitch?", "options": ["A slow drumbeat", "A low rumble", "A whistle with a high frequency", "A quiet clap"], "answer": 2, "explain": "The whistle has the highest frequency, so it has the highest pitch."},
+    {"q": "What is an echo?", "options": ["A sound that has no vibrations", "A sound that changes pitch as it travels", "A sound made only underwater", "A sound that reflects off a surface and is heard again"], "answer": 3, "explain": "An echo is reflected sound that returns to a listener."},
+    {"q": "Which statement about sound traveling through solids is correct?", "options": ["Sound cannot travel through solids", "Sound can travel through solids", "Sound travels through solids only if they are hot", "Sound turns into light in solids"], "answer": 1, "explain": "Particles in a solid can pass vibrations along, so sound can travel through it."},
+    {"q": "What unit is commonly used to measure sound level?", "options": ["Decibel", "Meter", "Liter", "Degree Celsius"], "answer": 0, "explain": "Sound level is commonly measured in decibels."},
+    {"q": "What does the eardrum do when sound reaches the ear?", "options": ["It makes the sound disappear", "It changes sound into light", "It vibrates", "It stops all vibrations"], "answer": 2, "explain": "Sound waves make the eardrum vibrate, helping the ear detect sound."},
+    {"q": "A guitar string is plucked more tightly and vibrates faster. What happens to the sound's pitch?", "options": ["It becomes lower", "It stays silent", "It becomes louder but not higher", "It becomes higher"], "answer": 3, "explain": "Faster vibrations have a higher frequency, which produces a higher pitch."}
+  ]
+}

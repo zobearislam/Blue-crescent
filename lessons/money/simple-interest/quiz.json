@@ -1,0 +1,18 @@
+{
+  "title": "Simple Interest",
+  "info": ["Simple interest is calculated using the starting amount, the interest rate, and the time.", "For a yearly rate, use interest = starting amount × rate × number of years. Write the rate as a decimal, such as 5% = 0.05."],
+  "questions": [
+    {"q": "How much simple interest does $100 earn at 5% per year for 1 year?", "options": ["$10", "$5", "$50", "$105"], "answer": 1, "explain": "$100 × 0.05 × 1 = $5 in interest."},
+    {"q": "How much simple interest does $200 earn at 10% per year for 2 years?", "options": ["$20", "$200", "$60", "$40"], "answer": 3, "explain": "$200 × 0.10 × 2 = $40 in interest."},
+    {"q": "An amount of $100 earns $12 in simple interest in 1 year. What is the yearly interest rate?", "options": ["12%", "1.2%", "10%", "20%"], "answer": 0, "explain": "$12 is 12% of $100, so the yearly rate is 12%."},
+    {"q": "How much simple interest does $300 earn at 4% per year for 3 years?", "options": ["$12", "$24", "$36", "$336"], "answer": 2, "explain": "$300 × 0.04 × 3 = $36 in interest."},
+    {"q": "You borrow $500 at 6% simple interest per year for 2 years. How much do you repay in total?", "options": ["$560", "$60", "$530", "$600"], "answer": 0, "explain": "The interest is $500 × 0.06 × 2 = $60, so the total is $500 + $60 = $560."},
+    {"q": "How long does it take $250 to earn $50 in simple interest at 10% per year?", "options": ["1 year", "2 years", "3 years", "4 years"], "answer": 1, "explain": "It earns $25 each year, so it takes 2 years to earn $50."},
+    {"q": "How much simple interest does $800 earn at 3% per year for 1 year?", "options": ["$3", "$80", "$240", "$24"], "answer": 3, "explain": "$800 × 0.03 × 1 = $24 in interest."},
+    {"q": "How much simple interest does $150 earn at 8% per year for 2 years?", "options": ["$12", "$36", "$24", "$300"], "answer": 2, "explain": "$150 × 0.08 × 2 = $24 in interest."},
+    {"q": "An amount of $300 earns $45 in simple interest at 5% per year. How long was it invested?", "options": ["3 years", "2 years", "4 years", "5 years"], "answer": 0, "explain": "It earns $15 each year, so it takes 3 years to earn $45."},
+    {"q": "How much simple interest does $1,000 earn at 2% per year for 4 years?", "options": ["$20", "$40", "$800", "$80"], "answer": 3, "explain": "$1,000 × 0.02 × 4 = $80 in interest."},
+    {"q": "How much simple interest does $400 earn at 5% per year for 6 months?", "options": ["$20", "$10", "$40", "$5"], "answer": 1, "explain": "Six months is half a year, so $400 × 0.05 × 0.5 = $10."},
+    {"q": "An amount earns $20 in simple interest at 4% per year for 1 year. What was the starting amount?", "options": ["$80", "$400", "$500", "$800"], "answer": 2, "explain": "$20 ÷ 0.04 = $500, so the starting amount was $500."}
+  ]
+}

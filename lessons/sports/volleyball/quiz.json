@@ -1,0 +1,18 @@
+{
+  "title": "Volleyball",
+  "info": ["Volleyball is a team sport in which players send the ball over a net. A team may touch the ball up to three times before sending it back.", "Indoor volleyball teams have six players on the court, and a point is scored after every rally."],
+  "questions": [
+    {"q": "How many players from each team are on the court in indoor volleyball?", "options": ["Four", "Five", "Six", "Seven"], "answer": 2, "explain": "Each indoor volleyball team has six players on the court."},
+    {"q": "What is the main aim of a volleyball rally?", "options": ["Send the ball over the net so it lands in the other team's court", "Kick the ball into a goal", "Carry the ball across a line", "Keep the ball bouncing on your side"], "answer": 0, "explain": "Teams try to make the ball land in the other team's court."},
+    {"q": "How many times may a team usually touch the ball before returning it over the net?", "options": ["One", "Two", "Four", "Three"], "answer": 3, "explain": "A team may use up to three touches to return the ball."},
+    {"q": "What begins a rally in volleyball?", "options": ["A throw-in", "A serve", "A jump ball", "A free kick"], "answer": 1, "explain": "A serve puts the ball into play at the start of a rally."},
+    {"q": "Where does a player serve from?", "options": ["Beside the net", "Inside the other team's court", "Behind the end line", "At the center of the net"], "answer": 2, "explain": "The server stands behind the end line when serving."},
+    {"q": "When does a team score a point?", "options": ["Only when it is serving", "Only after a timeout", "Only when the ball hits the net", "After every rally"], "answer": 3, "explain": "A point is awarded after every rally, no matter which team served."},
+    {"q": "Which body part may a player use to hit the ball?", "options": ["Only the hands", "Any part of the body", "Only the arms", "Only the head"], "answer": 1, "explain": "Players may hit the ball with any part of the body."},
+    {"q": "What is a dig in volleyball?", "options": ["A defensive play that keeps a low ball from hitting the floor", "A serve that lands outside the court", "A player switching places", "A hit that goes straight down"], "answer": 0, "explain": "A dig is a defensive attempt to keep the ball from touching the floor."},
+    {"q": "What is a spike?", "options": ["A gentle serve from behind the line", "A pause in the game", "A strong attacking hit toward the other team's court", "A turn to rotate positions"], "answer": 2, "explain": "A spike is a strong attacking hit aimed into the opponent's court."},
+    {"q": "What happens when a team wins the right to serve from the other team?", "options": ["The players leave the court", "The team rotates positions", "The team gets an extra touch", "The net is lowered"], "answer": 1, "explain": "When a team gains the serve, its players rotate positions."},
+    {"q": "What separates the two teams' courts?", "options": ["A wall", "A painted circle", "A goal line", "A net"], "answer": 3, "explain": "A net divides the two sides of a volleyball court."},
+    {"q": "What is a block?", "options": ["A defensive attempt near the net to stop an opponent's attack", "A serve that touches the ceiling", "A pass to a teammate in the back row", "A point scored after a long rally"], "answer": 0, "explain": "Players block near the net to try to stop the other team's attack."}
+  ]
+}

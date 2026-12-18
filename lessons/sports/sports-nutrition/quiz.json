@@ -1,0 +1,18 @@
+{
+  "title": "Sports Nutrition",
+  "info": ["A balanced diet gives your body energy and nutrients to support sport, growth, and health.", "Water helps replace fluid lost through sweat, and drinking regularly helps you stay hydrated."],
+  "questions": [
+    {"q": "Which nutrient is the body's main source of energy during many sports activities?", "options": ["Carbohydrates", "Vitamins", "Water", "Minerals"], "answer": 0, "explain": "Carbohydrates are an important fuel for muscles during activity."},
+    {"q": "Which drink is usually the best choice for staying hydrated during everyday exercise?", "options": ["Soda", "Water", "Energy drink", "Coffee"], "answer": 1, "explain": "Water replaces fluid and is usually enough for everyday exercise."},
+    {"q": "Which food is a good source of protein?", "options": ["Apple", "Rice cake", "Egg", "Olive oil"], "answer": 2, "explain": "Eggs contain protein, which helps the body build and repair tissues."},
+    {"q": "Why does the body need protein?", "options": ["To replace all the water lost in sweat", "To make bones grow instantly", "To provide no energy at all", "To help build and repair body tissues"], "answer": 3, "explain": "Protein helps build and repair muscles and other body tissues."},
+    {"q": "Which meal is a balanced choice before a sports practice?", "options": ["Rice, chicken, and vegetables", "Only a large bag of sweets", "Only a fizzy drink", "A spoonful of salt"], "answer": 0, "explain": "Rice provides carbohydrates, chicken provides protein, and vegetables add other nutrients."},
+    {"q": "What is one helpful habit during a long sports session?", "options": ["Avoid all drinks", "Take regular sips of water", "Drink only when the session ends", "Have an energy drink every few minutes"], "answer": 1, "explain": "Taking regular sips can help replace fluid during a long session."},
+    {"q": "Which nutrient helps the body absorb some vitamins and provides stored energy?", "options": ["Water", "Vitamin C", "Fat", "Salt"], "answer": 2, "explain": "Dietary fat provides energy and helps the body absorb vitamins A, D, E, and K."},
+    {"q": "What is a sensible snack before exercise if you feel hungry?", "options": ["A very large meal right before starting", "A handful of salt", "No food or drink all day", "A banana"], "answer": 3, "explain": "A banana provides carbohydrates and is a simple snack for many people."},
+    {"q": "Which mineral helps red blood cells carry oxygen around the body?", "options": ["Iron", "Calcium", "Sodium", "Potassium"], "answer": 0, "explain": "Iron is needed to make hemoglobin, which carries oxygen in red blood cells."},
+    {"q": "Which food is a good source of calcium?", "options": ["Jam", "Yogurt", "Cooking oil", "Lemonade"], "answer": 1, "explain": "Yogurt contains calcium, which helps keep bones strong."},
+    {"q": "What should you do after exercise to support recovery?", "options": ["Avoid eating for the rest of the day", "Drink no fluids", "Have a balanced meal or snack when appropriate", "Eat only candy"], "answer": 2, "explain": "A balanced meal or snack can provide nutrients that support recovery."},
+    {"q": "Why should athletes avoid relying on energy drinks for hydration?", "options": ["They contain no liquid", "They always prevent tiredness", "They are the only safe drink for sport", "They may contain lots of caffeine or sugar and are not needed for most exercise"], "answer": 3, "explain": "Energy drinks can contain high amounts of caffeine or sugar, while water is usually enough for most exercise."}
+  ]
+}

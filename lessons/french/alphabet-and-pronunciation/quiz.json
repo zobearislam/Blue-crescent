@@ -1,0 +1,18 @@
+{
+  "title": "Alphabet and Pronunciation",
+  "info": ["The French alphabet has 26 letters, and accent marks do not add new letters.", "The cedilla in ç makes c sound like s before a, o, or u."],
+  "questions": [
+    {"q": "How many letters are in the French alphabet?", "options": ["24", "26", "28", "30"], "answer": 1, "explain": "The French alphabet has the same 26 letters as the English alphabet."},
+    {"q": "Which letter has a cedilla?", "options": ["é", "à", "ç", "ù"], "answer": 2, "explain": "The small mark under c is called a cedilla."},
+    {"q": "What sound does ç make in garçon?", "options": ["The s sound", "The k sound", "The j sound", "The f sound"], "answer": 0, "explain": "The cedilla makes c sound like s before o in garçon."},
+    {"q": "Which letter name is pronounced like the English word “say”?", "options": ["B", "C", "D", "F"], "answer": 1, "explain": "The French name of the letter C is pronounced like “say.”"},
+    {"q": "Which letter name is pronounced like “zhee”?", "options": ["G", "J", "Z", "Y"], "answer": 1, "explain": "The French name of J is pronounced roughly like “zhee.”"},
+    {"q": "Which letter name is pronounced roughly like “zhay”?", "options": ["G", "J", "C", "K"], "answer": 0, "explain": "The French name of G is pronounced roughly like “zhay.”"},
+    {"q": "Which word uses an acute accent?", "options": ["père", "école", "français", "où"], "answer": 1, "explain": "The é in école has an acute accent."},
+    {"q": "Which word uses a grave accent?", "options": ["été", "garçon", "mère", "Noël"], "answer": 2, "explain": "The è in mère has a grave accent."},
+    {"q": "Which word uses a circumflex accent?", "options": ["forêt", "école", "garçon", "où"], "answer": 0, "explain": "The ê in forêt has a circumflex accent."},
+    {"q": "Which word uses a diaeresis (two dots) over a letter?", "options": ["français", "Noël", "père", "été"], "answer": 1, "explain": "The ë in Noël has a diaeresis."},
+    {"q": "Which pair has different vowel sounds in French: u and ou?", "options": ["No, they always sound the same.", "Yes, they are different sounds.", "Only when they are capital letters.", "Only at the end of a word."], "answer": 1, "explain": "French u and ou represent different vowel sounds."},
+    {"q": "Which spelling has no accent mark?", "options": ["où", "crème", "ami", "garçon"], "answer": 2, "explain": "Ami has no accent mark, while the other words do."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Perimeter",
+  "info": ["A shape’s perimeter is the total distance around its outside.", "To find a perimeter, add the lengths of all the sides; perimeter is measured in units of length. "],
+  "questions": [
+    {"q": "A rectangle is 5 cm long and 3 cm wide. What is its perimeter?", "options": ["8 cm", "15 cm", "16 cm", "10 cm"], "answer": 2, "explain": "Add all four sides: 5 + 3 + 5 + 3 = 16 cm."},
+    {"q": "A square has sides that are each 4 m long. What is its perimeter?", "options": ["16 m", "8 m", "12 m", "20 m"], "answer": 0, "explain": "A square has four equal sides, so 4 × 4 = 16 m."},
+    {"q": "A triangle has side lengths of 3 cm, 4 cm, and 5 cm. What is its perimeter?", "options": ["12 cm", "9 cm", "20 cm", "7 cm"], "answer": 0, "explain": "Add the three side lengths: 3 + 4 + 5 = 12 cm."},
+    {"q": "A rectangle is 8 cm long and 2 cm wide. What is its perimeter?", "options": ["16 cm", "20 cm", "10 cm", "32 cm"], "answer": 1, "explain": "Add its sides: 8 + 2 + 8 + 2 = 20 cm."},
+    {"q": "A square has a perimeter of 28 cm. How long is each side?", "options": ["14 cm", "6 cm", "7 cm", "8 cm"], "answer": 2, "explain": "Divide the perimeter by the four equal sides: 28 ÷ 4 = 7 cm."},
+    {"q": "A four-sided shape has sides of 2 m, 3 m, 4 m, and 5 m. What is its perimeter?", "options": ["10 m", "12 m", "15 m", "14 m"], "answer": 3, "explain": "Add the four side lengths: 2 + 3 + 4 + 5 = 14 m."},
+    {"q": "Which unit is suitable for measuring the perimeter of a desk?", "options": ["Square centimetres", "Centimetres", "Cubic centimetres", "Litres"], "answer": 1, "explain": "Perimeter measures distance around an edge, so centimetres are suitable."},
+    {"q": "A rectangle has a perimeter of 30 cm and a length of 9 cm. What is its width?", "options": ["6 cm", "12 cm", "3 cm", "21 cm"], "answer": 0, "explain": "The two lengths total 18 cm, leaving 12 cm for the two equal widths, so each width is 6 cm."},
+    {"q": "A regular hexagon has six equal sides, each 3 cm long. What is its perimeter?", "options": ["9 cm", "18 cm", "36 cm", "15 cm"], "answer": 1, "explain": "Multiply the side length by six: 6 × 3 = 18 cm."},
+    {"q": "A rectangle is 12 m long and 5 m wide. What is its perimeter?", "options": ["17 m", "34 m", "60 m", "24 m"], "answer": 1, "explain": "Add all four sides: 12 + 5 + 12 + 5 = 34 m."},
+    {"q": "A regular pentagon has five equal sides, each 6 cm long. What is its perimeter?", "options": ["11 cm", "25 cm", "30 cm", "36 cm"], "answer": 2, "explain": "Multiply the side length by five: 5 × 6 = 30 cm."},
+    {"q": "A rectangular garden is 10 m long and 6 m wide. How many metres of fencing are needed to go around it once?", "options": ["16 m", "32 m", "60 m", "26 m"], "answer": 1, "explain": "The distance around the garden is 10 + 6 + 10 + 6 = 32 m."}
+  ]
+}

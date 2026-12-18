@@ -1,0 +1,18 @@
+{
+  "title": "Poetry Features",
+  "info": ["Poems use lines and may group lines into stanzas.", "Poets use sound, rhythm, and figurative language to create effects."],
+  "questions": [
+    {"q": "What is a line in a poem?", "options": ["A single row of words in a poem", "A group of pages in a book", "A word that names a person", "The title of a poem"], "answer": 0, "explain": "A line is one row of words in a poem."},
+    {"q": "What is a stanza?", "options": ["A poem's final word", "A group of lines in a poem", "A kind of rhyme", "The person who reads a poem"], "answer": 1, "explain": "A stanza is a group of lines, often separated from other groups by a space."},
+    {"q": "Which pair of words rhymes?", "options": ["cat and cup", "tree and try", "light and night", "home and him"], "answer": 2, "explain": "Light and night rhyme because their ending sounds match."},
+    {"q": "Which phrase is a simile?", "options": ["The clouds are ships.", "The clouds sailed away.", "The clouds, gray and quiet.", "The clouds are like ships."], "answer": 3, "explain": "A simile compares things using a word such as “like” or “as.”"},
+    {"q": "Which sentence uses a metaphor?", "options": ["Time is a thief.", "Time moves like a river.", "Time passed quickly.", "Time was measured in hours."], "answer": 0, "explain": "A metaphor describes one thing as another without using “like” or “as.”"},
+    {"q": "Which sentence uses personification?", "options": ["The rain fell all night.", "The rain tapped on the window.", "The rain was cold and steady.", "The rain covered the road."], "answer": 1, "explain": "The sentence gives rain the human action of tapping."},
+    {"q": "Which phrase uses alliteration?", "options": ["a bright moon", "the moon above", "wild winds whistle", "a moon in June"], "answer": 2, "explain": "Alliteration repeats the same starting consonant sound in nearby words."},
+    {"q": "What is repetition in a poem?", "options": ["Using words that have no meaning", "Putting every line in a stanza", "Making all lines the same length", "Using a word or phrase more than once"], "answer": 3, "explain": "Repetition means using a word, phrase, or sound again."},
+    {"q": "What does rhythm in a poem mean?", "options": ["The pattern of beats or sounds", "The number of letters in each line", "The order of the pages", "The meaning of the title"], "answer": 0, "explain": "Rhythm is the pattern of beats or sounds as a poem is read."},
+    {"q": "Which line uses imagery to appeal to the senses?", "options": ["The day was unusual.", "Warm cinnamon rolls filled the kitchen with a sweet smell.", "The day came after Monday.", "The day lasted many hours."], "answer": 1, "explain": "The line describes a smell that readers can imagine."},
+    {"q": "What is the speaker of a poem?", "options": ["The person who printed the poem", "The reader who says the poem aloud", "The voice that speaks in the poem", "The person who chose the book's cover"], "answer": 2, "explain": "The speaker is the voice that tells or speaks the poem."},
+    {"q": "What is free verse?", "options": ["A poem that must have four lines", "A poem with no descriptive words", "A poem where every line rhymes", "A poem without a regular rhyme or rhythm pattern"], "answer": 3, "explain": "Free verse does not follow a regular rhyme or rhythm pattern."}
+  ]
+}

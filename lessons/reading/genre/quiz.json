@@ -1,0 +1,18 @@
+{
+  "title": "Genres",
+  "info": ["A genre is a type of writing with shared features. Some genres tell invented stories, while others share facts or real experiences."],
+  "questions": [
+    {"q": "Which genre tells a made-up story about events that could happen in real life?", "options": ["Fantasy", "Realistic fiction", "Biography", "Science fiction"], "answer": 1, "explain": "Realistic fiction is invented, but its events could happen in real life."},
+    {"q": "Which genre often includes magic or imaginary creatures?", "options": ["Fantasy", "Mystery", "Biography", "News article"], "answer": 0, "explain": "Fantasy often includes magic, imaginary worlds, or creatures."},
+    {"q": "Which genre usually centers on solving a puzzle or crime?", "options": ["Poetry", "Historical fiction", "Mystery", "Autobiography"], "answer": 2, "explain": "A mystery usually follows clues as characters try to solve a puzzle or crime."},
+    {"q": "What is a biography?", "options": ["A made-up story set in the future", "A poem about nature", "A play written for actors", "A true account of someone’s life written by another person"], "answer": 3, "explain": "A biography tells true facts about a person’s life and is written by someone else."},
+    {"q": "Which genre is usually written in lines and may use rhythm or rhyme?", "options": ["Biography", "Poetry", "Mystery", "Fairy tale"], "answer": 1, "explain": "Poetry is often written in lines and may use rhythm or rhyme."},
+    {"q": "Which genre is written to be performed by actors?", "options": ["Drama", "Science fiction", "Autobiography", "Fable"], "answer": 0, "explain": "Drama is written for actors to perform, often on a stage."},
+    {"q": "What is historical fiction?", "options": ["A true report about current events", "A story made only of facts about an ancient ruler", "An invented story set in the past", "A story about a future space journey"], "answer": 2, "explain": "Historical fiction is an invented story set in a real period of the past."},
+    {"q": "Which genre often imagines future technology or space travel?", "options": ["Fable", "Memoir", "Realistic fiction", "Science fiction"], "answer": 3, "explain": "Science fiction often explores imagined science, future technology, or space travel."},
+    {"q": "What is an autobiography?", "options": ["A true account of a person’s life written by that person", "A made-up story about a hero", "A short story that teaches a lesson using animals", "A play about a real event"], "answer": 0, "explain": "An autobiography is a person’s account of their own life."},
+    {"q": "Which kind of story often teaches a lesson and may use talking animals?", "options": ["Mystery", "Fable", "Biography", "News report"], "answer": 1, "explain": "A fable is a short story that often teaches a lesson and may feature talking animals."},
+    {"q": "What is a folktale?", "options": ["A report based on scientific experiments", "A true account written by a traveler", "A story passed down through generations, often by speaking", "A poem with a fixed rhyme pattern"], "answer": 2, "explain": "Folktales are traditional stories passed from one generation to another."},
+    {"q": "Which genre shares a writer’s memories of real events in their own life?", "options": ["Fantasy", "Mystery", "Historical fiction", "Memoir"], "answer": 3, "explain": "A memoir shares the writer’s memories of real experiences from their life."}
+  ]
+}

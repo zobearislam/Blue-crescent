@@ -1,0 +1,18 @@
+{
+  "title": "Fitness Training",
+  "info": ["Fitness training helps build strength, stamina, flexibility, and balance.", "A warm-up prepares your body for exercise, and a cool-down helps you return to rest gradually."],
+  "questions": [
+    {"q": "What does cardiovascular exercise mainly train?", "options": ["How well your heart and lungs support activity", "How quickly your muscles grow", "How far your joints can bend", "How steady you can stand still"], "answer": 0, "explain": "Cardiovascular exercise challenges the heart and lungs during activity."},
+    {"q": "What is a repetition, or rep, in strength training?", "options": ["A break between exercises", "One completed movement of an exercise", "A plan for the whole week", "A type of warm-up"], "answer": 1, "explain": "A rep is one completed movement, such as one squat."},
+    {"q": "What is a set?", "options": ["A stretch held after exercise", "A measure of running speed", "A group of repetitions done in a row", "A rest day"], "answer": 2, "explain": "A set is a group of repetitions completed before a break."},
+    {"q": "Why should you warm up before exercise?", "options": ["To make your muscles tired before starting", "To replace the need for water", "To finish the workout faster", "To prepare your body for activity"], "answer": 3, "explain": "A warm-up gradually prepares your body for exercise."},
+    {"q": "Which activity is most likely to improve flexibility?", "options": ["Gentle stretching", "Sprinting", "Lifting a heavy object once", "Standing still"], "answer": 0, "explain": "Gentle stretching can help improve how far your joints move."},
+    {"q": "What does muscular strength mean?", "options": ["How long you can exercise without stopping", "How much force your muscles can produce", "How quickly you can change direction", "How well you can keep your balance"], "answer": 1, "explain": "Muscular strength is the ability of muscles to produce force."},
+    {"q": "What is a sensible thing to do if exercise causes sharp pain?", "options": ["Keep going until the activity ends", "Exercise harder to get used to it", "Stop and tell a trusted adult or coach", "Ignore it if you warmed up"], "answer": 2, "explain": "Sharp pain can be a sign of injury, so stop and seek help."},
+    {"q": "Why is rest important in a training plan?", "options": ["It makes warm-ups unnecessary", "It keeps your heart from ever working hard", "It replaces all exercise", "It gives your body time to recover"], "answer": 3, "explain": "Rest gives your body time to recover between exercise sessions."},
+    {"q": "Which activity is an example of aerobic exercise?", "options": ["A steady bike ride", "One single jump", "A short balance pose", "A gentle wrist stretch"], "answer": 0, "explain": "A steady bike ride uses the heart and lungs over a period of time."},
+    {"q": "What does balance help you do?", "options": ["Lift the heaviest weight possible", "Stay steady while standing or moving", "Stretch every muscle at once", "Run without taking breaks"], "answer": 1, "explain": "Balance helps you control your body and stay steady."},
+    {"q": "What is a cool-down for?", "options": ["To make your workout more difficult", "To test your fastest sprint", "To help your body gradually return to rest", "To replace drinking water"], "answer": 2, "explain": "A cool-down lets your body slow down gradually after exercise."},
+    {"q": "Which is a good way to make training safer?", "options": ["Copy an adult's workout exactly", "Skip breaks so you improve faster", "Train through every kind of pain", "Choose activities suited to your age and ability"], "answer": 3, "explain": "Activities suited to your age and ability are safer and more appropriate."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Clothing",
+  "info": ["French clothing words have grammatical gender, so they use articles such as un or une.", "The French verb porter means “to wear.”"],
+  "questions": [
+    {"q": "How do you say “a button-up shirt” in French?", "options": ["un pantalon", "une chemise", "une jupe", "un manteau"], "answer": 1, "explain": "Une chemise means “a shirt.”"},
+    {"q": "What does chaussures mean?", "options": ["gloves", "socks", "shoes", "hats"], "answer": 2, "explain": "Chaussures is the French word for “shoes.”"},
+    {"q": "Which French word means “a coat”?", "options": ["un manteau", "un pull", "un chapeau", "une robe"], "answer": 0, "explain": "Un manteau means “a coat.”"},
+    {"q": "How do you say “a dress” in French?", "options": ["une veste", "une écharpe", "un tee-shirt", "une robe"], "answer": 3, "explain": "Une robe means “a dress.”"},
+    {"q": "What does un pantalon mean?", "options": ["a skirt", "a pair of trousers", "a sweater", "a scarf"], "answer": 1, "explain": "Un pantalon is the French word for “trousers.”"},
+    {"q": "Which French word means “a skirt”?", "options": ["une jupe", "une chemise", "des chaussures", "un manteau"], "answer": 0, "explain": "Une jupe means “a skirt.”"},
+    {"q": "How do you say “socks” in French?", "options": ["des gants", "des chapeaux", "des chaussures", "des chaussettes"], "answer": 3, "explain": "Des chaussettes means “socks.”"},
+    {"q": "What does un chapeau mean?", "options": ["a coat", "a hat", "a jacket", "a dress"], "answer": 1, "explain": "Un chapeau is the French word for “a hat.”"},
+    {"q": "Which French word means “a sweater”?", "options": ["un pull", "une robe", "une jupe", "un pantalon"], "answer": 0, "explain": "Un pull means “a sweater.”"},
+    {"q": "How do you say “a scarf” in French?", "options": ["un chapeau", "une veste", "une écharpe", "une chemise"], "answer": 2, "explain": "Une écharpe means “a scarf.”"},
+    {"q": "What does une veste mean?", "options": ["a jacket", "a pair of shoes", "a sweater", "a skirt"], "answer": 0, "explain": "Une veste is the French word for “a jacket.”"},
+    {"q": "Which French word means “a T-shirt”?", "options": ["un manteau", "un tee-shirt", "une écharpe", "des chaussettes"], "answer": 1, "explain": "Un tee-shirt means “a T-shirt.”"}
+  ]
+}

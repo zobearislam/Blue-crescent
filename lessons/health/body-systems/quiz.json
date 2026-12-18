@@ -1,0 +1,18 @@
+{
+  "title": "How the Body Works",
+  "info": ["The body is made of many parts that work together to keep us alive and healthy.", "Organs such as the heart, lungs, and brain each have important jobs."],
+  "questions": [
+    {"q": "Which organ pumps blood around the body?", "options": ["Lungs", "Heart", "Stomach", "Brain"], "answer": 1, "explain": "The heart pumps blood through blood vessels to the rest of the body."},
+    {"q": "Which organs take oxygen from the air and release carbon dioxide?", "options": ["Kidneys", "Liver", "Lungs", "Bones"], "answer": 2, "explain": "The lungs exchange oxygen and carbon dioxide when we breathe."},
+    {"q": "Where does most digestion of food happen?", "options": ["Small intestine", "Windpipe", "Heart", "Bladder"], "answer": 0, "explain": "Most digestion and nutrient absorption happen in the small intestine."},
+    {"q": "What is the brain's main role?", "options": ["To filter blood", "To digest food", "To make bones", "To control and coordinate the body"], "answer": 3, "explain": "The brain sends and receives signals that help control the body."},
+    {"q": "What do bones help do?", "options": ["Pump blood", "Support the body and protect some organs", "Make oxygen", "Break down food"], "answer": 1, "explain": "Bones support the body and protect organs such as the brain and heart."},
+    {"q": "What happens when a muscle contracts?", "options": ["It gets shorter and pulls", "It turns into bone", "It makes the lungs stop", "It filters waste from blood"], "answer": 0, "explain": "A contracting muscle gets shorter and can pull on a bone to create movement."},
+    {"q": "Which organs filter waste from the blood and help make urine?", "options": ["Lungs", "Stomach", "Kidneys", "Ears"], "answer": 2, "explain": "The kidneys filter wastes and extra water from the blood to make urine."},
+    {"q": "What is one important job of the skin?", "options": ["To pump blood", "To digest proteins", "To control every thought", "To help protect the body"], "answer": 3, "explain": "The skin forms a protective covering that helps keep germs and injury out."},
+    {"q": "What does blood carry from the lungs to body cells?", "options": ["Oxygen", "Food scraps", "Sound", "Urine"], "answer": 0, "explain": "Blood carries oxygen from the lungs to cells throughout the body."},
+    {"q": "Which body system helps fight many infections?", "options": ["Digestive system", "Immune system", "Skeletal system", "Muscular system"], "answer": 1, "explain": "The immune system helps the body recognize and fight germs that can cause infections."},
+    {"q": "Which organs begin breaking down food by chewing and mixing it with saliva?", "options": ["Kidneys", "Lungs", "Mouth", "Heart"], "answer": 2, "explain": "Chewing and saliva in the mouth begin the process of digestion."},
+    {"q": "What connects many muscles to bones?", "options": ["Nerves", "Blood vessels", "Cartilage", "Tendons"], "answer": 3, "explain": "Tendons connect muscles to bones and help transfer the force of a muscle contraction."}
+  ]
+}

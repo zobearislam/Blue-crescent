@@ -1,0 +1,18 @@
+{
+  "title": "What Communities Need",
+  "info": ["Communities are made up of people who live, work, or spend time together in a place. They often share services and spaces that help people meet their needs.", "People can help their communities by caring for shared places, following fair rules, and supporting one another."],
+  "questions": [
+    {"q": "Which service helps people learn to read, write, and solve problems?", "options": ["A fire station", "A school", "A bus stop", "A park"], "answer": 1, "explain": "Schools help people learn many subjects and skills."},
+    {"q": "Who is trained to help put out fires?", "options": ["A librarian", "A bus driver", "A firefighter", "A gardener"], "answer": 2, "explain": "Firefighters are trained to respond to fires and other emergencies."},
+    {"q": "Why do communities need clean drinking water?", "options": ["People need it to stay healthy and hydrated", "It makes roads wider", "It replaces the need for food", "It stops all illnesses"], "answer": 0, "explain": "People need safe water to drink and support their health."},
+    {"q": "What is one purpose of a public library?", "options": ["To repair every car in town", "To provide books and learning resources", "To make laws for the country", "To collect household rubbish"], "answer": 1, "explain": "Libraries offer books and other resources for reading and learning."},
+    {"q": "Which place is designed for people to get medical care?", "options": ["A sports field", "A train station", "A hospital or clinic", "A grocery store"], "answer": 2, "explain": "Hospitals and clinics provide medical care."},
+    {"q": "What should you do with rubbish in a shared park?", "options": ["Leave it beside a bench", "Put it in a bin or take it with you", "Hide it under leaves", "Throw it into a stream"], "answer": 1, "explain": "Putting rubbish in a bin or taking it away helps keep the park clean."},
+    {"q": "What is one reason communities make rules for shared spaces?", "options": ["To help people use them safely and fairly", "To stop people from learning", "To make every person do the same job", "To prevent anyone from meeting"], "answer": 0, "explain": "Rules can help people share spaces safely and fairly."},
+    {"q": "Which is an example of public transport?", "options": ["A family bicycle kept at home", "A private car used by one person", "A bus that carries passengers on a route", "A toy truck"], "answer": 2, "explain": "A public bus carries passengers along a route for shared travel."},
+    {"q": "What can a pedestrian crossing help people do?", "options": ["Cross a road more safely", "Find a doctor", "Borrow a book", "Grow food indoors"], "answer": 0, "explain": "A pedestrian crossing gives people a marked place to cross a road."},
+    {"q": "Which action can help someone feel included in a group?", "options": ["Ignoring what they say", "Making fun of their differences", "Inviting them to join an activity", "Keeping shared information from them"], "answer": 2, "explain": "Inviting someone to join helps them take part in the group."},
+    {"q": "What is one way residents can help care for a shared garden?", "options": ["Pulling up every plant", "Leaving tools on a path", "Watering plants when needed", "Blocking the entrance"], "answer": 2, "explain": "Watering plants when needed can help a shared garden grow."},
+    {"q": "Why might a community have emergency services?", "options": ["To help people during urgent dangers or accidents", "To choose everyone's hobbies", "To replace all schools", "To make weather forecasts always correct"], "answer": 0, "explain": "Emergency services help people respond to urgent dangers and accidents."}
+  ]
+}

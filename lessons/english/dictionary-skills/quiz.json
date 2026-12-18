@@ -1,0 +1,16 @@
+{
+  "title": "Dictionary Skills",
+  "info": ["A dictionary lists words in alphabetical order and gives information about them.", "A dictionary entry can show a word’s meaning, pronunciation, and part of speech."],
+  "questions": [
+    {"q": "Which word comes first in alphabetical order?", "options": ["peach", "pear", "apple", "plum"], "answer": 2, "explain": "Apple comes first because A comes before P."},
+    {"q": "What does a dictionary’s guide word usually show?", "options": ["The first and last words on a page", "The longest word on a page", "The word with the most meanings", "The newest word on a page"], "answer": 0, "explain": "Guide words show the first and last entry words on a dictionary page."},
+    {"q": "What is the main word at the start of a dictionary entry called?", "options": ["A guide word", "A headword", "A syllable", "A synonym"], "answer": 1, "explain": "The headword is the word that the dictionary entry explains."},
+    {"q": "In a dictionary, what does the label “noun” tell you?", "options": ["How to pronounce the word", "The word’s part of speech", "The word’s opposite", "The word’s spelling history"], "answer": 1, "explain": "Noun is a part of speech, so the label tells how the word is used."},
+    {"q": "What does a pronunciation guide help you find out?", "options": ["How to spell a word", "How to use a word in a sentence", "How to say a word", "Where a word came from"], "answer": 2, "explain": "A pronunciation guide shows how to say a word."},
+    {"q": "Which word would you look up to find the meaning of “running”?", "options": ["run", "runs", "runner", "ran"], "answer": 0, "explain": "Dictionaries usually list a verb under its basic form, “run.”"},
+    {"q": "A dictionary entry gives two meanings for “bark.” What does this tell you?", "options": ["The word can have more than one meaning", "The word is spelled incorrectly", "The word is always a verb", "The word is not in alphabetical order"], "answer": 0, "explain": "Some words have more than one meaning, and a dictionary lists them."},
+    {"q": "What is a synonym?", "options": ["A word with the opposite meaning", "A word with a similar meaning", "A word that sounds the same", "A word with the same spelling"], "answer": 1, "explain": "A synonym is a word with a similar meaning."},
+    {"q": "What does the abbreviation “adj.” usually mean in a dictionary?", "options": ["Adjective", "Adverb", "Addition", "Address"], "answer": 0, "explain": "“Adj.” is a common abbreviation for adjective."},
+    {"q": "What information would help you choose the right meaning of “bright” in a sentence?", "options": ["The guide words on the page", "The sentence around the word", "The number of letters in the word", "The first letter of the word"], "answer": 1, "explain": "The surrounding sentence gives clues about which meaning fits."}
+  ]
+}

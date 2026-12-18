@@ -1,0 +1,18 @@
+{
+  "title": "Lists and Arrays",
+  "info": ["A list or array stores several values in one ordered collection. In many coding languages, the first item has index 0."],
+  "questions": [
+    {"q": "What is a list or array useful for?", "options": ["Storing several values together", "Turning off a computer", "Drawing only circles", "Naming a website"], "answer": 0, "explain": "A list or array keeps several values together in one collection."},
+    {"q": "In many coding languages, what is the index of the first item?", "options": ["1", "0", "-1", "10"], "answer": 1, "explain": "Many coding languages start list indexes at 0."},
+    {"q": "A list has the values red, blue, and green, in that order. What is the second value?", "options": ["Red", "Green", "Blue", "Yellow"], "answer": 2, "explain": "Blue is the second value in the list."},
+    {"q": "What does an index tell you?", "options": ["How long a variable name is", "Which value is stored at a position", "How fast a computer runs", "Whether a value is a number"], "answer": 1, "explain": "An index identifies a value's position in a list."},
+    {"q": "Which is an example of a list of numbers?", "options": ["[cat, dog, bird]", "[true, false]", "[4, 7, 9]", "[red, blue]"], "answer": 2, "explain": "The collection [4, 7, 9] contains numbers."},
+    {"q": "A list contains 5 items. How many items does it contain?", "options": ["4", "6", "0", "5"], "answer": 3, "explain": "The number of items in the list is 5."},
+    {"q": "What usually happens when you add an item to the end of a list?", "options": ["The list gets one more item", "The list becomes empty", "The first item is always removed", "Every value changes to text"], "answer": 0, "explain": "Adding an item increases the list's number of items by one."},
+    {"q": "A list is [8, 3, 6]. What value is at index 0 in a language that starts indexes at 0?", "options": ["3", "8", "6", "0"], "answer": 1, "explain": "Index 0 points to the first value, which is 8."},
+    {"q": "Which statement about list order is correct?", "options": ["Items always sort themselves alphabetically", "A list cannot contain repeated values", "The position of an item can matter", "All lists must contain numbers"], "answer": 2, "explain": "An item's position tells us where it appears in the list."},
+    {"q": "A list is [sun, rain, snow]. What is the last value?", "options": ["Sun", "Rain", "Cloud", "Snow"], "answer": 3, "explain": "Snow is the final value in the list."},
+    {"q": "What does an empty list contain?", "options": ["No items", "One item called empty", "Only zeroes", "Three items"], "answer": 0, "explain": "An empty list has no items in it."},
+    {"q": "Which list contains the same value twice?", "options": ["[2, 4, 6]", "[a, b, c]", "[5, 5, 8]", "[red, blue, green]"], "answer": 2, "explain": "The value 5 appears twice in [5, 5, 8]."}
+  ]
+}

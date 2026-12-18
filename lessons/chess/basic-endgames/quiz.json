@@ -1,0 +1,17 @@
+{
+  "title": "Basic Endgames",
+  "info": ["An endgame is the part of a chess game when few pieces remain on the board.", "A pawn that reaches the farthest rank can promote to a queen, rook, bishop, or knight."],
+  "questions": [
+    {"q": "What is an endgame?", "options": ["The part of a game when few pieces remain", "The first move of a game", "A special way to castle", "A move that gives check"], "answer": 0, "explain": "An endgame is the part of a game with few pieces left."},
+    {"q": "What can a pawn become when it reaches the farthest rank?", "options": ["Only a king", "Only a rook", "A queen, rook, bishop, or knight", "Any piece, including a king"], "answer": 2, "explain": "A pawn may promote to a queen, rook, bishop, or knight, but not a king."},
+    {"q": "How does a pawn capture an enemy piece?", "options": ["Straight ahead", "Sideways", "Backward", "Diagonally forward"], "answer": 3, "explain": "Pawns capture one square diagonally forward."},
+    {"q": "What does checkmate mean?", "options": ["The king is in check and has no legal way to escape", "The king is not in check and has no legal move", "A pawn has reached the last rank", "Both players have a queen"], "answer": 0, "explain": "Checkmate means the king is checked and cannot escape by any legal move."},
+    {"q": "What is a stalemate?", "options": ["A player has captured a queen", "A player is in check but can move", "A player is not in check and has no legal move", "Both kings are next to each other"], "answer": 2, "explain": "Stalemate happens when the player to move is not in check but has no legal move."},
+    {"q": "Can two kings stand on squares next to each other?", "options": ["Yes, if neither has a queen", "Yes, only in an endgame", "No, kings may not move next to each other", "No, unless it is checkmate"], "answer": 2, "explain": "Kings may not move onto adjacent squares because each would be attacking the other."},
+    {"q": "What happens if a king captures an unprotected enemy pawn on a neighboring square?", "options": ["The king promotes", "The capture can be legal", "The game ends in a draw", "The king is captured"], "answer": 1, "explain": "A king may capture an enemy piece if the destination square is not attacked."},
+    {"q": "Which piece moves any number of squares in a straight line or diagonal, if the path is clear?", "options": ["A pawn", "A king", "A knight", "A queen"], "answer": 3, "explain": "A queen can move along ranks, files, and diagonals when no piece blocks the path."},
+    {"q": "What is the main goal when you have a king and a pawn against a lone king?", "options": ["Help the pawn reach promotion safely", "Move the pawn backward", "Capture your own king", "Keep the pawn on its starting square"], "answer": 0, "explain": "The king can support the pawn as it tries to reach the farthest rank."},
+    {"q": "Which move is legal for a king?", "options": ["Move three squares in one direction", "Move one square to a square not attacked by an enemy piece", "Jump over another piece", "Move onto a square occupied by its own piece"], "answer": 1, "explain": "A king moves one square to an unoccupied square that is not attacked."},
+    {"q": "If a player has no legal moves and their king is in check, what is the result?", "options": ["Stalemate", "Promotion", "Checkmate", "Castling"], "answer": 2, "explain": "A player whose king is in check with no legal escape is checkmated."}
+  ]
+}

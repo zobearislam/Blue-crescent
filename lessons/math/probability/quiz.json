@@ -1,0 +1,18 @@
+{
+  "title": "Probability",
+  "info": ["Probability tells us how likely an event is to happen, from 0 (impossible) to 1 (certain).", "For equally likely outcomes, probability = number of favorable outcomes ÷ total number of outcomes."],
+  "questions": [
+    {"q": "A fair coin is flipped once. What is the probability of getting heads?", "options": ["0", "1/4", "1/2", "1"], "answer": 2, "explain": "A fair coin has two equally likely sides, and one side is heads."},
+    {"q": "A fair six-sided die is rolled. What is the probability of rolling a 7?", "options": ["0", "1/6", "1/2", "1"], "answer": 0, "explain": "A standard six-sided die has no face showing 7."},
+    {"q": "A bag has 3 red counters and 1 blue counter. What is the probability of picking a blue counter?", "options": ["1/3", "1/4", "3/4", "1/2"], "answer": 1, "explain": "There is 1 blue counter among 4 counters in total."},
+    {"q": "A fair six-sided die is rolled. What is the probability of rolling an even number?", "options": ["1/6", "1/3", "2/3", "1/2"], "answer": 3, "explain": "Three of the six outcomes—2, 4, and 6—are even."},
+    {"q": "A spinner has 4 equal sections: 1 yellow, 1 red, and 2 green. What is the probability of landing on green?", "options": ["1/4", "1/2", "3/4", "1"], "answer": 1, "explain": "Two of the four equal sections are green."},
+    {"q": "A fair coin is flipped twice. What is the probability of getting heads both times?", "options": ["1/2", "1/3", "1/4", "3/4"], "answer": 2, "explain": "The equally likely pairs are HH, HT, TH, and TT, and only HH has two heads."},
+    {"q": "A bag contains 5 identical-size cards numbered 1 to 5. One card is picked at random. What is the probability that its number is greater than 3?", "options": ["2/5", "3/5", "1/5", "4/5"], "answer": 0, "explain": "The numbers greater than 3 are 4 and 5, so 2 of the 5 cards qualify."},
+    {"q": "A fair six-sided die is rolled. What is the probability of rolling a number less than 7?", "options": ["0", "1/6", "5/6", "1"], "answer": 3, "explain": "Every number on a standard six-sided die is less than 7."},
+    {"q": "A box has 2 black pens and 6 blue pens. What is the probability of picking a black pen at random?", "options": ["3/4", "1/4", "1/3", "1/2"], "answer": 1, "explain": "There are 2 black pens out of 8 pens, and 2/8 equals 1/4."},
+    {"q": "A fair six-sided die is rolled. What is the probability of rolling a number greater than 4?", "options": ["1/6", "1/2", "1/3", "2/3"], "answer": 2, "explain": "The numbers greater than 4 are 5 and 6, so 2 of the 6 outcomes qualify."},
+    {"q": "A bag has 4 red balls and 4 blue balls. One ball is picked at random. What is the probability of picking a ball that is not red?", "options": ["1/2", "1/4", "3/4", "1"], "answer": 0, "explain": "The balls that are not red are the 4 blue balls, which make up half of the 8 balls."},
+    {"q": "A fair coin is flipped once. What is the probability of getting heads or tails?", "options": ["0", "1/4", "1/2", "1"], "answer": 3, "explain": "A coin must land on either heads or tails, so this event is certain."}
+  ]
+}

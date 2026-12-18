@@ -1,0 +1,18 @@
+{
+  "title": "Describing Things with Adjectives",
+  "info": ["Japanese い-adjectives usually end in い and go directly before a noun.", "Many な-adjectives use な before a noun, as in しずかなへや (a quiet room)."],
+  "questions": [
+    {"q": "What does おおきい mean?", "options": ["small", "big", "new", "quiet"], "answer": 1, "explain": "おおきい means “big.”"},
+    {"q": "How do you say “a small dog” in Japanese?", "options": ["おおきいいぬ", "しずかないぬ", "ちいさいいぬ", "あたらしいいぬ"], "answer": 2, "explain": "ちいさい means “small,” and it goes directly before いぬ, meaning “dog.”"},
+    {"q": "Which word means “quiet” and is a な-adjective?", "options": ["しずか", "おいしい", "たかい", "あつい"], "answer": 0, "explain": "しずか means “quiet” and uses な before a noun."},
+    {"q": "How do you say “a quiet room”?", "options": ["しずかへや", "しずかいへや", "しずかなへや", "しずかのへや"], "answer": 2, "explain": "しずか is a な-adjective, so it takes な before へや, meaning “room.”"},
+    {"q": "Which sentence means “This is delicious”?", "options": ["これはたかいです。", "これはおいしいです。", "これはさむいです。", "これはちいさいです。"], "answer": 1, "explain": "おいしい means “delicious.”"},
+    {"q": "What is the negative form of たかい?", "options": ["たかかった", "たかくない", "たかな", "たかいない"], "answer": 1, "explain": "To make a regular い-adjective negative, change its final い to くない."},
+    {"q": "What is the past form of あつい?", "options": ["あつくない", "あついでした", "あつかった", "あつかな"], "answer": 2, "explain": "The past form of the い-adjective あつい is あつかった."},
+    {"q": "Which phrase means “not cold”?", "options": ["さむかった", "さむいです", "さむかな", "さむくない"], "answer": 3, "explain": "Changing the final い in さむい to くない makes it negative."},
+    {"q": "How do you say “a beautiful flower”?", "options": ["きれいなはな", "きれいはな", "きれいのはな", "きれいいはな"], "answer": 0, "explain": "きれい is a な-adjective, so it uses な before はな, meaning “flower.”"},
+    {"q": "Which word means “new”?", "options": ["ふるい", "あたらしい", "おおきい", "つめたい"], "answer": 1, "explain": "あたらしい means “new.”"},
+    {"q": "Which sentence says “This room is clean”?", "options": ["このへやはおおきいです。", "このへやはさむいです。", "このへやはきれいです。", "このへやはあついです。"], "answer": 2, "explain": "きれい means “clean” or “beautiful,” so このへやはきれいです means “This room is clean.”"},
+    {"q": "Which sentence means “The room is quiet”?", "options": ["へやはおいしいです。", "へやはたかいです。", "へやはあたらしいです。", "へやはしずかです。"], "answer": 3, "explain": "しずか means “quiet,” and です makes the sentence polite."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Days and Months",
+  "info": ["Arabic week days are written from right to left, and the week commonly begins on Sunday.", "This quiz uses the Gregorian month names common in Egypt and many Gulf countries; names can differ across Arabic-speaking regions."],
+  "questions": [
+    {"q": "Which Arabic word means Sunday?", "options": ["الاثنين", "الأحد", "الجمعة", "السبت"], "answer": 1, "explain": "الأحد (al-aḥad) means Sunday."},
+    {"q": "Which Arabic word means Monday?", "options": ["الخميس", "الثلاثاء", "الأربعاء", "الاثنين"], "answer": 3, "explain": "الاثنين (al-ithnayn) means Monday."},
+    {"q": "Which Arabic word means Tuesday?", "options": ["الثلاثاء", "الأحد", "الخميس", "الجمعة"], "answer": 0, "explain": "الثلاثاء (ath-thulāthāʾ) means Tuesday."},
+    {"q": "Which Arabic word means Wednesday?", "options": ["السبت", "الاثنين", "الأربعاء", "الأحد"], "answer": 2, "explain": "الأربعاء (al-arbiʿāʾ) means Wednesday."},
+    {"q": "Which Arabic word means Thursday?", "options": ["الجمعة", "الخميس", "الثلاثاء", "الأربعاء"], "answer": 1, "explain": "الخميس (al-khamīs) means Thursday."},
+    {"q": "Which Arabic word means Friday?", "options": ["الأحد", "السبت", "الاثنين", "الجمعة"], "answer": 3, "explain": "الجمعة (al-jumʿah) means Friday."},
+    {"q": "Which Arabic word means Saturday?", "options": ["السبت", "الخميس", "الأربعاء", "الثلاثاء"], "answer": 0, "explain": "السبت (as-sabt) means Saturday."},
+    {"q": "Which Arabic month name means January?", "options": ["فبراير", "مارس", "يناير", "أبريل"], "answer": 2, "explain": "يناير (yanāyir) is January in the month-name system used here."},
+    {"q": "Which Arabic month name means April?", "options": ["يونيو", "أبريل", "مايو", "مارس"], "answer": 1, "explain": "أبريل (abrīl) is April."},
+    {"q": "Which Arabic month name means July?", "options": ["أغسطس", "يونيو", "سبتمبر", "يوليو"], "answer": 3, "explain": "يوليو (yūliyū) is July."},
+    {"q": "Which Arabic month name means October?", "options": ["أكتوبر", "نوفمبر", "سبتمبر", "ديسمبر"], "answer": 0, "explain": "أكتوبر (uktūbar) is October."},
+    {"q": "Which Arabic month name means December?", "options": ["أغسطس", "أكتوبر", "ديسمبر", "نوفمبر"], "answer": 2, "explain": "ديسمبر (dīsambar) is December."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Places in Town",
+  "info": ["In Spanish, many place names are feminine, such as la escuela and la biblioteca.", "Use el or la before a place name when you say “the,” as in el parque and la plaza."],
+  "questions": [
+    {"q": "How do you say “the school” in Spanish?", "options": ["la escuela", "el parque", "la farmacia", "el museo"], "answer": 0, "explain": "La escuela means “the school.”"},
+    {"q": "What does la biblioteca mean?", "options": ["the bank", "the library", "the restaurant", "the hospital"], "answer": 1, "explain": "La biblioteca means “the library.”"},
+    {"q": "Which Spanish phrase means “the park”?", "options": ["la plaza", "el banco", "el parque", "la panadería"], "answer": 2, "explain": "El parque means “the park.”"},
+    {"q": "How do you say “the hospital” in Spanish?", "options": ["el museo", "la escuela", "la estación de tren", "el hospital"], "answer": 3, "explain": "El hospital means “the hospital.”"},
+    {"q": "What does la farmacia mean?", "options": ["the pharmacy", "the library", "the bakery", "the town square"], "answer": 0, "explain": "La farmacia means “the pharmacy.”"},
+    {"q": "Which Spanish phrase means “the bank”?", "options": ["el restaurante", "el banco", "el parque", "el museo"], "answer": 1, "explain": "El banco means “the bank.”"},
+    {"q": "How do you say “the bakery” in Spanish?", "options": ["la plaza", "la oficina de correos", "la panadería", "la biblioteca"], "answer": 2, "explain": "La panadería means “the bakery.”"},
+    {"q": "What does el museo mean?", "options": ["the hospital", "the train station", "the bank", "the museum"], "answer": 3, "explain": "El museo means “the museum.”"},
+    {"q": "Which Spanish phrase means “the train station”?", "options": ["la estación de tren", "la escuela", "el restaurante", "la farmacia"], "answer": 0, "explain": "La estación de tren means “the train station.”"},
+    {"q": "How do you say “the post office” in Spanish?", "options": ["la biblioteca", "la oficina de correos", "el hospital", "la panadería"], "answer": 1, "explain": "La oficina de correos means “the post office.”"},
+    {"q": "What does la plaza mean?", "options": ["the pharmacy", "the museum", "the town square", "the school"], "answer": 2, "explain": "La plaza means “the town square.”"},
+    {"q": "Which Spanish phrase means “the restaurant”?", "options": ["el banco", "el parque", "el hospital", "el restaurante"], "answer": 3, "explain": "El restaurante means “the restaurant.”"}
+  ]
+}

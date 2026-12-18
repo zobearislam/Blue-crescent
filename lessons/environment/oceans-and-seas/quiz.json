@@ -1,0 +1,18 @@
+{
+  "title": "Oceans and Seas",
+  "info": ["Earth has five named oceans, which together cover about 71% of its surface.", "Oceans and seas support many kinds of life and help move heat around the planet."],
+  "questions": [
+    {"q": "Which is the largest ocean?", "options": ["Atlantic Ocean", "Pacific Ocean", "Indian Ocean", "Arctic Ocean"], "answer": 1, "explain": "The Pacific Ocean is the largest ocean on Earth."},
+    {"q": "What kind of water is found in oceans?", "options": ["Fresh water", "Rainwater only", "Salt water", "Melted snow only"], "answer": 2, "explain": "Ocean water contains dissolved salts."},
+    {"q": "What is the main cause of ocean tides?", "options": ["The Moon’s gravity", "Wind from the land", "Clouds moving overhead", "Earth’s volcanoes"], "answer": 0, "explain": "The Moon’s gravity pulls on Earth’s oceans and is the main cause of tides."},
+    {"q": "Where do many coral reefs grow best?", "options": ["In deep, cold water", "Under thick ice", "In muddy rivers", "In warm, shallow, clear seawater"], "answer": 3, "explain": "Many reef-building corals need warm, shallow, clear water to grow well."},
+    {"q": "Which change can add water to the ocean and raise sea level?", "options": ["Snow falling on mountains", "Glaciers on land melting", "Sea ice forming", "Waves reaching the shore"], "answer": 1, "explain": "When glaciers on land melt, their water flows into the ocean."},
+    {"q": "What role does tiny ocean plankton often play?", "options": ["It makes all ocean water fresh", "It stops tides from forming", "It provides food for many ocean animals", "It creates ocean trenches"], "answer": 2, "explain": "Many ocean animals eat plankton, so it is an important part of ocean food webs."},
+    {"q": "How can mangrove forests help coastal areas?", "options": ["Their roots can reduce erosion and shelter young animals", "They turn seawater into fresh water", "They stop all storms from reaching land", "They make ocean tides disappear"], "answer": 0, "explain": "Mangrove roots help hold shorelines in place and provide shelter for young animals."},
+    {"q": "What does overfishing mean?", "options": ["Fishing only in freshwater lakes", "Fishing with a boat that is too small", "Fishing during rainy weather", "Catching fish faster than their populations can recover"], "answer": 3, "explain": "Overfishing happens when fish are caught faster than their populations can replenish."},
+    {"q": "Which choice helps reduce plastic pollution in the ocean?", "options": ["Leaving litter on a beach", "Using a reusable bottle", "Throwing wrappers into a stream", "Using more single-use bags"], "answer": 1, "explain": "A reusable bottle can replace many single-use plastic bottles."},
+    {"q": "What can an ocean current do?", "options": ["Turn salt water into rock", "Stop the Moon’s pull", "Move water and heat from one place to another", "Make the ocean floor disappear"], "answer": 2, "explain": "Ocean currents move water and can carry heat around the planet."},
+    {"q": "Where is the Mariana Trench, the deepest known ocean trench?", "options": ["In the Pacific Ocean", "In the Arctic Ocean", "In the Atlantic Ocean", "In the Indian Ocean"], "answer": 0, "explain": "The Mariana Trench lies in the western Pacific Ocean."},
+    {"q": "How does sea ice form?", "options": ["When sand hardens under the sea", "When ocean water evaporates", "When waves turn into clouds", "When seawater freezes"], "answer": 3, "explain": "Sea ice forms when seawater freezes."}
+  ]
+}

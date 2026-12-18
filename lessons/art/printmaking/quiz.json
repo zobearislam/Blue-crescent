@@ -1,0 +1,18 @@
+{
+  "title": "Printmaking",
+  "info": ["Printmaking makes images by transferring ink from a surface onto paper or another material.", "Artists can make one print or create several prints from the same design."],
+  "questions": [
+    {"q": "What is printmaking?", "options": ["Making images by transferring ink from a surface", "Painting only with watercolors", "Building pictures from clay", "Taking photographs with a camera"], "answer": 0, "explain": "Printmaking transfers ink from a prepared surface to make an image."},
+    {"q": "In relief printing, where does the ink go?", "options": ["Only into deep cuts", "On the raised parts of the surface", "Only onto the back of the paper", "Inside a screen"], "answer": 1, "explain": "The raised parts of a relief surface hold the ink and print the image."},
+    {"q": "Which tool is often used to spread ink evenly on a printing surface?", "options": ["A compass", "A paintbrush for watercolors", "A brayer", "A needle"], "answer": 2, "explain": "A brayer is a small roller used to spread ink across a surface."},
+    {"q": "What is a screenprint made through?", "options": ["A wooden frame with no fabric", "A carved stone", "A sheet of glass", "A mesh screen"], "answer": 3, "explain": "In screenprinting, ink is pushed through open areas of a mesh screen."},
+    {"q": "In intaglio printing, where is the ink held?", "options": ["In lines or marks cut into the printing plate", "Only on the plate's raised edges", "On a sheet of fabric", "In a paintbrush"], "answer": 0, "explain": "Intaglio prints are made from ink held in grooves cut into a plate."},
+    {"q": "What is a printing plate or block?", "options": ["A special kind of paper", "A surface prepared to carry an image for printing", "A tool for mixing paint colors", "A finished frame for a print"], "answer": 1, "explain": "A plate or block holds the design that will be transferred onto another surface."},
+    {"q": "What does the word edition mean in printmaking?", "options": ["A list of tools in the studio", "The color of the printing ink", "A group of prints made from the same design", "A drawing made before printing"], "answer": 2, "explain": "An edition is a group of prints produced from the same prepared design."},
+    {"q": "What is a monotype?", "options": ["A print made only with black ink", "A print made from a screen", "A print that must be carved into wood", "A print process that usually makes one unique image"], "answer": 3, "explain": "A monotype is designed to make one main, unique print."},
+    {"q": "What usually happens to the image in a basic relief print?", "options": ["It prints as a mirror image", "It becomes three-dimensional", "It disappears when the paper is lifted", "It turns into a photograph"], "answer": 0, "explain": "The design transfers from the block, so its left and right sides switch."},
+    {"q": "Why might a printmaker use registration marks?", "options": ["To make the paper thicker", "To line up layers or colors", "To clean the brayer", "To carve deeper grooves"], "answer": 1, "explain": "Registration marks help align separate layers or colors in a print."},
+    {"q": "Which material can be used to make a simple relief-printing block?", "options": ["A glass of water", "A piece of string", "A carved piece of soft linoleum", "A sheet of tracing paper"], "answer": 2, "explain": "Soft linoleum can be carved so its raised areas print an image."},
+    {"q": "What should an artist do before lifting paper from a print?", "options": ["Add water to the ink", "Turn the block upside down", "Rub ink onto the back of the paper", "Press the paper against the inked surface"], "answer": 3, "explain": "Pressing the paper against the inked surface transfers the image."}
+  ]
+}

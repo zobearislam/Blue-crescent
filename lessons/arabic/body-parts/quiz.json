@@ -1,0 +1,18 @@
+{
+  "title": "Body Parts",
+  "info": ["In Arabic, رأس means head and عين means eye.", "Arabic is written from right to left."],
+  "questions": [
+    {"q": "How do you say “head” in Arabic?", "options": ["أنف", "رأس", "فم", "يد"], "answer": 1, "explain": "رأس means “head” in Arabic."},
+    {"q": "What does عين mean?", "options": ["Ear", "Nose", "Eye", "Mouth"], "answer": 2, "explain": "عين means “eye” in Arabic."},
+    {"q": "How do you say “ear” in Arabic?", "options": ["أذن", "قدم", "ظهر", "قلب"], "answer": 0, "explain": "أذن means “ear” in Arabic."},
+    {"q": "What does أنف mean?", "options": ["Hand", "Leg", "Eye", "Nose"], "answer": 3, "explain": "أنف means “nose” in Arabic."},
+    {"q": "How do you say “mouth” in Arabic?", "options": ["فم", "رأس", "أذن", "ذراع"], "answer": 0, "explain": "فم means “mouth” in Arabic."},
+    {"q": "What does يد mean?", "options": ["Foot", "Hand", "Back", "Heart"], "answer": 1, "explain": "يد means “hand” in Arabic."},
+    {"q": "How do you say “arm” in Arabic?", "options": ["ساق", "إصبع", "ذراع", "عين"], "answer": 2, "explain": "ذراع means “arm” in Arabic."},
+    {"q": "What does ساق mean?", "options": ["Leg", "Nose", "Mouth", "Ear"], "answer": 0, "explain": "ساق means “leg” in Arabic."},
+    {"q": "How do you say “foot” in Arabic?", "options": ["قلب", "قدم", "يد", "ظهر"], "answer": 1, "explain": "قدم means “foot” in Arabic."},
+    {"q": "What does إصبع mean?", "options": ["Head", "Arm", "Finger", "Eye"], "answer": 2, "explain": "إصبع means “finger” in Arabic."},
+    {"q": "How do you say “heart” in Arabic?", "options": ["أنف", "قلب", "ساق", "فم"], "answer": 1, "explain": "قلب means “heart” in Arabic."},
+    {"q": "What does ظهر mean?", "options": ["Back", "Foot", "Ear", "Hand"], "answer": 0, "explain": "ظهر means “back” in Arabic."}
+  ]
+}

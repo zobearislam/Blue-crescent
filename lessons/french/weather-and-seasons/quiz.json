@@ -1,0 +1,18 @@
+{
+  "title": "Weather and Seasons",
+  "info": ["In French, weather phrases often begin with “Il fait” or “Il y a.”", "The four seasons are le printemps, l’été, l’automne, and l’hiver."],
+  "questions": [
+    {"q": "What does “Il pleut” mean?", "options": ["It is snowing.", "It is raining.", "It is windy.", "It is sunny."], "answer": 1, "explain": "“Il pleut” means “It is raining.”"},
+    {"q": "Which French word means “the sun”?", "options": ["la pluie", "la neige", "le vent", "le soleil"], "answer": 3, "explain": "“Le soleil” means “the sun.”"},
+    {"q": "How do you say “It is cold” in French?", "options": ["Il fait froid.", "Il fait chaud.", "Il y a du soleil.", "Il y a du vent."], "answer": 0, "explain": "“Il fait froid” means “It is cold.”"},
+    {"q": "Which French word means “the spring”?", "options": ["l’hiver", "l’automne", "le printemps", "l’été"], "answer": 2, "explain": "“Le printemps” means “the spring.”"},
+    {"q": "What does “Il neige” mean?", "options": ["It is cloudy.", "It is snowing.", "It is raining.", "It is hot."], "answer": 1, "explain": "“Il neige” means “It is snowing.”"},
+    {"q": "How do you say “summer” in French?", "options": ["l’automne", "le printemps", "l’hiver", "l’été"], "answer": 3, "explain": "“L’été” means “summer.”"},
+    {"q": "Which phrase means “It is windy”?", "options": ["Il y a du vent.", "Il y a du brouillard.", "Il fait beau.", "Il fait froid."], "answer": 0, "explain": "“Il y a du vent” means “It is windy.”"},
+    {"q": "What does “l’automne” mean?", "options": ["winter", "summer", "autumn", "spring"], "answer": 2, "explain": "“L’automne” means “autumn.”"},
+    {"q": "Which French word means “the snow”?", "options": ["le soleil", "la neige", "la pluie", "le ciel"], "answer": 1, "explain": "“La neige” means “the snow.”"},
+    {"q": "How do you say “It is hot” in French?", "options": ["Il fait froid.", "Il pleut.", "Il neige.", "Il fait chaud."], "answer": 3, "explain": "“Il fait chaud” means “It is hot.”"},
+    {"q": "Which French word means “winter”?", "options": ["l’hiver", "l’été", "le printemps", "l’automne"], "answer": 0, "explain": "“L’hiver” means “winter.”"},
+    {"q": "What does “Il y a du brouillard” mean?", "options": ["It is sunny.", "It is windy.", "It is foggy.", "It is snowing."], "answer": 2, "explain": "“Il y a du brouillard” means “It is foggy.”"}
+  ]
+}

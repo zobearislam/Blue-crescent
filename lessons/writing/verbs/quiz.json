@@ -1,0 +1,18 @@
+{
+  "title": "Verbs",
+  "info": ["A verb tells what someone or something does, or what someone or something is.", "Verbs can change form to show time, such as past or present."],
+  "questions": [
+    {"q": "Which word is the verb in “Mia paints a picture”?", "options": ["Mia", "paints", "a", "picture"], "answer": 1, "explain": "“Paints” is the verb because it tells what Mia does."},
+    {"q": "Which sentence uses a verb in the past tense?", "options": ["We walk to school.", "We will walk to school.", "We walked to school.", "We are walking to school."], "answer": 2, "explain": "“Walked” shows that the action happened in the past."},
+    {"q": "Which word completes the sentence: “The birds ___ in the sky”?", "options": ["fly", "blue", "quickly", "sky"], "answer": 0, "explain": "“Fly” is the action the birds do."},
+    {"q": "Which word is a linking verb in “The soup smells delicious”?", "options": ["soup", "delicious", "the", "smells"], "answer": 3, "explain": "“Smells” links the soup to the description “delicious.”"},
+    {"q": "Which sentence has a verb that agrees with its subject?", "options": ["The dogs runs fast.", "The dog run fast.", "The dog runs fast.", "The dogs runs fastly."], "answer": 2, "explain": "The singular subject “dog” agrees with the verb “runs.”"},
+    {"q": "Which word is the verb in “They have finished their homework”?", "options": ["They", "have", "their", "homework"], "answer": 1, "explain": "“Have” is part of the verb phrase “have finished.”"},
+    {"q": "Which sentence uses a verb in the future tense?", "options": ["Lena sang a song.", "Lena sings a song.", "Lena is singing a song.", "Lena will sing a song."], "answer": 3, "explain": "“Will sing” tells that the action will happen in the future."},
+    {"q": "Which word completes the sentence: “Yesterday, I ___ my friend”?", "options": ["visit", "visited", "visiting", "visits"], "answer": 1, "explain": "“Visited” is the past-tense form that fits with “yesterday.”"},
+    {"q": "Which sentence contains an action verb?", "options": ["The room is quiet.", "The cake tastes sweet.", "The children laughed loudly.", "The sky seems gray."], "answer": 2, "explain": "“Laughed” names an action the children did."},
+    {"q": "Which word is the verb in “A small stream flows through the forest”?", "options": ["small", "stream", "through", "flows"], "answer": 3, "explain": "“Flows” tells what the stream does."},
+    {"q": "Which sentence uses the correct verb form?", "options": ["She have a red pencil.", "She has a red pencil.", "She having a red pencil.", "She are a red pencil."], "answer": 1, "explain": "The singular subject “she” takes the verb “has.”"},
+    {"q": "Which word completes the sentence: “Please ___ the door quietly”?", "options": ["close", "closed", "closes", "closing"], "answer": 0, "explain": "“Close” is the verb form used to give this command."}
+  ]
+}

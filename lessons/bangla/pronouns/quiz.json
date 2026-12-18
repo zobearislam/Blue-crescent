@@ -1,0 +1,18 @@
+{
+  "title": "Pronouns",
+  "info": ["A pronoun is a word used in place of a noun; in Bangla, আমি means “I” and আমরা means “we.”", "Bangla has different words for familiar and polite “you”: তুমি is familiar, while আপনি is polite."],
+  "questions": [
+    {"q": "Which Bangla pronoun means “I”?", "options": ["তুমি", "আমি", "সে", "তারা"], "answer": 1, "explain": "আমি means “I” in Bangla."},
+    {"q": "Which Bangla pronoun means polite “you”?", "options": ["আপনি", "আমি", "তারা", "সে"], "answer": 0, "explain": "আপনি is the polite form of “you.”"},
+    {"q": "Which Bangla pronoun means familiar “you”?", "options": ["আমরা", "তিনি", "তুমি", "আমি"], "answer": 2, "explain": "তুমি means familiar “you.”"},
+    {"q": "Which Bangla pronoun means “we”?", "options": ["সে", "তারা", "তুমি", "আমরা"], "answer": 3, "explain": "আমরা means “we.”"},
+    {"q": "Which Bangla pronoun can mean “he” or “she”?", "options": ["সে", "আমি", "আপনি", "আমরা"], "answer": 0, "explain": "সে can mean either “he” or “she.”"},
+    {"q": "Which Bangla pronoun means “they”?", "options": ["তুমি", "আমি", "তারা", "সে"], "answer": 2, "explain": "তারা means “they.”"},
+    {"q": "Which Bangla word means “this” for something nearby?", "options": ["ওটা", "এটা", "কে", "কার"], "answer": 1, "explain": "এটা means “this” or “it” for something nearby."},
+    {"q": "Which Bangla word means “that” for something farther away?", "options": ["আমি", "এটা", "কী", "ওটা"], "answer": 3, "explain": "ওটা means “that” for something farther away."},
+    {"q": "Which Bangla word means “who”?", "options": ["কী", "কার", "কে", "এটা"], "answer": 2, "explain": "কে means “who.”"},
+    {"q": "Which Bangla word means “what”?", "options": ["কী", "কে", "ওটা", "তারা"], "answer": 0, "explain": "কী means “what.”"},
+    {"q": "Which Bangla word means “whose”?", "options": ["সে", "কার", "আমরা", "তুমি"], "answer": 1, "explain": "কার means “whose.”"},
+    {"q": "Which Bangla pronoun means familiar “you” when speaking to more than one person?", "options": ["আপনি", "তোমরা", "আমি", "সে"], "answer": 1, "explain": "তোমরা is the familiar plural form of “you.”"}
+  ]
+}

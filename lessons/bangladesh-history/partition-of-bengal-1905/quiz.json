@@ -1,0 +1,18 @@
+{
+  "title": "The Partition of Bengal in 1905",
+  "info": ["The British government divided Bengal in 1905, during the rule of Viceroy Lord Curzon; the change took effect on 16 October.", "The division created Eastern Bengal and Assam, with Dhaka as its capital, and sparked protests that helped build the Swadeshi movement."],
+  "questions": [
+    {"q": "Who was the British viceroy when Bengal was partitioned in 1905?", "options": ["Lord Curzon", "Lord Mountbatten", "Lord Dalhousie", "Lord Wavell"], "answer": 0, "explain": "Lord Curzon was viceroy when the partition took effect."},
+    {"q": "In which year did the partition of Bengal take effect?", "options": ["1901", "1905", "1911", "1947"], "answer": 1, "explain": "The partition took effect in 1905."},
+    {"q": "Which city became the capital of Eastern Bengal and Assam?", "options": ["Calcutta", "Chittagong", "Dhaka", "Patna"], "answer": 2, "explain": "Dhaka was made the capital of Eastern Bengal and Assam."},
+    {"q": "On what date did the partition take effect?", "options": ["1 January 1905", "15 August 1905", "1 November 1905", "16 October 1905"], "answer": 3, "explain": "The partition took effect on 16 October 1905."},
+    {"q": "What was one reason the British government gave for dividing Bengal?", "options": ["To make administration easier", "To create an independent country", "To end British rule in India", "To move the capital to Dhaka"], "answer": 0, "explain": "The government said dividing the large province would make it easier to administer."},
+    {"q": "What was the name of the new eastern province?", "options": ["Bengal and Bihar", "Eastern Bengal and Assam", "East Pakistan", "Bengal and Orissa"], "answer": 1, "explain": "The new province was called Eastern Bengal and Assam."},
+    {"q": "What movement grew in response to the partition?", "options": ["The Khilafat Movement", "The Quit India Movement", "The Swadeshi movement", "The Non-Cooperation Movement"], "answer": 2, "explain": "The Swadeshi movement grew as people protested against the partition."},
+    {"q": "What did many Swadeshi supporters encourage people to do?", "options": ["Move to Britain", "Stop learning local languages", "Join the British army", "Buy Indian-made goods"], "answer": 3, "explain": "Swadeshi supporters promoted Indian-made goods and local industries."},
+    {"q": "Which city was the capital of British India’s Bengal province before the partition?", "options": ["Calcutta", "Dhaka", "Delhi", "Mumbai"], "answer": 0, "explain": "Calcutta was the capital of the Bengal province before the partition."},
+    {"q": "In which year was the 1905 partition of Bengal annulled?", "options": ["1908", "1911", "1921", "1947"], "answer": 1, "explain": "The British government announced the annulment in 1911."},
+    {"q": "How did many people in Bengal respond to the partition?", "options": ["They welcomed the end of British rule", "They moved the capital to Dhaka themselves", "They held protests and boycotts", "They stopped trading with all of Asia"], "answer": 2, "explain": "Many people protested and boycotted British goods."},
+    {"q": "Which two areas were joined with Eastern Bengal to form the new province?", "options": ["Punjab and Sindh", "Bihar and Orissa", "Madras and Mysore", "Assam and Bengal"], "answer": 3, "explain": "The new province was named Eastern Bengal and Assam."}
+  ]
+}

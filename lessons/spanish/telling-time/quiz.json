@@ -1,0 +1,18 @@
+{
+  "title": "Telling Time",
+  "info": ["Use “Es la una” for one o’clock and “Son las” for other hours.", "Use “y” for minutes after the hour and “menos” for minutes before the next hour."],
+  "questions": [
+    {"q": "How do you say “It is 1:00” in Spanish?", "options": ["Son las una.", "Es la una.", "Es las uno.", "Son la una."], "answer": 1, "explain": "Use “Es la una” for one o’clock."},
+    {"q": "How do you say “It is 3:00” in Spanish?", "options": ["Es las tres.", "Son la tres.", "Es la tres.", "Son las tres."], "answer": 3, "explain": "For hours other than one, use “Son las” followed by the hour."},
+    {"q": "Which time is “Son las seis y diez”?", "options": ["6:10", "6:50", "5:10", "10:06"], "answer": 0, "explain": "“Y diez” means ten minutes after the hour."},
+    {"q": "How do you say “It is 8:30” in Spanish?", "options": ["Son las ocho y cuarto.", "Son las nueve menos media.", "Son las ocho y media.", "Es la ocho y media."], "answer": 2, "explain": "“Y media” means half past the hour."},
+    {"q": "Which time is “Son las cuatro menos cuarto”?", "options": ["4:15", "3:45", "4:45", "3:15"], "answer": 1, "explain": "“Menos cuarto” means a quarter to the next hour."},
+    {"q": "How do you say “It is 2:15” in Spanish?", "options": ["Son las dos y media.", "Son las dos menos cuarto.", "Es la dos y cuarto.", "Son las dos y cuarto."], "answer": 3, "explain": "“Y cuarto” means a quarter past the hour."},
+    {"q": "What does “Son las siete menos diez” mean?", "options": ["7:10", "6:10", "6:50", "7:50"], "answer": 2, "explain": "Ten minutes before seven is 6:50."},
+    {"q": "How do you say “It is noon” in Spanish?", "options": ["Es medianoche.", "Es mediodía.", "Son las doce de la noche.", "Es la una de la tarde."], "answer": 1, "explain": "“Mediodía” means noon."},
+    {"q": "Which phrase means “It is midnight”?", "options": ["Es mediodía.", "Son las doce de la tarde.", "Es la una de la noche.", "Es medianoche."], "answer": 3, "explain": "“Medianoche” means midnight."},
+    {"q": "How do you say “It is 5:20” in Spanish?", "options": ["Son las cinco y veinte.", "Son las seis menos veinte.", "Es la cinco y veinte.", "Son las cinco menos veinte."], "answer": 0, "explain": "“Y veinte” means twenty minutes after the hour."},
+    {"q": "How do you say “at 9:00” in Spanish?", "options": ["a la nueve", "a las nueve", "en las nueve", "de las nueve"], "answer": 1, "explain": "Use “a las” to say “at” a time other than one o’clock."},
+    {"q": "How do you say “at 1:00” in Spanish?", "options": ["a las una", "a la uno", "a la una", "en la una"], "answer": 2, "explain": "For one o’clock, use “a la una.”"}
+  ]
+}

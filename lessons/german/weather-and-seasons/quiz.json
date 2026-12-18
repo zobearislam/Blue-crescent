@@ -1,0 +1,18 @@
+{
+  "title": "Weather and Seasons",
+  "info": ["German uses four season words: der Frühling (spring), der Sommer (summer), der Herbst (autumn), and der Winter (winter).", "Useful weather words include sonnig (sunny), regnerisch (rainy), windig (windy), and kalt (cold)."],
+  "questions": [
+    {"q": "Which German word means “spring”?", "options": ["der Winter", "der Frühling", "der Herbst", "der Sommer"], "answer": 1, "explain": "Der Frühling means “spring” in German."},
+    {"q": "What does “der Sommer” mean?", "options": ["autumn", "winter", "summer", "spring"], "answer": 2, "explain": "Der Sommer is the German word for “summer.”"},
+    {"q": "Which German word means “autumn”?", "options": ["der Herbst", "der Frühling", "der Winter", "der Sommer"], "answer": 0, "explain": "Der Herbst means “autumn” in German."},
+    {"q": "What does “der Winter” mean?", "options": ["spring", "summer", "autumn", "winter"], "answer": 3, "explain": "Der Winter is the German word for “winter.”"},
+    {"q": "Which German word means “sunny”?", "options": ["windig", "sonnig", "kalt", "regnerisch"], "answer": 1, "explain": "Sonnig means “sunny” in German."},
+    {"q": "What does “regnerisch” mean?", "options": ["cold", "sunny", "rainy", "windy"], "answer": 2, "explain": "Regnerisch means “rainy” in German."},
+    {"q": "Which German word means “windy”?", "options": ["windig", "warm", "sonnig", "kalt"], "answer": 0, "explain": "Windig means “windy” in German."},
+    {"q": "What does “kalt” mean?", "options": ["rainy", "warm", "windy", "cold"], "answer": 3, "explain": "Kalt means “cold” in German."},
+    {"q": "Which phrase means “It is raining”?", "options": ["Es ist sonnig.", "Es regnet.", "Es ist kalt.", "Es ist windig."], "answer": 1, "explain": "Es regnet means “It is raining.”"},
+    {"q": "Which phrase means “It is snowing”?", "options": ["Es ist warm.", "Es ist bewölkt.", "Es schneit.", "Es regnet."], "answer": 2, "explain": "Es schneit means “It is snowing.”"},
+    {"q": "Which German word means “cloudy”?", "options": ["bewölkt", "heiß", "trocken", "sonnig"], "answer": 0, "explain": "Bewölkt means “cloudy” in German."},
+    {"q": "Which phrase means “What is the weather like?”", "options": ["Wie heißt du?", "Wo wohnst du?", "Wie alt bist du?", "Wie ist das Wetter?"], "answer": 3, "explain": "Wie ist das Wetter? means “What is the weather like?”"}
+  ]
+}

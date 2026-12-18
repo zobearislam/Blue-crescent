@@ -1,0 +1,18 @@
+{
+  "title": "Telling Time",
+  "info": ["In Arabic, الساعة followed by an ordinal number tells the hour.", "والربع means quarter past, and والنصف means half past."],
+  "questions": [
+    {"q": "How do you ask “What time is it?” in Arabic?", "options": ["كم الساعة؟", "أين الساعة؟", "ما هذا؟", "كم عمرك؟"], "answer": 0, "explain": "كم الساعة؟ means “What time is it?”"},
+    {"q": "What time does الساعة الخامسة mean?", "options": ["Three o’clock", "Five o’clock", "Four o’clock", "Six o’clock"], "answer": 1, "explain": "الخامسة means the fifth hour."},
+    {"q": "Which phrase means “two o’clock”?", "options": ["الساعة الرابعة", "الساعة الثالثة", "الساعة الثانية", "الساعة الخامسة"], "answer": 2, "explain": "الساعة الثانية means two o’clock."},
+    {"q": "What time does الساعة السابعة والنصف mean?", "options": ["Seven fifteen", "Six thirty", "Eight thirty", "Seven thirty"], "answer": 3, "explain": "والنصف means half past, so the phrase means seven thirty."},
+    {"q": "Which phrase means “quarter past four”?", "options": ["الساعة الرابعة والربع", "الساعة الرابعة والنصف", "الساعة الخامسة والربع", "الساعة الثالثة والربع"], "answer": 0, "explain": "والربع means quarter past, and الرابعة means four."},
+    {"q": "What time does الساعة السادسة إلا ربع mean?", "options": ["Six fifteen", "Five forty-five", "Six thirty", "Five fifteen"], "answer": 1, "explain": "إلا ربع means a quarter to, so it is a quarter to six."},
+    {"q": "What does الساعة التاسعة صباحًا mean?", "options": ["Nine in the evening", "Seven in the morning", "Nine in the morning", "Ten in the morning"], "answer": 2, "explain": "صباحًا means in the morning, and التاسعة means nine."},
+    {"q": "What does مساءً mean when talking about time?", "options": ["At night only", "In the morning", "At noon", "In the evening"], "answer": 3, "explain": "مساءً means in the evening."},
+    {"q": "What time does الساعة الثانية عشرة mean?", "options": ["Twelve o’clock", "Two o’clock", "Ten o’clock", "Eleven o’clock"], "answer": 0, "explain": "الثانية عشرة means the twelfth hour."},
+    {"q": "Which phrase means “half past one”?", "options": ["الساعة الثانية والنصف", "الساعة الواحدة والنصف", "الساعة الواحدة والربع", "الساعة الثالثة والنصف"], "answer": 1, "explain": "الواحدة means one, and والنصف means half past."},
+    {"q": "What time does الساعة الحادية عشرة mean?", "options": ["Ten o’clock", "One o’clock", "Eleven o’clock", "Twelve o’clock"], "answer": 2, "explain": "الحادية عشرة means the eleventh hour."},
+    {"q": "Which phrase means “quarter past one”?", "options": ["الساعة الثانية والربع", "الساعة الواحدة والنصف", "الساعة الثانية إلا ربع", "الساعة الواحدة والربع"], "answer": 3, "explain": "الواحدة means one, and والربع means quarter past."}
+  ]
+}

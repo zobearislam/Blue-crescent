@@ -1,0 +1,17 @@
+{
+  "title": "Number Patterns",
+  "info": ["A number pattern follows a rule, such as adding the same number each time.", "Some patterns use more than one rule, so check how each number changes."],
+  "questions": [
+    {"q": "What number comes next: 3, 6, 9, 12, __?", "options": ["14", "15", "16", "18"], "answer": 1, "explain": "The pattern adds 3 each time, so 12 + 3 = 15."},
+    {"q": "What number comes next: 2, 4, 8, 16, __?", "options": ["32", "24", "30", "18"], "answer": 0, "explain": "Each number is multiplied by 2, so 16 × 2 = 32."},
+    {"q": "What number comes next: 1, 4, 9, 16, __?", "options": ["20", "25", "24", "36"], "answer": 1, "explain": "These are the squares of 1, 2, 3, 4, and 5, so the next number is 5 × 5 = 25."},
+    {"q": "What number comes next: 5, 10, 15, 20, __?", "options": ["25", "24", "30", "22"], "answer": 0, "explain": "The pattern adds 5 each time, so 20 + 5 = 25."},
+    {"q": "What number comes next: 1, 2, 4, 7, 11, __?", "options": ["15", "16", "17", "18"], "answer": 1, "explain": "The amounts added are 1, 2, 3, and 4, so next add 5 to get 16."},
+    {"q": "What number comes next: 2, 5, 3, 6, 4, 7, __?", "options": ["6", "8", "5", "9"], "answer": 2, "explain": "The alternating patterns are 2, 3, 4, 5 and 5, 6, 7, so the next number is 5."},
+    {"q": "What number comes next: 100, 50, 25, 12.5, __?", "options": ["7.5", "5", "6", "6.25"], "answer": 3, "explain": "Each number is divided by 2, so 12.5 ÷ 2 = 6.25."},
+    {"q": "What number comes next: 1, 1, 2, 3, 5, 8, __?", "options": ["13", "12", "14", "15"], "answer": 0, "explain": "Each number is the sum of the two before it, so 5 + 8 = 13."},
+    {"q": "What number comes next: 7, 14, 12, 24, 22, 44, __?", "options": ["46", "40", "42", "88"], "answer": 2, "explain": "The pattern alternates between multiplying by 2 and subtracting 2, so 44 − 2 = 42."},
+    {"q": "What number comes next: 3, 8, 13, 18, __?", "options": ["22", "23", "24", "25"], "answer": 1, "explain": "The pattern adds 5 each time, so 18 + 5 = 23."},
+    {"q": "What number comes next: 64, 32, 16, 8, __?", "options": ["2", "6", "5", "4"], "answer": 3, "explain": "Each number is divided by 2, so 8 ÷ 2 = 4."}
+  ]
+}

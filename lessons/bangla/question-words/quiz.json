@@ -1,0 +1,18 @@
+{
+  "title": "Question Words",
+  "info": ["Bangla question words help us ask about people, things, places, time, and reasons.", "A question word usually appears where the answer would go in a sentence."],
+  "questions": [
+    {"q": "What does the Bangla word “কে” mean?", "options": ["What", "Who", "Where", "When"], "answer": 1, "explain": "“কে” means “who” when asking about a person."},
+    {"q": "Which Bangla word means “what”?", "options": ["কখন", "কোথায়", "কী", "কেন"], "answer": 2, "explain": "“কী” means “what” when asking about a thing or information."},
+    {"q": "What does “কোথায়” ask about?", "options": ["A place", "A reason", "A person", "A time"], "answer": 0, "explain": "“কোথায়” means “where” and asks about a place."},
+    {"q": "Which word means “when” in Bangla?", "options": ["কেন", "কখন", "কীভাবে", "কার"], "answer": 1, "explain": "“কখন” means “when” and asks about time."},
+    {"q": "What does “কেন” mean?", "options": ["Which", "How many", "Where", "Why"], "answer": 3, "explain": "“কেন” means “why” and asks for a reason."},
+    {"q": "Which Bangla word means “how” or “in what way”?", "options": ["কীভাবে", "কাকে", "কোন", "কত"], "answer": 0, "explain": "“কীভাবে” means “how” or “in what way.”"},
+    {"q": "What does “কোন” mean when choosing between things?", "options": ["Whose", "Which", "Who", "When"], "answer": 1, "explain": "“কোন” means “which” when asking someone to choose or identify one."},
+    {"q": "Which Bangla word means “whose”?", "options": ["কী", "কোথায়", "কার", "কখন"], "answer": 2, "explain": "“কার” means “whose” and asks who something belongs to."},
+    {"q": "What does “কাকে” mean in a question?", "options": ["Whom", "Why", "Which", "How"], "answer": 0, "explain": "“কাকে” means “whom” when asking about the person receiving an action."},
+    {"q": "Which word can mean “how much” or “how many”?", "options": ["কেমন", "কত", "কে", "কেন"], "answer": 1, "explain": "“কত” asks about an amount or number."},
+    {"q": "What does “কেমন” ask about?", "options": ["A place", "A time", "What something or someone is like", "Who owns something"], "answer": 2, "explain": "“কেমন” asks what someone or something is like."},
+    {"q": "Which Bangla phrase means “from where”?", "options": ["কীভাবে", "কখন", "কোনটি", "কোথা থেকে"], "answer": 3, "explain": "“কোথা থেকে” means “from where.”"}
+  ]
+}

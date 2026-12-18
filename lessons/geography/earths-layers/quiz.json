@@ -1,0 +1,18 @@
+{
+  "title": "Layers of the Earth",
+  "info": ["Earth has four main layers: the crust, mantle, outer core, and inner core.", "The outer core is liquid, while the inner core is solid."],
+  "questions": [
+    {"q": "Which layer is the thin, outermost part of Earth?", "options": ["The mantle", "The inner core", "The crust", "The outer core"], "answer": 2, "explain": "The crust is Earth's thin, outermost layer."},
+    {"q": "Which layer lies directly beneath the crust?", "options": ["The mantle", "The inner core", "The outer core", "The atmosphere"], "answer": 0, "explain": "The mantle lies beneath the crust."},
+    {"q": "Which layer is made mostly of liquid iron and nickel?", "options": ["The crust", "The mantle", "The inner core", "The outer core"], "answer": 3, "explain": "The outer core is mostly liquid iron and nickel."},
+    {"q": "Which layer is solid and at the center of Earth?", "options": ["The outer core", "The inner core", "The crust", "The mantle"], "answer": 1, "explain": "The inner core is the solid layer at Earth's center."},
+    {"q": "Which Earth layer is the thickest?", "options": ["The mantle", "The crust", "The inner core", "The outer core"], "answer": 0, "explain": "The mantle is thicker than any other Earth layer."},
+    {"q": "What is the crust mostly made of?", "options": ["Liquid iron", "Gases", "Solid rock", "Liquid water"], "answer": 2, "explain": "The crust is made of solid rock."},
+    {"q": "Which layer surrounds the inner core?", "options": ["The crust", "The mantle", "The atmosphere", "The outer core"], "answer": 3, "explain": "The outer core surrounds the inner core."},
+    {"q": "What happens to temperature as you travel deeper inside Earth?", "options": ["It usually gets colder", "It usually gets hotter", "It stays exactly the same", "It changes only in the crust"], "answer": 1, "explain": "Earth's interior is generally hotter at greater depths."},
+    {"q": "Which two layers are found beneath the mantle?", "options": ["The crust and atmosphere", "The crust and outer core", "The outer core and inner core", "The atmosphere and inner core"], "answer": 2, "explain": "The outer core and inner core lie beneath the mantle."},
+    {"q": "What is the mantle mostly made of?", "options": ["Hot, mostly solid rock", "Liquid water", "Air and clouds", "Solid iron only"], "answer": 0, "explain": "The mantle is mostly hot rock that is solid but can slowly flow."},
+    {"q": "Which layer is liquid, rather than solid?", "options": ["The crust", "The inner core", "The mantle", "The outer core"], "answer": 3, "explain": "The outer core is liquid, unlike the solid crust and inner core."},
+    {"q": "Which statement about Earth's layers is correct?", "options": ["The crust is at the center", "The inner core is solid", "The mantle is Earth's outermost layer", "The outer core is made of air"], "answer": 1, "explain": "The inner core is solid and lies at Earth's center."}
+  ]
+}
